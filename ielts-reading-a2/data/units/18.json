@@ -1,0 +1,51 @@
+{"n": 18, "topic": "Transport", "title": "Cable Cars in the Clouds", "intro": "You are going to read about a city in Bolivia where people travel to work by cable car.",
+"vocab": [
+ {"word": "valley", "pos": "n", "uz": "vodiy", "ex": "The village is in a green valley between two mountains."},
+ {"word": "height", "pos": "n", "uz": "balandlik", "ex": "The plane is flying at a height of ten kilometres."},
+ {"word": "steep", "pos": "adj", "uz": "tik, qiya", "ex": "The path to the top of the hill is very steep."},
+ {"word": "narrow", "pos": "adj", "uz": "tor", "ex": "The street is so narrow that two cars can’t pass."},
+ {"word": "rush hour", "pos": "n", "uz": "tig‘iz vaqt (ish boshlanish/tugash vaqti)", "ex": "Don’t drive in the rush hour. The roads are full of cars."},
+ {"word": "underground", "pos": "n", "uz": "metro", "ex": "Tashkent’s underground has beautiful stations."},
+ {"word": "cable", "pos": "n", "uz": "kabel, tros (sim arqon)", "ex": "The bridge hangs from strong metal cables."},
+ {"word": "cabin", "pos": "n", "uz": "kabina", "ex": "Four people can sit in each cabin."},
+ {"word": "line", "pos": "n", "uz": "yo‘nalish, liniya", "ex": "Take the red line to the city centre."},
+ {"word": "fare", "pos": "n", "uz": "yo‘l haqi", "ex": "The bus fare is only two thousand som."},
+ {"word": "scared", "pos": "adj", "uz": "qo‘rqqan", "ex": "My little brother is scared of dogs."},
+ {"word": "colourful", "pos": "adj", "uz": "rang-barang", "ex": "Her room is very colourful, with pink walls and yellow curtains."}],
+"passage": [
+ "La Paz in Bolivia is one of the highest cities in the world. It sits in a deep valley at a height of about 3,600 metres. Above it, on the top of a steep hill, is another city, El Alto. Every day, hundreds of thousands of people travel between the two cities to work, study and shop.",
+ "For many years, the only way to travel was by bus or minibus. The roads up the hill are narrow and steep, and in the rush hour the buses were very slow. Some people spent two or three hours a day on the road. The city needed a new kind of transport, but building an underground was too difficult and too expensive in the mountains.",
+ "So in 2014, La Paz opened a new system: cable cars. Small cabins hang from a long metal cable and move high above the houses and streets. Today there are ten lines, and each line has its own colour, like red, yellow, green and blue. Each cabin carries ten people, and a new one arrives every few seconds.",
+ "The cable cars have changed people’s lives. A trip that took an hour by bus now takes about ten minutes. The fare is low, so students and workers can use them every day. ‘At first I was scared because it’s so high,’ says Rosa, a nurse who lives in El Alto. ‘Now I love it. I read a book or look at the mountains.’",
+ "Visitors from other cities often come to La Paz to learn from the colourful cable cars. They are quiet, they do not need much room on the ground, and they make less smoke than buses. Some people think that in the future, many cities around the world will have transport in the sky."],
+"tfng": [
+ {"q": "El Alto is higher than La Paz.", "a": "TRUE"},
+ {"q": "La Paz built an underground before the cable cars.", "a": "FALSE"},
+ {"q": "Each cabin carries ten people.", "a": "TRUE"},
+ {"q": "Rosa works as a teacher in El Alto.", "a": "FALSE"},
+ {"q": "The cable cars cost less to build than a new road.", "a": "NOT GIVEN"}],
+"mcq": [
+ {"q": "Why didn’t La Paz build an underground?", "options": ["It was too difficult and too expensive.", "People didn’t want one.", "There was no space for stations."], "a": "A"},
+ {"q": "How long does the trip take by cable car?", "options": ["two or three hours", "about an hour", "about ten minutes"], "a": "C"},
+ {"q": "Why do visitors from other cities like the cable cars?", "options": ["They are quiet and clean.", "They are very old.", "They can carry cars."], "a": "A"}],
+"which_para": [
+ {"q": "a person’s feelings about the cable cars", "a": "D"},
+ {"q": "problems with transport in the past", "a": "B"}],
+"completion": [
+ {"q": "La Paz sits in a deep ______.", "a": "valley"},
+ {"q": "Each line has its own ______.", "a": "colour"},
+ {"q": "In the cabin, Rosa reads a ______.", "a": "book"}],
+"vocab_match": [
+ {"word": "valley", "meaning": "low land between hills or mountains"},
+ {"word": "steep", "meaning": "going up or down very quickly"},
+ {"word": "cabin", "meaning": "a small room that people sit in when they travel"},
+ {"word": "fare", "meaning": "the money you pay for a bus or train ticket"},
+ {"word": "scared", "meaning": "afraid"},
+ {"word": "narrow", "meaning": "not wide"}],
+"gapfill": [
+ {"s": "The ______ to the airport is five dollars.", "a": "fare"},
+ {"s": "The bridge is too ______ for buses.", "a": "narrow"},
+ {"s": "I always leave home early to miss the ______.", "a": "rush hour"},
+ {"s": "We took the ______ to the museum. It was fast.", "a": "underground"},
+ {"s": "Don’t be ______. The dog is very friendly.", "a": "scared"},
+ {"s": "The market is full of ______ fruit and flowers.", "a": "colourful"}]}

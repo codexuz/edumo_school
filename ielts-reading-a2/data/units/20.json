@@ -1,0 +1,214 @@
+{
+ "n": 20,
+ "topic": "Cooking",
+ "title": "Little Chefs",
+ "intro": "You are going to read about a cooking club where children learn to make real food.",
+ "vocab": [
+  {
+   "word": "apron",
+   "pos": "n",
+   "uz": "fartuk",
+   "ex": "Put on an apron before you start cooking."
+  },
+  {
+   "word": "knife",
+   "pos": "n",
+   "uz": "pichoq",
+   "ex": "Cut the bread with a sharp knife."
+  },
+  {
+   "word": "chop",
+   "pos": "v",
+   "uz": "to‘g‘ramoq",
+   "ex": "Please chop the onions into small pieces."
+  },
+  {
+   "word": "carefully",
+   "pos": "adv",
+   "uz": "ehtiyotkorlik bilan",
+   "ex": "Carry the hot soup carefully."
+  },
+  {
+   "word": "boil",
+   "pos": "v",
+   "uz": "qaynatmoq",
+   "ex": "First, boil the water for the pasta."
+  },
+  {
+   "word": "fry",
+   "pos": "v",
+   "uz": "qovurmoq",
+   "ex": "My father likes to fry eggs for breakfast."
+  },
+  {
+   "word": "bake",
+   "pos": "v",
+   "uz": "pishirmoq (pechda)",
+   "ex": "My grandmother likes to bake bread on Fridays."
+  },
+  {
+   "word": "oven",
+   "pos": "n",
+   "uz": "duxovka, pech",
+   "ex": "Be careful! The oven is very hot."
+  },
+  {
+   "word": "weigh",
+   "pos": "v",
+   "uz": "tortmoq (og‘irligini o‘lchamoq)",
+   "ex": "Weigh 200 grams of sugar for the cake."
+  },
+  {
+   "word": "mix",
+   "pos": "v",
+   "uz": "aralashtirmoq",
+   "ex": "Now mix the flour and the milk together."
+  },
+  {
+   "word": "taste",
+   "pos": "v",
+   "uz": "tatib ko‘rmoq",
+   "ex": "Taste the soup. Does it need more salt?"
+  },
+  {
+   "word": "burn",
+   "pos": "v",
+   "uz": "kuymoq, kuydirmoq",
+   "ex": "Don’t touch the pan – you’ll burn your hand."
+  }
+ ],
+ "passage": [
+  "Every Saturday morning, twelve children aged eight to twelve meet in a small kitchen in Leeds, in the north of England. They put on their aprons, wash their hands and listen to their teacher, Chef Amira. This is Little Chefs, a cooking club where children learn to make real food, not just sandwiches.",
+  "Amira started the club five years ago. ‘Many children today never help in the kitchen,’ she says. ‘They eat ready meals or fast food, and they don’t know where food comes from.’ In the first lesson, the children learn to use a knife safely. They chop carrots, onions and peppers slowly and carefully. ‘Nobody cuts a finger in my class,’ Amira smiles.",
+  "Every week the children cook a different meal. They boil pasta, fry eggs and bake bread and biscuits in the oven. They also learn to weigh flour and sugar and to mix everything in the right order. Before they finish, they always taste their food. ‘If it needs salt, add a little. If it tastes perfect, don’t change it!’ Amira explains.",
+  "Of course, things sometimes go wrong. Last month, a boy called Harry forgot about his cake, and it burned. ‘The whole kitchen smelled of smoke,’ he laughs. ‘But Amira said it was OK. Even famous chefs make mistakes.’ The next week, Harry made a new cake, and it was delicious.",
+  "At the end of every lesson, the children take their food home in boxes. Many parents say the club has changed their children. ‘My daughter cooks dinner for the family once a week now,’ says one mother. ‘And she eats vegetables!’ Amira is very proud of them. She hopes that her students will enjoy cooking all their lives."
+ ],
+ "tfng": [
+  {
+   "q": "The children in the club are between eight and twelve years old.",
+   "a": "TRUE"
+  },
+  {
+   "q": "Amira opened the club last year.",
+   "a": "FALSE"
+  },
+  {
+   "q": "Amira thinks that many children don’t help in the kitchen.",
+   "a": "TRUE"
+  },
+  {
+   "q": "Harry’s cake burned because the oven was broken.",
+   "a": "FALSE"
+  },
+  {
+   "q": "The club costs ten pounds a week.",
+   "a": "NOT GIVEN"
+  }
+ ],
+ "mcq": [
+  {
+   "q": "What do the children learn in the first lesson?",
+   "options": [
+    "how to bake bread",
+    "how to use a knife safely",
+    "how to wash vegetables"
+   ],
+   "a": "B"
+  },
+  {
+   "q": "What does Amira say about salt?",
+   "options": [
+    "Never add salt.",
+    "Add a little if the food needs it.",
+    "Always add a lot of salt."
+   ],
+   "a": "B"
+  },
+  {
+   "q": "What did Amira say when Harry’s cake burned?",
+   "options": [
+    "He had to leave the club.",
+    "Even famous chefs make mistakes.",
+    "He should buy a cake."
+   ],
+   "a": "B"
+  }
+ ],
+ "which_para": [
+  {
+   "q": "a mistake in the kitchen",
+   "a": "D"
+  },
+  {
+   "q": "what parents think about the club",
+   "a": "E"
+  }
+ ],
+ "completion": [
+  {
+   "q": "The club meets in a small kitchen in ______.",
+   "a": "Leeds"
+  },
+  {
+   "q": "The children take their food home in ______.",
+   "a": "boxes"
+  },
+  {
+   "q": "After Harry’s mistake, the kitchen smelled of ______.",
+   "a": "smoke"
+  }
+ ],
+ "vocab_match": [
+  {
+   "word": "apron",
+   "meaning": "something you wear over your clothes when you cook"
+  },
+  {
+   "word": "chop",
+   "meaning": "cut into small pieces"
+  },
+  {
+   "word": "boil",
+   "meaning": "cook in very hot water"
+  },
+  {
+   "word": "weigh",
+   "meaning": "find out how heavy something is"
+  },
+  {
+   "word": "taste",
+   "meaning": "try a little food to see if it is good"
+  },
+  {
+   "word": "oven",
+   "meaning": "a hot box in the kitchen where you bake food"
+  }
+ ],
+ "gapfill": [
+  {
+   "s": "Please ______ the carrots into small pieces.",
+   "a": "chop"
+  },
+  {
+   "s": "First, ______ the water for the tea.",
+   "a": "boil"
+  },
+  {
+   "s": "We ______ a big cake for every birthday.",
+   "a": "bake"
+  },
+  {
+   "s": "Put the bread in the ______ for twenty minutes.",
+   "a": "oven"
+  },
+  {
+   "s": "Now ______ the eggs and the sugar together.",
+   "a": "mix"
+  },
+  {
+   "s": "Don’t touch the pan, or you will ______ your fingers.",
+   "a": "burn"
+  }
+ ]
+}

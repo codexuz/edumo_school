@@ -1,0 +1,214 @@
+{
+ "n": 23,
+ "topic": "Cities",
+ "title": "The City That Said Goodbye to Cars",
+ "intro": "You are going to read about a city in Spain that closed its centre to cars.",
+ "vocab": [
+  {
+   "word": "pavement",
+   "pos": "n",
+   "uz": "piyodalar yo‘lagi, trotuar",
+   "ex": "Walk on the pavement, not on the road."
+  },
+  {
+   "word": "noisy",
+   "pos": "adj",
+   "uz": "shovqinli",
+   "ex": "My neighbours are very noisy. They play loud music every night."
+  },
+  {
+   "word": "mayor",
+   "pos": "n",
+   "uz": "shahar hokimi (meri)",
+   "ex": "The mayor opened the new park."
+  },
+  {
+   "word": "decision",
+   "pos": "n",
+   "uz": "qaror",
+   "ex": "Choosing a university is an important decision."
+  },
+  {
+   "word": "private",
+   "pos": "adj",
+   "uz": "shaxsiy, xususiy",
+   "ex": "This is a private beach. Only hotel guests can use it."
+  },
+  {
+   "word": "delivery",
+   "pos": "n",
+   "uz": "yetkazib berish",
+   "ex": "The pizza delivery arrived in fifteen minutes."
+  },
+  {
+   "word": "remove",
+   "pos": "v",
+   "uz": "olib tashlamoq",
+   "ex": "Please remove your shoes before you come in."
+  },
+  {
+   "word": "car park",
+   "pos": "n",
+   "uz": "avtoturargoh",
+   "ex": "There is a free car park next to the station."
+  },
+  {
+   "word": "worried",
+   "pos": "adj",
+   "uz": "xavotirlangan",
+   "ex": "Don’t be worried. Everything will be OK."
+  },
+  {
+   "word": "opposite",
+   "pos": "n",
+   "uz": "teskarisi, aksi",
+   "ex": "‘Hot’ is the opposite of ‘cold’."
+  },
+  {
+   "word": "bench",
+   "pos": "n",
+   "uz": "o‘rindiq (skameyka)",
+   "ex": "We sat on a bench in the park and ate ice cream."
+  },
+  {
+   "word": "international",
+   "pos": "adj",
+   "uz": "xalqaro",
+   "ex": "This is an international school with students from thirty countries."
+  }
+ ],
+ "passage": [
+  "Pontevedra is a small city in the north-west of Spain. About 80,000 people live there. Twenty-five years ago, its centre was full of cars. Thousands of cars drove through the old streets every day, and many more were parked on the pavements. The air was dirty and smelled of petrol, and the streets were noisy and dangerous.",
+  "In 1999, a new mayor, Miguel Anxo Fernández Lores, made a big decision. He closed the old centre to private cars. Only buses, taxis, delivery vans and people who live there can drive in, and only very slowly. The city also removed its traffic lights and built big car parks outside the centre, so visitors can leave their cars and walk for ten or fifteen minutes.",
+  "At first, many people were angry. Shop owners were worried that customers would stop coming. ‘People said the shops would close,’ remembers Ana, who sells shoes in the old square. ‘But the opposite happened. Now people stay longer, walk slowly and look in the windows.’",
+  "Today, Pontevedra looks very different. The streets are clean and quiet, and you can hear birds in the squares. Children walk to school on their own, because the streets are safe. Older people sit on benches and talk to their neighbours, and in the evenings families meet their friends in the cafés. The city also says that the number of road accidents has fallen a lot.",
+  "Pontevedra has won several international prizes, and visitors from many countries come to learn from it. Of course, not every big city is the same, and not every big city can close its centre to cars. But Pontevedra shows that streets can be places for people, not just for cars."
+ ],
+ "tfng": [
+  {
+   "q": "About 80,000 people live in Pontevedra.",
+   "a": "TRUE"
+  },
+  {
+   "q": "Nobody can drive a car in the old centre.",
+   "a": "FALSE"
+  },
+  {
+   "q": "Ana sells clothes in the old square.",
+   "a": "FALSE"
+  },
+  {
+   "q": "Children in Pontevedra walk to school on their own.",
+   "a": "TRUE"
+  },
+  {
+   "q": "Pontevedra is the cleanest city in Spain.",
+   "a": "NOT GIVEN"
+  }
+ ],
+ "mcq": [
+  {
+   "q": "What did the city do with its traffic lights?",
+   "options": [
+    "It added more.",
+    "It removed them.",
+    "It painted them green."
+   ],
+   "a": "B"
+  },
+  {
+   "q": "How did shop owners feel at first?",
+   "options": [
+    "worried",
+    "happy",
+    "bored"
+   ],
+   "a": "A"
+  },
+  {
+   "q": "What does the writer say about other big cities?",
+   "options": [
+    "All of them should close their centres.",
+    "Not every big city can close its centre to cars.",
+    "They are cleaner than Pontevedra."
+   ],
+   "a": "B"
+  }
+ ],
+ "which_para": [
+  {
+   "q": "a shop owner’s story",
+   "a": "C"
+  },
+  {
+   "q": "what the city centre was like in the past",
+   "a": "A"
+  }
+ ],
+ "completion": [
+  {
+   "q": "Thousands of cars drove through the old ______ every day.",
+   "a": "streets"
+  },
+  {
+   "q": "Today, you can hear ______ in the squares.",
+   "a": "birds"
+  },
+  {
+   "q": "Pontevedra has won several international ______.",
+   "a": "prizes"
+  }
+ ],
+ "vocab_match": [
+  {
+   "word": "pavement",
+   "meaning": "the path at the side of a street for people to walk on"
+  },
+  {
+   "word": "mayor",
+   "meaning": "the leader of a town or city"
+  },
+  {
+   "word": "private",
+   "meaning": "belonging to one person, not to everyone"
+  },
+  {
+   "word": "remove",
+   "meaning": "take something away"
+  },
+  {
+   "word": "opposite",
+   "meaning": "something completely different"
+  },
+  {
+   "word": "bench",
+   "meaning": "a long seat for two or more people"
+  }
+ ],
+ "gapfill": [
+  {
+   "s": "The café next to our school is very ______ at lunchtime.",
+   "a": "noisy"
+  },
+  {
+   "s": "Moving to a new city was a difficult ______.",
+   "a": "decision"
+  },
+  {
+   "s": "She is ______ about her exam tomorrow.",
+   "a": "worried"
+  },
+  {
+   "s": "We left the car in the ______ and walked to the beach.",
+   "a": "car park"
+  },
+  {
+   "s": "The ______ of my new bed is next Tuesday.",
+   "a": "delivery"
+  },
+  {
+   "s": "Tashkent has an ______ airport with flights to many countries.",
+   "a": "international"
+  }
+ ]
+}

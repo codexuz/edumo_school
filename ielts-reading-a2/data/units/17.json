@@ -1,0 +1,51 @@
+{"n": 17, "topic": "Clothes", "title": "The Story of Jeans", "intro": "You are going to read about how jeans changed from work clothes into a world fashion.",
+"vocab": [
+ {"word": "miner", "pos": "n", "uz": "konchi (shaxtyor)", "ex": "The miners worked deep under the ground."},
+ {"word": "tailor", "pos": "n", "uz": "tikuvchi (erkaklar kiyimi)", "ex": "The tailor made a suit for my father’s wedding."},
+ {"word": "pocket", "pos": "n", "uz": "cho‘ntak", "ex": "I always keep my keys in my pocket."},
+ {"word": "tear", "pos": "v", "uz": "yirtmoq, yirtilmoq", "ex": "Be careful – your shirt will tear on that nail."},
+ {"word": "material", "pos": "n", "uz": "material, mato", "ex": "This bag is made from a soft material."},
+ {"word": "dye", "pos": "n", "uz": "bo‘yoq (mato uchun)", "ex": "She used a red dye to colour the wool."},
+ {"word": "factory", "pos": "n", "uz": "fabrika, zavod", "ex": "My father works in a car factory."},
+ {"word": "fashion", "pos": "n", "uz": "moda", "ex": "Red is the fashion colour this summer."},
+ {"word": "designer", "pos": "n", "uz": "dizayner", "ex": "My aunt is a designer. She makes clothes for singers."},
+ {"word": "style", "pos": "n", "uz": "uslub, fason", "ex": "I like the style of your new jacket."},
+ {"word": "tight", "pos": "adj", "uz": "tor, siqib turadigan", "ex": "These shoes are too tight. I need a bigger size."},
+ {"word": "billion", "pos": "num", "uz": "milliard", "ex": "There are more than eight billion people in the world."}],
+"passage": [
+ "Almost everybody in the world has a pair of jeans. Children wear them to school, teenagers wear them to parties, and some grandparents wear them in the garden. But did you know that jeans started as work clothes for miners more than 150 years ago?",
+ "In the 1850s, thousands of people went to California in the USA to look for gold. The miners worked hard all day, and their trousers often got holes in them. A tailor called Jacob Davis had an idea. He put small metal pins called rivets on the pockets, so they did not tear so easily. In 1873, Davis and a businessman, Levi Strauss, got the right to make these strong trousers.",
+ "The material for jeans is called denim. Many people believe its name comes from ‘de Nîmes’, which means ‘from Nîmes’, a town in France. The famous blue colour comes from a dye called indigo. At first, people got indigo from plants, but today most of it is made in factories.",
+ "For many years, jeans were clothes for workers and cowboys. Then, in the 1950s, film stars started wearing them, and jeans became a fashion for young people. Some schools in the USA did not let students wear them, because they thought jeans were not nice clothes for school! Later, designers made jeans in many different styles: tight, wide, short and long.",
+ "Today, factories make more than a billion pairs of jeans every year. But making them uses a lot of water, so some companies are trying new ideas. They use less water, or they make jeans from old clothes. So next time you put on your favourite jeans, remember: you are wearing a piece of history."],
+"tfng": [
+ {"q": "Jeans were first made for miners.", "a": "TRUE"},
+ {"q": "Jacob Davis was a businessman.", "a": "FALSE"},
+ {"q": "Indigo was first taken from plants.", "a": "TRUE"},
+ {"q": "Every school in the USA let students wear jeans in the 1950s.", "a": "FALSE"},
+ {"q": "Levi Strauss had a big family.", "a": "NOT GIVEN"}],
+"mcq": [
+ {"q": "Why did Jacob Davis put rivets on the trousers?", "options": ["to make them look nicer", "so the pockets did not tear", "so miners could carry more gold"], "a": "B"},
+ {"q": "Where does the name ‘denim’ probably come from?", "options": ["a town in France", "a kind of plant", "a factory in California"], "a": "A"},
+ {"q": "Why are some companies trying new ideas today?", "options": ["Jeans are too expensive.", "Making jeans uses a lot of water.", "Young people don’t like jeans."], "a": "B"}],
+"which_para": [
+ {"q": "when jeans became popular with young people", "a": "D"},
+ {"q": "how jeans got their colour", "a": "C"}],
+"completion": [
+ {"q": "In the 1850s, people went to California to look for ______.", "a": "gold"},
+ {"q": "Davis put small metal pins called ______ on the pockets.", "a": "rivets"},
+ {"q": "Some companies make jeans from old ______.", "a": "clothes"}],
+"vocab_match": [
+ {"word": "miner", "meaning": "a person who works under the ground to get gold or coal"},
+ {"word": "tailor", "meaning": "a person who makes clothes"},
+ {"word": "dye", "meaning": "something you use to change the colour of cloth"},
+ {"word": "tight", "meaning": "very close to your body; too small"},
+ {"word": "billion", "meaning": "a thousand million"},
+ {"word": "pocket", "meaning": "a small bag in your clothes for keys or money"}],
+"gapfill": [
+ {"s": "My new jeans are too ______. I need a bigger size.", "a": "tight"},
+ {"s": "This coat is made from a warm ______.", "a": "material"},
+ {"s": "Be careful with that old book. The pages ______ easily.", "a": "tear"},
+ {"s": "Short skirts were the ______ in the 1960s.", "a": "fashion"},
+ {"s": "The ______ showed her new dresses at a show in Paris.", "a": "designer"},
+ {"s": "This ______ makes ten thousand bottles a day.", "a": "factory"}]}

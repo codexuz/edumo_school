@@ -1,0 +1,51 @@
+{"n": 15, "topic": "Hobbies", "title": "The Boy Who Watches Birds", "intro": "You are going to read about a teenager from Uzbekistan who has an unusual hobby.",
+"vocab": [
+ {"word": "hobby", "pos": "n", "uz": "sevimli mashg‘ulot", "ex": "My hobby is cooking. I make a cake every weekend."},
+ {"word": "binoculars", "pos": "n", "uz": "durbin", "ex": "With binoculars you can see the birds on the other side of the lake."},
+ {"word": "spot", "pos": "v", "uz": "ko‘rib qolmoq, payqamoq", "ex": "I spotted my friend in the crowd."},
+ {"word": "notebook", "pos": "n", "uz": "daftar", "ex": "Write your new words in a notebook."},
+ {"word": "flight", "pos": "n", "uz": "parvoz, uchish", "ex": "Some birds make very long flights every year."},
+ {"word": "active", "pos": "adj", "uz": "faol, harakatchan", "ex": "Young children are very active in the morning."},
+ {"word": "quiet", "pos": "adj", "uz": "jim, sokin", "ex": "Please be quiet in the library."},
+ {"word": "member", "pos": "n", "uz": "a’zo", "ex": "She is a member of the school chess club."},
+ {"word": "retired", "pos": "adj", "uz": "nafaqadagi", "ex": "My grandfather is retired. He doesn’t go to work now."},
+ {"word": "competition", "pos": "n", "uz": "tanlov, musobaqa", "ex": "Our school is having a drawing competition next week."},
+ {"word": "prize", "pos": "n", "uz": "sovrin, mukofot", "ex": "The winner gets a prize of 100 dollars."},
+ {"word": "calm", "pos": "adj", "uz": "xotirjam, sokin", "ex": "Stay calm and read the question again."}],
+"passage": [
+ "Aziz Karimov is fifteen and lives in Jizzakh. Most of his friends spend their free time playing football or computer games, but Aziz has a different hobby. He watches birds. ‘I started when I was ten,’ he says. ‘My uncle gave me a pair of old binoculars for my birthday, and I looked at the birds in our garden. I was surprised. There were so many different kinds!’",
+ "Now Aziz goes birdwatching every weekend. He takes his binoculars, a camera and a small notebook. In the notebook he writes the name of every bird he spots, the date and the place. ‘So far, I have seen two hundred and twelve kinds of birds,’ he says. His favourite place is Aydar Lake, a large lake in the Kyzylkum, where thousands of birds stop in spring and autumn on their long flights.",
+ "Birdwatching is not always easy. You have to get up very early, because birds are most active in the morning. You also have to be quiet and wait for a long time. ‘Sometimes I sit behind a tree for two hours and see nothing,’ Aziz laughs. ‘But then a beautiful pelican flies over the water, and it’s the best feeling in the world.’",
+ "Last year, Aziz joined a birdwatching club in Tashkent. The club has more than eighty members, from schoolchildren to retired teachers. They meet online every month and travel together to national parks. In October, Aziz entered a photography competition for young people. His photo of a flamingo standing on one leg won first prize – a new camera.",
+ "Aziz says that his hobby has changed him. ‘I’m calmer now, and I know a lot about nature,’ he explains. ‘I also understand that birds need clean lakes and forests.’ In the future, he wants to become a scientist and help to save the birds of Central Asia. His advice for anyone who wants to start? ‘Just open your window and listen.’"],
+"tfng": [
+ {"q": "Aziz’s uncle bought him new binoculars.", "a": "FALSE"},
+ {"q": "Aziz writes the date in his notebook.", "a": "TRUE"},
+ {"q": "Aziz has seen more than two hundred kinds of birds.", "a": "TRUE"},
+ {"q": "The birdwatching club meets in a library in Tashkent.", "a": "FALSE"},
+ {"q": "Aziz’s parents also enjoy birdwatching.", "a": "NOT GIVEN"}],
+"mcq": [
+ {"q": "Why do birdwatchers get up early?", "options": ["Birds are most active in the morning.", "The lakes are closed in the afternoon.", "The club always meets early."], "a": "A"},
+ {"q": "What did Aziz win in the competition?", "options": ["a pair of binoculars", "a new camera", "a trip to a national park"], "a": "B"},
+ {"q": "What does Aziz want to do in the future?", "options": ["open a camera shop", "teach at a school", "become a scientist"], "a": "C"}],
+"which_para": [
+ {"q": "information about people of different ages", "a": "D"},
+ {"q": "a difficult part of the hobby", "a": "C"}],
+"completion": [
+ {"q": "Aziz started watching birds when he was ______.", "a": "ten"},
+ {"q": "Aziz’s favourite place is Aydar ______.", "a": "Lake"},
+ {"q": "His winning photo showed a ______ standing on one leg.", "a": "flamingo"}],
+"vocab_match": [
+ {"word": "binoculars", "meaning": "you use them to see things that are far away"},
+ {"word": "spot", "meaning": "see or notice something"},
+ {"word": "retired", "meaning": "not working any more because of age"},
+ {"word": "prize", "meaning": "something you get when you win"},
+ {"word": "member", "meaning": "a person who belongs to a club or group"},
+ {"word": "calm", "meaning": "quiet and not worried or angry"}],
+"gapfill": [
+ {"s": "My ______ is painting. I paint every Sunday.", "a": "hobby"},
+ {"s": "Write the new words in your ______.", "a": "notebook"},
+ {"s": "My grandmother is ______. She was a nurse for forty years.", "a": "retired"},
+ {"s": "Little children are very ______. They never sit still!", "a": "active"},
+ {"s": "Please be ______. The baby is sleeping.", "a": "quiet"},
+ {"s": "Our class won the singing ______ last year.", "a": "competition"}]}

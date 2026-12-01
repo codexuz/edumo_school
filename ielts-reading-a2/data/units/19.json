@@ -1,0 +1,51 @@
+{"n": 19, "topic": "Friends", "title": "Letters from Kyoto", "intro": "You are going to read about two girls who became friends by writing letters.",
+"vocab": [
+ {"word": "pen pal", "pos": "n", "uz": "yozishmadagi do‘st", "ex": "My pen pal lives in Canada."},
+ {"word": "handwriting", "pos": "n", "uz": "husnixat, qo‘l yozuvi", "ex": "Her handwriting is beautiful – every letter is perfect."},
+ {"word": "describe", "pos": "v", "uz": "tasvirlamoq", "ex": "Can you describe your new house to me?"},
+ {"word": "envelope", "pos": "n", "uz": "konvert", "ex": "Write the address on the envelope."},
+ {"word": "stamp", "pos": "n", "uz": "marka (pochta markasi)", "ex": "Don’t forget to put a stamp on the letter."},
+ {"word": "post office", "pos": "n", "uz": "pochta bo‘limi", "ex": "You can send a parcel from the post office."},
+ {"word": "reply", "pos": "n", "uz": "javob", "ex": "I sent an email yesterday, but I haven’t had a reply."},
+ {"word": "culture", "pos": "n", "uz": "madaniyat", "ex": "Food is an important part of every culture."},
+ {"word": "gift", "pos": "n", "uz": "sovg‘a", "ex": "I bought a gift for my mother’s birthday."},
+ {"word": "foreign", "pos": "adj", "uz": "chet el, xorijiy", "ex": "Do you speak a foreign language?"},
+ {"word": "dictionary", "pos": "n", "uz": "lug‘at", "ex": "Look up the new words in a dictionary."},
+ {"word": "finally", "pos": "adv", "uz": "nihoyat", "ex": "After two hours, the bus finally arrived."}],
+"passage": [
+ "In 2019, Madina, a twelve-year-old girl from Bukhara, started a new project at her school. Her English teacher wanted every student to have a pen pal in another country. ‘Most people send messages on their phones now,’ said the teacher, ‘but we are going to write real letters.’ Madina’s pen pal was a girl called Yuki from Kyoto, in Japan.",
+ "Madina wrote her first letter in her best handwriting. She described her family, her school and her favourite food. She put the letter in an envelope, added two stamps and took it to the post office. Then she waited. Three weeks later, a big envelope arrived from Japan. Inside there was a long reply, some photos and a small paper bird.",
+ "The girls wrote to each other every month for four years. They learned a lot about each other’s culture. Yuki explained how Japanese people celebrate the new year, and Madina sent pictures of Navruz. They also sent small gifts: Yuki sent green tea and a paper fan, and Madina sent a painted bowl and some dried apricots.",
+ "Writing in a foreign language was not always easy. Sometimes they used a dictionary for every sentence. ‘My English got much better because of Yuki,’ says Madina. ‘I wanted to understand every word in her letters.’ The girls also became very close. When Yuki’s grandmother died, Madina wrote her a kind letter, and Yuki kept it in a special box.",
+ "Last summer, the two friends finally met in Tashkent. Yuki came with her parents for a holiday. ‘At the airport we both started crying,’ laughs Madina. ‘It felt strange, because we were meeting for the first time, but we knew everything about each other.’ Now they are planning a trip to Japan together."],
+"tfng": [
+ {"q": "Madina’s teacher wanted students to send messages on their phones.", "a": "FALSE"},
+ {"q": "A letter from Japan arrived three weeks after Madina sent hers.", "a": "TRUE"},
+ {"q": "The girls wrote to each other every week.", "a": "FALSE"},
+ {"q": "The dried apricots came from Madina’s grandmother’s garden.", "a": "NOT GIVEN"},
+ {"q": "The girls met for the first time in Tashkent.", "a": "TRUE"}],
+"mcq": [
+ {"q": "What was inside the big envelope from Japan?", "options": ["a letter, photos and a paper bird", "green tea and a fan", "a dictionary"], "a": "A"},
+ {"q": "Why did Madina’s English get better?", "options": ["She studied in Japan.", "She wanted to understand Yuki’s letters.", "Her teacher gave her extra lessons."], "a": "B"},
+ {"q": "How did the girls feel when they met?", "options": ["bored", "angry", "very emotional"], "a": "C"}],
+"which_para": [
+ {"q": "presents that the girls sent to each other", "a": "C"},
+ {"q": "a sad time in Yuki’s life", "a": "D"}],
+"completion": [
+ {"q": "Yuki lives in ______, in Japan.", "a": "Kyoto"},
+ {"q": "Madina sent Yuki a painted ______.", "a": "bowl"},
+ {"q": "Yuki kept Madina’s letter in a special ______.", "a": "box"}],
+"vocab_match": [
+ {"word": "pen pal", "meaning": "a friend you write letters to"},
+ {"word": "envelope", "meaning": "a paper cover for a letter"},
+ {"word": "reply", "meaning": "an answer to a letter or message"},
+ {"word": "foreign", "meaning": "from another country"},
+ {"word": "culture", "meaning": "the way of life and traditions of a group of people"},
+ {"word": "dictionary", "meaning": "a book that tells you what words mean"}],
+"gapfill": [
+ {"s": "Don’t forget to put a ______ on the postcard.", "a": "stamp"},
+ {"s": "Can you ______ the man you saw?", "a": "describe"},
+ {"s": "We waited for an hour, and the train ______ came.", "a": "finally"},
+ {"s": "Thank you for the lovely ______!", "a": "gift"},
+ {"s": "Your ______ is difficult to read. Please write more clearly.", "a": "handwriting"},
+ {"s": "I need to buy some stamps at the ______.", "a": "post office"}]}

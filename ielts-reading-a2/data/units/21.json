@@ -1,0 +1,51 @@
+{"n": 21, "topic": "Pets", "title": "A Dog Called Jilda", "intro": "You are going to read about a boy whose family adopted a dog from an animal shelter.",
+"vocab": [
+ {"word": "shelter", "pos": "n", "uz": "boshpana (hayvonlar uchun)", "ex": "We found our cat at an animal shelter."},
+ {"word": "puppy", "pos": "n", "uz": "kuchukcha", "ex": "The puppy played with my shoes all day."},
+ {"word": "stray", "pos": "n", "uz": "egasiz (daydi) hayvon", "ex": "There are many strays near the market."},
+ {"word": "vet", "pos": "n", "uz": "veterinar", "ex": "The vet gave our cat some medicine."},
+ {"word": "cage", "pos": "n", "uz": "qafas", "ex": "The bird lives in a small cage in the kitchen."},
+ {"word": "bark", "pos": "v", "uz": "hurmoq", "ex": "Our dog starts to bark when the postman comes."},
+ {"word": "lick", "pos": "v", "uz": "yalamoq", "ex": "The cat licked the milk from the plate."},
+ {"word": "adopt", "pos": "v", "uz": "asrab olmoq", "ex": "They want to adopt a cat from the shelter."},
+ {"word": "owner", "pos": "n", "uz": "egasi", "ex": "The owner of this car is a doctor."},
+ {"word": "lead", "pos": "n", "uz": "bog‘ich (it uchun)", "ex": "Keep your dog on a lead in the park."},
+ {"word": "train", "pos": "v", "uz": "o‘rgatmoq", "ex": "It takes time to train a dog to sit."},
+ {"word": "loyal", "pos": "adj", "uz": "sodiq", "ex": "Dogs are very loyal animals."}],
+"passage": [
+ "Bobur is thirteen, and for years he asked his parents for a dog. ‘A dog is a lot of work,’ said his mother. ‘Who will walk it every day? Who will feed it?’ But last spring, after a long family meeting, his parents said yes. Instead of buying a puppy from a shop, they decided to visit an animal shelter.",
+ "The shelter is on the edge of Tashkent. It looks after more than two hundred dogs and cats. Most of them are strays that volunteers found on the streets. Some have problems with their legs or eyes, so a vet checks every new animal. ‘People often want a cute puppy,’ says Lola, who works at the shelter. ‘But older dogs are calm, and they need a home too.’",
+ "Bobur walked past the cages and looked at every dog. Some barked loudly, and some jumped up and down. Then he saw a brown dog with one white ear sitting quietly in the corner. Her name was Jilda, and she was four years old. When Bobur put his hand near the cage, she licked his fingers. ‘That’s the one,’ he said.",
+ "Before the family could adopt Jilda, Lola visited their home to check the garden and the gate. Then she gave them some tips. Dogs need food, water, exercise and love every day, and new owners must wait and not hurry. ‘Jilda was scared of people at first, because her last owner was not kind to her,’ Lola explained.",
+ "Now Jilda is a happy part of the family. Bobur takes her for a walk on a lead every morning before school, and he is training her to sit and give her paw. ‘She’s the most loyal friend in the world,’ he says. ‘When I come home from school, she always waits for me at the door.’"],
+"tfng": [
+ {"q": "Bobur’s mother wanted a dog more than Bobur did.", "a": "FALSE"},
+ {"q": "The shelter looks after more than two hundred animals.", "a": "TRUE"},
+ {"q": "Lola thinks that older dogs are calm.", "a": "TRUE"},
+ {"q": "Jilda was the youngest dog at the shelter.", "a": "NOT GIVEN"},
+ {"q": "The family adopted Jilda on the same day that they visited the shelter.", "a": "FALSE"}],
+"mcq": [
+ {"q": "Why did the family visit a shelter?", "options": ["to buy a puppy", "because they did not want to buy a puppy from a shop", "because Bobur’s school sent them"], "a": "B"},
+ {"q": "What did Jilda do when Bobur put his hand near the cage?", "options": ["She barked.", "She jumped up and down.", "She licked his fingers."], "a": "C"},
+ {"q": "Why was Jilda scared of people at first?", "options": ["Her last owner was not kind to her.", "She was very young.", "She was ill."], "a": "A"}],
+"which_para": [
+ {"q": "where most of the animals at the shelter came from", "a": "B"},
+ {"q": "what Jilda does when Bobur comes home", "a": "E"}],
+"completion": [
+ {"q": "Jilda is a brown dog with one white ______.", "a": "ear"},
+ {"q": "Lola checked the family’s garden and the ______.", "a": "gate"},
+ {"q": "Bobur is training Jilda to sit and give her ______.", "a": "paw"}],
+"vocab_match": [
+ {"word": "shelter", "meaning": "a place that looks after animals with no home"},
+ {"word": "puppy", "meaning": "a young dog"},
+ {"word": "stray", "meaning": "an animal with no home that lives on the street"},
+ {"word": "vet", "meaning": "a doctor for animals"},
+ {"word": "adopt", "meaning": "take an animal or a child into your family"},
+ {"word": "loyal", "meaning": "always staying with and helping someone"}],
+"gapfill": [
+ {"s": "The dog next door started to ______ at midnight.", "a": "bark"},
+ {"s": "Hold the ______ tightly when you walk the dog in town.", "a": "lead"},
+ {"s": "Take your rabbit to the ______ if it doesn’t eat.", "a": "vet"},
+ {"s": "Please close the ______ or the bird will fly away.", "a": "cage"},
+ {"s": "The ______ of the shop is a friendly old man.", "a": "owner"},
+ {"s": "It takes a long time to ______ a horse.", "a": "train"}]}

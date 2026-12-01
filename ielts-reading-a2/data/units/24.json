@@ -1,0 +1,51 @@
+{"n": 24, "topic": "The sea", "title": "The Sea Women of Jeju", "intro": "You are going to read about women on a Korean island who dive into the sea for their work.",
+"vocab": [
+ {"word": "seafood", "pos": "n", "uz": "dengiz mahsulotlari", "ex": "We ate fresh seafood by the beach."},
+ {"word": "oxygen", "pos": "n", "uz": "kislorod", "ex": "Plants give us the oxygen that we breathe."},
+ {"word": "breath", "pos": "n", "uz": "nafas", "ex": "Take a deep breath and count to ten."},
+ {"word": "deep", "pos": "adj", "uz": "chuqur", "ex": "The lake is very deep here. Don’t swim!"},
+ {"word": "octopus", "pos": "n", "uz": "sakkizoyoq (osminog)", "ex": "An octopus has eight long arms."},
+ {"word": "tool", "pos": "n", "uz": "asbob", "ex": "You need the right tools to fix a bicycle."},
+ {"word": "net", "pos": "n", "uz": "to‘r", "ex": "The fishermen pulled the net into the boat."},
+ {"word": "education", "pos": "n", "uz": "ta’lim", "ex": "A good education is important for every child."},
+ {"word": "pray", "pos": "v", "uz": "duo qilmoq", "ex": "My grandmother prays for our family every day."},
+ {"word": "rough", "pos": "adj", "uz": "to‘lqinli, notinch (dengiz)", "ex": "The sea was too rough for the small boats."},
+ {"word": "prefer", "pos": "v", "uz": "afzal ko‘rmoq", "ex": "I prefer tea to coffee."},
+ {"word": "skill", "pos": "n", "uz": "ko‘nikma, mahorat", "ex": "Cooking is a very useful skill."}],
+"passage": [
+ "On Jeju, an island in the south of South Korea, there is an unusual group of workers. They are called haenyeo, which means ‘sea women’. Every day, they swim out into the cold sea and dive to the bottom to catch seafood. Many of them are more than seventy years old, and some are over eighty!",
+ "The haenyeo do not use oxygen tanks. They hold their breath for one or two minutes and dive up to ten metres deep. They catch octopus, sea urchins and shellfish with simple tools and put them in a net. When they come up, they make a special whistling sound as they breathe out. You can hear it from the beach.",
+ "This job has a long history. For hundreds of years, women on Jeju worked in the sea while most men worked on farms or went fishing in boats. The money that the haenyeo earned paid for their children’s education and their family’s food. In some villages, they were the most important workers.",
+ "Diving is dangerous, so the women look after each other. They always work in groups and never go into the water alone. Before they dive, they pray for a safe day. Older divers teach younger ones where to find seafood and when the sea is too rough. ‘The sea is like our mother,’ says Kim, who is seventy-four. ‘It feeds us, but it can also be angry.’",
+ "Today, there are fewer haenyeo every year, because young women prefer jobs in offices and hotels. In 2016, the haenyeo became part of UNESCO’s list of important world culture. Now Jeju has a school for new divers, and some young women are learning the old skills. They hope the sea women will not disappear."],
+"tfng": [
+ {"q": "Some haenyeo are more than eighty years old.", "a": "TRUE"},
+ {"q": "The haenyeo use oxygen tanks when they dive.", "a": "FALSE"},
+ {"q": "The haenyeo sell their seafood in Seoul.", "a": "NOT GIVEN"},
+ {"q": "In the past, most men on Jeju also worked as divers.", "a": "FALSE"},
+ {"q": "There are fewer haenyeo every year.", "a": "TRUE"}],
+"mcq": [
+ {"q": "How long can the haenyeo hold their breath?", "options": ["about ten seconds", "one or two minutes", "ten minutes"], "a": "B"},
+ {"q": "Why do the women always work in groups?", "options": ["Diving is dangerous.", "They can catch more seafood.", "It is a law on Jeju."], "a": "A"},
+ {"q": "Why are there fewer haenyeo today?", "options": ["The sea is too dirty.", "Young women prefer other jobs.", "There is no more seafood."], "a": "B"}],
+"which_para": [
+ {"q": "what the haenyeo’s money paid for", "a": "C"},
+ {"q": "a school for new divers", "a": "E"}],
+"completion": [
+ {"q": "The word haenyeo means ‘sea ______’.", "a": "women"},
+ {"q": "The haenyeo make a special ______ sound when they breathe out.", "a": "whistling"},
+ {"q": "Kim says that the sea is like their ______.", "a": "mother"}],
+"vocab_match": [
+ {"word": "seafood", "meaning": "fish and other animals from the sea that you can eat"},
+ {"word": "oxygen", "meaning": "the gas in the air that we need to live"},
+ {"word": "octopus", "meaning": "a sea animal with eight arms"},
+ {"word": "pray", "meaning": "speak to God"},
+ {"word": "rough", "meaning": "with big waves; not calm"},
+ {"word": "skill", "meaning": "something you can do well because you learned it"}],
+"gapfill": [
+ {"s": "Take a deep ______ before you go under the water.", "a": "breath"},
+ {"s": "Be careful! The river is very ______ after the rain.", "a": "deep"},
+ {"s": "I ______ summer to winter.", "a": "prefer"},
+ {"s": "Speaking English is a useful ______ for any job.", "a": "skill"},
+ {"s": "Children in our village get a good ______ at the new school.", "a": "education"},
+ {"s": "My grandfather keeps all his ______ in a box in the garage.", "a": "tool"}]}

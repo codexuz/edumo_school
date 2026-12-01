@@ -1,0 +1,51 @@
+{"n": 14, "topic": "Jobs", "title": "Three Unusual Jobs", "intro": "You are going to read about three people who do very unusual jobs.",
+"vocab": [
+ {"word": "unusual", "pos": "adj", "uz": "g‘ayrioddiy, odatdan tashqari", "ex": "It is unusual to see snow in May."},
+ {"word": "dive", "pos": "v", "uz": "sho‘ng‘imoq", "ex": "He likes to dive into the sea from the rocks."},
+ {"word": "equipment", "pos": "n", "uz": "jihozlar, asbob-uskuna", "ex": "You need special equipment to climb this mountain."},
+ {"word": "collect", "pos": "v", "uz": "yig‘moq, to‘plamoq", "ex": "I collect stamps from different countries."},
+ {"word": "boss", "pos": "n", "uz": "xo‘jayin, rahbar", "ex": "My boss lets me go home early on Fridays."},
+ {"word": "slide", "pos": "n", "uz": "sirpanchiq (tepalik)", "ex": "The children went down the slide again and again."},
+ {"word": "safety", "pos": "n", "uz": "xavfsizlik", "ex": "Wear a helmet for your safety."},
+ {"word": "measure", "pos": "v", "uz": "o‘lchamoq", "ex": "Can you measure the window for the new curtains?"},
+ {"word": "report", "pos": "n", "uz": "hisobot", "ex": "I wrote a report about our school trip."},
+ {"word": "keeper", "pos": "n", "uz": "qarovchi (hayvonlarga)", "ex": "The keeper feeds the lions twice a day."},
+ {"word": "salary", "pos": "n", "uz": "maosh, oylik", "ex": "Her salary is paid on the last day of the month."},
+ {"word": "apply", "pos": "v", "uz": "ariza bermoq", "ex": "She wants to apply for a job at the new hotel."}],
+"passage": [
+ "When we talk about jobs, most people think of teachers, doctors or shop assistants. But some people go to work every day and do something very different. We spoke to three people with unusual jobs and asked them about their working lives.",
+ "Mark Hughes is a golf ball diver in Florida, in the USA. Golf players often hit their balls into the lakes on golf courses, and the balls stay at the bottom. Mark puts on his diving equipment and collects them. ‘On a good day, I find about three thousand balls,’ he says. He cleans them and sells them back to the golf clubs. ‘The water is dark and cold, and sometimes there are snakes. But I love being my own boss.’",
+ "Sofia Andersson tests water slides for a travel company in Sweden. She visits hotels in hot countries and goes down their slides again and again. ‘People think I’m on holiday all year, but it’s hard work,’ she says. ‘I check the safety of every slide, measure the speed of the water and write a long report for my company.’ She goes down about a hundred slides every month.",
+ "Li Wen works as a keeper at a panda centre in China. Every morning she gives the pandas fresh bamboo and cleans their houses. Pandas eat for up to fourteen hours a day, so she is always busy. ‘The babies are like naughty children,’ she smiles. ‘They climb on me and take my hat.’ Li studied biology at university. Her salary is not very high, but she says the job is the best in the world.",
+ "So how can you find an unusual job? All three agree that experience is important. Mark learned to dive when he was a teenager, and Sofia worked in hotels for five years. ‘Don’t be afraid to apply for a strange job,’ says Li. ‘Life is too short to be bored at work.’"],
+"tfng": [
+ {"q": "Mark sells the golf balls that he finds.", "a": "TRUE"},
+ {"q": "The water in the golf lakes is warm and clear.", "a": "FALSE"},
+ {"q": "Sofia goes down about a hundred slides every year.", "a": "FALSE"},
+ {"q": "Li Wen has two children of her own.", "a": "NOT GIVEN"},
+ {"q": "All three people think that experience is important.", "a": "TRUE"}],
+"mcq": [
+ {"q": "What does Sofia say about her job?", "options": ["It is like a long holiday.", "It is harder than people think.", "It is very dangerous."], "a": "B"},
+ {"q": "How long do pandas eat every day?", "options": ["up to four hours", "up to ten hours", "up to fourteen hours"], "a": "C"},
+ {"q": "What does Li think about her job?", "options": ["She needs a higher salary.", "It is the best job in the world.", "It is often boring."], "a": "B"}],
+"which_para": [
+ {"q": "a description of what someone does every morning", "a": "D"},
+ {"q": "advice for people who want an unusual job", "a": "E"}],
+"completion": [
+ {"q": "Mark sometimes sees ______ in the water.", "a": "snakes"},
+ {"q": "The baby pandas climb on Li and take her ______.", "a": "hat"},
+ {"q": "Li studied ______ at university.", "a": "biology"}],
+"vocab_match": [
+ {"word": "unusual", "meaning": "different from what is normal; strange"},
+ {"word": "dive", "meaning": "go down under the water"},
+ {"word": "equipment", "meaning": "the things you need for a job or activity"},
+ {"word": "measure", "meaning": "find the size, length or speed of something"},
+ {"word": "keeper", "meaning": "a person who looks after animals"},
+ {"word": "apply", "meaning": "ask for a job, usually in writing"}],
+"gapfill": [
+ {"s": "You need special ______ to play ice hockey.", "a": "equipment"},
+ {"s": "My brother wants to ______ for a job at the bank.", "a": "apply"},
+ {"s": "His ______ is not very high, but he loves his job.", "a": "salary"},
+ {"s": "Please wear a seat belt for your ______.", "a": "safety"},
+ {"s": "Can you ______ the table? I want to buy a cloth for it.", "a": "measure"},
+ {"s": "My little sister likes to ______ beautiful stones.", "a": "collect"}]}

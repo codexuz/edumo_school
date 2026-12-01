@@ -1,0 +1,51 @@
+{"n": 13, "topic": "Family", "title": "Fourteen People, One House", "intro": "You are going to read about a girl who lives with four generations of her family in Samarkand.",
+"vocab": [
+ {"word": "generation", "pos": "n", "uz": "avlod", "ex": "Three generations of my family live in this village."},
+ {"word": "twins", "pos": "n", "uz": "egizaklar", "ex": "The twins look the same, but they like different things."},
+ {"word": "wedding", "pos": "n", "uz": "to‘y (nikoh to‘yi)", "ex": "Five hundred guests came to my cousin’s wedding."},
+ {"word": "household", "pos": "n", "uz": "xonadon, uy ahli", "ex": "In our household, everybody washes their own plate."},
+ {"word": "argue", "pos": "v", "uz": "tortishmoq, janjallashmoq", "ex": "My brother and I argue about the TV every evening."},
+ {"word": "rule", "pos": "n", "uz": "qoida", "ex": "The first rule in our class is: listen to others."},
+ {"word": "courtyard", "pos": "n", "uz": "hovli", "ex": "We have a small apple tree in our courtyard."},
+ {"word": "memory", "pos": "n", "uz": "xotira", "ex": "My grandfather has a very good memory for faces."},
+ {"word": "relative", "pos": "n", "uz": "qarindosh", "ex": "All our relatives visit us during Navruz."},
+ {"word": "nephew", "pos": "n", "uz": "jiyan (o‘g‘il)", "ex": "My nephew is my sister’s son."},
+ {"word": "respect", "pos": "v", "uz": "hurmat qilmoq", "ex": "Children should respect their teachers."},
+ {"word": "advice", "pos": "n", "uz": "maslahat", "ex": "My mother always gives me good advice."}],
+"passage": [
+ "Dilnoza is fourteen and she lives in a big house in Samarkand. But she is not alone – far from it. Fourteen people live in her house, and they belong to four generations. Her great-grandmother, Saodat, is ninety-one. Then there are her grandparents, her parents, her uncle and his wife, Dilnoza’s two younger brothers and three cousins. Her uncle’s twins, Ali and Vali, are only two years old.",
+ "In many countries today, young couples leave their parents’ home after their wedding. In Uzbekistan, many families still live together, especially in small towns and villages. ‘In our household, everybody has a job,’ says Dilnoza’s mother, Malika. ‘My mother-in-law cooks lunch, my husband and his brother work in the family shop, and I teach at the local school.’ The children help too. Dilnoza plays with the twins after school, and her brothers carry water to the garden.",
+ "Of course, life in a big family is not always easy. ‘The bathroom is the biggest problem in the morning!’ laughs Dilnoza. Sometimes the cousins argue about the television or the computer. But the adults have a simple rule: nobody goes to bed angry. ‘We sit together and talk,’ explains her grandfather, Bakhtiyor. ‘Then everybody says sorry.’",
+ "For Dilnoza, the best part of the day is dinner. Every evening, all fourteen people sit around a long table in the courtyard. They eat plov or soup, drink green tea and talk about their day. Her great-grandmother tells stories about her own childhood, when there was no electricity in the village. ‘Her memory is amazing,’ says Dilnoza. ‘She remembers the names of all her relatives, even my mother’s nephew in Tashkent!’",
+ "Dilnoza wants to study medicine in Tashkent one day, so she will probably leave home. But she is sure that she will come back for every holiday. ‘In a big family you learn to wait, to help and to respect older people,’ she says. ‘And when you have a problem, there is always someone who can give you advice.’"],
+"tfng": [
+ {"q": "Dilnoza’s great-grandmother is the oldest person in the house.", "a": "TRUE"},
+ {"q": "In Uzbekistan, young couples always leave their parents’ home after their wedding.", "a": "FALSE"},
+ {"q": "The family shop sells clothes and shoes.", "a": "NOT GIVEN"},
+ {"q": "The family eats dinner inside the house every evening.", "a": "FALSE"},
+ {"q": "Dilnoza has already chosen a university in Tashkent.", "a": "NOT GIVEN"}],
+"mcq": [
+ {"q": "How many people live in Dilnoza’s house?", "options": ["four", "fourteen", "ninety-one"], "a": "B"},
+ {"q": "What is the adults’ rule?", "options": ["Children must go to bed early.", "Nobody can watch television at night.", "Nobody goes to bed angry."], "a": "C"},
+ {"q": "Why does Dilnoza think her great-grandmother is amazing?", "options": ["She can remember many names.", "She cooks lunch every day.", "She grew up in Tashkent."], "a": "A"}],
+"which_para": [
+ {"q": "a problem in the house every morning", "a": "C"},
+ {"q": "Dilnoza’s plans for the future", "a": "E"}],
+"completion": [
+ {"q": "Dilnoza’s uncle has twins who are two years ______.", "a": "old"},
+ {"q": "At dinner, the family drinks green ______.", "a": "tea"},
+ {"q": "Dilnoza’s brothers carry ______ to the garden.", "a": "water"}],
+"vocab_match": [
+ {"word": "generation", "meaning": "all the people in a family born at about the same time"},
+ {"word": "twins", "meaning": "two children born at the same time to the same mother"},
+ {"word": "wedding", "meaning": "the day and party when two people get married"},
+ {"word": "courtyard", "meaning": "an open space with walls or buildings around it"},
+ {"word": "nephew", "meaning": "the son of your brother or sister"},
+ {"word": "advice", "meaning": "words that tell someone what they should do"}],
+"gapfill": [
+ {"s": "My grandfather’s ______ did not have mobile phones.", "a": "generation"},
+ {"s": "We invited two hundred guests to my brother’s ______.", "a": "wedding"},
+ {"s": "Can you give me some ______ about learning English?", "a": "advice"},
+ {"s": "The most important ______ in our school is: be kind.", "a": "rule"},
+ {"s": "Please don’t ______ with your sister. Talk quietly.", "a": "argue"},
+ {"s": "My aunt and uncle are my favourite ______.", "a": "relative"}]}

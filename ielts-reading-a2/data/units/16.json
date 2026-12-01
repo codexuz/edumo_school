@@ -1,0 +1,51 @@
+{"n": 16, "topic": "Music", "title": "The Orchestra from the Rubbish Dump", "intro": "You are going to read about children in Paraguay who play music on instruments made from waste.",
+"vocab": [
+ {"word": "dump", "pos": "n", "uz": "chiqindixona, axlatxona", "ex": "The town takes all its rubbish to a dump outside the city."},
+ {"word": "poor", "pos": "adj", "uz": "kambag‘al", "ex": "Many poor families cannot pay for books."},
+ {"word": "instrument", "pos": "n", "uz": "cholg‘u asbobi", "ex": "The piano is my favourite instrument."},
+ {"word": "violin", "pos": "n", "uz": "skripka", "ex": "My sister plays the violin in the school orchestra."},
+ {"word": "carpenter", "pos": "n", "uz": "duradgor", "ex": "The carpenter made a new table for our kitchen."},
+ {"word": "tin", "pos": "n", "uz": "tunuka banka, konserva qutisi", "ex": "Open a tin of tomatoes for the soup."},
+ {"word": "waste", "pos": "n", "uz": "chiqindi; isrof", "ex": "Please don’t throw food away. It’s a waste of money."},
+ {"word": "practise", "pos": "v", "uz": "mashq qilmoq", "ex": "You must practise every day if you want to play well."},
+ {"word": "orchestra", "pos": "n", "uz": "orkestr", "ex": "The orchestra has forty musicians."},
+ {"word": "perform", "pos": "v", "uz": "ijro etmoq, chiqish qilmoq", "ex": "Our class will perform a song at the school party."},
+ {"word": "audience", "pos": "n", "uz": "tomoshabinlar", "ex": "The audience clapped for five minutes after the show."},
+ {"word": "talent", "pos": "n", "uz": "iste’dod", "ex": "She has a real talent for drawing."}],
+"passage": [
+ "Cateura is a small community next to a huge rubbish dump outside Asunción, the capital of Paraguay. Many families there are very poor. They make money by collecting plastic, metal and paper from the dump and selling it. For a long time, the children of Cateura had very little to do after school.",
+ "In 2006, a young music teacher, Favio Chávez, started a music class for the children. But there was a problem: there were only a few instruments, and a new violin cost more than a family’s house. So Favio asked a rubbish collector, Nicolás Gómez, for help. Nicolás was also a good carpenter. He looked at the things on the dump and had an idea.",
+ "Soon Nicolás was making instruments from waste. He made violins from old tins and pieces of wood, and a cello from an oil can. Old forks became parts of a guitar, and drums were made from used X-ray film. ‘At first they sounded strange,’ remembers one student, ‘but we practised every day and they got better and better.’",
+ "The children called their group the Recycled Orchestra. In 2012, a short video about them appeared on the internet, and millions of people watched it. After that, the orchestra was invited to perform in many countries. The young musicians gave concerts in front of huge audiences, and they even played on stage with famous rock bands.",
+ "Today, the orchestra helps the people of Cateura in many ways. Some of the money from the concerts pays for school books and better homes. Favio believes that every child has talent and that music can change lives. He likes to say that the world sends them rubbish, and they send back music."],
+"tfng": [
+ {"q": "Many families in Cateura earn money from the rubbish dump.", "a": "TRUE"},
+ {"q": "Favio Chávez started the music class in 2012.", "a": "FALSE"},
+ {"q": "Nicolás Gómez plays the violin in the orchestra.", "a": "NOT GIVEN"},
+ {"q": "The first recycled instruments sounded perfect.", "a": "FALSE"},
+ {"q": "Millions of people watched a video about the orchestra.", "a": "TRUE"}],
+"mcq": [
+ {"q": "Why couldn’t the children buy real violins?", "options": ["There were no music shops in Paraguay.", "They were too expensive.", "Their parents did not like music."], "a": "B"},
+ {"q": "What was the cello made from?", "options": ["an oil can", "old forks", "X-ray film"], "a": "A"},
+ {"q": "What does some of the concert money pay for?", "options": ["instruments for other schools", "school books and better homes", "trips to see rock bands"], "a": "B"}],
+"which_para": [
+ {"q": "a list of things that were used to make instruments", "a": "C"},
+ {"q": "what happened after people saw the orchestra online", "a": "D"}],
+"completion": [
+ {"q": "Cateura is near Asunción, the ______ of Paraguay.", "a": "capital"},
+ {"q": "The drums were made from used X-ray ______.", "a": "film"},
+ {"q": "Favio believes that every child has ______.", "a": "talent"}],
+"vocab_match": [
+ {"word": "dump", "meaning": "a place where people leave rubbish"},
+ {"word": "instrument", "meaning": "a thing you play music on, like a guitar"},
+ {"word": "carpenter", "meaning": "a person who makes things from wood"},
+ {"word": "audience", "meaning": "the people who watch a concert or show"},
+ {"word": "tin", "meaning": "a metal container for food or drink"},
+ {"word": "perform", "meaning": "play, sing or dance in front of people"}],
+"gapfill": [
+ {"s": "My cousin plays the ______ in a string quartet.", "a": "violin"},
+ {"s": "You must ______ the piano every day before the exam.", "a": "practise"},
+ {"s": "Throwing away good bread is a ______.", "a": "waste"},
+ {"s": "The children will ______ a dance at the festival.", "a": "perform"},
+ {"s": "He has a great ______ for languages.", "a": "talent"},
+ {"s": "The ______ laughed at every joke.", "a": "audience"}]}

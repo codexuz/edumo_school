@@ -1,0 +1,214 @@
+{
+ "n": 22,
+ "topic": "Nature",
+ "title": "The Man Who Planted a Forest",
+ "intro": "You are going to read about a man in India who planted a whole forest on his own.",
+ "vocab": [
+  {
+   "word": "sandbank",
+   "pos": "n",
+   "uz": "qumloq orol (daryodagi)",
+   "ex": "The boat stopped near a sandbank in the river."
+  },
+  {
+   "word": "terrible",
+   "pos": "adj",
+   "uz": "dahshatli, juda yomon",
+   "ex": "There was a terrible accident on the road last night."
+  },
+  {
+   "word": "shade",
+   "pos": "n",
+   "uz": "soya",
+   "ex": "It’s very hot. Let’s sit in the shade of that tree."
+  },
+  {
+   "word": "ant",
+   "pos": "n",
+   "uz": "chumoli",
+   "ex": "An ant can carry things that are heavier than its body."
+  },
+  {
+   "word": "worm",
+   "pos": "n",
+   "uz": "chuvalchang",
+   "ex": "After the rain, there were worms on the path."
+  },
+  {
+   "word": "soil",
+   "pos": "n",
+   "uz": "tuproq",
+   "ex": "Tomatoes grow well in this soil."
+  },
+  {
+   "word": "thick",
+   "pos": "adj",
+   "uz": "qalin, zich",
+   "ex": "We walked through a thick forest."
+  },
+  {
+   "word": "nickname",
+   "pos": "n",
+   "uz": "laqab",
+   "ex": "My best friend’s nickname is ‘Tiger’."
+  },
+  {
+   "word": "crop",
+   "pos": "n",
+   "uz": "ekin, hosil",
+   "ex": "Cotton is an important crop in Uzbekistan."
+  },
+  {
+   "word": "officer",
+   "pos": "n",
+   "uz": "xodim, ofitser",
+   "ex": "A police officer helped us find the hotel."
+  },
+  {
+   "word": "by chance",
+   "pos": "phr",
+   "uz": "tasodifan",
+   "ex": "I met my old teacher by chance in the market."
+  },
+  {
+   "word": "award",
+   "pos": "n",
+   "uz": "mukofot",
+   "ex": "She won an award for her beautiful photos."
+  }
+ ],
+ "passage": [
+  "In 1979, Jadav Payeng was sixteen years old. He lived near the Brahmaputra River in the north-east of India. After a big flood, he walked along a sandbank in the river and saw something terrible: hundreds of dead snakes on the hot sand. There were no trees, so the snakes had no shade from the sun.",
+  "Jadav decided to do something. He took some bamboo plants and planted them in the sand. It was not easy. Every day he carried water from the river and looked after the young plants. When the bamboo grew, he planted other trees too. He also brought ants and worms from his village, because they help to make the soil rich.",
+  "He did not stop. For more than forty years, Jadav planted trees every day. It was very hard work, but he never asked anybody for money or help. Slowly, the empty sandbank became a thick forest, bigger than five hundred football fields. People call it Molai Forest, after Jadav’s nickname, Molai.",
+  "Today the forest is home to many animals. Birds and deer live there, and wild elephants visit it every year. There are even tigers and rhinos, and many kinds of snakes live there again. But this has also caused problems. Sometimes the elephants walk into nearby villages and eat the crops, and some farmers are angry.",
+  "For many years, nobody knew about Jadav’s forest. Then, in 2008, some forest officers found it by chance. Now Jadav is famous, and people call him ‘the Forest Man of India’. In 2015 he received one of India’s highest awards. But he still lives a simple life in a small house near his forest, and he still plants trees."
+ ],
+ "tfng": [
+  {
+   "q": "Jadav was sixteen when he started planting trees.",
+   "a": "TRUE"
+  },
+  {
+   "q": "Jadav’s brothers helped him carry water every day.",
+   "a": "NOT GIVEN"
+  },
+  {
+   "q": "Molai Forest is smaller than one football field.",
+   "a": "FALSE"
+  },
+  {
+   "q": "Wild elephants visit the forest.",
+   "a": "TRUE"
+  },
+  {
+   "q": "Forest officers found the forest in 1979.",
+   "a": "FALSE"
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Why did the snakes on the sandbank die?",
+   "options": [
+    "There was no shade from the sun.",
+    "The river water was dirty.",
+    "People killed them."
+   ],
+   "a": "A"
+  },
+  {
+   "q": "Why did Jadav bring ants and worms to the sandbank?",
+   "options": [
+    "to feed the birds",
+    "to make the soil rich",
+    "to sell them"
+   ],
+   "a": "B"
+  },
+  {
+   "q": "What problem do the elephants sometimes cause?",
+   "options": [
+    "They eat the farmers’ crops.",
+    "They break the young trees.",
+    "They frighten tourists."
+   ],
+   "a": "A"
+  }
+ ],
+ "which_para": [
+  {
+   "q": "how the forest got its name",
+   "a": "C"
+  },
+  {
+   "q": "Jadav’s life today",
+   "a": "E"
+  }
+ ],
+ "completion": [
+  {
+   "q": "Jadav lived near the Brahmaputra ______.",
+   "a": "River"
+  },
+  {
+   "q": "The first plants that Jadav planted were ______.",
+   "a": "bamboo"
+  },
+  {
+   "q": "In 2015, Jadav received one of India’s highest ______.",
+   "a": "awards"
+  }
+ ],
+ "vocab_match": [
+  {
+   "word": "shade",
+   "meaning": "a cool place out of the sun"
+  },
+  {
+   "word": "soil",
+   "meaning": "the top part of the ground where plants grow"
+  },
+  {
+   "word": "thick",
+   "meaning": "with a lot of things close together"
+  },
+  {
+   "word": "nickname",
+   "meaning": "a short or funny name that friends call you"
+  },
+  {
+   "word": "crop",
+   "meaning": "plants that farmers grow for food"
+  },
+  {
+   "word": "by chance",
+   "meaning": "without planning it"
+  }
+ ],
+ "gapfill": [
+  {
+   "s": "The dog is lying in the ______ under the table.",
+   "a": "shade"
+  },
+  {
+   "s": "Everyone at school knows my ______: ‘Professor’.",
+   "a": "nickname"
+  },
+  {
+   "s": "Put some good ______ in the pot before you plant the flower.",
+   "a": "soil"
+  },
+  {
+   "s": "We found this little café ______ when we were lost.",
+   "a": "by chance"
+  },
+  {
+   "s": "The weather was ______ – it rained all week.",
+   "a": "terrible"
+  },
+  {
+   "s": "Our teacher got an ______ for her work with children.",
+   "a": "award"
+  }
+ ]
+}
