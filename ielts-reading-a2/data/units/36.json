@@ -1,0 +1,214 @@
+{
+ "n": 36,
+ "topic": "Volunteering",
+ "title": "Helping for Free",
+ "intro": "You are going to read about an old Uzbek tradition and young people who help others today.",
+ "vocab": [
+  {
+   "word": "repair",
+   "pos": "v",
+   "uz": "ta’mirlamoq, tuzatmoq",
+   "ex": "Can you repair my bicycle? The chain is broken."
+  },
+  {
+   "word": "for free",
+   "pos": "phr",
+   "uz": "tekin, bepul",
+   "ex": "Children can visit the museum for free."
+  },
+  {
+   "word": "volunteer",
+   "pos": "n",
+   "uz": "ko‘ngilli",
+   "ex": "Volunteers cleaned the beach after the storm."
+  },
+  {
+   "word": "elderly",
+   "pos": "adj",
+   "uz": "keksa, yoshi ulug‘",
+   "ex": "My elderly neighbour needs help with her shopping."
+  },
+  {
+   "word": "newspaper",
+   "pos": "n",
+   "uz": "gazeta",
+   "ex": "My dad buys a newspaper every morning."
+  },
+  {
+   "word": "clean up",
+   "pos": "phr v",
+   "uz": "tozalamoq, yig‘ishtirmoq",
+   "ex": "Let’s clean up the classroom before we go home."
+  },
+  {
+   "word": "organiser",
+   "pos": "n",
+   "uz": "tashkilotchi",
+   "ex": "Who is the organiser of the school concert?"
+  },
+  {
+   "word": "confident",
+   "pos": "adj",
+   "uz": "o‘ziga ishongan",
+   "ex": "Speaking English every day made me more confident."
+  },
+  {
+   "word": "employer",
+   "pos": "n",
+   "uz": "ish beruvchi",
+   "ex": "My employer gave me a day off for my birthday."
+  },
+  {
+   "word": "CV",
+   "pos": "n",
+   "uz": "rezyume (tarjimai hol)",
+   "ex": "Send your CV to the hotel if you want the job."
+  },
+  {
+   "word": "responsible",
+   "pos": "adj",
+   "uz": "mas’uliyatli",
+   "ex": "A good leader is responsible and honest."
+  },
+  {
+   "word": "deed",
+   "pos": "n",
+   "uz": "ish, amal (savob ish)",
+   "ex": "Helping the old man was a good deed."
+  }
+ ],
+ "passage": [
+  "Have you ever helped your neighbours without asking for money? In Uzbekistan there is an old tradition called hashar. When a family needs to build a house, repair a roof or clean a canal, the neighbours come and help for free. The family cooks a big meal for everyone, and the hard work becomes a kind of party.",
+  "Today, many young people continue this idea by volunteering. A volunteer is a person who works without pay to help other people. Eighteen-year-old Shahzoda from Fergana spends every Sunday at a home for elderly people. She reads the newspaper to them, helps them write messages to their families and plays chess with a retired engineer called Rustam.",
+  "Other volunteers help the environment. Every spring, a group of students in Tashkent clean up a park near their university. They collect bags of plastic bottles and plant young trees and flowers along the paths. ‘It’s hard work, but we have fun together,’ says Jamshid, one of the organisers. ‘And when we walk through the park in summer, we feel proud.’",
+  "Volunteering is good for the people who get help, but it is also good for the volunteers. They meet new people, make new friends, learn new skills and feel more confident. Some employers are interested in volunteer work when they read a young person’s CV, because it shows that the person is responsible and hard-working.",
+  "You don’t need a lot of time to be a volunteer. You can help an older neighbour carry their heavy shopping home, teach a younger child to read or give old clothes to people who need them. As an old Uzbek saying goes, a good deed is never lost."
+ ],
+ "tfng": [
+  {
+   "q": "In a hashar, the neighbours ask the family for money.",
+   "a": "FALSE"
+  },
+  {
+   "q": "Shahzoda volunteers at a home for elderly people every Sunday.",
+   "a": "TRUE"
+  },
+  {
+   "q": "Rustam used to work as an engineer.",
+   "a": "TRUE"
+  },
+  {
+   "q": "The students clean up the park every month.",
+   "a": "FALSE"
+  },
+  {
+   "q": "Shahzoda wants to become a doctor.",
+   "a": "NOT GIVEN"
+  }
+ ],
+ "mcq": [
+  {
+   "q": "What does the family do during a hashar?",
+   "options": [
+    "It pays the neighbours.",
+    "It cooks a big meal for everyone.",
+    "It goes on holiday."
+   ],
+   "a": "B"
+  },
+  {
+   "q": "Why are some employers interested in volunteer work?",
+   "options": [
+    "It shows that a person is responsible and hard-working.",
+    "Volunteers always work for free.",
+    "Every CV must have it."
+   ],
+   "a": "A"
+  },
+  {
+   "q": "What is the main idea of the last paragraph?",
+   "options": [
+    "Volunteering needs a lot of time.",
+    "Small actions can help people.",
+    "Only young people can volunteer."
+   ],
+   "a": "B"
+  }
+ ],
+ "which_para": [
+  {
+   "q": "an old tradition",
+   "a": "A"
+  },
+  {
+   "q": "how volunteering can help young people get jobs",
+   "a": "D"
+  }
+ ],
+ "completion": [
+  {
+   "q": "Shahzoda plays ______ with a retired engineer.",
+   "a": "chess"
+  },
+  {
+   "q": "The students collect bags of plastic ______.",
+   "a": "bottles"
+  },
+  {
+   "q": "Shahzoda is from ______.",
+   "a": "Fergana"
+  }
+ ],
+ "vocab_match": [
+  {
+   "word": "for free",
+   "meaning": "without paying"
+  },
+  {
+   "word": "volunteer",
+   "meaning": "a person who works without pay to help others"
+  },
+  {
+   "word": "elderly",
+   "meaning": "old"
+  },
+  {
+   "word": "employer",
+   "meaning": "a person or company that gives people jobs"
+  },
+  {
+   "word": "CV",
+   "meaning": "a document about your education and work"
+  },
+  {
+   "word": "deed",
+   "meaning": "something that you do"
+  }
+ ],
+ "gapfill": [
+  {
+   "s": "My uncle can ______ old radios and clocks.",
+   "a": "repair"
+  },
+  {
+   "s": "After the party, we had to ______ the kitchen.",
+   "a": "clean up"
+  },
+  {
+   "s": "She felt ______ before the exam because she had studied a lot.",
+   "a": "confident"
+  },
+  {
+   "s": "The ______ of the race gave everyone a T-shirt.",
+   "a": "organiser"
+  },
+  {
+   "s": "Pet owners must be ______ for their animals.",
+   "a": "responsible"
+  },
+  {
+   "s": "I read about the football match in the ______.",
+   "a": "newspaper"
+  }
+ ]
+}

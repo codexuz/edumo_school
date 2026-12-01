@@ -1,0 +1,214 @@
+{
+ "n": 26,
+ "topic": "Films",
+ "title": "One Second a Day",
+ "intro": "You are going to read about how people make films with small clay characters.",
+ "vocab": [
+  {
+   "word": "clay",
+   "pos": "n",
+   "uz": "loy (haykal yasash uchun)",
+   "ex": "The children made animals from clay."
+  },
+  {
+   "word": "character",
+   "pos": "n",
+   "uz": "qahramon, personaj",
+   "ex": "My favourite character in the story is the funny dog."
+  },
+  {
+   "word": "method",
+   "pos": "n",
+   "uz": "usul",
+   "ex": "This is a good method for learning new words."
+  },
+  {
+   "word": "studio",
+   "pos": "n",
+   "uz": "studiya",
+   "ex": "The band recorded their new song in a studio."
+  },
+  {
+   "word": "artist",
+   "pos": "n",
+   "uz": "rassom, san’atkor",
+   "ex": "She is an artist – she paints pictures of horses."
+  },
+  {
+   "word": "skeleton",
+   "pos": "n",
+   "uz": "skelet",
+   "ex": "We saw a dinosaur skeleton at the museum."
+  },
+  {
+   "word": "shape",
+   "pos": "n",
+   "uz": "shakl",
+   "ex": "The cake was in the shape of a heart."
+  },
+  {
+   "word": "scene",
+   "pos": "n",
+   "uz": "sahna, epizod",
+   "ex": "The last scene of the film was very sad."
+  },
+  {
+   "word": "tiny",
+   "pos": "adj",
+   "uz": "juda kichkina, mitti",
+   "ex": "A tiny bird sat on the window."
+  },
+  {
+   "word": "position",
+   "pos": "n",
+   "uz": "holat, joy",
+   "ex": "Put the chair back in its usual position."
+  },
+  {
+   "word": "frame",
+   "pos": "n",
+   "uz": "kadr",
+   "ex": "Each frame of the old film was a small photo."
+  },
+  {
+   "word": "director",
+   "pos": "n",
+   "uz": "rejissyor",
+   "ex": "The director told the actors to start again."
+  }
+ ],
+ "passage": [
+  "Have you ever watched a film with little clay characters that walk, talk and laugh? These films are made with a very slow method called stop-motion. We visited a small studio in Bristol, in England, to find out how it works and to meet the people who make them.",
+  "First, artists make the characters. They use clay or soft plastic over a metal skeleton, so that the arms, legs and heads can move. Each character has many different mouths, because the mouth changes shape for every word. Other artists build tiny houses, trees and streets for each scene.",
+  "Then the slow part begins. An animator puts a character in position and takes one photograph. Then she moves the character a tiny bit – maybe one millimetre – and takes another photo. She does this again and again. A film shows twenty-four photos, called frames, every second, so one second of film needs twenty-four small moves.",
+  "‘On a good day, I can make about three or four seconds of film,’ says Emma, an animator at the studio. ‘It’s quiet work, and you need to think about every detail all the time. If someone touches the table, everything moves and you have to start again!’ A ninety-minute film can take a team of animators two or three years to make.",
+  "Today, computers can make cartoons much faster, so why do people still use stop-motion? ‘Because you can see that real hands made it,’ says the director, Tom. ‘Children love the small mistakes, like a fingerprint on a character’s face. It feels warm and real.’ When a film is ready, the team usually has a big party, and they watch it together for the first time."
+ ],
+ "tfng": [
+  {
+   "q": "Stop-motion is a very fast way to make films.",
+   "a": "FALSE"
+  },
+  {
+   "q": "Each character has many different mouths.",
+   "a": "TRUE"
+  },
+  {
+   "q": "Emma has worked at the studio for ten years.",
+   "a": "NOT GIVEN"
+  },
+  {
+   "q": "A film shows twenty-four frames every second.",
+   "a": "TRUE"
+  },
+  {
+   "q": "Computers cannot make cartoons.",
+   "a": "FALSE"
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Why do the characters have a metal skeleton?",
+   "options": [
+    "so they are heavy",
+    "so their arms, legs and heads can move",
+    "so they don’t get dirty"
+   ],
+   "a": "B"
+  },
+  {
+   "q": "What happens if someone touches the table?",
+   "options": [
+    "Everything moves and the animator has to start again.",
+    "The camera breaks.",
+    "The film is finished early."
+   ],
+   "a": "A"
+  },
+  {
+   "q": "Why does Tom like stop-motion?",
+   "options": [
+    "It is cheap.",
+    "You can see that real hands made it.",
+    "It is fast."
+   ],
+   "a": "B"
+  }
+ ],
+ "which_para": [
+  {
+   "q": "how long it takes to make a long film",
+   "a": "D"
+  },
+  {
+   "q": "how the characters are made",
+   "a": "B"
+  }
+ ],
+ "completion": [
+  {
+   "q": "The studio is in ______, in England.",
+   "a": "Bristol"
+  },
+  {
+   "q": "The animator moves a character maybe one ______ at a time.",
+   "a": "millimetre"
+  },
+  {
+   "q": "Children love small mistakes, like a ______ on a character’s face.",
+   "a": "fingerprint"
+  }
+ ],
+ "vocab_match": [
+  {
+   "word": "clay",
+   "meaning": "soft earth that you can make shapes with"
+  },
+  {
+   "word": "studio",
+   "meaning": "a room or building where films or music are made"
+  },
+  {
+   "word": "skeleton",
+   "meaning": "the bones inside a body"
+  },
+  {
+   "word": "tiny",
+   "meaning": "very, very small"
+  },
+  {
+   "word": "frame",
+   "meaning": "one picture in a film"
+  },
+  {
+   "word": "director",
+   "meaning": "the person who tells actors what to do in a film"
+  }
+ ],
+ "gapfill": [
+  {
+   "s": "My favourite ______ in the cartoon is the clever cat.",
+   "a": "character"
+  },
+  {
+   "s": "Our teacher uses a new ______ to teach grammar.",
+   "a": "method"
+  },
+  {
+   "s": "This biscuit is in the ______ of a star.",
+   "a": "shape"
+  },
+  {
+   "s": "The first ______ of the film shows a big city at night.",
+   "a": "scene"
+  },
+  {
+   "s": "Sit in this ______ and don’t move for the photo.",
+   "a": "position"
+  },
+  {
+   "s": "The ______ painted a picture of the mountains.",
+   "a": "artist"
+  }
+ ]
+}

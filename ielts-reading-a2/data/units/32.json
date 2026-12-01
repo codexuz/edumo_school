@@ -1,0 +1,214 @@
+{
+ "n": 32,
+ "topic": "Gardens",
+ "title": "The Sky Garden",
+ "intro": "You are going to read about a school in London that built a garden on its roof.",
+ "vocab": [
+  {
+   "word": "empty",
+   "pos": "adj",
+   "uz": "bo‘sh",
+   "ex": "The fridge is empty. Let’s go shopping."
+  },
+  {
+   "word": "beehive",
+   "pos": "n",
+   "uz": "asalari uyasi (uya qutisi)",
+   "ex": "My uncle keeps three beehives in his garden."
+  },
+  {
+   "word": "seed",
+   "pos": "n",
+   "uz": "urug‘",
+   "ex": "Plant one seed in each small pot."
+  },
+  {
+   "word": "compost",
+   "pos": "n",
+   "uz": "kompost (chirindi o‘g‘it)",
+   "ex": "We make compost from old leaves and fruit."
+  },
+  {
+   "word": "harvest",
+   "pos": "v",
+   "uz": "hosil yig‘moq",
+   "ex": "Farmers harvest the cotton in autumn."
+  },
+  {
+   "word": "lettuce",
+   "pos": "n",
+   "uz": "salat bargi (latuk)",
+   "ex": "Wash the lettuce before you make the salad."
+  },
+  {
+   "word": "insect",
+   "pos": "n",
+   "uz": "hasharot",
+   "ex": "Spiders are not insects – they have eight legs."
+  },
+  {
+   "word": "honey",
+   "pos": "n",
+   "uz": "asal",
+   "ex": "I like honey on my bread in the morning."
+  },
+  {
+   "word": "jar",
+   "pos": "n",
+   "uz": "shisha idish (banka)",
+   "ex": "Put the jam in a clean jar."
+  },
+  {
+   "word": "label",
+   "pos": "n",
+   "uz": "yorliq",
+   "ex": "Read the label before you buy the medicine."
+  },
+  {
+   "word": "fair",
+   "pos": "n",
+   "uz": "yarmarka, bayram ko‘rgazmasi",
+   "ex": "We bought cakes and toys at the school fair."
+  },
+  {
+   "word": "gardener",
+   "pos": "n",
+   "uz": "bog‘bon",
+   "ex": "My grandfather is a very good gardener."
+  }
+ ],
+ "passage": [
+  "Five years ago, the roof of Greenfield School in London was empty and grey. Today it is green and full of life. There are vegetable beds, fruit trees in big boxes, flowers and even two beehives. The students and teachers built the garden together, and now everyone calls it ‘the Sky Garden’.",
+  "The idea came from a science teacher, Mr Patel. ‘Many of our students live in flats with no garden,’ he explains. ‘Some had never seen a carrot growing in the ground.’ So the school decided to grow its own food, and it asked local businesses for help. A building company checked that the roof was strong enough, and a garden centre gave them seeds, tools and compost.",
+  "Every class has its own part of the garden. The students plant seeds in spring, water the plants in summer and harvest the vegetables in autumn. They grow tomatoes, beans, potatoes, lettuces and strawberries. The school kitchen uses the vegetables to make lunch, and the students say the salads taste much better than before.",
+  "The garden is also home to many insects. Bees from the hives visit the flowers, and last year the school collected forty kilos of honey. The students put it into jars, designed labels and sold it at the school summer fair. The money paid for new tools and a water tank that collects rain from the roof.",
+  "Teachers say the Sky Garden has changed the school. Students who are bored in class are often the best gardeners, and they learn science, maths and business in a practical way. ‘I was never interested in nature,’ says Kyle, who is fifteen. ‘But now I check my tomatoes every morning. It’s like having a pet!’"
+ ],
+ "tfng": [
+  {
+   "q": "The school roof was already green five years ago.",
+   "a": "FALSE"
+  },
+  {
+   "q": "Mr Patel is a science teacher.",
+   "a": "TRUE"
+  },
+  {
+   "q": "A garden centre gave the school seeds and tools.",
+   "a": "TRUE"
+  },
+  {
+   "q": "The students sell their vegetables to a supermarket.",
+   "a": "NOT GIVEN"
+  },
+  {
+   "q": "The school collected forty kilos of honey last year.",
+   "a": "TRUE"
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Why did Mr Patel want a garden?",
+   "options": [
+    "Many students had no garden at home.",
+    "The roof was dangerous.",
+    "The school needed money."
+   ],
+   "a": "A"
+  },
+  {
+   "q": "What does the school kitchen do with the vegetables?",
+   "options": [
+    "It sells them.",
+    "It makes lunch with them.",
+    "It gives them to families."
+   ],
+   "a": "B"
+  },
+  {
+   "q": "What did the honey money pay for?",
+   "options": [
+    "new tools and a water tank",
+    "a school trip",
+    "more beehives"
+   ],
+   "a": "A"
+  }
+ ],
+ "which_para": [
+  {
+   "q": "a student’s opinion",
+   "a": "E"
+  },
+  {
+   "q": "what the students grow",
+   "a": "C"
+  }
+ ],
+ "completion": [
+  {
+   "q": "Everyone calls the garden ‘the Sky ______’.",
+   "a": "Garden"
+  },
+  {
+   "q": "The water tank collects ______ from the roof.",
+   "a": "rain"
+  },
+  {
+   "q": "Kyle checks his ______ every morning.",
+   "a": "tomatoes"
+  }
+ ],
+ "vocab_match": [
+  {
+   "word": "beehive",
+   "meaning": "a box where bees live"
+  },
+  {
+   "word": "compost",
+   "meaning": "old plants and food that you add to soil to help plants grow"
+  },
+  {
+   "word": "harvest",
+   "meaning": "pick fruit or vegetables when they are ready"
+  },
+  {
+   "word": "jar",
+   "meaning": "a glass container with a lid"
+  },
+  {
+   "word": "label",
+   "meaning": "a piece of paper on something that gives information about it"
+  },
+  {
+   "word": "fair",
+   "meaning": "an event with stalls, food and games"
+  }
+ ],
+ "gapfill": [
+  {
+   "s": "The classroom was ______ because everyone was at lunch.",
+   "a": "empty"
+  },
+  {
+   "s": "Put one ______ in each hole and add water.",
+   "a": "seed"
+  },
+  {
+   "s": "A butterfly is a beautiful ______.",
+   "a": "insect"
+  },
+  {
+   "s": "Add some ______ to your tea instead of sugar.",
+   "a": "honey"
+  },
+  {
+   "s": "Our school ______ looks after the trees and flowers.",
+   "a": "gardener"
+  },
+  {
+   "s": "Wash the ______ and cut the tomatoes for the salad.",
+   "a": "lettuce"
+  }
+ ]
+}

@@ -1,0 +1,214 @@
+{
+ "n": 37,
+ "topic": "Mountains",
+ "title": "The Sherpas of Everest",
+ "intro": "You are going to read about the people who help climbers on the highest mountain in the world.",
+ "vocab": [
+  {
+   "word": "border",
+   "pos": "n",
+   "uz": "chegara",
+   "ex": "We showed our passports at the border."
+  },
+  {
+   "word": "summit",
+   "pos": "n",
+   "uz": "cho‘qqi",
+   "ex": "We reached the summit of the hill at noon."
+  },
+  {
+   "word": "climber",
+   "pos": "n",
+   "uz": "alpinist, toqqa chiquvchi",
+   "ex": "The climbers started early in the morning."
+  },
+  {
+   "word": "altitude",
+   "pos": "n",
+   "uz": "dengiz sathidan balandlik",
+   "ex": "At high altitude, it is difficult to breathe."
+  },
+  {
+   "word": "headache",
+   "pos": "n",
+   "uz": "bosh og‘rig‘i",
+   "ex": "I have a headache. Can you turn the music down?"
+  },
+  {
+   "word": "porter",
+   "pos": "n",
+   "uz": "hammol, yuk tashuvchi",
+   "ex": "A porter carried our bags to the hotel room."
+  },
+  {
+   "word": "experienced",
+   "pos": "adj",
+   "uz": "tajribali",
+   "ex": "Our football coach is very experienced."
+  },
+  {
+   "word": "rope",
+   "pos": "n",
+   "uz": "arqon",
+   "ex": "Tie the boat to the tree with a rope."
+  },
+  {
+   "word": "tent",
+   "pos": "n",
+   "uz": "chodir",
+   "ex": "We slept in a small tent by the lake."
+  },
+  {
+   "word": "fix",
+   "pos": "v",
+   "uz": "mahkamlamoq, o‘rnatmoq",
+   "ex": "Can you fix this shelf to the wall?"
+  },
+  {
+   "word": "avalanche",
+   "pos": "n",
+   "uz": "qor ko‘chkisi",
+   "ex": "The road was closed after an avalanche."
+  },
+  {
+   "word": "extreme",
+   "pos": "adj",
+   "uz": "o‘ta, haddan tashqari",
+   "ex": "Some animals can live in extreme heat."
+  }
+ ],
+ "passage": [
+  "Mount Everest, on the border between Nepal and China, is the highest mountain in the world. Its summit is 8,849 metres above the sea. Every year, hundreds of brave climbers from many countries try to reach the top. But very few of them could do it without the help of the Sherpas.",
+  "The Sherpas are a group of people who live high in the mountains of Nepal. Their families have lived there for hundreds of years, so their bodies are used to the thin air. At high altitude, many visitors get headaches and feel sick, but most Sherpas can work and walk much more easily.",
+  "Many Sherpas work as mountain guides and porters. Before the climbing season starts, they fix ropes on the steep ice and carry tents, food and oxygen bottles up the mountain. A porter can carry loads of more than thirty kilos on his back. They also help climbers who are tired or ill, and sometimes they save their lives.",
+  "The most famous Sherpa is probably Tenzing Norgay. In 1953, he and Edmund Hillary from New Zealand became the first people to stand on the summit of Everest. Today, some Sherpas have climbed the mountain many times. One guide, Kami Rita Sherpa, has reached the top more than twenty-five times – more than anybody else in the world.",
+  "But the work is very dangerous. Avalanches, storms and extreme cold can kill even experienced climbers. Many Sherpas want a safer future for their children. They use the money they earn to send their sons and daughters to good schools in Kathmandu, so that one day they can choose a different job – or climb mountains just for fun."
+ ],
+ "tfng": [
+  {
+   "q": "Mount Everest is the highest mountain in the world.",
+   "a": "TRUE"
+  },
+  {
+   "q": "Most Sherpas get headaches at high altitude.",
+   "a": "FALSE"
+  },
+  {
+   "q": "A porter can carry more than thirty kilos.",
+   "a": "TRUE"
+  },
+  {
+   "q": "Tenzing Norgay was from New Zealand.",
+   "a": "FALSE"
+  },
+  {
+   "q": "Kami Rita Sherpa has three children.",
+   "a": "NOT GIVEN"
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Why can most Sherpas work easily at high altitude?",
+   "options": [
+    "Their families have lived in the mountains for hundreds of years.",
+    "They always use oxygen bottles.",
+    "They train in Kathmandu."
+   ],
+   "a": "A"
+  },
+  {
+   "q": "What do Sherpas do before the climbing season starts?",
+   "options": [
+    "They fix ropes and carry tents, food and oxygen.",
+    "They build hotels.",
+    "They sell tickets to climbers."
+   ],
+   "a": "A"
+  },
+  {
+   "q": "Why do many Sherpas send their children to schools in Kathmandu?",
+   "options": [
+    "so that they can choose a different job",
+    "because there are no schools in the mountains",
+    "so that they can learn to climb"
+   ],
+   "a": "A"
+  }
+ ],
+ "which_para": [
+  {
+   "q": "the first people on the top of Everest",
+   "a": "D"
+  },
+  {
+   "q": "the dangers on the mountain",
+   "a": "E"
+  }
+ ],
+ "completion": [
+  {
+   "q": "The summit of Everest is 8,849 metres above the ______.",
+   "a": "sea"
+  },
+  {
+   "q": "The Sherpas live high in the mountains of ______.",
+   "a": "Nepal"
+  },
+  {
+   "q": "Sherpas sometimes save the ______ of climbers.",
+   "a": "lives"
+  }
+ ],
+ "vocab_match": [
+  {
+   "word": "border",
+   "meaning": "the line between two countries"
+  },
+  {
+   "word": "summit",
+   "meaning": "the top of a mountain"
+  },
+  {
+   "word": "altitude",
+   "meaning": "how high a place is above the sea"
+  },
+  {
+   "word": "porter",
+   "meaning": "a person who carries things for other people"
+  },
+  {
+   "word": "avalanche",
+   "meaning": "a lot of snow that falls down a mountain"
+  },
+  {
+   "word": "extreme",
+   "meaning": "very great or very strong"
+  }
+ ],
+ "gapfill": [
+  {
+   "s": "The youngest ______ in the group was only sixteen.",
+   "a": "climber"
+  },
+  {
+   "s": "Drink some water if you have a ______.",
+   "a": "headache"
+  },
+  {
+   "s": "She is an ______ teacher. She has worked here for twenty years.",
+   "a": "experienced"
+  },
+  {
+   "s": "We put up our ______ next to the river.",
+   "a": "tent"
+  },
+  {
+   "s": "Hold the ______ with both hands.",
+   "a": "rope"
+  },
+  {
+   "s": "We need to ______ the lamp to the ceiling.",
+   "a": "fix"
+  }
+ ]
+}

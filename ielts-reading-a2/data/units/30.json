@@ -1,0 +1,214 @@
+{
+ "n": 30,
+ "topic": "Inventions",
+ "title": "Two Wheels, Two Hundred Years",
+ "intro": "You are going to read about how the bicycle changed over two hundred years.",
+ "vocab": [
+  {
+   "word": "pedal",
+   "pos": "n",
+   "uz": "pedal",
+   "ex": "Push the pedals hard to go up the hill."
+  },
+  {
+   "word": "rider",
+   "pos": "n",
+   "uz": "chavandoz, haydovchi (velosiped)",
+   "ex": "The rider won the race in two hours."
+  },
+  {
+   "word": "push",
+   "pos": "v",
+   "uz": "itarmoq",
+   "ex": "Don’t push me! I’m going to fall."
+  },
+  {
+   "word": "bumpy",
+   "pos": "adj",
+   "uz": "notekis, chuqurchali",
+   "ex": "The road to the village is very bumpy."
+  },
+  {
+   "word": "fall off",
+   "pos": "phr v",
+   "uz": "yiqilib tushmoq",
+   "ex": "Hold on tightly, or you’ll fall off the horse."
+  },
+  {
+   "word": "chain",
+   "pos": "n",
+   "uz": "zanjir",
+   "ex": "The chain came off my bicycle."
+  },
+  {
+   "word": "tyre",
+   "pos": "n",
+   "uz": "shina",
+   "ex": "I need to put air in my front tyre."
+  },
+  {
+   "word": "rubber",
+   "pos": "n",
+   "uz": "rezina",
+   "ex": "This ball is made of rubber."
+  },
+  {
+   "word": "freedom",
+   "pos": "n",
+   "uz": "erkinlik",
+   "ex": "Students enjoy the freedom of the summer holidays."
+  },
+  {
+   "word": "design",
+   "pos": "n",
+   "uz": "dizayn, tuzilishi",
+   "ex": "I like the design of your new phone. It’s very thin."
+  },
+  {
+   "word": "brake",
+   "pos": "n",
+   "uz": "tormoz",
+   "ex": "Check your brakes before you ride down the hill."
+  },
+  {
+   "word": "motor",
+   "pos": "n",
+   "uz": "motor, dvigatel",
+   "ex": "The boat has a small motor, so it is quite fast."
+  }
+ ],
+ "passage": [
+  "Today there are about one billion bicycles in the world, but the first bicycle looked very different from the ones we ride now. In 1817, a German man called Karl Drais built a wooden ‘running machine’. It had two wheels but no pedals. The rider sat on it and pushed the ground with his feet, like a small child on a balance bike.",
+  "In the 1860s, inventors in France added pedals to the front wheel. Now riders could keep their feet off the ground. But these early bicycles were very uncomfortable. They had wooden or metal wheels, and on the bumpy roads of the time, people called them ‘boneshakers’.",
+  "Then came the penny-farthing. It had a huge front wheel and a tiny back wheel. The big wheel made it faster, but the seat was very high, and it was easy to fall off. Riders often hurt themselves, so mostly brave young men rode them, and they did not go very far.",
+  "In the 1880s, the ‘safety bicycle’ changed everything. Its two wheels were the same size, and a chain joined the pedals to the back wheel. A few years later, in 1888, John Boyd Dunlop made tyres from rubber that were full of air. Bicycles became safe, comfortable and cheap, and millions of people started riding them – to work, to school and on holiday.",
+  "The bicycle gave many people freedom for the first time. Women, especially, could travel on their own. Today, the design is almost the same as in the 1880s, but modern bikes have light metal frames, good brakes and sometimes electric motors. More than two hundred years after Karl Drais, the bicycle is still one of the cleverest machines we have."
+ ],
+ "tfng": [
+  {
+   "q": "Karl Drais’s running machine had pedals.",
+   "a": "FALSE"
+  },
+  {
+   "q": "The first bicycles with pedals were very comfortable.",
+   "a": "FALSE"
+  },
+  {
+   "q": "Karl Drais sold thousands of running machines.",
+   "a": "NOT GIVEN"
+  },
+  {
+   "q": "The safety bicycle had two wheels of the same size.",
+   "a": "TRUE"
+  },
+  {
+   "q": "Some modern bikes have electric motors.",
+   "a": "TRUE"
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Why did people call early bicycles ‘boneshakers’?",
+   "options": [
+    "They were uncomfortable on bumpy roads.",
+    "They were made of bones.",
+    "They were very fast."
+   ],
+   "a": "A"
+  },
+  {
+   "q": "What was the problem with the penny-farthing?",
+   "options": [
+    "It was too slow.",
+    "It was easy to fall off.",
+    "It had no pedals."
+   ],
+   "a": "B"
+  },
+  {
+   "q": "What did John Boyd Dunlop make?",
+   "options": [
+    "the first bicycle chain",
+    "rubber tyres full of air",
+    "light metal frames"
+   ],
+   "a": "B"
+  }
+ ],
+ "which_para": [
+  {
+   "q": "how bicycles changed women’s lives",
+   "a": "E"
+  },
+  {
+   "q": "a bicycle with very different wheels",
+   "a": "C"
+  }
+ ],
+ "completion": [
+  {
+   "q": "In 1817, Karl Drais built a ______ running machine.",
+   "a": "wooden"
+  },
+  {
+   "q": "In the 1860s, inventors in ______ added pedals.",
+   "a": "France"
+  },
+  {
+   "q": "There are about one billion ______ in the world today.",
+   "a": "bicycles"
+  }
+ ],
+ "vocab_match": [
+  {
+   "word": "pedal",
+   "meaning": "the part you push with your foot to make a bicycle move"
+  },
+  {
+   "word": "bumpy",
+   "meaning": "not smooth; with many holes and stones"
+  },
+  {
+   "word": "chain",
+   "meaning": "metal rings joined together"
+  },
+  {
+   "word": "tyre",
+   "meaning": "the rubber part around a wheel"
+  },
+  {
+   "word": "freedom",
+   "meaning": "being able to go where you want and do what you want"
+  },
+  {
+   "word": "brake",
+   "meaning": "the part you use to stop a bicycle or a car"
+  }
+ ],
+ "gapfill": [
+  {
+   "s": "Please ______ the door – it’s very heavy.",
+   "a": "push"
+  },
+  {
+   "s": "Sit still, or you will ______ the chair.",
+   "a": "fall off"
+  },
+  {
+   "s": "These boots are made of ______, so your feet stay dry.",
+   "a": "rubber"
+  },
+  {
+   "s": "The youngest ______ in the race was only fifteen.",
+   "a": "rider"
+  },
+  {
+   "s": "My grandfather’s old boat has a noisy ______.",
+   "a": "motor"
+  },
+  {
+   "s": "The ______ of the new stadium is very modern.",
+   "a": "design"
+  }
+ ]
+}

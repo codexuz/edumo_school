@@ -1,0 +1,51 @@
+{"n": 29, "topic": "Space", "title": "A Car on Mars", "intro": "You are going to read about a robot car that is exploring the planet Mars.",
+"vocab": [
+ {"word": "planet", "pos": "n", "uz": "sayyora", "ex": "Earth is the third planet from the Sun."},
+ {"word": "thin", "pos": "adj", "uz": "yupqa, siyrak", "ex": "The air at the top of the mountain is very thin."},
+ {"word": "dust", "pos": "n", "uz": "chang", "ex": "Wipe the dust off the old table."},
+ {"word": "rover", "pos": "n", "uz": "rover (sayyorada yuradigan robot-mashina)", "ex": "The rover sent beautiful photos back to Earth."},
+ {"word": "wheel", "pos": "n", "uz": "g‘ildirak", "ex": "My bicycle needs a new back wheel."},
+ {"word": "crater", "pos": "n", "uz": "krater (yerdagi katta chuqurlik)", "ex": "You can see big craters on the Moon with binoculars."},
+ {"word": "sign", "pos": "n", "uz": "belgi, alomat", "ex": "Dark clouds are a sign that it will rain."},
+ {"word": "drill", "pos": "v", "uz": "burg‘ilamoq, teshmoq", "ex": "The workers drilled a hole in the wall."},
+ {"word": "sample", "pos": "n", "uz": "namuna", "ex": "The doctor took a sample of my blood."},
+ {"word": "laboratory", "pos": "n", "uz": "laboratoriya", "ex": "The scientists work in a laboratory at the university."},
+ {"word": "instruction", "pos": "n", "uz": "ko‘rsatma", "ex": "Read each instruction carefully before you start."},
+ {"word": "brave", "pos": "adj", "uz": "jasur, botir", "ex": "The brave firefighter saved the child."}],
+"passage": [
+ "Mars is our neighbour in space, but it is very different from Earth. It is a cold, dry planet, and its air is too thin for people to breathe. Its red colour comes from the dust that covers the ground. For more than fifty years, scientists have sent machines to Mars to learn about it.",
+ "In February 2021, a rover called Perseverance landed on Mars. A rover is a robot car with six wheels, cameras and special tools. Perseverance is about the size of a small car. It landed in a huge crater called Jezero. Scientists believe that, billions of years ago, there was a lake in this crater.",
+ "The rover has a very important job. It looks for signs that tiny living things were on Mars long ago. It drills into rocks and keeps small samples of them in metal tubes. It also takes photos and records the sound of the wind. In the future, scientists hope to bring the samples back to Earth, so they can study them in their laboratories.",
+ "Perseverance did not travel alone. Under its body, it carried a small helicopter called Ingenuity. In April 2021, Ingenuity became the first machine to fly on another planet. Scientists planned only five short flights, but the little helicopter flew more than seventy times before it stopped working in 2024.",
+ "Driving a rover is not easy. A message from Earth takes several minutes to reach Mars, so nobody can control the rover like a toy car. Instead, scientists send instructions, and the rover drives itself very slowly and carefully. One day, maybe, the first people will walk on Mars, and they will follow the tracks of these brave little machines."],
+"tfng": [
+ {"q": "The air on Mars is too thin for people to breathe.", "a": "TRUE"},
+ {"q": "Perseverance has four wheels.", "a": "FALSE"},
+ {"q": "Perseverance has already brought samples back to Earth.", "a": "FALSE"},
+ {"q": "Ingenuity was the first machine to fly on another planet.", "a": "TRUE"},
+ {"q": "Perseverance cost more than any other rover.", "a": "NOT GIVEN"}],
+"mcq": [
+ {"q": "What do scientists believe about Jezero crater?", "options": ["There was a lake in it long ago.", "People lived there.", "It is the coldest place on Mars."], "a": "A"},
+ {"q": "How many flights did scientists plan for Ingenuity?", "options": ["five", "seventy", "two hundred"], "a": "A"},
+ {"q": "Why can’t people drive the rover like a toy car?", "options": ["Messages take several minutes to reach Mars.", "The rover has no steering wheel.", "It is too dark on Mars."], "a": "A"}],
+"which_para": [
+ {"q": "the job of the rover", "a": "C"},
+ {"q": "a flying machine", "a": "D"}],
+"completion": [
+ {"q": "Perseverance is about the size of a small ______.", "a": "car"},
+ {"q": "The rover keeps samples in metal ______.", "a": "tubes"},
+ {"q": "The rover records the sound of the ______.", "a": "wind"}],
+"vocab_match": [
+ {"word": "planet", "meaning": "a large round object in space that moves around a star"},
+ {"word": "rover", "meaning": "a robot car that drives on another planet"},
+ {"word": "crater", "meaning": "a big round hole in the ground"},
+ {"word": "sample", "meaning": "a small piece of something that scientists study"},
+ {"word": "laboratory", "meaning": "a room where scientists do experiments"},
+ {"word": "brave", "meaning": "not afraid of danger"}],
+"gapfill": [
+ {"s": "This soup is too ______. Please add some rice.", "a": "thin"},
+ {"s": "There was a lot of ______ on the old books.", "a": "dust"},
+ {"s": "One ______ of the car was in the river.", "a": "wheel"},
+ {"s": "Read the first ______ and then start the test.", "a": "instruction"},
+ {"s": "We need to ______ a hole for the new shelf.", "a": "drill"},
+ {"s": "A smile is a ______ that someone is happy.", "a": "sign"}]}

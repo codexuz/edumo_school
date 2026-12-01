@@ -1,0 +1,51 @@
+{"n": 34, "topic": "Hotels", "title": "A Hotel Made of Ice", "intro": "You are going to read about a hotel in Sweden that people build again every winter.",
+"vocab": [
+ {"word": "block", "pos": "n", "uz": "katta bo‘lak (blok)", "ex": "The workers cut a big block of stone."},
+ {"word": "frozen", "pos": "adj", "uz": "muzlagan", "ex": "The lake is frozen, so we can skate on it."},
+ {"word": "flow", "pos": "v", "uz": "oqmoq", "ex": "Two rivers flow through the city."},
+ {"word": "ton", "pos": "n", "uz": "tonna", "ex": "This lorry can carry one ton of sand."},
+ {"word": "dozen", "pos": "n", "uz": "o‘n ikki dona; o‘nlab", "ex": "I bought a dozen eggs at the market."},
+ {"word": "suite", "pos": "n", "uz": "lyuks xona (mehmonxonada)", "ex": "The singer stayed in the best suite in the hotel."},
+ {"word": "sculpture", "pos": "n", "uz": "haykal", "ex": "There is a sculpture of a horse in the park."},
+ {"word": "shine", "pos": "v", "uz": "porlamoq, yarqiramoq", "ex": "The stars shine brightly tonight."},
+ {"word": "slippery", "pos": "adj", "uz": "sirpanchiq", "ex": "Be careful – the floor is wet and slippery."},
+ {"word": "reindeer", "pos": "n", "uz": "shimol bug‘usi", "ex": "Reindeer live in very cold places."},
+ {"word": "staff", "pos": "n", "uz": "xodimlar", "ex": "The hotel staff were very friendly."},
+ {"word": "sauna", "pos": "n", "uz": "sauna (bug‘xona)", "ex": "Our hotel has a sauna and a big swimming pool."}],
+"passage": [
+ "In the far north of Sweden, about 200 kilometres north of the Arctic Circle, there is a hotel that disappears every year. It is called the Icehotel, and it is made almost completely of ice and snow. Every spring, when the weather gets warmer, it melts back into the river. Every winter, people build it again.",
+ "The ice comes from the Torne River, which flows next to the hotel. In March, when the river is frozen hard, workers cut huge blocks of ice and keep them in a cold building. In November, builders and artists from around the world arrive. In about six weeks, they turn the blocks and tons of snow into a hotel with a bar, a church and dozens of rooms.",
+ "Each year the rooms are different. Artists design special ‘art suites’ with beautiful ice sculptures: animals, flowers, castles and even a giant octopus. Lamps hidden inside the ice make the walls shine in blue and white. Guests can walk around the hotel during the day, but everybody must be careful, because the floors are slippery.",
+ "So what is it like to sleep there? The temperature inside the rooms is about minus five degrees. Guests sleep on beds of ice covered with reindeer skins, in special warm sleeping bags. ‘I was worried I would be cold, but I slept very well,’ says one visitor. ‘In the morning, a member of staff woke me up with a cup of hot berry juice.’",
+ "Most guests spend only one night in an ice room. Then they move to a normal warm room or relax in a hot sauna. Many people visit in winter to see the Northern Lights, which often dance across the dark sky. And in spring, as the hotel slowly melts, the workers are already planning next year’s design."],
+"tfng": [
+ {"q": "The Icehotel is south of the Arctic Circle.", "a": "FALSE"},
+ {"q": "The ice for the hotel comes from the Torne River.", "a": "TRUE"},
+ {"q": "The rooms look the same every year.", "a": "FALSE"},
+ {"q": "The temperature in the ice rooms is about minus five degrees.", "a": "TRUE"},
+ {"q": "The hotel has a swimming pool made of ice.", "a": "NOT GIVEN"}],
+"mcq": [
+ {"q": "When do the workers cut the ice?", "options": ["in March", "in November", "in summer"], "a": "A"},
+ {"q": "Why must guests be careful in the hotel?", "options": ["The floors are slippery.", "The lamps are very hot.", "The sculptures break easily."], "a": "A"},
+ {"q": "What do most guests do after one night in an ice room?", "options": ["They go home.", "They move to a warm room or relax in a sauna.", "They sleep outside in the snow."], "a": "B"}],
+"which_para": [
+ {"q": "what guests sleep on", "a": "D"},
+ {"q": "how the rooms are decorated", "a": "C"}],
+"completion": [
+ {"q": "The builders make the hotel in about six ______.", "a": "weeks"},
+ {"q": "In winter, visitors can see the Northern ______.", "a": "Lights"},
+ {"q": "In the morning, guests get a cup of hot berry ______.", "a": "juice"}],
+"vocab_match": [
+ {"word": "block", "meaning": "a big hard piece of something, like ice or stone"},
+ {"word": "flow", "meaning": "move along like water in a river"},
+ {"word": "dozen", "meaning": "twelve"},
+ {"word": "suite", "meaning": "a large and special room in a hotel"},
+ {"word": "slippery", "meaning": "so smooth or wet that it is easy to fall"},
+ {"word": "staff", "meaning": "the people who work in a place"}],
+"gapfill": [
+ {"s": "Don’t drink the water from that bottle – it’s ______.", "a": "frozen"},
+ {"s": "The sun will ______ all day tomorrow.", "a": "shine"},
+ {"s": "After the swim, we sat in the hot ______.", "a": "sauna"},
+ {"s": "This elephant weighs more than one ______.", "a": "ton"},
+ {"s": "The children made a ______ of a bear out of snow.", "a": "sculpture"},
+ {"s": "Children in stories believe that ______ can fly.", "a": "reindeer"}]}

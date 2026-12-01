@@ -77,7 +77,7 @@ def front():
   <p class="pre">Academic &amp; General · CEFR A2</p>
   <h1>IELTS</h1>
   <p class="sub">IELTS-style <b>Reading Practice</b></p>
-  <p class="skills">12 units · 156 questions · 144 words with Uzbek</p>
+  <p class="skills">40 units · 520 questions · 460+ words with Uzbek</p>
   </div>
  {rosette('ros r3', 'rgba(47,91,234,.10)', 1.6)}
 </div>"""
@@ -87,7 +87,7 @@ def back():
     return f"""<div class="back">
  <p class="bpre">IELTS Reading · A2</p>
  <img class="bicon" src="{uri(BRAND / 'icon_blue.png')}" alt="">
- <p class="bdesc"><b>12 reading units</b> at A2 level with the same question types as the real IELTS test — TRUE / FALSE / NOT GIVEN, multiple choice, matching and sentence completion — plus <b>vocabulary with Uzbek translations</b>, practice exercises and a full answer key.</p>
+ <p class="bdesc"><b>40 reading units</b> at A2 level with the same question types as the real IELTS test — TRUE / FALSE / NOT GIVEN, multiple choice, matching and sentence completion — plus <b>vocabulary with Uzbek translations</b>, practice exercises and a full answer key.</p>
  <div class="bband">{girih(2)}<div class="frieze-wrap top">{border_band(2)}</div>
   <p class="btag">IELTS ga <b>A2 darajadan tayyorlaning</b></p>
   <div class="bqr"><div class="q">{qr()}</div><div><b>Telegram</b><span>t.me/multilevel_express</span></div></div>

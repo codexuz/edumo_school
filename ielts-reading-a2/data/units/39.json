@@ -1,0 +1,51 @@
+{"n": 39, "topic": "Water", "title": "Catching the Clouds", "intro": "You are going to read about villages that get their drinking water from fog.",
+"vocab": [
+ {"word": "imagine", "pos": "v", "uz": "tasavvur qilmoq", "ex": "Imagine a world without music."},
+ {"word": "fog", "pos": "n", "uz": "tuman", "ex": "The fog was so thick that we couldn’t see the road."},
+ {"word": "drop", "pos": "n", "uz": "tomchi", "ex": "A drop of rain fell on my nose."},
+ {"word": "float", "pos": "v", "uz": "suzib yurmoq (havoda yoki suvda)", "ex": "Leaves float on the water."},
+ {"word": "mesh", "pos": "n", "uz": "to‘rsimon mato (setka)", "ex": "The window has a mesh to stop insects."},
+ {"word": "join", "pos": "v", "uz": "qo‘shilmoq, birlashmoq", "ex": "The two rivers join near the city."},
+ {"word": "pipe", "pos": "n", "uz": "quvur", "ex": "The old pipe under the kitchen is broken."},
+ {"word": "tank", "pos": "n", "uz": "bak, sig‘im (idish)", "ex": "We need a bigger water tank for the garden."},
+ {"word": "tap", "pos": "n", "uz": "jo‘mrak (kran)", "ex": "Turn off the tap when you brush your teeth."},
+ {"word": "litre", "pos": "n", "uz": "litr", "ex": "A litre of milk costs ten thousand som."},
+ {"word": "foggy", "pos": "adj", "uz": "tumanli", "ex": "It was a cold and foggy morning."},
+ {"word": "project", "pos": "n", "uz": "loyiha", "ex": "Our class is doing a project about birds."}],
+"passage": [
+ "Imagine a village where it almost never rains. There is no river and no lake, and the closest town is far away. For many years, women and children walked for hours every day to bring water home. Their journeys were long and tiring, especially in the hot summer. This was life in some dry villages in the mountains of Morocco, near the Atlantic Ocean.",
+ "But these villages have one special thing: fog. On many mornings, thick clouds of fog come in from the ocean and cover the mountains. The fog is made of millions of tiny drops of water. The drops are so small that they float in the air and never fall like rain.",
+ "So scientists and local people had an idea: why not catch the fog? They put up large nets made of special plastic mesh on the tops of the hills. When the fog blows through the nets, the tiny drops stick to the mesh. Slowly, they join together, become bigger drops and run down into a pipe at the bottom.",
+ "The pipes carry the water to big tanks and then to taps in people’s homes. On a foggy day, the nets can collect thousands of litres of clean water. For the first time, families had water at home. Girls who used to spend hours carrying water now have time to go to school.",
+ "Fog catchers are cheap, they don’t need electricity and they don’t hurt nature. Today there are fog-catching projects in more than ten countries, including Chile, Peru and Eritrea. Of course, they only work in places with a lot of fog. But in these places, the clouds have become a gift from the sky."],
+"tfng": [
+ {"q": "It often rains in the villages.", "a": "FALSE"},
+ {"q": "The drops in fog are too small to fall like rain.", "a": "TRUE"},
+ {"q": "The nets are made of special plastic mesh.", "a": "TRUE"},
+ {"q": "The fog nets need electricity.", "a": "FALSE"},
+ {"q": "The fog project in Morocco started in 2010.", "a": "NOT GIVEN"}],
+"mcq": [
+ {"q": "Where does the fog come from?", "options": ["the ocean", "the desert", "a river"], "a": "A"},
+ {"q": "What happens to the drops on the mesh?", "options": ["They freeze.", "They join together and run into a pipe.", "They fly away in the wind."], "a": "B"},
+ {"q": "How has fog catching changed the lives of girls?", "options": ["They have time to go to school.", "They sell water in the town.", "They build nets for other villages."], "a": "A"}],
+"which_para": [
+ {"q": "why the drops do not fall", "a": "B"},
+ {"q": "other countries with fog-catching projects", "a": "E"}],
+"completion": [
+ {"q": "The villages are in the mountains of ______.", "a": "Morocco"},
+ {"q": "The nets are on the tops of the ______.", "a": "hills"},
+ {"q": "Fog catchers do not need ______.", "a": "electricity"}],
+"vocab_match": [
+ {"word": "imagine", "meaning": "make a picture of something in your mind"},
+ {"word": "fog", "meaning": "a thick cloud near the ground"},
+ {"word": "drop", "meaning": "a very small amount of water"},
+ {"word": "float", "meaning": "stay on water or in the air without falling"},
+ {"word": "pipe", "meaning": "a long tube that carries water"},
+ {"word": "tap", "meaning": "the thing you turn to get water from a pipe"}],
+"gapfill": [
+ {"s": "The children ______ hands and dance in a circle.", "a": "join"},
+ {"s": "We keep rain water in a big ______ behind the house.", "a": "tank"},
+ {"s": "Please buy a ______ of orange juice.", "a": "litre"},
+ {"s": "It was so ______ that the planes couldn’t fly.", "a": "foggy"},
+ {"s": "Our science ______ is about clean water.", "a": "project"},
+ {"s": "Water came out of a hole in the ______.", "a": "pipe"}]}

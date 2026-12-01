@@ -1,0 +1,51 @@
+{"n": 31, "topic": "Art", "title": "The Secret Cave", "intro": "You are going to read about four teenagers who found very old paintings in a cave in France.",
+"vocab": [
+ {"word": "opening", "pos": "n", "uz": "teshik, kirish joyi", "ex": "There was a small opening in the wall."},
+ {"word": "cave", "pos": "n", "uz": "g‘or", "ex": "Bats live in the dark cave."},
+ {"word": "torch", "pos": "n", "uz": "fonar (qo‘l chiroq)", "ex": "Take a torch – it’s very dark outside."},
+ {"word": "ceiling", "pos": "n", "uz": "ship (xona shifti)", "ex": "There is a big lamp on the ceiling."},
+ {"word": "covered", "pos": "adj", "uz": "qoplangan", "ex": "The car was covered in snow."},
+ {"word": "hollow", "pos": "adj", "uz": "ichi bo‘sh, kovak", "ex": "The bird made its nest in a hollow tree."},
+ {"word": "bone", "pos": "n", "uz": "suyak", "ex": "The dog was happy with its big bone."},
+ {"word": "exactly", "pos": "adv", "uz": "aniq, xuddi", "ex": "What exactly did he say?"},
+ {"word": "ceremony", "pos": "n", "uz": "marosim", "ex": "The prize ceremony starts at six o’clock."},
+ {"word": "public", "pos": "n", "uz": "jamoatchilik, xalq", "ex": "The museum is open to the public on Sundays."},
+ {"word": "original", "pos": "adj", "uz": "asl, haqiqiy", "ex": "The original painting is in a museum in Paris."},
+ {"word": "copy", "pos": "n", "uz": "nusxa", "ex": "Can you make a copy of this letter for me?"}],
+"passage": [
+ "On a September day in 1940, four teenagers were walking in a forest in the south-west of France. According to the famous story, their dog ran after a rabbit and disappeared into a hole in the ground. The boys went to look for it, and they found a narrow opening that led down into a cave.",
+ "A few days later, the boys came back with a torch and climbed into the dark. When they lifted the light, they could not believe their eyes. The walls and the ceiling were covered with hundreds of paintings of animals: horses, deer, cows and even a cat. Some of the animals were more than five metres long.",
+ "The cave is called Lascaux, and scientists believe the paintings are about 17,000 years old. The artists used colours from the earth, like red, yellow and black, and they painted with their fingers, with animal hair and by blowing paint through hollow bones. Nobody knows exactly why they painted the animals, but some people think the pictures were part of special ceremonies.",
+ "After the Second World War, Lascaux opened to the public, and more than a thousand people visited it every day. But there was a problem. The visitors’ breath made the air warm and wet, and green plants and white spots started to grow on the walls. In 1963, the cave was closed to protect the paintings.",
+ "Today, only a few scientists can go inside the real cave. But visitors can still see the paintings in a different way. Artists have made excellent copies of the walls and paintings in a building near the original cave. Walking through the copy, you can almost feel what the four boys felt in 1940."],
+"tfng": [
+ {"q": "Four teenagers found the cave in 1940.", "a": "TRUE"},
+ {"q": "The boys went into the cave on the same day.", "a": "FALSE"},
+ {"q": "Some of the painted animals are more than five metres long.", "a": "TRUE"},
+ {"q": "The artists only used colours from plants.", "a": "FALSE"},
+ {"q": "The four boys became rich after they found the cave.", "a": "NOT GIVEN"}],
+"mcq": [
+ {"q": "How old are the paintings?", "options": ["about 1,700 years", "about 17,000 years", "about 170,000 years"], "a": "B"},
+ {"q": "Why was the cave closed in 1963?", "options": ["The visitors’ breath was damaging the paintings.", "It was too dangerous.", "Some paintings were stolen."], "a": "A"},
+ {"q": "What can visitors see today?", "options": ["the real cave", "copies of the walls and paintings", "only photos in a book"], "a": "B"}],
+"which_para": [
+ {"q": "how the artists made their paintings", "a": "C"},
+ {"q": "what happened when many people visited the cave", "a": "D"}],
+"completion": [
+ {"q": "The boys’ dog ran after a ______.", "a": "rabbit"},
+ {"q": "The paintings show horses, deer, cows and even a ______.", "a": "cat"},
+ {"q": "The cave is in the south-west of ______.", "a": "France"}],
+"vocab_match": [
+ {"word": "cave", "meaning": "a big hole under the ground or in a mountain"},
+ {"word": "torch", "meaning": "a small electric light that you carry"},
+ {"word": "ceiling", "meaning": "the top part of a room, above your head"},
+ {"word": "hollow", "meaning": "empty inside"},
+ {"word": "ceremony", "meaning": "a special event, for example when someone gets a prize"},
+ {"word": "original", "meaning": "the first one, not a copy"}],
+"gapfill": [
+ {"s": "The cat came in through a small ______ under the door.", "a": "opening"},
+ {"s": "The park is open to the ______ every day.", "a": "public"},
+ {"s": "I need a ______ of your passport for the hotel.", "a": "copy"},
+ {"s": "Be careful – there’s a fish ______ in the soup.", "a": "bone"},
+ {"s": "The table was ______ with books and papers.", "a": "covered"},
+ {"s": "I don’t know ______ when the train leaves.", "a": "exactly"}]}

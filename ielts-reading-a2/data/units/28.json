@@ -1,0 +1,51 @@
+{"n": 28, "topic": "Health", "title": "The Secret of Okinawa", "intro": "You are going to read about some Japanese islands where many people live for a very long time.",
+"vocab": [
+ {"word": "secret", "pos": "n", "uz": "sir", "ex": "Don’t tell anyone. It’s a secret."},
+ {"word": "traditional", "pos": "adj", "uz": "an’anaviy", "ex": "Plov is a traditional Uzbek dish."},
+ {"word": "purple", "pos": "adj", "uz": "binafsharang", "ex": "Her favourite colour is purple."},
+ {"word": "herb", "pos": "n", "uz": "ziravor o‘t (ko‘kat)", "ex": "We grow herbs like mint and basil in the garden."},
+ {"word": "diet", "pos": "n", "uz": "ovqatlanish tartibi, parhez", "ex": "A good diet has lots of fruit and vegetables."},
+ {"word": "stomach", "pos": "n", "uz": "oshqozon, qorin", "ex": "I ate too much and my stomach hurts."},
+ {"word": "per cent", "pos": "n", "uz": "foiz", "ex": "Fifty per cent of the students walk to school."},
+ {"word": "completely", "pos": "adv", "uz": "butunlay, to‘liq", "ex": "The film was completely different from the book."},
+ {"word": "calorie", "pos": "n", "uz": "kaloriya", "ex": "One small apple has about fifty calories."},
+ {"word": "movement", "pos": "n", "uz": "harakat", "ex": "Dancing is a fun way to get more movement in your day."},
+ {"word": "belong", "pos": "v", "uz": "a’zo bo‘lmoq; tegishli bo‘lmoq", "ex": "I belong to the school football club."},
+ {"word": "lesson", "pos": "n", "uz": "saboq, dars", "ex": "Losing the game taught us an important lesson."}],
+"passage": [
+ "Okinawa is a group of warm, sunny islands in the south of Japan. It is famous for one special reason: many people there live for a very long time. For many years, the islands had one of the highest numbers of people over a hundred years old in the world. Scientists have visited Okinawa many times to find out their secret.",
+ "The first answer is food. Traditional meals in Okinawa have lots of vegetables, beans and tofu, and only a little meat. One of the most important foods is the purple sweet potato. People also drink green tea and use herbs from their gardens. Their diet is healthy, and they don’t eat much sugar or salt.",
+ "The second answer is a simple rule: hara hachi bu. It means ‘eat until your stomach is eighty per cent full’. Older Okinawans stop eating before they feel completely full. So they eat fewer calories than many people in other countries, but they still get enough energy for the day.",
+ "The third answer is movement and friends. Many older people work in their gardens every day, walk to the shops and sit on the floor at home, so they stand up and sit down many times a day. They also belong to small groups of friends called moai. The friends meet often, share news and help each other when life is difficult.",
+ "Life in Okinawa is changing. Young people eat more fast food now, and they are not as healthy as their grandparents. But the old lessons are still useful for everyone: eat lots of plants, stop before you are full, keep moving and spend time with friends. Maybe you will live to a hundred too!"],
+"tfng": [
+ {"q": "Okinawa is in the north of Japan.", "a": "FALSE"},
+ {"q": "Purple sweet potatoes are an important food in Okinawa.", "a": "TRUE"},
+ {"q": "Older Okinawans eat until they are completely full.", "a": "FALSE"},
+ {"q": "Moai groups meet every Sunday.", "a": "NOT GIVEN"},
+ {"q": "Young people in Okinawa eat more fast food than before.", "a": "TRUE"}],
+"mcq": [
+ {"q": "What does ‘hara hachi bu’ mean?", "options": ["eat only vegetables", "eat until your stomach is eighty per cent full", "always eat with friends"], "a": "B"},
+ {"q": "Why do older Okinawans stand up and sit down many times a day?", "options": ["They sit on the floor at home.", "They work in offices.", "They play a lot of sport."], "a": "A"},
+ {"q": "What is the writer’s main advice?", "options": ["Move to Okinawa.", "Eat plants, stop before you are full, keep moving and see friends.", "Never eat sugar."], "a": "B"}],
+"which_para": [
+ {"q": "information about groups of friends", "a": "D"},
+ {"q": "how life on the islands is changing", "a": "E"}],
+"completion": [
+ {"q": "People in Okinawa drink green ______.", "a": "tea"},
+ {"q": "Their diet does not have much sugar or ______.", "a": "salt"},
+ {"q": "Many older people work in their ______ every day.", "a": "gardens"}],
+"vocab_match": [
+ {"word": "secret", "meaning": "something that only a few people know"},
+ {"word": "traditional", "meaning": "done in the same way for a very long time"},
+ {"word": "herb", "meaning": "a plant used to give food a nice taste"},
+ {"word": "diet", "meaning": "the food that you usually eat"},
+ {"word": "stomach", "meaning": "the part of your body where food goes"},
+ {"word": "belong", "meaning": "be a member of a group"}],
+"gapfill": [
+ {"s": "Can you keep a ______? I’m going to visit Mum tomorrow as a surprise.", "a": "secret"},
+ {"s": "She painted her bedroom walls light ______.", "a": "purple"},
+ {"s": "I ______ forgot about my homework!", "a": "completely"},
+ {"s": "Swimming is a good kind of ______ for older people.", "a": "movement"},
+ {"s": "Only ten ______ of the people in our town have a car.", "a": "per cent"},
+ {"s": "Our grandfather taught us an important ______: always say thank you.", "a": "lesson"}]}

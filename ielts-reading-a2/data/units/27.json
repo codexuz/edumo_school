@@ -1,0 +1,51 @@
+{"n": 27, "topic": "Games", "title": "Sixty-Four Squares", "intro": "You are going to read about the history of chess and why it is popular in Uzbekistan.",
+"vocab": [
+ {"word": "historian", "pos": "n", "uz": "tarixchi", "ex": "The historian wrote a book about the Silk Road."},
+ {"word": "piece", "pos": "n", "uz": "dona (o‘yin donasi)", "ex": "I lost one piece of the game, so we can’t play."},
+ {"word": "trap", "pos": "v", "uz": "tuzoqqa tushirmoq, qamal qilmoq", "ex": "The cat trapped the mouse in the corner."},
+ {"word": "board", "pos": "n", "uz": "taxta (o‘yin taxtasi)", "ex": "Put the board on the table and let’s play."},
+ {"word": "direction", "pos": "n", "uz": "yo‘nalish, tomon", "ex": "Turn left. The museum is in that direction."},
+ {"word": "beat", "pos": "v", "uz": "yengmoq", "ex": "Our team beat them 3–0."},
+ {"word": "champion", "pos": "n", "uz": "chempion", "ex": "She is the school tennis champion."},
+ {"word": "app", "pos": "n", "uz": "ilova (dastur)", "ex": "I use an app to learn new words."},
+ {"word": "medal", "pos": "n", "uz": "medal", "ex": "He won a gold medal in the race."},
+ {"word": "brain", "pos": "n", "uz": "miya", "ex": "Exercise is good for your body and your brain."},
+ {"word": "plan", "pos": "v", "uz": "rejalashtirmoq", "ex": "Let’s plan our holiday together."},
+ {"word": "accept", "pos": "v", "uz": "qabul qilmoq, tan olmoq", "ex": "It’s hard to accept that the summer is over."}],
+"passage": [
+ "Chess is one of the oldest games in the world. Most historians believe it started in India about 1,500 years ago. From there it travelled to Persia, then to the Arab world and finally to Europe. Along the way, the rules and the pieces changed, but the main idea stayed the same: each player tries to trap the other player’s king.",
+ "To play chess, you need a board with sixty-four squares and thirty-two pieces – sixteen white and sixteen black. Each piece moves in a different way. The queen is the strongest piece, because she can move in any direction. The knight is the most unusual: it jumps over other pieces in the shape of the letter L.",
+ "For a long time, people thought that computers could never beat the best human players. But in 1997, a computer called Deep Blue beat the world champion, Garry Kasparov. Today, even a cheap phone app can beat most players. However, millions of people still enjoy playing against real people, in parks, in clubs and online.",
+ "Chess is very popular in Uzbekistan. Many schools have chess clubs, and young players practise for hours every day. In 2021, Nodirbek Abdusattorov became the world rapid chess champion when he was only seventeen. A year later, Uzbekistan’s young team surprised everyone and won the gold medal at the Chess Olympiad in India.",
+ "Teachers say that chess is good for children’s brains. It teaches them to plan, to think before they act and to accept it when they lose. ‘Every game is different,’ says Nodira, a twelve-year-old player from Namangan. ‘Sometimes I lose, but I always learn something new. And when I win, it’s the best feeling!’"],
+"tfng": [
+ {"q": "Most historians believe chess started in India.", "a": "TRUE"},
+ {"q": "The king is the strongest piece in chess.", "a": "FALSE"},
+ {"q": "Deep Blue was made in Japan.", "a": "NOT GIVEN"},
+ {"q": "Nodirbek Abdusattorov became a world champion at seventeen.", "a": "TRUE"},
+ {"q": "Uzbekistan won the Chess Olympiad in 2021.", "a": "FALSE"}],
+"mcq": [
+ {"q": "How does the knight move?", "options": ["in any direction", "in the shape of the letter L", "only forward"], "a": "B"},
+ {"q": "What happened in 1997?", "options": ["A computer beat the world champion.", "Chess arrived in Europe.", "The first chess app was made."], "a": "A"},
+ {"q": "What does Nodira say about chess?", "options": ["She never loses.", "She always learns something new.", "She only plays online."], "a": "B"}],
+"which_para": [
+ {"q": "the pieces and how they move", "a": "B"},
+ {"q": "why chess is good for children", "a": "E"}],
+"completion": [
+ {"q": "A chess board has sixty-four ______.", "a": "squares"},
+ {"q": "Uzbekistan won the Chess Olympiad in ______.", "a": "India"},
+ {"q": "Nodira is a young chess player from ______.", "a": "Namangan"}],
+"vocab_match": [
+ {"word": "historian", "meaning": "a person who studies the past"},
+ {"word": "piece", "meaning": "one of the small objects you move in a board game"},
+ {"word": "trap", "meaning": "catch something so it cannot escape"},
+ {"word": "champion", "meaning": "the winner of a competition"},
+ {"word": "app", "meaning": "a program on a phone or tablet"},
+ {"word": "medal", "meaning": "a round piece of metal you get for winning"}],
+"gapfill": [
+ {"s": "The station is in the other ______.", "a": "direction"},
+ {"s": "My little sister can ______ me at chess now!", "a": "beat"},
+ {"s": "We need to ______ the school party carefully.", "a": "plan"},
+ {"s": "Sleep is very important for your ______.", "a": "brain"},
+ {"s": "Please ______ this small gift from our class.", "a": "accept"},
+ {"s": "Draw a ______ with ten squares for the game.", "a": "board"}]}

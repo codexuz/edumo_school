@@ -1,0 +1,214 @@
+{
+ "n": 40,
+ "topic": "The future",
+ "title": "School in 2050",
+ "intro": "You are going to read about what experts think school will be like in the future.",
+ "vocab": [
+  {
+   "word": "expert",
+   "pos": "n",
+   "uz": "mutaxassis",
+   "ex": "An expert came to our school to talk about healthy food."
+  },
+  {
+   "word": "prediction",
+   "pos": "n",
+   "uz": "bashorat, taxmin",
+   "ex": "My prediction is that our team will win."
+  },
+  {
+   "word": "personal",
+   "pos": "adj",
+   "uz": "shaxsiy",
+   "ex": "Everyone has a personal locker at the gym."
+  },
+  {
+   "word": "program",
+   "pos": "n",
+   "uz": "dastur (kompyuter dasturi)",
+   "ex": "My brother is writing a computer program for a new game."
+  },
+  {
+   "word": "weak",
+   "pos": "adj",
+   "uz": "zaif, bo‘sh",
+   "ex": "I’m weak at drawing, but good at maths."
+  },
+  {
+   "word": "virtual",
+   "pos": "adj",
+   "uz": "virtual",
+   "ex": "Video games can create a virtual world."
+  },
+  {
+   "word": "headset",
+   "pos": "n",
+   "uz": "maxsus ko‘zoynak-quloqchin (shlem)",
+   "ex": "Put on the headset and you’ll see the ocean."
+  },
+  {
+   "word": "human",
+   "pos": "adj",
+   "uz": "inson, insoniy",
+   "ex": "Dogs can hear better than human beings."
+  },
+  {
+   "word": "flexible",
+   "pos": "adj",
+   "uz": "moslashuvchan",
+   "ex": "My working hours are flexible. I can start at eight or at ten."
+  },
+  {
+   "word": "exam",
+   "pos": "n",
+   "uz": "imtihon",
+   "ex": "Our first exam is next Monday – I need to study!"
+  },
+  {
+   "word": "progress",
+   "pos": "n",
+   "uz": "o‘sish, rivojlanish (natija)",
+   "ex": "You are making good progress in English."
+  },
+  {
+   "word": "kindness",
+   "pos": "n",
+   "uz": "mehribonlik",
+   "ex": "Thank you for your kindness. You helped me a lot."
+  }
+ ],
+ "passage": [
+  "What will school be like in 2050? Nobody knows for sure, but experts have some interesting ideas. Some of their predictions are exciting, some are a little strange, and some may never happen. Here are four of their ideas about the classroom of the future.",
+  "First, many experts believe that every student will have a personal timetable. A computer program will check what each student knows and what they find difficult. Then it will choose the right lessons and exercises for them. A student who is good at maths but weak at languages will spend more time on languages. Teachers will see information about every student on a tablet.",
+  "Second, students will probably use virtual reality headsets. In a history lesson, they will ‘walk’ through old Samarkand or Rome. In a biology lesson, they will travel inside the human body and watch the heart working. Some schools already use this technology. ‘Students remember things better when they can see and do them,’ says one teacher.",
+  "Third, the school day may become more flexible. Some lessons will happen online, at home or in a park, so students won’t sit in the same room for six hours. Students might choose when they start and finish their school day, too. Some experts even think that exams will disappear, because computers will check students’ progress every day.",
+  "But not everyone agrees. Many teachers say that young people will still need to meet each other, play together and learn how to work in a team. ‘A computer can teach facts,’ says Professor Ana Ruiz, ‘but it can’t teach kindness or friendship. Schools will change, but I hope we will always have teachers – and break time!’"
+ ],
+ "tfng": [
+  {
+   "q": "Experts know exactly what school will be like in 2050.",
+   "a": "FALSE"
+  },
+  {
+   "q": "A computer program may choose lessons for each student.",
+   "a": "TRUE"
+  },
+  {
+   "q": "Some schools already use virtual reality.",
+   "a": "TRUE"
+  },
+  {
+   "q": "Professor Ana Ruiz works at a university in Spain.",
+   "a": "NOT GIVEN"
+  },
+  {
+   "q": "All teachers think that schools will not need teachers in the future.",
+   "a": "FALSE"
+  }
+ ],
+ "mcq": [
+  {
+   "q": "What will a student who is weak at languages do?",
+   "options": [
+    "spend more time on languages",
+    "stop studying languages",
+    "study only maths"
+   ],
+   "a": "A"
+  },
+  {
+   "q": "Why might exams disappear?",
+   "options": [
+    "Computers will check students’ progress every day.",
+    "Students won’t go to school.",
+    "Teachers don’t like exams."
+   ],
+   "a": "A"
+  },
+  {
+   "q": "What does Professor Ruiz think?",
+   "options": [
+    "Computers can teach kindness.",
+    "Schools will always need teachers.",
+    "Break time is not important."
+   ],
+   "a": "B"
+  }
+ ],
+ "which_para": [
+  {
+   "q": "lessons in places outside the classroom",
+   "a": "D"
+  },
+  {
+   "q": "learning history in a new way",
+   "a": "C"
+  }
+ ],
+ "completion": [
+  {
+   "q": "In a biology lesson, students will watch the ______ working.",
+   "a": "heart"
+  },
+  {
+   "q": "Some lessons will happen online, at home or in a ______.",
+   "a": "park"
+  },
+  {
+   "q": "Young people need to learn how to work in a ______.",
+   "a": "team"
+  }
+ ],
+ "vocab_match": [
+  {
+   "word": "expert",
+   "meaning": "a person who knows a lot about something"
+  },
+  {
+   "word": "prediction",
+   "meaning": "what someone thinks will happen in the future"
+  },
+  {
+   "word": "personal",
+   "meaning": "for one person only"
+  },
+  {
+   "word": "weak",
+   "meaning": "not good at something"
+  },
+  {
+   "word": "headset",
+   "meaning": "something you wear on your head with a screen or headphones"
+  },
+  {
+   "word": "progress",
+   "meaning": "the way you get better at something"
+  }
+ ],
+ "gapfill": [
+  {
+   "s": "This ______ helps you learn new words every day.",
+   "a": "program"
+  },
+  {
+   "s": "I passed my driving ______!",
+   "a": "exam"
+  },
+  {
+   "s": "Our teacher is ______ – we can give our homework on Monday or Tuesday.",
+   "a": "flexible"
+  },
+  {
+   "s": "Her ______ to animals is beautiful.",
+   "a": "kindness"
+  },
+  {
+   "s": "We visited a ______ museum on the internet.",
+   "a": "virtual"
+  },
+  {
+   "s": "The ______ brain is a very complicated thing.",
+   "a": "human"
+  }
+ ]
+}

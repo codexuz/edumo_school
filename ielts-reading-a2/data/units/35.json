@@ -1,0 +1,214 @@
+{
+ "n": 35,
+ "topic": "Museums",
+ "title": "A Night with the Dinosaurs",
+ "intro": "You are going to read about children who spend a night inside a famous museum.",
+ "vocab": [
+  {
+   "word": "daytime",
+   "pos": "n",
+   "uz": "kunduz",
+   "ex": "Owls sleep in the daytime and fly at night."
+  },
+  {
+   "word": "sleepover",
+   "pos": "n",
+   "uz": "tunab qolish (mehmonda)",
+   "ex": "I’m having a sleepover at my cousin’s house."
+  },
+  {
+   "word": "sell out",
+   "pos": "phr v",
+   "uz": "sotilib tugamoq",
+   "ex": "The concert tickets will sell out quickly."
+  },
+  {
+   "word": "pillow",
+   "pos": "n",
+   "uz": "yostiq",
+   "ex": "I need a soft pillow to sleep well."
+  },
+  {
+   "word": "pyjamas",
+   "pos": "n",
+   "uz": "pijama",
+   "ex": "Put on your pyjamas – it’s time for bed."
+  },
+  {
+   "word": "workshop",
+   "pos": "n",
+   "uz": "amaliy mashg‘ulot, ustaxona",
+   "ex": "We made birdhouses at a workshop in the library."
+  },
+  {
+   "word": "fossil",
+   "pos": "n",
+   "uz": "qazilma (toshga aylangan qoldiq)",
+   "ex": "We found a fossil of a small fish in the rock."
+  },
+  {
+   "word": "microscope",
+   "pos": "n",
+   "uz": "mikroskop",
+   "ex": "We looked at a leaf under a microscope."
+  },
+  {
+   "word": "clue",
+   "pos": "n",
+   "uz": "ishora, iz (topishmoq kaliti)",
+   "ex": "The police found an important clue."
+  },
+  {
+   "word": "mystery",
+   "pos": "n",
+   "uz": "sir, jumboq",
+   "ex": "Nobody knows who wrote the letter. It’s a mystery."
+  },
+  {
+   "word": "midnight",
+   "pos": "n",
+   "uz": "yarim tun",
+   "ex": "We stayed up until midnight on New Year’s Eve."
+  },
+  {
+   "word": "whale",
+   "pos": "n",
+   "uz": "kit",
+   "ex": "We saw a whale jump out of the sea."
+  }
+ ],
+ "passage": [
+  "Most people visit museums in the daytime. But at a famous natural history museum in London, some children can stay all night. The museum organises sleepovers for children aged seven to eleven and their parents. They are so popular that tickets often sell out in a few hours.",
+  "The adventure starts at seven o’clock in the evening, when the museum closes to normal visitors. The children arrive with sleeping bags, pillows and pyjamas. First, a friendly guide takes them on a tour of the dark museum. With torches in their hands, they walk past dinosaur skeletons, stuffed animals and huge rocks from space.",
+  "Then there are workshops. Children can hold real fossils, learn how scientists clean dinosaur bones and look at tiny insects under a microscope. In one popular activity, they search the museum for clues and solve a mystery, like real detectives. There is also a live show with insects and spiders, which some parents find much scarier than the children do!",
+  "At about midnight, everyone goes to bed in the main hall. Above them hangs the skeleton of a blue whale, the largest animal that has ever lived on Earth. It is twenty-five metres long. ‘It was a bit strange to sleep under it,’ says nine-year-old Oscar. ‘But I wasn’t scared. I just felt very, very small, like a little fish.’",
+  "In the morning, the children have breakfast in the museum café and watch a film about the oceans. Then they say goodbye to the dinosaurs and go home, tired but happy. Many of them say it was the best night of their lives. The museum hopes that some of these young visitors will become scientists one day."
+ ],
+ "tfng": [
+  {
+   "q": "The sleepovers are for children aged seven to eleven.",
+   "a": "TRUE"
+  },
+  {
+   "q": "The adventure starts at nine o’clock in the evening.",
+   "a": "FALSE"
+  },
+  {
+   "q": "Children can hold real fossils.",
+   "a": "TRUE"
+  },
+  {
+   "q": "Children can take photos of the dinosaurs at night.",
+   "a": "NOT GIVEN"
+  },
+  {
+   "q": "The blue whale skeleton is thirty metres long.",
+   "a": "FALSE"
+  }
+ ],
+ "mcq": [
+  {
+   "q": "What do the children bring with them?",
+   "options": [
+    "food and drinks",
+    "sleeping bags, pillows and pyjamas",
+    "books and games"
+   ],
+   "a": "B"
+  },
+  {
+   "q": "What do the children do in one popular activity?",
+   "options": [
+    "They solve a mystery like detectives.",
+    "They draw dinosaurs.",
+    "They feed the animals."
+   ],
+   "a": "A"
+  },
+  {
+   "q": "How did Oscar feel under the whale?",
+   "options": [
+    "very scared",
+    "very small",
+    "very cold"
+   ],
+   "a": "B"
+  }
+ ],
+ "which_para": [
+  {
+   "q": "where everyone sleeps",
+   "a": "D"
+  },
+  {
+   "q": "activities with scientists’ tools",
+   "a": "C"
+  }
+ ],
+ "completion": [
+  {
+   "q": "With ______ in their hands, the children walk past dinosaur skeletons.",
+   "a": "torches"
+  },
+  {
+   "q": "The blue whale is the largest animal that has ever lived on ______.",
+   "a": "Earth"
+  },
+  {
+   "q": "In the morning, the children watch a film about the ______.",
+   "a": "oceans"
+  }
+ ],
+ "vocab_match": [
+  {
+   "word": "daytime",
+   "meaning": "the part of the day when it is light"
+  },
+  {
+   "word": "sleepover",
+   "meaning": "a night when children sleep at a friend’s house or another place"
+  },
+  {
+   "word": "fossil",
+   "meaning": "the shape of a very old animal or plant in rock"
+  },
+  {
+   "word": "microscope",
+   "meaning": "a tool that makes tiny things look much bigger"
+  },
+  {
+   "word": "clue",
+   "meaning": "information that helps you find an answer"
+  },
+  {
+   "word": "midnight",
+   "meaning": "twelve o’clock at night"
+  }
+ ],
+ "gapfill": [
+  {
+   "s": "Buy your tickets early – the show will ______ soon.",
+   "a": "sell out"
+  },
+  {
+   "s": "My ______ is too hard. I can’t sleep.",
+   "a": "pillow"
+  },
+  {
+   "s": "He came down to breakfast in his ______.",
+   "a": "pyjamas"
+  },
+  {
+   "s": "There is a free painting ______ at the museum on Saturday.",
+   "a": "workshop"
+  },
+  {
+   "s": "Where is my other shoe? It’s a ______!",
+   "a": "mystery"
+  },
+  {
+   "s": "A ______ is not a fish – it breathes air.",
+   "a": "whale"
+  }
+ ]
+}

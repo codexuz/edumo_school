@@ -1,0 +1,51 @@
+{"n": 25, "topic": "Books", "title": "The Donkey Library", "intro": "You are going to read about a teacher in Colombia who takes books to children on two donkeys.",
+"vocab": [
+ {"word": "countryside", "pos": "n", "uz": "qishloq joy, shahar tashqarisi", "ex": "We spent the summer in the countryside with our grandparents."},
+ {"word": "excited", "pos": "adj", "uz": "hayajonlangan", "ex": "The children were very excited before the school trip."},
+ {"word": "donkey", "pos": "n", "uz": "eshak", "ex": "The farmer carries vegetables to the market on his donkey."},
+ {"word": "notice", "pos": "v", "uz": "payqamoq, e’tibor bermoq", "ex": "Did you notice that Anna has a new bag?"},
+ {"word": "load", "pos": "v", "uz": "yuklamoq, ortmoq", "ex": "We loaded the bags into the car."},
+ {"word": "dusty", "pos": "adj", "uz": "changli", "ex": "After the long summer, the roads were dry and dusty."},
+ {"word": "path", "pos": "n", "uz": "so‘qmoq, yo‘lak", "ex": "Follow the path through the forest to the lake."},
+ {"word": "aloud", "pos": "adv", "uz": "ovoz chiqarib", "ex": "Please read the first sentence aloud."},
+ {"word": "borrow", "pos": "v", "uz": "qarzga olmoq (vaqtincha olmoq)", "ex": "Can I borrow your pen, please?"},
+ {"word": "return", "pos": "v", "uz": "qaytarmoq", "ex": "Please return the books to the library on Friday."},
+ {"word": "believe", "pos": "v", "uz": "ishonmoq", "ex": "I believe that you can pass the exam."},
+ {"word": "anywhere", "pos": "adv", "uz": "istalgan joyga, hech qayerda", "ex": "You can’t find this tea anywhere else."}],
+"passage": [
+ "In the hot countryside of northern Colombia, many children live in small villages far from any town. There are no bookshops, and many families do not have money for books. But every weekend, the children wait excitedly for a special visitor: a teacher with two donkeys full of books.",
+ "The teacher’s name is Luis Soriano. He grew up in a small town and loved reading. In the late 1990s, he noticed that many children in the area could not read well because they had no books at home. So he had an idea. He bought two donkeys, called them Alfa and Beto, and started a travelling library. He called it the Biblioburro, which means ‘donkey library’ in Spanish.",
+ "At first, Luis had only about seventy books. Every Saturday he loaded them onto the donkeys and walked for hours along hot, dusty paths. When he arrived in a village, the children sat under a tree and listened while he read stories aloud. Then each child chose a book to borrow. The next week, they returned it and took a new one.",
+ "The trips were not always easy. The paths were long and sometimes dangerous, and one day Luis fell from a donkey and broke his leg. But he never stopped. Slowly, people heard about the Biblioburro on the radio and television, and they sent him books from all over the world. Today he has thousands of books.",
+ "Luis believes that books can change children’s lives. ‘A book can take you anywhere,’ he says. Some of the children who listened to his stories are now adults, and a few have become teachers themselves. With help from other people, Luis has also opened a small library building in his town, but he still travels with his donkeys."],
+"tfng": [
+ {"q": "Many families in the villages have no money for books.", "a": "TRUE"},
+ {"q": "Luis started the library with thousands of books.", "a": "FALSE"},
+ {"q": "Alfa and Beto are horses.", "a": "FALSE"},
+ {"q": "The children pay a small amount of money to borrow a book.", "a": "NOT GIVEN"},
+ {"q": "Some of the children later became teachers.", "a": "TRUE"}],
+"mcq": [
+ {"q": "What does ‘Biblioburro’ mean?", "options": ["donkey library", "book teacher", "village school"], "a": "A"},
+ {"q": "What happened when Luis arrived in a village?", "options": ["The children bought books.", "He read stories aloud under a tree.", "He gave the children a test."], "a": "B"},
+ {"q": "How did Luis get more books?", "options": ["People sent them after they heard about him.", "He bought them in a big city.", "A school gave him its old books."], "a": "A"}],
+"which_para": [
+ {"q": "an accident", "a": "D"},
+ {"q": "what Luis believes about books", "a": "E"}],
+"completion": [
+ {"q": "Every ______, Luis loaded the books onto the donkeys.", "a": "Saturday"},
+ {"q": "People heard about the Biblioburro on the radio and ______.", "a": "television"},
+ {"q": "Luis grew up in a small ______.", "a": "town"}],
+"vocab_match": [
+ {"word": "countryside", "meaning": "land outside towns, with farms and fields"},
+ {"word": "donkey", "meaning": "an animal like a small horse with long ears"},
+ {"word": "notice", "meaning": "see something and think about it"},
+ {"word": "load", "meaning": "put things onto a car, a lorry or an animal"},
+ {"word": "aloud", "meaning": "so that other people can hear"},
+ {"word": "borrow", "meaning": "take something and give it back later"}],
+"gapfill": [
+ {"s": "The children were ______ about the football match.", "a": "excited"},
+ {"s": "Don’t forget to ______ my umbrella tomorrow.", "a": "return"},
+ {"s": "A narrow ______ goes down to the river.", "a": "path"},
+ {"s": "The old books in the attic were very ______.", "a": "dusty"},
+ {"s": "I don’t ______ him. He never tells the truth.", "a": "believe"},
+ {"s": "I can’t find my keys ______!", "a": "anywhere"}]}

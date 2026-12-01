@@ -1,0 +1,214 @@
+{
+ "n": 33,
+ "topic": "Birthdays",
+ "title": "Happy Birthday Around the World",
+ "intro": "You are going to read about birthday customs in different countries.",
+ "vocab": [
+  {
+   "word": "candle",
+   "pos": "n",
+   "uz": "sham",
+   "ex": "There were ten candles on my birthday cake."
+  },
+  {
+   "word": "custom",
+   "pos": "n",
+   "uz": "odat, urf-odat",
+   "ex": "It is a custom to take off your shoes in the house."
+  },
+  {
+   "word": "sweets",
+   "pos": "n",
+   "uz": "shirinliklar (konfetlar)",
+   "ex": "Don’t eat too many sweets before dinner."
+  },
+  {
+   "word": "hang",
+   "pos": "v",
+   "uz": "osmoq, ilmoq",
+   "ex": "Can you hang the picture on that wall?"
+  },
+  {
+   "word": "stick",
+   "pos": "n",
+   "uz": "tayoq, cho‘p",
+   "ex": "The old man walked with a stick."
+  },
+  {
+   "word": "noodle",
+   "pos": "n",
+   "uz": "lag‘mon (uzun xamir)",
+   "ex": "This noodle soup is from Japan."
+  },
+  {
+   "word": "luck",
+   "pos": "n",
+   "uz": "omad, baxt",
+   "ex": "Good luck in your exam tomorrow!"
+  },
+  {
+   "word": "seaweed",
+   "pos": "n",
+   "uz": "dengiz o‘ti (suv o‘ti)",
+   "ex": "In Japan, people often eat seaweed with rice."
+  },
+  {
+   "word": "born",
+   "pos": "adj",
+   "uz": "tug‘ilgan",
+   "ex": "She was born in 2012 in Andijan."
+  },
+  {
+   "word": "butter",
+   "pos": "n",
+   "uz": "sariyog‘",
+   "ex": "Put some butter on the bread."
+  },
+  {
+   "word": "nose",
+   "pos": "n",
+   "uz": "burun",
+   "ex": "The clown had a red nose."
+  },
+  {
+   "word": "lucky",
+   "pos": "adj",
+   "uz": "omadli",
+   "ex": "We were lucky – the sun came out for our picnic."
+  }
+ ],
+ "passage": [
+  "In many countries, people celebrate birthdays with a cake and candles. Everybody sings ‘Happy Birthday’, and the birthday person makes a wish and has to blow out the candles. But around the world there are many other interesting birthday customs. Here are some of our favourites.",
+  "In Mexico, children often have a piñata at their birthday party. A piñata is a colourful paper animal or star full of sweets and small toys. The children hang it from a tree. Then, one by one, they cover their eyes and hit it with a stick. When it breaks, the sweets fall on the ground, and everybody runs to pick them up.",
+  "In China, people often eat ‘long-life noodles’ on their birthday. These noodles are very long, and you should not cut them. The long noodles mean a long life, so if you cut them, it may bring bad luck. In South Korea, people usually eat seaweed soup on their birthday. Mothers also eat this soup after a baby is born, so it reminds people of their mother.",
+  "In some parts of Canada, there is a funny custom. Friends and family put a little butter on the birthday person’s nose. They believe that the butter makes bad luck slip off, so the person will have a lucky year. Children laugh and try to run away before somebody catches them!",
+  "In Vietnam, there was another old tradition. People did not celebrate their own birthday. Instead, everybody became one year older at the same time, at the Lunar New Year festival, called Tết. Today, many young Vietnamese people also celebrate their real birthday with friends, but Tết is still the biggest celebration of the year."
+ ],
+ "tfng": [
+  {
+   "q": "A piñata is full of sweets and small toys.",
+   "a": "TRUE"
+  },
+  {
+   "q": "In China, people cut the long noodles into small pieces.",
+   "a": "FALSE"
+  },
+  {
+   "q": "In South Korea, mothers eat seaweed soup after a baby is born.",
+   "a": "TRUE"
+  },
+  {
+   "q": "The butter custom is popular in every part of Canada.",
+   "a": "FALSE"
+  },
+  {
+   "q": "Vietnamese children get money as a present at Tết.",
+   "a": "NOT GIVEN"
+  }
+ ],
+ "mcq": [
+  {
+   "q": "How do children break the piñata?",
+   "options": [
+    "They throw it on the ground.",
+    "They hit it with a stick.",
+    "They pull it with a rope."
+   ],
+   "a": "B"
+  },
+  {
+   "q": "What do the long noodles mean?",
+   "options": [
+    "good weather",
+    "a long life",
+    "a lot of money"
+   ],
+   "a": "B"
+  },
+  {
+   "q": "Why do some Canadians put butter on a person’s nose?",
+   "options": [
+    "to make bad luck slip off",
+    "to make the person beautiful",
+    "because it is good for the skin"
+   ],
+   "a": "A"
+  }
+ ],
+ "which_para": [
+  {
+   "q": "a custom where people did not celebrate their own birthday",
+   "a": "E"
+  },
+  {
+   "q": "a soup that reminds people of their mother",
+   "a": "C"
+  }
+ ],
+ "completion": [
+  {
+   "q": "Children hang the piñata from a ______.",
+   "a": "tree"
+  },
+  {
+   "q": "In South Korea, people eat seaweed ______ on their birthday.",
+   "a": "soup"
+  },
+  {
+   "q": "Many young Vietnamese people celebrate their real birthday with ______.",
+   "a": "friends"
+  }
+ ],
+ "vocab_match": [
+  {
+   "word": "candle",
+   "meaning": "a stick of wax that gives light when it burns"
+  },
+  {
+   "word": "custom",
+   "meaning": "something that people in a place usually do"
+  },
+  {
+   "word": "sweets",
+   "meaning": "small sugary things to eat"
+  },
+  {
+   "word": "stick",
+   "meaning": "a long thin piece of wood"
+  },
+  {
+   "word": "luck",
+   "meaning": "good or bad things that happen by chance"
+  },
+  {
+   "word": "seaweed",
+   "meaning": "a plant that grows in the sea"
+  }
+ ],
+ "gapfill": [
+  {
+   "s": "Please ______ your coat on the hook by the door.",
+   "a": "hang"
+  },
+  {
+   "s": "My little brother was ______ on a cold winter night.",
+   "a": "born"
+  },
+  {
+   "s": "You’re so ______! You won the prize again.",
+   "a": "lucky"
+  },
+  {
+   "s": "Spread some ______ on your toast.",
+   "a": "butter"
+  },
+  {
+   "s": "I’d like chicken ______ soup, please.",
+   "a": "noodle"
+  },
+  {
+   "s": "My ______ is red because I have a cold.",
+   "a": "nose"
+  }
+ ]
+}

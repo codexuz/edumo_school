@@ -1,0 +1,214 @@
+{
+ "n": 38,
+ "topic": "Famous people",
+ "title": "The King Who Loved the Stars",
+ "intro": "You are going to read about Ulugh Beg, a ruler of Samarkand who was also a great scientist.",
+ "vocab": [
+  {
+   "word": "grandson",
+   "pos": "n",
+   "uz": "nevara (o‘g‘il)",
+   "ex": "My grandmother takes her grandson to school every day."
+  },
+  {
+   "word": "conqueror",
+   "pos": "n",
+   "uz": "bosqinchi, fotih",
+   "ex": "Alexander the Great was a famous conqueror."
+  },
+  {
+   "word": "ruler",
+   "pos": "n",
+   "uz": "hukmdor",
+   "ex": "The ruler lived in a beautiful palace."
+  },
+  {
+   "word": "war",
+   "pos": "n",
+   "uz": "urush",
+   "ex": "Many people lost their homes in the war."
+  },
+  {
+   "word": "astronomy",
+   "pos": "n",
+   "uz": "astronomiya, falakiyot",
+   "ex": "She loves astronomy and watches the stars every night."
+  },
+  {
+   "word": "philosophy",
+   "pos": "n",
+   "uz": "falsafa",
+   "ex": "He studies philosophy at university."
+  },
+  {
+   "word": "observatory",
+   "pos": "n",
+   "uz": "rasadxona",
+   "ex": "Scientists watch the planets from the observatory."
+  },
+  {
+   "word": "telescope",
+   "pos": "n",
+   "uz": "teleskop",
+   "ex": "With a telescope you can see the moons of Jupiter."
+  },
+  {
+   "word": "catalogue",
+   "pos": "n",
+   "uz": "katalog, ro‘yxat",
+   "ex": "Look in the catalogue to find the right size."
+  },
+  {
+   "word": "length",
+   "pos": "n",
+   "uz": "uzunlik, davomiylik",
+   "ex": "What is the length of the river?"
+  },
+  {
+   "word": "destroy",
+   "pos": "v",
+   "uz": "vayron qilmoq, yo‘q qilmoq",
+   "ex": "Fire can destroy a forest in a few hours."
+  },
+  {
+   "word": "ruins",
+   "pos": "n",
+   "uz": "xarobalar",
+   "ex": "We visited the ruins of an old castle."
+  }
+ ],
+ "passage": [
+  "Ulugh Beg was born in 1394. He was a grandson of the great conqueror Amir Timur, and when he was only fifteen, he became the ruler of Samarkand. But Ulugh Beg was not very interested in war. He loved science, books and, most of all, the stars in the night sky.",
+  "As a ruler, he built several schools for young people. The most famous is the Ulugh Beg Madrasa in the Registan square, which he built between 1417 and 1420. Students came there from many countries to study mathematics, astronomy and philosophy, and Ulugh Beg himself sometimes taught classes.",
+  "In the 1420s, he built a huge observatory on a hill near Samarkand. It had a giant instrument for measuring the position of the Sun, the Moon and the stars. Part of it was a long curved track made of stone, deep in the ground. There were no telescopes in those days, so all the work was done carefully with the human eye.",
+  "Ulugh Beg and his scientists studied the night sky for many years. They made a catalogue of more than a thousand stars, with the exact position of each one. They also measured the length of the year, and their answer was different from the modern number by less than one minute. Later, scientists in Europe used his work.",
+  "Sadly, the end of Ulugh Beg’s story did not end well. He was killed in 1449, and the observatory was destroyed. For hundreds of years, nobody knew exactly where it was. Then, in 1908, an archaeologist found its ruins. Today, visitors to Samarkand can see what remains of the giant instrument and learn about the king who loved the stars."
+ ],
+ "tfng": [
+  {
+   "q": "Ulugh Beg became the ruler of Samarkand when he was fifteen.",
+   "a": "TRUE"
+  },
+  {
+   "q": "Ulugh Beg was more interested in war than in science.",
+   "a": "FALSE"
+  },
+  {
+   "q": "Ulugh Beg sometimes taught classes at his madrasa.",
+   "a": "TRUE"
+  },
+  {
+   "q": "The observatory had many telescopes.",
+   "a": "FALSE"
+  },
+  {
+   "q": "Ulugh Beg wrote poems about the stars.",
+   "a": "NOT GIVEN"
+  }
+ ],
+ "mcq": [
+  {
+   "q": "What did students study at the madrasa?",
+   "options": [
+    "only religion",
+    "mathematics, astronomy and philosophy",
+    "building and art"
+   ],
+   "a": "B"
+  },
+  {
+   "q": "How exact was their length of the year?",
+   "options": [
+    "It was different by less than one minute.",
+    "It was different by one day.",
+    "It was exactly the same as today."
+   ],
+   "a": "A"
+  },
+  {
+   "q": "What happened in 1908?",
+   "options": [
+    "The observatory was built.",
+    "An archaeologist found the ruins.",
+    "Ulugh Beg was killed."
+   ],
+   "a": "B"
+  }
+ ],
+ "which_para": [
+  {
+   "q": "a list of stars",
+   "a": "D"
+  },
+  {
+   "q": "a school that Ulugh Beg built",
+   "a": "B"
+  }
+ ],
+ "completion": [
+  {
+   "q": "Ulugh Beg was born in ______.",
+   "a": "1394"
+  },
+  {
+   "q": "The Ulugh Beg Madrasa is in the ______ square.",
+   "a": "Registan"
+  },
+  {
+   "q": "The observatory was on a ______ near Samarkand.",
+   "a": "hill"
+  }
+ ],
+ "vocab_match": [
+  {
+   "word": "grandson",
+   "meaning": "the son of your son or daughter"
+  },
+  {
+   "word": "ruler",
+   "meaning": "a person who controls a country or city"
+  },
+  {
+   "word": "astronomy",
+   "meaning": "the science of the stars and planets"
+  },
+  {
+   "word": "observatory",
+   "meaning": "a building where scientists watch the sky"
+  },
+  {
+   "word": "telescope",
+   "meaning": "a tool that makes things that are far away look closer"
+  },
+  {
+   "word": "ruins",
+   "meaning": "what is left of an old building that has fallen down"
+  }
+ ],
+ "gapfill": [
+  {
+   "s": "My great-grandfather fought in the ______.",
+   "a": "war"
+  },
+  {
+   "s": "The ______ took many cities in a few years.",
+   "a": "conqueror"
+  },
+  {
+   "s": "In ______ classes, we talk about big questions like ‘What is happiness?’",
+   "a": "philosophy"
+  },
+  {
+   "s": "The library has a ______ of all its books.",
+   "a": "catalogue"
+  },
+  {
+   "s": "The ______ of the film is two hours.",
+   "a": "length"
+  },
+  {
+   "s": "Strong winds can ______ old houses.",
+   "a": "destroy"
+  }
+ ]
+}
