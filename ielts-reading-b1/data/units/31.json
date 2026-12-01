@@ -1,0 +1,233 @@
+{
+ "n": 31,
+ "topic": "Games",
+ "title": "Are Video Games Good for You?",
+ "intro": "You are going to read about what scientists have discovered about the effects of video games.",
+ "vocab": [
+  {
+   "word": "aggressive",
+   "pos": "adj",
+   "uz": "tajovuzkor",
+   "ex": "The dog became aggressive when strangers came near."
+  },
+  {
+   "word": "blame",
+   "pos": "v",
+   "uz": "ayblamoq",
+   "ex": "Don’t blame me – it wasn’t my idea!"
+  },
+  {
+   "word": "surgeon",
+   "pos": "n",
+   "uz": "jarroh",
+   "ex": "The surgeon operated on my father’s knee."
+  },
+  {
+   "word": "error",
+   "pos": "n",
+   "uz": "xato",
+   "ex": "There are several errors in your essay."
+  },
+  {
+   "word": "entire",
+   "pos": "adj",
+   "uz": "butun, to‘liq",
+   "ex": "He spent the entire day in bed."
+  },
+  {
+   "word": "cooperation",
+   "pos": "n",
+   "uz": "hamkorlik",
+   "ex": "We finished the project thanks to everyone’s cooperation."
+  },
+  {
+   "word": "exaggerate",
+   "pos": "v",
+   "uz": "oshirib yubormoq, bo‘rttirmoq",
+   "ex": "Don’t exaggerate – it wasn’t that bad!"
+  },
+  {
+   "word": "transfer",
+   "pos": "v",
+   "uz": "o‘tkazmoq, ko‘chmoq",
+   "ex": "Skills you learn in sport can transfer to other areas of life."
+  },
+  {
+   "word": "necessarily",
+   "pos": "adv",
+   "uz": "albatta, majburiy ravishda",
+   "ex": "Expensive food isn’t necessarily better."
+  },
+  {
+   "word": "genuine",
+   "pos": "adj",
+   "uz": "haqiqiy, chin",
+   "ex": "She showed genuine interest in our problems."
+  },
+  {
+   "word": "disorder",
+   "pos": "n",
+   "uz": "buzilish (kasallik)",
+   "ex": "Sleep disorders can affect your health."
+  },
+  {
+   "word": "minority",
+   "pos": "n",
+   "uz": "ozchilik",
+   "ex": "Only a small minority of students failed the test."
+  },
+  {
+   "word": "criticism",
+   "pos": "n",
+   "uz": "tanqid",
+   "ex": "There was a lot of criticism of the new rules."
+  },
+  {
+   "word": "well-being",
+   "pos": "n",
+   "uz": "farovonlik, o‘zini yaxshi his qilish",
+   "ex": "Exercise is good for your mental well-being."
+  },
+  {
+   "word": "moderation",
+   "pos": "n",
+   "uz": "me’yor, mo‘tadillik",
+   "ex": "Eat sweets in moderation."
+  }
+ ],
+ "passage": [
+  "For decades, video games have had a bad reputation. Parents worried that they made children lazy, aggressive or antisocial, and newspapers often blamed them for poor school results. Some even claimed that games had no educational value at all. But as gaming has become one of the world’s most popular hobbies – played by billions of people of all ages – researchers have started to look more carefully at what games actually do to our brains.",
+  "Some of the most interesting findings concern fast action games. Psychologists have found that people who regularly play these games are often better at noticing details, following several moving objects at once and switching quickly between tasks. In one well-known study, surgeons who played video games made fewer errors and worked faster on a training exercise that copied keyhole surgery than surgeons who did not play.",
+  "Other games may develop different skills. Strategy games require players to plan ahead, manage resources and adapt when things go wrong. Building games, in which players create entire worlds from blocks, are now used in some classrooms to teach subjects such as history, maths and architecture. Online team games can also encourage communication and cooperation, as players must work together to win. Some players even learn a foreign language this way.",
+  "However, researchers are careful not to exaggerate these benefits. Many studies are small, and it is not always clear whether games improve skills or whether people who already have those skills are attracted to games. Improvements in a game also do not automatically transfer to everyday life: becoming an expert at a puzzle game does not necessarily make someone better at solving real-world problems.",
+  "There are also genuine risks. In 2019, the World Health Organization officially recognised ‘gaming disorder’ as a medical condition. It describes people who lose control over their gaming to such an extent that it seriously harms their studies, work, sleep or relationships. Experts point out that only a small minority of players are affected, but for those people, the consequences can be serious. Some games are also designed to encourage players to spend money on extra items, which has led to criticism and, in some countries, new laws.",
+  "So should parents worry about the games their children play? Most experts recommend balance rather than bans. A large study of adult players suggested that the amount of time spent gaming had only a weak link with how people felt; what mattered more was why they played. Playing to relax or connect with friends seemed healthy, while playing because people felt they had to was linked to lower well-being. As with many things in life, the key may be moderation."
+ ],
+ "tfng": [
+  {
+   "q": "Billions of people play video games.",
+   "a": "TRUE"
+  },
+  {
+   "q": "Surgeons who played video games made more errors in the study.",
+   "a": "FALSE"
+  },
+  {
+   "q": "Building games are used in some classrooms.",
+   "a": "TRUE"
+  },
+  {
+   "q": "According to the WHO, most players suffer from gaming disorder.",
+   "a": "FALSE"
+  },
+  {
+   "q": "The large study of adult players took place in Japan.",
+   "a": "NOT GIVEN"
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Why are researchers careful about the benefits of games?",
+   "options": [
+    "Many studies are small and the cause is not always clear.",
+    "Games are too expensive for most families.",
+    "Parents do not believe the results."
+   ],
+   "a": "A"
+  },
+  {
+   "q": "What is ‘gaming disorder’?",
+   "options": [
+    "playing games every day",
+    "losing control over gaming so that it harms your life",
+    "being very good at difficult games"
+   ],
+   "a": "B"
+  },
+  {
+   "q": "According to the large study, what mattered more than the time spent playing?",
+   "options": [
+    "the type of game",
+    "the price of the game",
+    "why people played"
+   ],
+   "a": "C"
+  }
+ ],
+ "which_para": [
+  {
+   "q": "a medical condition that has been officially recognised",
+   "a": "E"
+  },
+  {
+   "q": "skills that may improve through fast action games",
+   "a": "B"
+  }
+ ],
+ "completion": [
+  {
+   "q": "The surgeons practised on an exercise that copied ______ surgery.",
+   "a": "keyhole"
+  },
+  {
+   "q": "In building games, players create worlds from ______.",
+   "a": "blocks"
+  },
+  {
+   "q": "Some games encourage players to spend money on extra ______.",
+   "a": "items"
+  }
+ ],
+ "vocab_match": [
+  {
+   "word": "aggressive",
+   "meaning": "angry and likely to attack or fight"
+  },
+  {
+   "word": "blame",
+   "meaning": "say that someone or something caused a problem"
+  },
+  {
+   "word": "surgeon",
+   "meaning": "a doctor who performs operations"
+  },
+  {
+   "word": "transfer",
+   "meaning": "move from one place or situation to another"
+  },
+  {
+   "word": "minority",
+   "meaning": "a small part of a group"
+  },
+  {
+   "word": "moderation",
+   "meaning": "not doing too much of something"
+  }
+ ],
+ "gapfill": [
+  {
+   "s": "We cleaned the ______ house before the guests arrived.",
+   "a": "entire"
+  },
+  {
+   "s": "The two schools are working in close ______.",
+   "a": "cooperation"
+  },
+  {
+   "s": "Fishermen often ______ the size of the fish they catch.",
+   "a": "exaggerate"
+  },
+  {
+   "s": "A big house doesn’t ______ mean a happy family.",
+   "a": "necessarily"
+  },
+  {
+   "s": "Is this a ______ diamond or a copy?",
+   "a": "genuine"
+  },
+  {
+   "s": "The film received a lot of ______ for being too violent.",
+   "a": "criticism"
+  }
+ ]
+}
