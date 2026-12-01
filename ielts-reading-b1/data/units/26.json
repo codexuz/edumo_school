@@ -1,0 +1,233 @@
+{
+ "n": 26,
+ "topic": "Friendship",
+ "title": "How Many Friends Do We Need?",
+ "intro": "You are going to read about research into how many friends people can really have.",
+ "vocab": [
+  {
+   "word": "companion",
+   "pos": "n",
+   "uz": "hamroh",
+   "ex": "My dog is my best companion on long walks."
+  },
+  {
+   "word": "anthropologist",
+   "pos": "n",
+   "uz": "antropolog",
+   "ex": "The anthropologist lived with the tribe for two years."
+  },
+  {
+   "word": "primate",
+   "pos": "n",
+   "uz": "primat (maymunlar va odam turkumi)",
+   "ex": "Gorillas and chimpanzees are primates."
+  },
+  {
+   "word": "calculate",
+   "pos": "v",
+   "uz": "hisoblamoq",
+   "ex": "Can you calculate how much the trip will cost?"
+  },
+  {
+   "word": "maintain",
+   "pos": "v",
+   "uz": "saqlab qolmoq, qo‘llab turmoq",
+   "ex": "It’s hard to maintain a friendship when you live far apart."
+  },
+  {
+   "word": "figure",
+   "pos": "n",
+   "uz": "raqam, ko‘rsatkich",
+   "ex": "The official figure for the population is 36 million."
+  },
+  {
+   "word": "army",
+   "pos": "n",
+   "uz": "armiya, qo‘shin",
+   "ex": "My uncle served in the army for ten years."
+  },
+  {
+   "word": "circle",
+   "pos": "n",
+   "uz": "doira",
+   "ex": "We sat in a circle around the fire."
+  },
+  {
+   "word": "crisis",
+   "pos": "n",
+   "uz": "inqiroz, og‘ir vaziyat",
+   "ex": "Her family helped her through the crisis."
+  },
+  {
+   "word": "casual",
+   "pos": "adj",
+   "uz": "yuzaki, norasmiy",
+   "ex": "He is just a casual friend from the gym."
+  },
+  {
+   "word": "loneliness",
+   "pos": "n",
+   "uz": "yolg‘izlik",
+   "ex": "Old people who live alone often suffer from loneliness."
+  },
+  {
+   "word": "prescribe",
+   "pos": "v",
+   "uz": "buyurmoq (davolanish uchun)",
+   "ex": "The doctor prescribed some medicine for my cough."
+  },
+  {
+   "word": "choir",
+   "pos": "n",
+   "uz": "xor",
+   "ex": "She sings in the school choir."
+  },
+  {
+   "word": "vary",
+   "pos": "v",
+   "uz": "farq qilmoq, o‘zgarib turmoq",
+   "ex": "Prices vary from shop to shop."
+  },
+  {
+   "word": "follower",
+   "pos": "n",
+   "uz": "obunachi, izdosh",
+   "ex": "The singer has ten million followers online."
+  }
+ ],
+ "passage": [
+  "Some people collect hundreds of friends on social media, while others are happy with two or three close companions. But how many friends can a person really have? In the 1990s, the British anthropologist Robin Dunbar suggested an answer. By comparing the brain sizes of different primates with the size of their social groups, he calculated that humans can maintain about 150 meaningful relationships at one time. His answer surprised many people.",
+  "This figure, now known as ‘Dunbar’s number’, appears surprisingly often in human history. Dunbar and his colleagues pointed out that many traditional villages had populations of around 150, and that the basic units of some ancient armies were roughly the same size, perhaps because soldiers in a group of that size could still know and trust each other. More recently, a study of Christmas card lists in Britain found that people sent cards to about 150 households on average.",
+  "According to Dunbar, our relationships are arranged in circles. At the centre, most people have about five very close friends or family members whom they would turn to in a crisis. The next circle contains around fifteen good friends, then fifty friends we might invite to a party, and finally 150 people we know well enough to greet if we met them unexpectedly in an airport. Each circle is roughly three times larger than the one inside it.",
+  "Friendship also takes time. One researcher in the United States calculated that it takes around fifty hours of time together to turn a stranger into a casual friend, and more than two hundred hours to become close friends. This helps to explain why people often form their strongest friendships at school or university, when they spend many hours together without planning to. Moving to a new city often means starting this process again.",
+  "The quality of these relationships has a real effect on our health. Large studies have found that people with strong social connections tend to live longer, while long-term loneliness has been compared, in terms of health risk, to smoking. Even short, friendly conversations with neighbours can improve people’s mood. Doctors in some countries now ‘prescribe’ social activities, such as gardening clubs or choirs, to patients who feel isolated.",
+  "So what about social media? Dunbar’s research suggests that online networks do not increase the number of close friends we have; they simply make it easier to stay in touch with people we already know. Critics of his number argue that it is only an estimate and that it can vary widely between individuals. Still, the main message is clear: having a few people who really know us may matter far more than having many followers."
+ ],
+ "tfng": [
+  {
+   "q": "Robin Dunbar is an American scientist.",
+   "a": "FALSE"
+  },
+  {
+   "q": "Dunbar compared the brain sizes of primates with the size of their groups.",
+   "a": "TRUE"
+  },
+  {
+   "q": "Most people have about fifteen very close friends.",
+   "a": "FALSE"
+  },
+  {
+   "q": "Dunbar himself sends Christmas cards to 150 people every year.",
+   "a": "NOT GIVEN"
+  },
+  {
+   "q": "Some doctors prescribe social activities to lonely patients.",
+   "a": "TRUE"
+  }
+ ],
+ "mcq": [
+  {
+   "q": "How long does it take to become close friends?",
+   "options": [
+    "about fifty hours",
+    "more than two hundred hours",
+    "about one year"
+   ],
+   "a": "B"
+  },
+  {
+   "q": "According to Dunbar, what does social media do?",
+   "options": [
+    "It increases the number of our close friends.",
+    "It makes it easier to stay in touch.",
+    "It replaces real friendships."
+   ],
+   "a": "B"
+  },
+  {
+   "q": "What do critics say about Dunbar’s number?",
+   "options": [
+    "It is too small.",
+    "It is only true for children.",
+    "It is only an estimate."
+   ],
+   "a": "C"
+  }
+ ],
+ "which_para": [
+  {
+   "q": "examples of the number 150 in history",
+   "a": "B"
+  },
+  {
+   "q": "the link between friendship and health",
+   "a": "E"
+  }
+ ],
+ "completion": [
+  {
+   "q": "People in Britain sent Christmas cards to about 150 ______ on average.",
+   "a": "households"
+  },
+  {
+   "q": "The outer circle includes people we would greet if we met them in an ______.",
+   "a": "airport"
+  },
+  {
+   "q": "People often form their strongest friendships at school or ______.",
+   "a": "university"
+  }
+ ],
+ "vocab_match": [
+  {
+   "word": "companion",
+   "meaning": "a person you spend time with"
+  },
+  {
+   "word": "anthropologist",
+   "meaning": "a scientist who studies people and their cultures"
+  },
+  {
+   "word": "primate",
+   "meaning": "an animal in the group that includes monkeys, apes and humans"
+  },
+  {
+   "word": "crisis",
+   "meaning": "a time of great difficulty or danger"
+  },
+  {
+   "word": "casual",
+   "meaning": "not close or serious"
+  },
+  {
+   "word": "choir",
+   "meaning": "a group of people who sing together"
+  }
+ ],
+ "gapfill": [
+  {
+   "s": "We need to ______ the total cost before we book.",
+   "a": "calculate"
+  },
+  {
+   "s": "Regular exercise helps you ______ a healthy weight.",
+   "a": "maintain"
+  },
+  {
+   "s": "The ______ for this year’s sales is higher than last year’s.",
+   "a": "figure"
+  },
+  {
+   "s": "He joined the ______ when he was eighteen.",
+   "a": "army"
+  },
+  {
+   "s": "The teacher asked the children to stand in a ______.",
+   "a": "circle"
+  },
+  {
+   "s": "After moving abroad, she struggled with ______.",
+   "a": "loneliness"
+  }
+ ]
+}

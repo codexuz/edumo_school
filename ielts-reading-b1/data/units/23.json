@@ -1,0 +1,233 @@
+{
+ "n": 23,
+ "topic": "Fashion",
+ "title": "The Real Price of Cheap Clothes",
+ "intro": "You are going to read about ‘fast fashion’ and its effects on people and the planet.",
+ "vocab": [
+  {
+   "word": "catwalk",
+   "pos": "n",
+   "uz": "podium (moda namoyishi)",
+   "ex": "The models walked down the catwalk in bright dresses."
+  },
+  {
+   "word": "celebrity",
+   "pos": "n",
+   "uz": "mashhur odam",
+   "ex": "A famous celebrity opened the new shopping centre."
+  },
+  {
+   "word": "varied",
+   "pos": "adj",
+   "uz": "xilma-xil",
+   "ex": "The menu is very varied – there’s something for everyone."
+  },
+  {
+   "word": "trend",
+   "pos": "n",
+   "uz": "yo‘nalish, moda tendensiyasi",
+   "ex": "Short hair is the latest trend."
+  },
+  {
+   "word": "roughly",
+   "pos": "adv",
+   "uz": "taxminan",
+   "ex": "The trip will take roughly three hours."
+  },
+  {
+   "word": "sharply",
+   "pos": "adv",
+   "uz": "keskin",
+   "ex": "Prices rose sharply last year."
+  },
+  {
+   "word": "garment",
+   "pos": "n",
+   "uz": "kiyim (bir dona)",
+   "ex": "Wash this garment in cold water."
+  },
+  {
+   "word": "fibre",
+   "pos": "n",
+   "uz": "tola",
+   "ex": "Cotton is a natural fibre."
+  },
+  {
+   "word": "wage",
+   "pos": "n",
+   "uz": "ish haqi",
+   "ex": "The workers asked for higher wages."
+  },
+  {
+   "word": "disaster",
+   "pos": "n",
+   "uz": "falokat",
+   "ex": "The flood was a terrible disaster for the town."
+  },
+  {
+   "word": "second-hand",
+   "pos": "adj",
+   "uz": "ishlatilgan (ikkinchi qo‘l)",
+   "ex": "I bought a second-hand bicycle for my son."
+  },
+  {
+   "word": "occasion",
+   "pos": "n",
+   "uz": "voqea, marosim (alohida holat)",
+   "ex": "A wedding is a special occasion."
+  },
+  {
+   "word": "wardrobe",
+   "pos": "n",
+   "uz": "kiyim javoni; kiyimlar to‘plami",
+   "ex": "Hang your coat in the wardrobe."
+  },
+  {
+   "word": "ethical",
+   "pos": "adj",
+   "uz": "axloqiy, odobga mos",
+   "ex": "Is it ethical to test medicines on animals?"
+  },
+  {
+   "word": "rent",
+   "pos": "v",
+   "uz": "ijaraga olmoq",
+   "ex": "We rent a small flat near the university."
+  }
+ ],
+ "passage": [
+  "Twenty years ago, most people bought new clothes a few times a year. Today, many shoppers, especially young ones, buy something new almost every week. Large clothing chains now produce new designs constantly, sometimes bringing new items into their shops every few days, and online retailers can copy a style from a catwalk or a celebrity’s photo in a matter of weeks. Some brands release thousands of new products every month. This business model is known as ‘fast fashion’.",
+  "For consumers, fast fashion has obvious advantages. Clothes have never been so cheap or so varied, and young people can follow the latest trends without spending much money. According to one widely quoted estimate, global clothing production roughly doubled between 2000 and 2014. At the same time, however, the average number of times a piece of clothing is worn before it is thrown away has fallen sharply.",
+  "The environmental cost is high. Producing clothes uses huge amounts of water: making a single cotton T-shirt can require around 2,700 litres, about as much as one person drinks in two and a half years. Many cheap garments are made from polyester, a type of plastic made from oil, and every time they are washed, they release tiny plastic fibres that can end up in rivers and oceans.",
+  "There is also a human cost. Much of the world’s clothing is made in countries such as Bangladesh, Vietnam and Cambodia, where wages are low and working conditions can be poor. In 2013, a factory building called Rana Plaza collapsed near Dhaka, in Bangladesh, killing more than 1,100 garment workers. Many of them were young women. The disaster shocked the world and led many brands to sign agreements to improve safety in their factories.",
+  "Partly as a result, a growing number of people are changing the way they dress. Second-hand clothes, once seen as something for people with no money, have become fashionable, and apps that let users sell their old clothes are popular with teenagers. Some companies now rent out clothes for special occasions, while others offer to repair items for free. ‘The most sustainable piece of clothing is the one already in your wardrobe,’ says one designer.",
+  "Changing habits is not easy, though, and nobody expects shoppers to stop buying clothes. Ethical clothing is often more expensive, and it can be hard for shoppers to know how and where their clothes were made. Buying fewer, better-quality items is one option. Experts also suggest a simple rule before buying anything new: ask yourself whether you will wear it at least thirty times. If the answer is no, perhaps it is better to leave it in the shop."
+ ],
+ "tfng": [
+  {
+   "q": "Online retailers can copy a style in a matter of weeks.",
+   "a": "TRUE"
+  },
+  {
+   "q": "Global clothing production roughly halved between 2000 and 2014.",
+   "a": "FALSE"
+  },
+  {
+   "q": "Polyester is made from oil.",
+   "a": "TRUE"
+  },
+  {
+   "q": "The Rana Plaza building was in Vietnam.",
+   "a": "FALSE"
+  },
+  {
+   "q": "Most teenagers in Europe buy second-hand clothes.",
+   "a": "NOT GIVEN"
+  }
+ ],
+ "mcq": [
+  {
+   "q": "What has happened to the number of times clothes are worn?",
+   "options": [
+    "It has risen.",
+    "It has fallen sharply.",
+    "It has stayed the same."
+   ],
+   "a": "B"
+  },
+  {
+   "q": "What happened after the Rana Plaza disaster?",
+   "options": [
+    "Many brands signed agreements to improve safety.",
+    "Most factories moved to Europe.",
+    "Clothes became much more expensive."
+   ],
+   "a": "A"
+  },
+  {
+   "q": "What simple rule do experts suggest?",
+   "options": [
+    "Only buy second-hand clothes.",
+    "Ask yourself if you will wear it at least thirty times.",
+    "Buy new clothes only once a year."
+   ],
+   "a": "B"
+  }
+ ],
+ "which_para": [
+  {
+   "q": "the amount of water used to make clothes",
+   "a": "C"
+  },
+  {
+   "q": "new ways of getting clothes",
+   "a": "E"
+  }
+ ],
+ "completion": [
+  {
+   "q": "The Rana Plaza building collapsed near ______ in Bangladesh.",
+   "a": "Dhaka"
+  },
+  {
+   "q": "Second-hand clothes have become ______.",
+   "a": "fashionable"
+  },
+  {
+   "q": "Apps for selling old clothes are popular with ______.",
+   "a": "teenagers"
+  }
+ ],
+ "vocab_match": [
+  {
+   "word": "catwalk",
+   "meaning": "the long stage where models show new clothes"
+  },
+  {
+   "word": "celebrity",
+   "meaning": "a famous person"
+  },
+  {
+   "word": "garment",
+   "meaning": "a piece of clothing"
+  },
+  {
+   "word": "wage",
+   "meaning": "the money that you earn for your work"
+  },
+  {
+   "word": "wardrobe",
+   "meaning": "a tall cupboard for clothes"
+  },
+  {
+   "word": "ethical",
+   "meaning": "morally right"
+  }
+ ],
+ "gapfill": [
+  {
+   "s": "Our school offers a ______ programme of after-school clubs.",
+   "a": "varied"
+  },
+  {
+   "s": "Wearing white trainers is a big ______ this year.",
+   "a": "trend"
+  },
+  {
+   "s": "There were ______ two hundred people at the concert.",
+   "a": "roughly"
+  },
+  {
+   "s": "The temperature fell ______ during the night.",
+   "a": "sharply"
+  },
+  {
+   "s": "The earthquake was the worst ______ in the country’s history.",
+   "a": "disaster"
+  },
+  {
+   "s": "We decided to ______ a car for our holiday.",
+   "a": "rent"
+  }
+ ]
+}

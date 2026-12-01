@@ -1,0 +1,233 @@
+{
+ "n": 24,
+ "topic": "Architecture",
+ "title": "Keeping Cool Without Electricity",
+ "intro": "You are going to read about traditional ways of keeping buildings cool in hot countries.",
+ "vocab": [
+  {
+   "word": "bill",
+   "pos": "n",
+   "uz": "hisob (to‘lov uchun)",
+   "ex": "Our electricity bill was very high this winter."
+  },
+  {
+   "word": "architect",
+   "pos": "n",
+   "uz": "arxitektor, me’mor",
+   "ex": "She wants to be an architect and design houses."
+  },
+  {
+   "word": "tower",
+   "pos": "n",
+   "uz": "minora",
+   "ex": "The old clock tower is the tallest building in town."
+  },
+  {
+   "word": "breeze",
+   "pos": "n",
+   "uz": "shabada, mayin shamol",
+   "ex": "A cool breeze came from the sea."
+  },
+  {
+   "word": "channel",
+   "pos": "n",
+   "uz": "kanal, ariq (suv yo‘li)",
+   "ex": "Water runs through a narrow channel into the garden."
+  },
+  {
+   "word": "mud",
+   "pos": "n",
+   "uz": "loy, balchiq",
+   "ex": "The children came home covered in mud."
+  },
+  {
+   "word": "fountain",
+   "pos": "n",
+   "uz": "favvora",
+   "ex": "There is a beautiful fountain in the middle of the square."
+  },
+  {
+   "word": "shadow",
+   "pos": "n",
+   "uz": "soya",
+   "ex": "We sat in the shadow of a big tree."
+  },
+  {
+   "word": "development",
+   "pos": "n",
+   "uz": "yangi qurilish majmuasi; rivojlanish",
+   "ex": "A new housing development is being built near the river."
+  },
+  {
+   "word": "mound",
+   "pos": "n",
+   "uz": "tepacha, uyum",
+   "ex": "The ants built a mound of earth in the garden."
+  },
+  {
+   "word": "termite",
+   "pos": "n",
+   "uz": "termit (hasharot)",
+   "ex": "Termites can destroy wooden houses."
+  },
+  {
+   "word": "steady",
+   "pos": "adj",
+   "uz": "barqaror, o‘zgarmas",
+   "ex": "The temperature stayed steady all week."
+  },
+  {
+   "word": "despite",
+   "pos": "prep",
+   "uz": "…ga qaramay",
+   "ex": "We went out despite the rain."
+  },
+  {
+   "word": "vent",
+   "pos": "n",
+   "uz": "ventilyatsiya teshigi",
+   "ex": "Hot air leaves the kitchen through a vent in the roof."
+  },
+  {
+   "word": "humid",
+   "pos": "adj",
+   "uz": "nam, dim (havo)",
+   "ex": "The summer in Singapore is very hot and humid."
+  }
+ ],
+ "passage": [
+  "Long before air conditioning was invented, people living in some of the hottest places on Earth found clever ways to keep their homes cool. Some of these buildings are hundreds of years old. Today, as summers become hotter and electricity bills rise, architects are looking again at these traditional techniques. Many of them, it turns out, work remarkably well.",
+  "One of the most impressive examples is the windcatcher. In the Iranian city of Yazd, hundreds of tall towers rise above the roofs of old houses. Each tower has openings at the top that catch even a gentle breeze and direct it down into the rooms below. In some houses, the air passes over a pool of water or an underground channel before entering the living space, which cools it further. Yazd’s windcatchers are so famous that the old city is now a UNESCO World Heritage Site.",
+  "Traditional desert houses use other tricks too. Their walls are often extremely thick and made of mud brick, which absorbs heat slowly during the day and gives it back at night, when the air outside is cooler. Windows facing the street are small, and many homes are built around a shaded courtyard with plants and a fountain. Thick wooden doors and heavy curtains keep out the hot wind. Narrow streets between the houses also stay in shadow for much of the day.",
+  "Modern architects have borrowed many of these ideas. In Masdar City, a new development near Abu Dhabi, designers built a modern wind tower that pulls breezes down into a public square. Streets are narrow and buildings are positioned to shade each other, so that the streets feel noticeably cooler than the open desert around them. Elsewhere, architects are using thick walls of earth or stone in new houses to reduce the need for air conditioning.",
+  "Nature has inspired architects too. The Eastgate Centre, an office and shopping building in Harare, Zimbabwe, opened in 1996. Its designer, Mick Pearce, studied the mounds that termites build in Africa, which stay at a fairly steady temperature despite the heat outside. The building uses a similar system of chimneys and vents to move air through it, and it uses far less energy for cooling than a typical building of its size.",
+  "Of course, traditional methods cannot solve every problem on their own. Some work best in dry heat and are less effective in humid climates, and they may not be practical in tall city towers. Combining old ideas with new materials may give the best results. But as energy becomes more expensive and the planet warms, many architects believe the future of building may lie partly in the past."
+ ],
+ "tfng": [
+  {
+   "q": "Air conditioning was invented before traditional desert houses were built.",
+   "a": "FALSE"
+  },
+  {
+   "q": "Yazd is a city in Iran.",
+   "a": "TRUE"
+  },
+  {
+   "q": "In traditional desert houses, windows facing the street are usually large.",
+   "a": "FALSE"
+  },
+  {
+   "q": "Cars are not allowed in Masdar City.",
+   "a": "NOT GIVEN"
+  },
+  {
+   "q": "The Eastgate Centre opened in 1996.",
+   "a": "TRUE"
+  }
+ ],
+ "mcq": [
+  {
+   "q": "How do windcatchers cool a house?",
+   "options": [
+    "They catch breezes and send them down into the rooms.",
+    "They block the sun from the windows.",
+    "They store ice from the winter."
+   ],
+   "a": "A"
+  },
+  {
+   "q": "What did Mick Pearce study?",
+   "options": [
+    "Iranian windcatchers",
+    "termite mounds",
+    "the streets of Masdar City"
+   ],
+   "a": "B"
+  },
+  {
+   "q": "What does the writer say about traditional methods?",
+   "options": [
+    "They work well in every climate.",
+    "They cannot solve every problem.",
+    "They are too expensive for most people."
+   ],
+   "a": "B"
+  }
+ ],
+ "which_para": [
+  {
+   "q": "a building inspired by insects",
+   "a": "E"
+  },
+  {
+   "q": "how thick walls help to keep a house cool",
+   "a": "C"
+  }
+ ],
+ "completion": [
+  {
+   "q": "Traditional walls are often made of mud ______.",
+   "a": "brick"
+  },
+  {
+   "q": "Many desert homes are built around a shaded ______.",
+   "a": "courtyard"
+  },
+  {
+   "q": "The Eastgate Centre is in Harare, ______.",
+   "a": "Zimbabwe"
+  }
+ ],
+ "vocab_match": [
+  {
+   "word": "breeze",
+   "meaning": "a light wind"
+  },
+  {
+   "word": "channel",
+   "meaning": "a long narrow passage for water"
+  },
+  {
+   "word": "mound",
+   "meaning": "a small hill or pile of earth"
+  },
+  {
+   "word": "termite",
+   "meaning": "a small insect that lives in large groups and builds big nests"
+  },
+  {
+   "word": "vent",
+   "meaning": "an opening that lets air in or out"
+  },
+  {
+   "word": "humid",
+   "meaning": "hot and wet"
+  }
+ ],
+ "gapfill": [
+  {
+   "s": "Don’t forget to pay the gas ______.",
+   "a": "bill"
+  },
+  {
+   "s": "The ______ who designed the stadium won an international prize.",
+   "a": "architect"
+  },
+  {
+   "s": "You can see the whole city from the top of the ______.",
+   "a": "tower"
+  },
+  {
+   "s": "The cat was sleeping in the ______ of the car.",
+   "a": "shadow"
+  },
+  {
+   "s": "He has had a ______ job at the bank for ten years.",
+   "a": "steady"
+  },
+  {
+   "s": "She finished the race ______ her injury.",
+   "a": "despite"
+  }
+ ]
+}

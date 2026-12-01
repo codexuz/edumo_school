@@ -1,0 +1,233 @@
+{
+ "n": 21,
+ "topic": "Animals",
+ "title": "How Dogs Read Us",
+ "intro": "You are going to read about what scientists have learned about how dogs understand people.",
+ "vocab": [
+  {
+   "word": "alongside",
+   "pos": "prep",
+   "uz": "yonma-yon, birga",
+   "ex": "They walked alongside the river."
+  },
+  {
+   "word": "remarkably",
+   "pos": "adv",
+   "uz": "ajoyib darajada",
+   "ex": "She has a remarkably good memory for faces."
+  },
+  {
+   "word": "raise",
+   "pos": "v",
+   "uz": "voyaga yetkazmoq; ko‘tarmoq",
+   "ex": "My grandparents raised six children."
+  },
+  {
+   "word": "domestication",
+   "pos": "n",
+   "uz": "xonakilashtirish",
+   "ex": "The domestication of horses changed human history."
+  },
+  {
+   "word": "expression",
+   "pos": "n",
+   "uz": "yuz ifodasi",
+   "ex": "Her expression changed when she heard the news."
+  },
+  {
+   "word": "emotion",
+   "pos": "n",
+   "uz": "his-tuyg‘u",
+   "ex": "He doesn’t like to show his emotions."
+  },
+  {
+   "word": "gaze",
+   "pos": "v",
+   "uz": "tikilib qaramoq",
+   "ex": "We sat on the beach and gazed at the sea."
+  },
+  {
+   "word": "trust",
+   "pos": "n",
+   "uz": "ishonch",
+   "ex": "Trust is important in every friendship."
+  },
+  {
+   "word": "scanner",
+   "pos": "n",
+   "uz": "skaner (tibbiy apparat)",
+   "ex": "The doctor used a scanner to look at my knee."
+  },
+  {
+   "word": "process",
+   "pos": "v",
+   "uz": "qayta ishlamoq (ma’lumotni)",
+   "ex": "The brain processes information very quickly."
+  },
+  {
+   "word": "tone",
+   "pos": "n",
+   "uz": "ohang (ovoz ohangi)",
+   "ex": "I didn’t like the tone of his voice."
+  },
+  {
+   "word": "praise",
+   "pos": "n",
+   "uz": "maqtov",
+   "ex": "Children need praise when they do well."
+  },
+  {
+   "word": "exceptional",
+   "pos": "adj",
+   "uz": "favqulodda, juda yuqori",
+   "ex": "She is an exceptional student."
+  },
+  {
+   "word": "reaction",
+   "pos": "n",
+   "uz": "munosabat, reaksiya",
+   "ex": "Her reaction to the news was surprising – she laughed."
+  },
+  {
+   "word": "partnership",
+   "pos": "n",
+   "uz": "hamkorlik",
+   "ex": "The two schools have a long partnership."
+  }
+ ],
+ "passage": [
+  "Dogs have lived alongside humans for at least 15,000 years, and probably much longer. During that time, they have changed from wild wolves into animals that can sleep on our sofas and travel in our cars. Today there are hundreds of millions of pet dogs around the world. But in the last two decades, scientists have discovered that dogs have also developed a surprising ability: they are remarkably good at understanding people.",
+  "One simple experiment shows this clearly. A researcher hides food under one of two cups and then points at the correct cup. Most dogs, even young puppies, immediately go to the cup the person is pointing at. Chimpanzees, our closest relatives, find this task surprisingly difficult, and wolves raised by humans usually perform less well than dogs. This suggests that the skill developed during the long process of domestication.",
+  "Dogs also pay close attention to our faces. Studies have found that they can tell the difference between happy and angry expressions, even in photographs, and that they tend to look at the left side of a human face, where emotions may show more clearly. Some dogs even react to the sound of their owner crying. When a dog and its owner gaze into each other’s eyes, the levels of oxytocin – a hormone linked to love and trust – rise in both of them.",
+  "Words matter too. In a study in Hungary, scientists trained dogs to lie still in a brain scanner while their trainer spoke to them. The dogs were not forced to take part; they were trained with rewards. The results suggested that dogs process the meaning of familiar words separately from the tone of voice, much as humans do. Praise worked best when both the word and the tone were positive. A few exceptional dogs have learned the names of hundreds of toys.",
+  "Not every claim about dogs is supported by evidence, however. Many owners are certain that their dog looks ‘guilty’ after doing something wrong, such as stealing food. But experiments suggest that the typical guilty look – head down, ears back, eyes looking away – is simply a reaction to the owner’s angry voice and behaviour, not a sign that the dog understands it has broken a rule.",
+  "Scientists hope that understanding how dogs think will help people to train them more kindly and to choose the right dog for each family. It may also help vets and dog trainers, and it may help us to learn about our own past. After all, the friendship between humans and dogs is one of the oldest partnerships in history, and it seems that both sides have learned to read each other remarkably well."
+ ],
+ "tfng": [
+  {
+   "q": "Dogs have lived with humans for at least 15,000 years.",
+   "a": "TRUE"
+  },
+  {
+   "q": "Chimpanzees find the pointing task easy.",
+   "a": "FALSE"
+  },
+  {
+   "q": "Dogs tend to look at the right side of a human face.",
+   "a": "FALSE"
+  },
+  {
+   "q": "Twelve dogs took part in the study in Hungary.",
+   "a": "NOT GIVEN"
+  },
+  {
+   "q": "The ‘guilty look’ is a reaction to the owner’s behaviour.",
+   "a": "TRUE"
+  }
+ ],
+ "mcq": [
+  {
+   "q": "What does the pointing experiment suggest?",
+   "options": [
+    "Dogs developed the skill during domestication.",
+    "All animals can follow pointing.",
+    "Puppies cannot follow pointing."
+   ],
+   "a": "A"
+  },
+  {
+   "q": "What happens when a dog and its owner look into each other’s eyes?",
+   "options": [
+    "Both become nervous.",
+    "Oxytocin levels rise in both of them.",
+    "The dog falls asleep."
+   ],
+   "a": "B"
+  },
+  {
+   "q": "Why do scientists want to understand how dogs think?",
+   "options": [
+    "to sell more dogs",
+    "to help people train dogs more kindly and choose the right dog",
+    "to teach wolves to live with people"
+   ],
+   "a": "B"
+  }
+ ],
+ "which_para": [
+  {
+   "q": "a study that used a brain scanner",
+   "a": "D"
+  },
+  {
+   "q": "a popular belief that may be wrong",
+   "a": "E"
+  }
+ ],
+ "completion": [
+  {
+   "q": "In the experiment, a researcher hides food under one of two ______.",
+   "a": "cups"
+  },
+  {
+   "q": "Dogs can recognise happy and angry faces, even in ______.",
+   "a": "photographs"
+  },
+  {
+   "q": "A few dogs have learned the names of hundreds of ______.",
+   "a": "toys"
+  }
+ ],
+ "vocab_match": [
+  {
+   "word": "domestication",
+   "meaning": "the process of making wild animals live with people"
+  },
+  {
+   "word": "gaze",
+   "meaning": "look at something for a long time"
+  },
+  {
+   "word": "scanner",
+   "meaning": "a machine that takes pictures of the inside of the body"
+  },
+  {
+   "word": "praise",
+   "meaning": "words that show you are pleased with someone"
+  },
+  {
+   "word": "exceptional",
+   "meaning": "much better than usual"
+  },
+  {
+   "word": "partnership",
+   "meaning": "a relationship in which people work together"
+  }
+ ],
+ "gapfill": [
+  {
+   "s": "The old man was ______ healthy for his age.",
+   "a": "remarkably"
+  },
+  {
+   "s": "A small café stands ______ the bookshop.",
+   "a": "alongside"
+  },
+  {
+   "s": "It is not easy to ______ children in a big city.",
+   "a": "raise"
+  },
+  {
+   "s": "He looked at the letter with a strange ______ on his face.",
+   "a": "expression"
+  },
+  {
+   "s": "You can’t build ______ if you keep telling lies.",
+   "a": "trust"
+  },
+  {
+   "s": "What was your ______ when you heard you had won?",
+   "a": "reaction"
+  }
+ ]
+}

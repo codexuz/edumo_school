@@ -1,0 +1,233 @@
+{
+ "n": 22,
+ "topic": "Science",
+ "title": "Why Is the Sky Blue?",
+ "intro": "You are going to read about the science that explains the colour of the sky.",
+ "vocab": [
+  {
+   "word": "reflect",
+   "pos": "v",
+   "uz": "aks ettirmoq, qaytarmoq",
+   "ex": "Mirrors reflect light."
+  },
+  {
+   "word": "atmosphere",
+   "pos": "n",
+   "uz": "atmosfera",
+   "ex": "The Earth’s atmosphere protects us from the sun."
+  },
+  {
+   "word": "properly",
+   "pos": "adv",
+   "uz": "to‘g‘ri, yaxshilab",
+   "ex": "Please fill in the form properly."
+  },
+  {
+   "word": "mixture",
+   "pos": "n",
+   "uz": "aralashma",
+   "ex": "Green is a mixture of blue and yellow."
+  },
+  {
+   "word": "rainbow",
+   "pos": "n",
+   "uz": "kamalak",
+   "ex": "After the rain, we saw a beautiful rainbow."
+  },
+  {
+   "word": "prism",
+   "pos": "n",
+   "uz": "prizma",
+   "ex": "The prism split the light into many colours."
+  },
+  {
+   "word": "wavelength",
+   "pos": "n",
+   "uz": "to‘lqin uzunligi",
+   "ex": "Radio signals have a very long wavelength."
+  },
+  {
+   "word": "molecule",
+   "pos": "n",
+   "uz": "molekula",
+   "ex": "A molecule of water has three atoms."
+  },
+  {
+   "word": "visible",
+   "pos": "adj",
+   "uz": "ko‘rinadigan",
+   "ex": "Stars are not visible during the day."
+  },
+  {
+   "word": "scatter",
+   "pos": "v",
+   "uz": "sochmoq, tarqatib yubormoq",
+   "ex": "The wind scattered the leaves across the garden."
+  },
+  {
+   "word": "sensitive",
+   "pos": "adj",
+   "uz": "sezgir, nozik",
+   "ex": "My skin is very sensitive to the sun."
+  },
+  {
+   "word": "interpret",
+   "pos": "v",
+   "uz": "talqin qilmoq, tushunmoq",
+   "ex": "How do you interpret this poem?"
+  },
+  {
+   "word": "pale",
+   "pos": "adj",
+   "uz": "och (rang); rangpar",
+   "ex": "She looked pale and tired after her illness."
+  },
+  {
+   "word": "sunset",
+   "pos": "n",
+   "uz": "quyosh botishi",
+   "ex": "We watched the sunset from the hill."
+  },
+  {
+   "word": "eruption",
+   "pos": "n",
+   "uz": "otilish (vulqon)",
+   "ex": "The eruption covered the town in ash."
+  }
+ ],
+ "passage": [
+  "It is one of the first questions small children ask: why is the sky blue? Many parents answer that the sky reflects the colour of the sea, but this is not true. Even many adults are not sure of the answer. In fact, it has to do with sunlight and the tiny particles of gas that make up our atmosphere. It took scientists several centuries to explain it properly.",
+  "Sunlight looks white, but it is really a mixture of all the colours of the rainbow. This was shown in the 1660s by Isaac Newton, who passed a beam of sunlight through a glass prism and saw it split into red, orange, yellow, green, blue and violet. Each colour travels as a wave, and each has a different wavelength: red light has the longest waves, and blue and violet have the shortest.",
+  "When sunlight enters the atmosphere, it hits molecules of nitrogen and oxygen. These molecules are much smaller than the wavelength of visible light, and they scatter short waves much more strongly than long ones. As a result, blue light is thrown in all directions across the sky, so wherever we look, our eyes receive blue light. This process is called Rayleigh scattering, after the British scientist Lord Rayleigh, who described it mathematically in the 1870s. Without this effect, the sky would look black, as it does on the Moon.",
+  "But if violet light has even shorter waves, why is the sky not violet? There are several reasons. Sunlight contains less violet than blue to begin with, and some violet light is absorbed high in the atmosphere. Most importantly, our eyes are much more sensitive to blue than to violet. The sky actually sends us a mixture of colours, and our brain interprets this mixture as pale blue.",
+  "The same science also explains why sunsets are often red or orange. When the sun is low in the sky, its light must travel through much more of the atmosphere to reach us. By the time it arrives, most of the blue has been scattered away, leaving the reds and oranges. Dust and pollution can make sunsets even more colourful, which is why some of the most dramatic sunsets appear after volcanic eruptions.",
+  "The sky is not blue on every planet. On Mars, where the thin atmosphere is full of fine reddish dust, the daytime sky looks yellowish-brown. Strangely, Martian sunsets are blue, because the dust scatters light differently from gas. Photographs sent back to Earth by robot explorers have shown this clearly. So next time a child asks why the sky is blue, you can tell them: it depends which planet you are standing on."
+ ],
+ "tfng": [
+  {
+   "q": "The sky is blue because it reflects the colour of the sea.",
+   "a": "FALSE"
+  },
+  {
+   "q": "Isaac Newton split sunlight into colours using a prism.",
+   "a": "TRUE"
+  },
+  {
+   "q": "Lord Rayleigh was the first scientist to study rainbows.",
+   "a": "NOT GIVEN"
+  },
+  {
+   "q": "Our eyes are more sensitive to blue than to violet.",
+   "a": "TRUE"
+  },
+  {
+   "q": "The daytime sky on Mars looks blue.",
+   "a": "FALSE"
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Which colour of light has the longest waves?",
+   "options": [
+    "red",
+    "blue",
+    "violet"
+   ],
+   "a": "A"
+  },
+  {
+   "q": "Why are sunsets red?",
+   "options": [
+    "The sun is hotter in the evening.",
+    "Most of the blue light has been scattered away.",
+    "The sea reflects red light into the sky."
+   ],
+   "a": "B"
+  },
+  {
+   "q": "Why are sunsets on Mars blue?",
+   "options": [
+    "Dust scatters light differently from gas.",
+    "Mars has no atmosphere.",
+    "Mars is closer to the sun than Earth."
+   ],
+   "a": "A"
+  }
+ ],
+ "which_para": [
+  {
+   "q": "reasons why the sky is not violet",
+   "a": "D"
+  },
+  {
+   "q": "a famous experiment with sunlight",
+   "a": "B"
+  }
+ ],
+ "completion": [
+  {
+   "q": "Sunlight hits molecules of nitrogen and ______.",
+   "a": "oxygen"
+  },
+  {
+   "q": "This process is known as ______ scattering.",
+   "a": "Rayleigh"
+  },
+  {
+   "q": "On Mars, the atmosphere is full of fine reddish ______.",
+   "a": "dust"
+  }
+ ],
+ "vocab_match": [
+  {
+   "word": "atmosphere",
+   "meaning": "the layer of gases around a planet"
+  },
+  {
+   "word": "prism",
+   "meaning": "a clear glass object that splits light into colours"
+  },
+  {
+   "word": "wavelength",
+   "meaning": "the distance between one wave and the next"
+  },
+  {
+   "word": "scatter",
+   "meaning": "throw or spread in many directions"
+  },
+  {
+   "word": "interpret",
+   "meaning": "understand something in a particular way"
+  },
+  {
+   "word": "eruption",
+   "meaning": "the moment when a volcano throws out fire, smoke and rock"
+  }
+ ],
+ "gapfill": [
+  {
+   "s": "Calm water can ______ the trees like a mirror.",
+   "a": "reflect"
+  },
+  {
+   "s": "I was so tired that I couldn’t think ______.",
+   "a": "properly"
+  },
+  {
+   "s": "Look! There’s a ______ over the mountains.",
+   "a": "rainbow"
+  },
+  {
+   "s": "The island is only ______ from the beach on clear days.",
+   "a": "visible"
+  },
+  {
+   "s": "Some people are very ______ to noise.",
+   "a": "sensitive"
+  },
+  {
+   "s": "She painted the walls a ______ yellow.",
+   "a": "pale"
+  }
+ ]
+}
