@@ -43,3 +43,9 @@ h4.wl{font:800 12pt "Unbounded";color:var(--blue2);border-bottom:2px solid var(-
 .tip .tipi{flex:none;width:10mm;height:10mm;border-radius:2.5mm;background:linear-gradient(135deg,#3A6BF2,#1F48D6);color:#fff;display:flex;align-items:center;justify-content:center;font-size:inherit}
 .tip .tipi .ico{width:5.6mm;height:5.6mm;vertical-align:0}
 .plan td.tic .ico{width:4mm;height:4mm;color:var(--blue2);vertical-align:-.9mm;margin-right:1mm}
+/* two unit tables side by side on the how page (40 units) */
+.plans{display:grid;grid-template-columns:1fr 1fr;gap:4mm;align-items:start;margin-top:6mm}
+.plans .plan{font-size:7.4pt}
+.plans .plan th{padding:1mm 1.6mm}
+.plans .plan td{padding:.7mm 1.6mm;line-height:1.2}
+.plans .plan td.tic{white-space:nowrap}

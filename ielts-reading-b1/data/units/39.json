@@ -1,0 +1,233 @@
+{
+ "n": 39,
+ "topic": "Exploration",
+ "title": "The Race to the South Pole",
+ "intro": "You are going to read about two expeditions that tried to be the first to reach the South Pole.",
+ "vocab": [
+  {
+   "word": "explorer",
+   "pos": "n",
+   "uz": "tadqiqotchi sayyoh",
+   "ex": "The explorer discovered a new river in the jungle."
+  },
+  {
+   "word": "naval",
+   "pos": "adj",
+   "uz": "harbiy-dengiz",
+   "ex": "He was an officer in the naval forces."
+  },
+  {
+   "word": "originally",
+   "pos": "adv",
+   "uz": "dastlab",
+   "ex": "The house was originally a school."
+  },
+  {
+   "word": "secretly",
+   "pos": "adv",
+   "uz": "yashirincha",
+   "ex": "She secretly hoped to win the prize."
+  },
+  {
+   "word": "loose",
+   "pos": "adj",
+   "uz": "keng, bo‘sh (kiyim)",
+   "ex": "Wear loose clothes in hot weather."
+  },
+  {
+   "word": "fur",
+   "pos": "n",
+   "uz": "mo‘yna",
+   "ex": "The cat has soft white fur."
+  },
+  {
+   "word": "sledge",
+   "pos": "n",
+   "uz": "chana",
+   "ex": "The children pulled their sledge up the hill."
+  },
+  {
+   "word": "rely",
+   "pos": "v",
+   "uz": "tayanmoq, ishonmoq",
+   "ex": "You can rely on me to help you."
+  },
+  {
+   "word": "suffer",
+   "pos": "v",
+   "uz": "azob chekmoq",
+   "ex": "Many people suffer from hay fever in spring."
+  },
+  {
+   "word": "disappointment",
+   "pos": "n",
+   "uz": "hafsala pir bo‘lishi",
+   "ex": "Not getting the job was a big disappointment."
+  },
+  {
+   "word": "tragedy",
+   "pos": "n",
+   "uz": "fojia",
+   "ex": "The accident was a terrible tragedy."
+  },
+  {
+   "word": "exhaustion",
+   "pos": "n",
+   "uz": "o‘ta charchoq, holdan toyish",
+   "ex": "The runners collapsed from exhaustion."
+  },
+  {
+   "word": "depot",
+   "pos": "n",
+   "uz": "ombor (zaxira joyi)",
+   "ex": "The fuel depot is outside the town."
+  },
+  {
+   "word": "courage",
+   "pos": "n",
+   "uz": "jasorat",
+   "ex": "It takes courage to speak in front of a large audience."
+  },
+  {
+   "word": "preparation",
+   "pos": "n",
+   "uz": "tayyorgarlik",
+   "ex": "Good preparation is the key to passing exams."
+  }
+ ],
+ "passage": [
+  "In the early twentieth century, the South Pole was one of the last great unexplored places on Earth. Reaching it meant crossing hundreds of kilometres of ice and snow, with strong winds and no shelter, in temperatures that could fall below minus forty degrees. In 1911, two expeditions set out to be the first: one led by the Norwegian explorer Roald Amundsen, and the other by the British naval officer Robert Falcon Scott.",
+  "Amundsen had originally planned to go to the North Pole, but when he heard that other explorers had claimed to reach it, he secretly changed his plans and sailed south. He told his crew about the new destination only after they had left Norway. He had spent time living with Inuit people in the Arctic, and he had learned from them how to survive in extreme cold. His team wore loose fur clothing, travelled on skis and used around fifty dogs to pull their sledges.",
+  "Scott’s expedition chose to rely on a mixture of methods: motor sledges, ponies, dogs and, eventually, men pulling the sledges themselves. The motor sledges soon broke down in the cold, and the ponies suffered badly on the ice. For the final part of the journey, Scott and four companions pulled their own heavy sledges for hundreds of kilometres, an exhausting method known as man-hauling.",
+  "Amundsen’s team reached the South Pole on 14 December 1911. Amundsen and his men had travelled quickly and steadily. They left a tent, a Norwegian flag and a letter for Scott, and then returned safely to their base. Scott’s group arrived more than a month later, on 17 January 1912, only to find the Norwegian tent waiting for them. Scott wrote in his diary that it was a terrible disappointment.",
+  "The journey back was a tragedy. Weakened by hunger, cold and exhaustion, Scott’s men died one by one. Scott and the last two members of the group died in their tent, just eighteen kilometres from a supply depot that could have saved them. Their bodies, along with Scott’s diaries, were found by a search party eight months later. In Britain, Scott became a national hero, and he was admired for many years for his courage and determination.",
+  "Historians still debate why the two expeditions ended so differently. Many point to Amundsen’s careful planning, his use of dogs and skis, and his willingness to learn from Indigenous Arctic peoples. Others note that Scott’s team faced unusually cold weather and that his expedition also carried out important scientific work. Either way, the story remains one of the most powerful examples of how preparation, choices and luck can decide success or failure."
+ ],
+ "tfng": [
+  {
+   "q": "Amundsen originally planned to go to the North Pole.",
+   "a": "TRUE"
+  },
+  {
+   "q": "Scott’s motor sledges worked well in the cold.",
+   "a": "FALSE"
+  },
+  {
+   "q": "Amundsen reached the South Pole before Scott.",
+   "a": "TRUE"
+  },
+  {
+   "q": "Scott died more than a hundred kilometres from a supply depot.",
+   "a": "FALSE"
+  },
+  {
+   "q": "Amundsen later wrote a book about his expedition.",
+   "a": "NOT GIVEN"
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Where did Amundsen learn how to survive in extreme cold?",
+   "options": [
+    "from Inuit people in the Arctic",
+    "at a naval school in Norway",
+    "from Scott’s team"
+   ],
+   "a": "A"
+  },
+  {
+   "q": "What did Scott find at the South Pole?",
+   "options": [
+    "nothing at all",
+    "a supply depot",
+    "the Norwegian tent"
+   ],
+   "a": "C"
+  },
+  {
+   "q": "Which of these is NOT given as a reason for Amundsen’s success?",
+   "options": [
+    "careful planning",
+    "the use of dogs and skis",
+    "a bigger budget"
+   ],
+   "a": "C"
+  }
+ ],
+ "which_para": [
+  {
+   "q": "what happened on the journey back",
+   "a": "E"
+  },
+  {
+   "q": "the ways in which Scott’s expedition travelled",
+   "a": "C"
+  }
+ ],
+ "completion": [
+  {
+   "q": "Amundsen’s team used around fifty ______ to pull their sledges.",
+   "a": "dogs"
+  },
+  {
+   "q": "Amundsen left a tent, a flag and a ______ for Scott.",
+   "a": "letter"
+  },
+  {
+   "q": "Scott’s body and diaries were found by a search ______.",
+   "a": "party"
+  }
+ ],
+ "vocab_match": [
+  {
+   "word": "naval",
+   "meaning": "connected with a country’s navy"
+  },
+  {
+   "word": "fur",
+   "meaning": "the thick hair of an animal"
+  },
+  {
+   "word": "sledge",
+   "meaning": "a vehicle that slides over snow"
+  },
+  {
+   "word": "depot",
+   "meaning": "a place where supplies are stored"
+  },
+  {
+   "word": "tragedy",
+   "meaning": "a very sad event"
+  },
+  {
+   "word": "exhaustion",
+   "meaning": "the state of being extremely tired"
+  }
+ ],
+ "gapfill": [
+  {
+   "s": "Marco Polo was a famous ______.",
+   "a": "explorer"
+  },
+  {
+   "s": "The restaurant was ______ a bank.",
+   "a": "originally"
+  },
+  {
+   "s": "He ______ planned a surprise party for his wife.",
+   "a": "secretly"
+  },
+  {
+   "s": "These trousers are too ______ – I need a belt.",
+   "a": "loose"
+  },
+  {
+   "s": "Children ______ the most in a war.",
+   "a": "suffer"
+  },
+  {
+   "s": "The team showed great ______ in the final match.",
+   "a": "courage"
+  }
+ ]
+}

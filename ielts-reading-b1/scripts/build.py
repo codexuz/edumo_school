@@ -92,15 +92,19 @@ def how_page(units):
             ("check", "TRUE / FALSE / NOT GIVEN", "FALSE means the passage says the opposite. NOT GIVEN means the passage does not say."),
             ("type", "No more than two words", "In sentence completion, copy one or two words from the passage. Writing three words is wrong!"),
             ("repeat", "Practise the words", "Do the two vocabulary exercises, then check all answers in the key at the back."),
-            ("list", "Word list", "All 180 words with their Uzbek meanings are in the A–Z word list at the end of the book.")]
+            ("list", "Word list", "All the words with their Uzbek meanings are in the A–Z word list at the end of the book.")]
     cards = "".join(f'<div class="tip"><span class="tipi">{icon(i)}</span><div><b>{t}</b><p>{d}</p></div></div>' for i, t, d in tips)
-    rows = "".join(f'<tr><td>{u["n"]}</td><td class="tic">{topic_icon(u["topic"])} {e(u["topic"])}</td><td>{e(u["title"])}</td></tr>' for u in units)
+    def table(part):
+        rows = "".join(f'<tr><td>{u["n"]}</td><td class="tic">{topic_icon(u["topic"])} {e(u["topic"])}</td><td>{e(u["title"])}</td></tr>' for u in part)
+        return f'<table class="plan"><tr><th>Unit</th><th>Topic</th><th>Reading passage</th></tr>{rows}</table>'
+    half = (len(units) + 1) // 2
+    plan = f'<div class="plans">{table(units[:half])}{table(units[half:])}</div>'
     return ('<section class="page howpage"><div class="banner"><div class="girih"></div><div class="bl"><small>IELTS READING · B1</small>'
             f'<h1>HOW TO USE THIS BOOK</h1></div><div class="br"><b>{len(units)} units</b><span>Reading + vocabulary</span></div></div>'
             f'<p class="lead">This book helps you start preparing for <b>IELTS Reading</b> at <b>B1 level</b>. Every unit has a real IELTS-length text, '
             f'the same question types as the real IELTS test, and <b>15 new words</b> with Uzbek translations.</p>'
             f'<div class="tips">{cards}</div>'
-            f'<table class="plan"><tr><th>Unit</th><th>Topic</th><th>Reading passage</th></tr>{rows}</table>'
+            f'{plan}'
             '<footer><span>IELTS Reading Practice · B1</span><span class="pno"></span></footer></section>')
 
 

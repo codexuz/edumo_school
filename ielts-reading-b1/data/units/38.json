@@ -1,0 +1,233 @@
+{
+ "n": 38,
+ "topic": "Happiness",
+ "title": "Can Money Buy Happiness?",
+ "intro": "You are going to read about what research says about money and happiness.",
+ "vocab": [
+  {
+   "word": "saying",
+   "pos": "n",
+   "uz": "maqol, naql",
+   "ex": "There is an old saying: ‘Time is money.’"
+  },
+  {
+   "word": "certainly",
+   "pos": "adv",
+   "uz": "albatta, shubhasiz",
+   "ex": "I will certainly be there on time."
+  },
+  {
+   "word": "economist",
+   "pos": "n",
+   "uz": "iqtisodchi",
+   "ex": "Economists expect prices to rise next year."
+  },
+  {
+   "word": "satisfied",
+   "pos": "adj",
+   "uz": "mamnun",
+   "ex": "Are you satisfied with your exam results?"
+  },
+  {
+   "word": "overall",
+   "pos": "adv",
+   "uz": "umuman olganda",
+   "ex": "It was a good year overall."
+  },
+  {
+   "word": "random",
+   "pos": "adj",
+   "uz": "tasodifiy",
+   "ex": "The winners were chosen at random."
+  },
+  {
+   "word": "joint",
+   "pos": "adj",
+   "uz": "birgalikdagi",
+   "ex": "The two countries made a joint decision."
+  },
+  {
+   "word": "beyond",
+   "pos": "prep",
+   "uz": "…dan narida, …dan oshib",
+   "ex": "The village is just beyond the hill."
+  },
+  {
+   "word": "lasting",
+   "pos": "adj",
+   "uz": "uzoq davom etadigan",
+   "ex": "Their friendship made a lasting impression on me."
+  },
+  {
+   "word": "material",
+   "pos": "adj",
+   "uz": "moddiy",
+   "ex": "Material things can’t make you truly happy."
+  },
+  {
+   "word": "possession",
+   "pos": "n",
+   "uz": "mulk, egalikdagi narsa",
+   "ex": "His car is his most valuable possession."
+  },
+  {
+   "word": "fade",
+   "pos": "v",
+   "uz": "so‘nmoq, xiralashmoq",
+   "ex": "The colours of the old photo have faded."
+  },
+  {
+   "word": "participant",
+   "pos": "n",
+   "uz": "ishtirokchi",
+   "ex": "Each participant received a certificate."
+  },
+  {
+   "word": "wealth",
+   "pos": "n",
+   "uz": "boylik",
+   "ex": "Her success brought her fame and wealth."
+  },
+  {
+   "word": "purpose",
+   "pos": "n",
+   "uz": "maqsad",
+   "ex": "The purpose of the meeting is to choose a new leader."
+  }
+ ],
+ "passage": [
+  "‘Money can’t buy happiness,’ the old saying goes. But anyone who has worried about paying the rent knows that not having enough money can certainly cause unhappiness. So what is the real relationship between income and well-being? For decades, economists and psychologists have tried to answer this question. The answer turns out to be complicated, and their findings are more interesting than the old saying suggests.",
+  "In 2010, two Nobel Prize winners, the psychologist Daniel Kahneman and the economist Angus Deaton, published a famous study based on data from almost half a million Americans. They found that people’s day-to-day happiness rose as their income increased, but only up to about 75,000 dollars a year. Above that level, extra money seemed to make little difference to how people felt each day, although richer people still said they were more satisfied with their lives overall.",
+  "In 2021, a younger researcher, Matthew Killingsworth, used a smartphone app to ask people how they felt at random moments during the day. His results suggested that happiness kept rising with income well above 75,000 dollars. Instead of arguing in public, Kahneman and Killingsworth decided to work together. Their joint analysis, published in 2023, found that for most people, happiness does continue to increase with income, but that for the unhappiest group, extra money stops helping beyond a certain point.",
+  "Researchers have also studied how people spend their money. Several studies have found that spending on experiences, such as holidays, concerts or meals with friends, tends to bring more lasting happiness than spending on material possessions. One reason may be that experiences are often shared with others and become part of our memories and identity, while the pleasure of a new object fades as we get used to it.",
+  "Spending on other people seems to help too, and the effect can be surprisingly quick. In one experiment in Canada, participants were given a small amount of money in the morning and told to spend it either on themselves or on someone else. By the evening, those who had spent it on others reported feeling happier, even though the amounts were small. Similar results have been found in countries with very different levels of wealth.",
+  "So does money buy happiness? The best answer seems to be: it can help, especially when it frees people from worry, but it is not the only thing that matters. Good relationships, health, a sense of purpose and time for the things we enjoy all play important roles. Comparing ourselves with richer neighbours, on the other hand, rarely makes anyone happier. How we use our money may matter as much as how much of it we have."
+ ],
+ "tfng": [
+  {
+   "q": "Kahneman and Deaton used data from almost half a million Americans.",
+   "a": "TRUE"
+  },
+  {
+   "q": "Kahneman and Deaton found that day-to-day happiness kept rising above 75,000 dollars.",
+   "a": "FALSE"
+  },
+  {
+   "q": "Kahneman and Killingsworth carried out a joint analysis.",
+   "a": "TRUE"
+  },
+  {
+   "q": "Ten million people downloaded Killingsworth’s app.",
+   "a": "NOT GIVEN"
+  },
+  {
+   "q": "In the Canadian experiment, participants were given a large amount of money.",
+   "a": "FALSE"
+  }
+ ],
+ "mcq": [
+  {
+   "q": "What did the 2023 joint analysis find?",
+   "options": [
+    "For most people, happiness increases with income.",
+    "Money never affects happiness.",
+    "Only the richest people are happy."
+   ],
+   "a": "A"
+  },
+  {
+   "q": "Why might experiences bring more lasting happiness?",
+   "options": [
+    "They are cheaper than objects.",
+    "They become part of our memories and identity.",
+    "They take more time."
+   ],
+   "a": "B"
+  },
+  {
+   "q": "What is the writer’s conclusion?",
+   "options": [
+    "Money is all that matters.",
+    "Money always causes worry.",
+    "Money can help, but it is not the only thing that matters."
+   ],
+   "a": "C"
+  }
+ ],
+ "which_para": [
+  {
+   "q": "an experiment about spending money on other people",
+   "a": "E"
+  },
+  {
+   "q": "two researchers who disagreed and then worked together",
+   "a": "C"
+  }
+ ],
+ "completion": [
+  {
+   "q": "Killingsworth used a smartphone ______ to ask people how they felt.",
+   "a": "app"
+  },
+  {
+   "q": "One experiment about spending took place in ______.",
+   "a": "Canada"
+  },
+  {
+   "q": "Experiences include holidays, concerts or meals with ______.",
+   "a": "friends"
+  }
+ ],
+ "vocab_match": [
+  {
+   "word": "saying",
+   "meaning": "a well-known phrase that gives advice"
+  },
+  {
+   "word": "economist",
+   "meaning": "a person who studies money and the economy"
+  },
+  {
+   "word": "random",
+   "meaning": "chosen without any plan"
+  },
+  {
+   "word": "possession",
+   "meaning": "something that you own"
+  },
+  {
+   "word": "fade",
+   "meaning": "slowly become weaker or less bright"
+  },
+  {
+   "word": "participant",
+   "meaning": "a person who takes part in something"
+  }
+ ],
+ "gapfill": [
+  {
+   "s": "The customers were not ______ with the service.",
+   "a": "satisfied"
+  },
+  {
+   "s": "There were some problems, but the trip was a success ______.",
+   "a": "overall"
+  },
+  {
+   "s": "Sara and Ali gave a ______ presentation in class.",
+   "a": "joint"
+  },
+  {
+   "s": "Don’t go ______ the fence – it’s dangerous.",
+   "a": "beyond"
+  },
+  {
+   "s": "Oil has brought great ______ to the country.",
+   "a": "wealth"
+  },
+  {
+   "s": "What is the ______ of your visit?",
+   "a": "purpose"
+  }
+ ]
+}
