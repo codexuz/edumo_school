@@ -1,0 +1,233 @@
+{
+ "n": 15,
+ "topic": "Family",
+ "title": "First, Middle or Last?",
+ "intro": "You are going to read about whether the order in which children are born affects their personality.",
+ "vocab": [
+  {
+   "word": "bossy",
+   "pos": "adj",
+   "uz": "buyruq berishni yaxshi ko‘radigan",
+   "ex": "My older sister is very bossy – she always tells me what to do."
+  },
+  {
+   "word": "charming",
+   "pos": "adj",
+   "uz": "maftunkor, yoqimtoy",
+   "ex": "Our new neighbour is very charming – everybody likes her."
+  },
+  {
+   "word": "rebel",
+   "pos": "n",
+   "uz": "isyonchi, qoidalarga bo‘ysunmaydigan odam",
+   "ex": "At school he was a rebel who never wore the uniform."
+  },
+  {
+   "word": "personality",
+   "pos": "n",
+   "uz": "shaxsiyat, xarakter",
+   "ex": "She has a strong, friendly personality."
+  },
+  {
+   "word": "theory",
+   "pos": "n",
+   "uz": "nazariya",
+   "ex": "There is a theory that the universe started with a big bang."
+  },
+  {
+   "word": "spoilt",
+   "pos": "adj",
+   "uz": "erka, erkalatib yuborilgan",
+   "ex": "The spoilt boy cried when he didn’t get a new toy."
+  },
+  {
+   "word": "disciplined",
+   "pos": "adj",
+   "uz": "intizomli",
+   "ex": "Successful athletes are usually very disciplined."
+  },
+  {
+   "word": "weakness",
+   "pos": "n",
+   "uz": "zaif tomon, kamchilik",
+   "ex": "My biggest weakness is that I can’t say no."
+  },
+  {
+   "word": "stereotype",
+   "pos": "n",
+   "uz": "stereotip, qolip fikr",
+   "ex": "It is a stereotype that all scientists are boring."
+  },
+  {
+   "word": "trait",
+   "pos": "n",
+   "uz": "xususiyat, xislat",
+   "ex": "Honesty is her best trait."
+  },
+  {
+   "word": "sibling",
+   "pos": "n",
+   "uz": "aka-uka yoki opa-singil",
+   "ex": "I have three siblings: two brothers and a sister."
+  },
+  {
+   "word": "slightly",
+   "pos": "adv",
+   "uz": "biroz, ozgina",
+   "ex": "This bag is slightly cheaper than the other one."
+  },
+  {
+   "word": "particular",
+   "pos": "adj",
+   "uz": "muayyan, alohida",
+   "ex": "Is there a particular film you want to see?"
+  },
+  {
+   "word": "role",
+   "pos": "n",
+   "uz": "rol, vazifa",
+   "ex": "Parents play an important role in a child’s education."
+  },
+  {
+   "word": "typical",
+   "pos": "adj",
+   "uz": "odatiy, tipik",
+   "ex": "On a typical day, I get up at seven."
+  }
+ ],
+ "passage": [
+  "Are oldest children really bossy and responsible? Are youngest children charming rebels, and middle children forgotten peacemakers? Many people believe that the order in which we are born shapes our personality. Some even explain their own behaviour this way: ‘I’m a typical middle child!’ The idea is so popular that it appears in magazines, parenting books and even job interviews. But what does science actually say?",
+  "The theory goes back to the Austrian psychologist Alfred Adler, who worked in the early twentieth century. Adler was a second child himself, and he believed that each position in the family brings its own challenges. First-born children, he argued, enjoy their parents’ full attention until a younger brother or sister arrives and ‘dethrones’ them. As a result, they may become serious and anxious to please adults. Youngest children, on the other hand, are often spoilt and may grow up charming but less disciplined.",
+  "For decades, researchers tried to test these ideas, but many early studies had serious weaknesses. Often they compared children of different ages within the same family, so the older child seemed more mature simply because he or she was older. Other studies asked parents to describe their children, and parents’ opinions may be influenced by the very stereotypes the researchers were testing. Small samples were another problem, as some studies included only a few hundred people.",
+  "In 2015, a team of German psychologists analysed data from more than 20,000 adults in Germany, the United States and the United Kingdom. It was one of the largest studies of its kind. They compared people from many different families and also brothers and sisters from the same family. Their conclusion was clear: birth order had no meaningful effect on personality traits such as confidence, imagination or friendliness.",
+  "The study did find one small difference. On average, first-born children scored slightly higher on intelligence tests than their younger siblings. However, the difference was tiny – about one or two points – and it said nothing about any particular individual. In fact, plenty of youngest children score higher than their older brothers and sisters. One possible explanation is that older children often teach younger ones, and explaining things helps the teacher to learn.",
+  "So why do so many people still believe in birth-order personalities? Psychologists suggest that the stereotypes are easy to remember and that we notice the examples that fit them while forgetting the ones that do not. Family roles are real, of course: the oldest child may be asked to look after the others, and that experience matters. But it is the family’s choices, not the order of birth, that seem to make the difference. Every family is different, and so is every child."
+ ],
+ "tfng": [
+  {
+   "q": "Alfred Adler was the first child in his family.",
+   "a": "FALSE"
+  },
+  {
+   "q": "Adler believed that first-born children enjoy their parents’ full attention at first.",
+   "a": "TRUE"
+  },
+  {
+   "q": "The 2015 study included adults from three countries.",
+   "a": "TRUE"
+  },
+  {
+   "q": "The 2015 study found that first-born children are more confident.",
+   "a": "FALSE"
+  },
+  {
+   "q": "Adler’s books were translated into many languages.",
+   "a": "NOT GIVEN"
+  }
+ ],
+ "mcq": [
+  {
+   "q": "What was a weakness of many early studies?",
+   "options": [
+    "They only studied adults.",
+    "They compared children of different ages in the same family.",
+    "They included too many people."
+   ],
+   "a": "B"
+  },
+  {
+   "q": "What did the 2015 study find about intelligence tests?",
+   "options": [
+    "First-born children scored slightly higher on average.",
+    "Youngest children scored much higher.",
+    "There was no difference at all."
+   ],
+   "a": "A"
+  },
+  {
+   "q": "According to the writer, what really makes a difference?",
+   "options": [
+    "the order of birth",
+    "the number of children",
+    "the family’s choices"
+   ],
+   "a": "C"
+  }
+ ],
+ "which_para": [
+  {
+   "q": "a possible reason for a small difference in test scores",
+   "a": "E"
+  },
+  {
+   "q": "where the birth-order theory came from",
+   "a": "B"
+  }
+ ],
+ "completion": [
+  {
+   "q": "Adler said first-born children are ‘dethroned’ when a younger brother or ______ arrives.",
+   "a": "sister"
+  },
+  {
+   "q": "The 2015 study analysed data from more than 20,000 ______.",
+   "a": "adults"
+  },
+  {
+   "q": "Older children often ______ younger ones, which helps them to learn.",
+   "a": "teach"
+  }
+ ],
+ "vocab_match": [
+  {
+   "word": "bossy",
+   "meaning": "always telling other people what to do"
+  },
+  {
+   "word": "rebel",
+   "meaning": "a person who refuses to obey rules"
+  },
+  {
+   "word": "spoilt",
+   "meaning": "badly behaved because they always get what they want"
+  },
+  {
+   "word": "stereotype",
+   "meaning": "a fixed, simple idea about a type of person"
+  },
+  {
+   "word": "sibling",
+   "meaning": "a brother or sister"
+  },
+  {
+   "word": "trait",
+   "meaning": "a quality that forms part of your character"
+  }
+ ],
+ "gapfill": [
+  {
+   "s": "The hotel is in a ______ old village by the sea.",
+   "a": "charming"
+  },
+  {
+   "s": "Your ______ is just as important as your exam results.",
+   "a": "personality"
+  },
+  {
+   "s": "Nobody has proved this ______ yet.",
+   "a": "theory"
+  },
+  {
+   "s": "You need to be ______ if you want to study at home.",
+   "a": "disciplined"
+  },
+  {
+   "s": "Chocolate is my only ______!",
+   "a": "weakness"
+  },
+  {
+   "s": "Today is ______ warmer than yesterday.",
+   "a": "slightly"
+  }
+ ]
+}
