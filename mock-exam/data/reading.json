@@ -1,0 +1,113 @@
+{
+  "part1": {
+    "title": "Olivia",
+    "paragraphs": [
+      "Olivia loves quiet places near the water. Every summer, she visits a small town by the coast. This (1) ___ is peaceful, with narrow streets and friendly people. The best part of the town is its view of the sea. Olivia wakes up early just to sit and watch the blue sea. She takes deep breaths and listens to the sound of the (2) ___ waves hitting the rocks.",
+      "In the afternoon, Olivia tries local food. The (3) ___ there is always fresh, especially the grilled fish, fruit salads, and homemade bread. One day, she took a small boat ride. The boat was painted bright yellow and gently moved across the water. From the (4) ___, Olivia could see birds flying and fish swimming near the surface. The boat took her to a nearby island. The (5) ___ was quiet and green, with only a few people around. While walking back to the boat, she saw a beautiful garden full of flowers. The colorful (6) ___ danced in the wind — red, yellow, and purple. Olivia picked one small flower and pressed it into her notebook as a memory."
+    ]
+  },
+  "part2": {
+    "statements": [
+      "A) This offer lasts only for one week.",
+      "B) These holidays have a travel guide to show you places of interest.",
+      "C) A driving holiday in the USA would be cheaper with this offer.",
+      "D) Touring by car in Ireland.",
+      "E) Take the children on your next business trip – there is no charge.",
+      "F) Cheapest offers for trips to various countries.",
+      "G) You do a lot of activities while travelling.",
+      "H) Cheap flights from Bristol for holidays in France.",
+      "I) You will see the wildlife.",
+      "J) A good holiday for your children."
+    ],
+    "adverts": [
+      {"n": 7, "color": "#CFE8F7", "title": "DUBAI from £439 and children stay free",
+       "lines": ["5* Beach Resort 3nts £439pp (2 children stay free)", "5* Beach Hotel £519pp (3 children stay free)", "Valid only 12 June – 31 August 2005.", "**To Book Call: 0870 128 6000**", "Emirates Tours UK"]},
+      {"n": 8, "color": "#D9D2EE", "title": "JUNE BOOKING SPECIAL – FREE FUEL IN THE USA & CANADA",
+       "lines": ["BOOK AN ALAMO CAR IN JUNE – AND WE'LL GIVE YOU A TANK OF FUEL TO SEND YOU ON YOUR WAY!", "**Alamo.co.uk/fuel**", "or call us on: 0870 400 4593"]},
+      {"n": 9, "color": "#F7F0A8", "title": "WICKEDLY WONDERFUL kids summer camping",
+       "lines": ["Treat your child to camp this summer — Children aged 8 to 13.", "✓ Beach  ✓ Sailing  ✓ Camping  ✓ Horse Riding", "✓ Making new Friends  ✓ Boosting Self Confidence", "Many more exciting activities. Have the time of their lives on the South Coast.", "**www.WickedlyWonderful.com**"]},
+      {"n": 10, "color": "#F9D9C4", "title": "See the World at a price you can afford",
+       "lines": ["National Car Rental", "Passport rates from National:", "FRANCE from £113pw | ICELAND from £237pw", "SPAIN from £94pw | MALTA from £82pw", "**0870 400 4522 | www.nationalcar.co.uk**"]},
+      {"n": 11, "color": "#D5EDD0", "title": "Journey further – SHAMWARI GAME RESERVE",
+       "lines": ["THIS 5 NIGHT 5* COSTS JUST £1110 PER PERSON.", "Valid: 1st June to 30 September 2005.", "To book or to receive a brochure call: 01483 425533", "**www.southafricatravel.com**", "South Africa Travel"]},
+      {"n": 12, "color": "#CFE8F7", "title": "Escorted Holidays 2005 — Page & Moy",
+       "lines": ["Escorted holidays throughout Europe and the World – plus special interest breaks and river cruises.", "**Call: Page & Moy 08700 106 434**", "www.pagemoy.com/dtel"]},
+      {"n": 13, "color": "#F9D9C4", "title": "IRELAND DIRECT — SWANSEA CORK FERRIES",
+       "lines": ["Save over 400 miles driving — from £25 pp each way based on: car plus 4 adults.", "**01792 456116**", "WWW.SWANSEACORKFERRIES.COM"]},
+      {"n": 14, "color": "#D9D2EE", "title": "flybe.com – british european",
+       "lines": ["The backbone of UK travel:", "Belfast City – Edinburgh from £12", "Bristol – Toulouse, Bordeaux from £55", "All in Prices for period: 1/7 – 30/9/2004.", "FROM £12 one way, book before 17th June.", "**FLY BRITISH EUROPEAN**"]}
+    ]
+  },
+  "part3": {
+    "headings": [
+      "A) One for more than a dozen",
+      "B) Land and water",
+      "C) For adrenalin rush",
+      "D) High in many ways",
+      "E) The smaller the better",
+      "F) A country in a city",
+      "G) Once poor, now rich",
+      "H) Not rich any more"
+    ],
+    "title": "TINY COUNTRIES",
+    "paragraphs": [
+      "Another tiny European country is Liechtenstein, which is quite large compared to Monaco. It covers 160 square kilometers. It borders Switzerland and Austria, and is situated entirely within the Alps. Most of its territory is mountainous, making it a popular destination for skiers. With almost no natural resources, the country has developed a highly-industrialized free-enterprise economy. Like its neighbor Switzerland, Liechtenstein follows a policy of neutrality and has no military.",
+      "Next on the list of tiny countries is Monaco, which covers about 2 square kilometers. Monaco is also famous for being the smallest monarchy in the world, and for being the most densely populated country. It may be best known as one of James Bond’s favorite places, with its many casinos and beautiful women! The economy of Monaco is based mostly on gambling and tourism. It lies on the coast of the Mediterranean Sea and borders France.",
+      "Everyone knows that Russia is the largest country in the world, in terms of territory. But what about the world’s smallest countries; do you know what they are? Today there are 17 countries that each consists of less than 500 square kilometers in area. If we combined all the land area of these 17 countries, we would have a single country just a bit larger than the U.S. state of Rhode Island. Even tiny Singapore is too big for this list.",
+      "The smallest of these tiny countries is Vatican City, covering less than half a square kilometer. Vatican City is the spiritual center of the world’s Roman Catholics, who today number over 1 billion. It is also the home of the Pope, the head of the Catholic Church. About 800 people reside permanently in Vatican City, but over 25,000 people visit every day, in order to see its beautiful churches and museums. Vatican City is surrounded by Rome, Italy.",
+      "Tiny Nauru is both the smallest island nation in the world and the smallest republic. Its total territory is just 21 square kilometers. It’s situated in the southern Pacific Ocean. In the early part of the 20th century, the people of Nauru became rich, thanks to the rich phosphate reserves on the island. But once all the phosphate was mined, the small nation found it had no other income source for its 9,000 citizens. Today 90% of the island’s inhabitants are unemployed.",
+      "Many of the world’s smallest countries are islands or groups of islands. For example, the Maldives is a country made up of 1,190 islands, only 185 of which are occupied. The country, situated in the Indian Ocean, can claim 298 square kilometers in land territory. A former colony of the U.K., it has been independent since 1965. While hot and humid all year long, the Maldives also enjoys constant cool sea breezes. Its beautiful coral reefs make it a popular destination for divers."
+    ]
+  },
+  "part4": {
+    "title": "AFRICA – ENVIRONMENTAL RECOVERY",
+    "paragraphs": [
+      "From degraded fields being brought back to fertile life to community gardens flourishing as food co-operatives, a growing revolution is happening in countries across the African continent. The climate crisis, conflict and the dominance of multinationals with industrial-scale production for export have popularised the concept of agroecology – promoting small-scale farming and farmers, protecting biodiversity and adapting traditional methods that do away with the need for chemicals and expensive fertilisers. In a single year, a farm boasting little more than a pair of forlorn-looking coffee trees was transformed into a lush place of thriving and diverse crops, all playing a role in the mini ecosystem. Fennel protects the salad leaves from pests while sweet potato plants hold water in the soil. Soon, neighbouring farmers came knocking to find out what the secret was, says Asmelash Dagne, who trains farmers in Ethiopia in agroecology.",
+      "An environmentalist with a science background, Dagne believes balanced environments that do not draw excessive water, pollute or need costly chemicals or energy supplies are crucial. He says the lack of fertiliser supplies, as a result of stocks being delayed by the Ukraine war, was a lesson in how vulnerable farmers can be unless they adapt. Asmelash Dagne supports agroecological methods that preserve water and do not require farmers to use chemicals or fertilisers. “Big companies give seed, fertilisers, pesticides and this becomes the business. Governments tell farmers: you need to use this, you need to do it this way to feed ourselves better. But we already have existing practices which feed from generation to generation,” he says.",
+      "Dagne is proud that farmers he works with have been able to avoid the need for pumping water for irrigation by collecting rainwater. A traditional method has been adapted using a system of intersecting trenches. He says that over time the water seeps into the soil, adding to the groundwater that helps crops to flourish. “The feedback from farmers is these methods are productive. They can feed their families. They can eat more diverse food. They are resilient because the soil is so rich with organic matter that it can hold water for longer, so the drought seasons are not affecting them that much,” he says.",
+      "In Limpopo in north South Africa, everyone ate what they could grow. Now the supermarket reigns supreme with convenient, longlife produce. But that costs money and Themba Chauke saw many of his neighbours become indebted purely trying to feed their families on low salaries. “We also learned our lesson during Covid to produce our own food because people were told to stay at home and they didn’t have access to food,” Chauke says. Chauke had been working with community radio for his Tsonga ethnic group, but moved into creating community gardens that provide education and space for people to grow quality food. They largely use traditional farming techniques, with some adaptations, moving from growing just one crop a year to using the winter season for cash crops such as spinach, tomatoes, cabbages and onions. Everything is planted together, a traditional method of intercropping that he says helps the gardens thrive, with some crops warding off pests and others enriching the soil.",
+      "Beans had always been a staple of the Basotho kitchen but Ska Moteane found they were steadily being replaced by meat and fast food. Her people were even forgetting their own recipes. Despite being a chef, she did not know how to cook the dishes she had grown up on, and her education at culinary school in South Africa had focused on European cuisine. So she decided to document what was at risk of being lost."
+    ],
+    "mcq": [
+      {"n": 21, "q": "Agroecology …", "options": ["A) didn’t do much in Africa.", "B) means encouraging small-time farmers to keep ecology systems safe.", "C) is another example of climate crisis.", "D) promoted many conflicts and disasters that occurred in Africa throughout the years."]},
+      {"n": 22, "q": "Asmelash Dagne claims that …", "options": ["A) balanced environment in agriculture is important.", "B) the war in Ukraine led to food and grain shortages.", "C) supplying chemicals and energy supplies are crucial.", "D) science and environment are beneficial to each other."]},
+      {"n": 23, "q": "To reduce the use of fresh water, farmers can …", "options": ["A) grow crops that don’t need a lot of water.", "B) harness rainwater instead.", "C) pump the water from under the soil.", "D) use organic matter that keeps water from draining inside."]},
+      {"n": 24, "q": "Despite the fact that supermarkets are flourishing in Limpopo, …", "options": ["A) they last for too long.", "B) they don’t use balanced environment.", "C) they are expensive.", "D) they can be difficult to find."]}
+    ],
+    "tfni": [
+      {"n": 25, "q": "Themba Chauke’s neighbours are becoming more and more indebted because they can’t afford buying food."},
+      {"n": 26, "q": "Chauke can’t teach Tsonga people how to make community gardens."},
+      {"n": 27, "q": "In winter, people grow some crops to make some additional money."},
+      {"n": 28, "q": "Intercropping means growing tobacco, spinach or some other crops to enrich the soil."},
+      {"n": 29, "q": "Ska Moteane plans to open a restaurant of local foods to keep the recipes."}
+    ]
+  },
+  "part5": {
+    "title": "NAVIGATING THE CHALLENGES OF REMOTE AND HYBRID WORK",
+    "paragraphs": [
+      "The professional world has changed significantly, moving from strict office routines to a more flexible reality. This change, made possible by new technology, has forced companies to rethink what “going to work” actually means. Although many people first saw remote work as a great freedom, a closer look shows many complex challenges that organizations must now handle.",
+      "One serious effect of this shift is the mental impact on workers. In a traditional office, “watercooler” moments—those casual, unplanned chats—help build a strong company culture. These moments encourage trust and new ideas. However, in a digital setup, every talk is planned and scheduled. This lack of natural interaction has led to more professional isolation. Many young workers feel disconnected from the support and teamwork they need for a successful career, which can hurt their long-term motivation.",
+      "Also, communication barriers in remote teams are a major problem. While apps allow for fast communication, they lack the depth of meeting in person. Without seeing body language or hearing a person’s tone, digital messages often lead to confusions. A short text can seem rude or unclear to someone in a different situation. These misunderstandings build up over time, forcing managers to spend more time explaining goals instead of reaching them.",
+      "The financial side is also complicated. At first, companies thought they would save a lot of money by having fewer offices. However, the funding has simply moved to other areas. Organizations now face expenses they used to ignore, such as paying for sophisticated digital protection for residential internet connections and buying office equipment for staff. There is also a “mentorship cost” because junior staff learn more slowly when they are not working directly next to experienced experts.",
+      "In response, many companies are moving toward a hybrid approach as the best way forward. This approach tries to combine the freedom of remote work with the social benefits of the office. By asking people to come in for important brainstorming sessions while allowing them to stay home for quiet work, companies try to find a balance. However, success requires a change in leadership. Managers must stop judging workers by their physical presence and focus instead on the results they produce.",
+      "The future of work will likely focus on a system that values both individual freedom and a sense of belonging. The challenge for leaders is to build strong organizations that work across different locations without losing the human connection that only meeting in person can provide."
+    ],
+    "gaps": [
+      "The shift to digital-only environments has resulted in an increase in professional (30) ___, especially among junior staff.",
+      "Without non-verbal cues, digital instructions often lead to semantic (31) ___.",
+      "Companies are undergoing new, redistributed (32) ___, such as providing cybersecurity for remote networks.",
+      "To balance flexibility and collaboration, many firms are adopting a (33) ___ work model."
+    ],
+    "mcq": [
+      {"n": 34, "q": "According to the second paragraph, what is a major disadvantage of working entirely from home?", "options": ["A) Employees spend too much time in unscheduled meetings.", "B) The lack of casual, face-to-face interaction can make workers feel lonely and unsupported.", "C) Managers find it impossible to schedule any digital talks.", "D) Young workers are more productive because they have fewer distractions."]},
+      {"n": 35, "q": "What does the text say about the financial side of remote work?", "options": ["A) Companies have saved a huge amount of money by closing all their offices.", "B) The costs have not disappeared; they have just changed into different types of expenditure.", "C) Businesses no longer need to worry about cybersecurity for their staff.", "D) Mentoring junior staff has become much cheaper and faster online."]}
+    ]
+  },
+  "key": {
+    "1": "1 town  2 sea  3 food  4 boat  5 island  6 flowers",
+    "2": "7 E  8 C  9 J  10 F  11 I  12 B  13 D  14 H",
+    "3": "15 D  16 C  17 A  18 F  19 H  20 B",
+    "4": "21 B  22 A  23 B  24 C  25 A  26 B  27 A  28 B  29 C",
+    "5": "30 isolation  31 confusions / misunderstandings  32 expenses  33 hybrid  34 B  35 B"
+  }
+}
