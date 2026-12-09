@@ -73,17 +73,49 @@ def exh(letter, text):
     return f'<p class="exh"><b>{letter}</b>{e(text)}</p>'
 
 
+GAP = re.compile(r"_{3,}([.,;:!?\u201d\"')]*)")
+
+
 def gap(s):
-    return e(s).replace("______", '<span class="gl"></span>')
+    """A gap is a line on the text baseline; punctuation straight after it stays on the same line."""
+    return GAP.sub(lambda m: f'<span class="nw"><span class="gapl"></span>{m.group(1)}</span>', e(s))
 
 
-def items(lst, render):
-    return "".join(f'<p class="it"><b class="qn">{i}</b><span>{render(x)}</span></p>' for i, x in enumerate(lst, 1))
+def items(lst, render, side=None):
+    return "".join(f'<p class="it"><b class="qn">{i}</b><span class="iq">{render(x)}</span>'
+                   + (f'<b class="kw">{e(side(x))}</b>' if side else "") + "</p>" for i, x in enumerate(lst, 1))
+
+
+def opts(lst):
+    row = " row" if sum(len(o) for o in lst) + 4 * len(lst) <= 46 else ""
+    return f'<span class="opts{row}">' + "".join(f'<i><b>{"ABCD"[j]}</b>{e(o)}</i>' for j, o in enumerate(lst)) + "</span>"
 
 
 def mcq(lst):
-    return items(lst, lambda q: gap(q["q"]) + '<span class="opts">' +
-                 "".join(f'<i><b>{"ABCD"[j]}</b> {e(o)}</i>' for j, o in enumerate(q["options"])) + "</span>")
+    return items(lst, lambda q: gap(q["q"]) + opts(q["options"]))
+
+
+LQ_PRE = re.compile(r"^\(?(multiple choice|short answer|gap-fill|fill (?:in )?the gap|complete(?: the sentence)?|true or false)\)?\s*:?\s*", re.I)
+LQ_SUF = re.compile(r"\s*\((short answer|multiple choice|gap-fill)\)\s*$", re.I)
+LQ_OPT = re.compile(r"\s+([a-dA-D])\)\s*")
+
+
+def listen_q(q):
+    """Source questions mix a type label, the question and inline options a) b) c); lay them out properly."""
+    q = LQ_SUF.sub("", q.strip())
+    m = LQ_PRE.match(q)
+    kind = m.group(1).lower() if m else ""
+    q = LQ_SUF.sub("", q[m.end():] if m else q)
+    parts = LQ_OPT.split(q)
+    if len(parts) >= 5:  # question, letter, option, letter, option ...
+        return gap(parts[0]) + opts([o.strip() for o in parts[2::2]])
+    if kind == "true or false":
+        return gap(q) + '<span class="tf">True / False</span>'
+    return gap(q)
+
+
+def key_letter(a):
+    return re.sub(r"^([a-dA-D])\)\s*", lambda m: m.group(1).upper() + " ", a)
 
 
 def order(n, seed):
@@ -131,7 +163,7 @@ def unit_html(u):
             f'<div class="task">{exh("B", "Complete the sentences with words and phrases from the box. Change the form if necessary.")}'
             f'<p class="box">{" · ".join(e(b) for b in box)}</p>{items(u["vocab_gap"], lambda g: gap(g["s"]))}</div>',
             f'<div class="task">{exh("C", "Word formation. Use the word in capitals to form a word that fits the gap.")}'
-            f'{items(u["word_form"], lambda w: gap(w["s"]) + f" <span class=cap>{e(w["w"])}</span>")}</div>',
+            f'{items(u["word_form"], lambda w: gap(w["s"]), lambda w: w["w"])}</div>',
             f'<div class="task">{exh("D", "Collocations. Choose the correct word.")}{mcq(u["collocations"])}</div>']
     # reading
     out += [sec(4, "Reading", "c-read"), f'<h4 class="atitle">{e(u["title"])}</h4>']
@@ -150,7 +182,7 @@ def unit_html(u):
             f'{items(g["build"], lambda x: f"<span class=jw>{e(x["w"])}</span>")}</div>']
     # grammar 2
     g = u["g2"]
-    out += [sec(6, f"Grammar 2 · {g['title']}", "c-gram")]
+    out += [sec(6, f"Grammar 2 · {g['title']}", "c-gram2")]
     out += [f'<p class="gt">{e(p)}</p>' for p in g["text"]]
     out.append('<table class="gtab">' + "".join(f"<tr><th>{e(a)}</th><td>{e(b)}</td></tr>" for a, b in g["table"]) + "</table>")
     out += [f'<div class="task">{exh("A", "Choose the correct option.")}{mcq(g["mcq"])}</div>',
@@ -158,20 +190,25 @@ def unit_html(u):
             f'<div class="task">{exh("C", "Build the sentence. Put the words in the correct order.")}'
             f'{items(g["build"], lambda x: f"<span class=jw>{e(x["w"])}</span>")}</div>',
             f'<div class="task">{exh("D", "Key word transformation. Complete the second sentence so that it means the same as the first. Use the word given.")}'
-            f'{items(g["transform"], lambda x: e(x["s"]) + f" <span class=cap>{e(x["k"])}</span><span class=gl2></span>")}</div>']
+            f'{items(g["transform"], lambda x: e(x["s"]) + "<span class=gl2></span>", lambda x: x["k"])}</div>']
     # listening
     lg = listen_gaps(u, rx)
     out += [sec(7, f"Listening · Track {n}", "c-lis"),
             f'<p class="audio">{icon("headphones")} <b>Track {n}</b> audio/Unit_{n:02d}.mp3</p>',
             f'<p class="lint">{e(u["listening_intro"])}</p>',
-            f'<div class="task">{exh("A", "Listen and answer the questions.")}{items(u["listening_q"], e)}</div>']
+            f'<div class="task">{exh("A", "Listen and answer the questions.")}{items(u["listening_q"], listen_q)}</div>']
     if lg:
         out.append(f'<div class="task">{exh("B", "Listen again and complete what the speakers say.")}{items(lg, lambda x: gap(x["s"]))}</div>')
-    return "".join(out), lg
+    cur, html = "", []
+    for x in out:  # give every task the colour of its section
+        m = re.match(r'<h3 class="sec (c-[a-z0-9]+)"', x)
+        cur = m.group(1) if m else cur
+        html.append(x.replace('<div class="task">', f'<div class="task {cur}">', 1))
+    return "".join(html), lg
 
 
 def gap_paren(s):
-    return re.sub(r"_{3,}", '<span class="gl"></span>', e(s))
+    return gap(s)
 
 
 def unit_section(u):
@@ -188,12 +225,12 @@ def contents(units):
                    f'<td class="pg"><i data-ref="u{u["n"]}"></i></td></tr>' for u in units)
     back = "".join(f'<tr><td colspan="3"><b>{h}</b></td><td class="pg"><i data-ref="{r}"></i></td></tr>'
                    for h, r in (("Answer key", "key"), ("Audioscripts", "scripts")))
-    steps = [("chat", "Warm-up and speaking", "Discussion questions, a sample answer and personal questions that use the new words."),
-             ("book", "Vocabulary", "12 words and phrases with meanings, Uzbek translations and two examples each, then four exercises."),
-             ("news", "Reading", "An article with the unit's vocabulary highlighted, multiple choice and open questions."),
-             ("pen", "Two grammar points", "Clear explanations, examples, multiple choice, spot the error, sentence building and key word transformations."),
-             ("headphones", "Listening", "A recorded dialogue (audio/Unit_NN.mp3) with comprehension and listen-and-complete tasks.")]
-    cards = "".join(f'<div class="tip"><span class="tipi">{icon(i)}</span><div><b>{h}</b><p>{d}</p></div></div>' for i, h, d in steps)
+    steps = [("c-warm", "chat", "Warm-up and speaking", "Discussion questions, a sample answer and personal questions that use the new words."),
+             ("c-voc", "book", "Vocabulary", "12 words and phrases with meanings, Uzbek translations and two examples each, then four exercises."),
+             ("c-read", "news", "Reading", "An article with the unit's vocabulary highlighted, multiple choice and open questions."),
+             ("c-gram", "pen", "Two grammar points", "Clear explanations, examples, multiple choice, spot the error, sentence building and key word transformations."),
+             ("c-lis", "headphones", "Listening", "A recorded dialogue (audio/Unit_NN.mp3) with comprehension and listen-and-complete tasks.")]
+    cards = "".join(f'<div class="tip {c}"><span class="tipi">{icon(i)}</span><div><b>{h}</b><p>{d}</p></div></div>' for c, i, h, d in steps)
     return ('<section class="page howpage"><div class="banner"><div class="girih"></div><div class="bl"><small>ENGLISH SKILLS COURSE · CEFR B2</small>'
             '<h1>IN CONTEXT</h1></div><div class="br"><b>12 units</b><span>24 grammar points · 144 words · 12 audio tracks</span></div></div>'
             '<p class="lead">Every unit follows the same path: talk about the topic, learn and practise twelve words and phrases, read an article, '
@@ -218,7 +255,7 @@ def answer_key(units):
                  ("Grammar 1 C", L(g1["error"], lambda x: x["a"])), ("Grammar 1 D", L(g1["build"], lambda x: x["a"])),
                  ("Grammar 2 A", L(g2["mcq"], lambda x: x["a"])), ("Grammar 2 B", L(g2["error"], lambda x: x["a"])),
                  ("Grammar 2 C", L(g2["build"], lambda x: x["a"])), ("Grammar 2 D", L(g2["transform"], lambda x: x["a"])),
-                 ("Listening A", L(u["listening_key"], lambda x: x))]
+                 ("Listening A", L(u["listening_key"], key_letter))]
         if lg:
             parts.append(("Listening B", L(lg, lambda x: x["a"])))
         body += f'<div class="ka"><h4>Unit {u["n"]} · {e(u["topic"])}</h4>' + "".join(f'<p><span>{h}</span> {t}</p>' for h, t in parts) + "</div>"

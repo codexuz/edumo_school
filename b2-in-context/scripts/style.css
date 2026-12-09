@@ -37,11 +37,9 @@ footer{display:flex;justify-content:space-between;align-items:center;font-size:7
 .ins{display:flex;gap:5px;font-weight:700;font-size:8.3pt;margin-bottom:1.6mm;line-height:1.35}
 .aud{font-size:10pt}
 .subt{font-size:8.6pt;font-weight:800;color:var(--navy);margin:2mm 0 .8mm}
-.atitle{font:700 10pt "Unbounded";color:var(--navy);text-align:center;margin:1.5mm 0}
 .art p{text-align:justify;margin-bottom:1.4mm;hyphens:auto}
 .gn{font-weight:800;color:var(--blue2)}
 .gap{display:inline-block;width:20mm;border-bottom:1.2px solid var(--ink);margin:0 1px;vertical-align:-1px}
-.box{border:1.4px solid var(--line);border-radius:2.5mm;padding:2mm 3mm;margin:1.4mm 0 2mm;background:var(--soft)}
 .heads ul{list-style:none}
 .heads .ans{display:flex;flex-wrap:wrap;gap:0 4mm;margin-top:1mm;border-top:1px dashed var(--line);padding-top:1mm;font-weight:700}
 .stmts p{margin-bottom:.8mm;padding-left:4mm;text-indent:-4mm}
@@ -49,14 +47,10 @@ footer{display:flex;justify-content:space-between;align-items:center;font-size:7
 .cards .card>b{display:inline-block;background:var(--blue2);color:#fff;border-radius:999px;padding:0 6px;font-size:7.6pt;margin-bottom:.6mm}
 .mcq .q{margin-bottom:1.6mm}
 .mcq .q p{display:flex;gap:4px}
-.qn{background:var(--soft);color:var(--blue2);border-radius:1.4mm;padding:0 4px;flex:none;align-self:flex-start}
 .mcq ul{list-style:none;padding-left:5mm}
 .notes h3{font:700 9pt "Unbounded";color:var(--navy);text-align:center;margin-bottom:1mm}
 .notes p{margin-bottom:.8mm}
 .notes .kv{display:grid;grid-template-columns:30% 1fr;gap:2mm}
-.match{display:grid;grid-template-columns:auto 1fr;gap:4mm}
-.match ul{list-style:none}
-.match li{margin-bottom:.6mm}
 .img{text-align:center;margin:1.5mm 0}
 .img img{border:1px solid var(--line);border-radius:2mm}
 .lines{list-style:none;font-weight:700}
@@ -69,11 +63,8 @@ footer{display:flex;justify-content:space-between;align-items:center;font-size:7
 .tip>span{font-size:16pt}
 .tip b{font:700 10pt "Unbounded";color:var(--navy)}
 .tip p{font-size:8.6pt}
-.audio{display:flex;gap:5mm;align-items:center;margin:5mm 0;background:linear-gradient(120deg,#3A6BF2,#0F2C9C);color:#fff;border-radius:4mm;padding:4mm 6mm}
 .qrc{width:30mm;height:30mm;background:#fff;border-radius:2mm;padding:1.5mm;flex:none}
 .qrc svg{width:100%;height:100%;display:block}
-.audio b{font:700 12pt "Unbounded"}
-.audio span{display:inline-block;margin-top:1.5mm;background:rgba(255,255,255,.2);border-radius:1.5mm;padding:.5mm 2.5mm;font-weight:700}
 .plan{width:100%;border-collapse:collapse;font-size:8.6pt}
 .plan th{background:var(--navy);color:#fff;text-align:left;padding:1.4mm 2.5mm}
 .plan td{border-bottom:1px solid var(--line);padding:1.2mm 2.5mm}
@@ -116,8 +107,6 @@ footer{display:flex;justify-content:space-between;align-items:center;font-size:7
 .dot{display:inline-block;width:3mm;height:3mm;border-radius:50%;background:#111;vertical-align:middle;margin-left:2mm}
 .ln{display:block;border-bottom:1px solid var(--r);height:6mm}
 .ln.s{width:60%;margin:0 auto;border-bottom-style:dotted}
-.cap{text-align:center;font-style:italic;font-size:6.4pt}
-.cap.r{text-align:right}
 .ar{border-left:1.2px solid var(--r);justify-content:space-around}
 .am{display:flex;align-items:center;gap:1mm;padding:1.5mm}
 .vl{writing-mode:vertical-rl;transform:rotate(180deg);font-size:6pt}
@@ -130,7 +119,6 @@ footer{display:flex;justify-content:space-between;align-items:center;font-size:7
 .sk h2{background:var(--rs);color:#fff;text-align:center;font:700 9.5pt "Open Sans";padding:1.4mm}
 .grp{display:flex;margin:0 2mm;border:1px dashed var(--r);border-radius:3mm;overflow:hidden}
 .grp.w{align-self:flex-start}
-.gl{writing-mode:vertical-rl;transform:rotate(180deg);font-size:5.6pt;padding:1mm .8mm;border-left:1px dashed var(--r);text-align:center}
 .gi{padding:.8mm 1.4mm;flex:1}
 .bcols{display:flex;gap:2.5mm}
 .bcols>div+div{border-left:1px dashed var(--r);padding-left:2mm}
