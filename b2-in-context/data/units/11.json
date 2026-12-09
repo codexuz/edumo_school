@@ -1,82 +1,445 @@
-{"n": 11,
-"vocab_extra": [
- {"uz": "(binoga) o‘g‘irlik uchun bostirib kirmoq", "ex": ["Someone broke into our neighbour's flat last night.", "Thieves broke into the shop through the back window."]},
- {"uz": "o‘g‘irlamoq", "ex": ["Someone stole my bike from outside the library.", "The painting was stolen in broad daylight."]},
- {"uz": "guvoh bo‘lmoq", "ex": ["Did anyone witness the accident?", "She witnessed a robbery on her way home."]},
- {"uz": "yo‘qolib qolmoq", "ex": ["Our cat went missing for three days.", "Several documents have gone missing from the office."]},
- {"uz": "gumon qilinuvchi; gumon qilmoq", "ex": ["The police arrested two suspects.", "I suspect my brother ate the last piece of cake."]},
- {"uz": "tergov qilmoq, o‘rganmoq", "ex": ["Detectives are investigating the robbery.", "The school is investigating the complaint."]},
- {"uz": "jinoyat ustida qo‘lga olmoq", "ex": ["The shoplifter was caught red-handed by a security guard.", "I caught my little sister red-handed, eating my chocolate."]},
- {"uz": "jazosiz qolmoq", "ex": ["He thought he could get away with cheating.", "Nobody gets away with lying to my grandmother."]},
- {"uz": "guvoh ko‘rsatmasi", "ex": ["The only eyewitness account came from a taxi driver.", "Eyewitness accounts are not always reliable."]},
- {"uz": "tushunarsiz, boshni qotiradigan", "ex": ["The disappearance of the money was baffling.", "Doctors found her illness completely baffling."]},
- {"uz": "g‘alati hodisa", "ex": ["Strange lights in the sky are an odd occurrence in our town.", "Police receive reports of bizarre occurrences every week."]},
- {"uz": "tergov boshlamoq", "ex": ["The police have launched an investigation into the fire.", "The company launched an investigation after the data was lost."]}],
-"vocab_gap": [
- {"s": "Burglars ______ the house while the family was on holiday.", "a": "broke into"},
- {"s": "The thief was ______ as he was climbing out of the window.", "a": "caught red-handed"},
- {"s": "My keys have ______ again – have you seen them?", "a": "gone missing"},
- {"s": "The police have ______ into the disappearance of the paintings.", "a": "launched an investigation"},
- {"s": "He thought he could ______ it, but the cameras recorded everything.", "a": "get away with"},
- {"s": "The case was so ______ that even experienced detectives were confused.", "a": "baffling"}],
-"word_form": [
- {"s": "The ______ was arrested at the airport.", "w": "ROB", "a": "robber"},
- {"s": "There has been a rise in ______ activity in the area.", "w": "CRIME", "a": "criminal"},
- {"s": "The ______ of the jewels made headlines.", "w": "THIEF", "a": "theft"},
- {"s": "The police are looking for an ______ to the burglary.", "w": "WITNESS", "a": "eyewitness"},
- {"s": "He was found ______ and released.", "w": "GUILT", "a": "not guilty"}],
-"collocations": [
- {"q": "The man was ______ of stealing a car.", "options": ["accused", "blamed", "charged with"], "a": "A"},
- {"q": "Two men have been ______ in connection with the robbery.", "options": ["arrested", "caught out", "taken off"], "a": "A"},
- {"q": "The thief ______ a crime in broad daylight.", "options": ["committed", "did out", "made"], "a": "A"},
- {"q": "The judge ______ him to two years in prison.", "options": ["sentenced", "punished for", "gave on"], "a": "A"}],
-"reading_mcq": [
- {"q": "Why do local newspapers love strange crime stories?", "options": ["They are dangerous.", "They are baffling and readers want to know more.", "They are always true.", "They are cheap to write."], "a": "B"},
- {"q": "What did the teenager claim about the bicycles?", "options": ["He had bought them.", "He had only borrowed them.", "He had found them.", "He had never seen them."], "a": "B"},
- {"q": "What made the bicycle story genuinely strange?", "options": ["The bicycles were never found.", "The bicycles were found chained outside the library.", "The police caught the wrong person.", "The bicycles were painted red."], "a": "B"},
- {"q": "What happened to the car in the supermarket car park?", "options": ["It was found damaged.", "It reappeared, washed and refuelled, with an apology note.", "It was never seen again.", "It was sold online."], "a": "B"}],
-"g1": {
- "mcq": [
-  {"q": "The bank ______ last night.", "options": ["robbed", "was robbed", "has robbing"], "a": "B"},
-  {"q": "The suspect ______ by the police at the moment.", "options": ["is questioned", "is being questioned", "questions"], "a": "B"},
-  {"q": "Three bicycles ______ from this street since May.", "options": ["have been stolen", "have stolen", "were stealing"], "a": "A"},
-  {"q": "The thief ______ to prison for two years.", "options": ["sent", "was sent", "is sending"], "a": "B"},
-  {"q": "The case ______ by tomorrow.", "options": ["will solved", "will be solved", "will be solving"], "a": "B"}],
- "error": [
-  {"s": "My wallet was stole on the bus.", "a": "My wallet was stolen on the bus."},
-  {"s": "The window has broken by someone.", "a": "The window has been broken by someone."},
-  {"s": "The suspect is be interviewed now.", "a": "The suspect is being interviewed now."},
-  {"s": "The museum was broke into last year.", "a": "The museum was broken into last year."},
-  {"s": "The thieves were catch on camera.", "a": "The thieves were caught on camera."}],
- "build": [
-  {"w": "was / car / my / stolen / yesterday", "a": "My car was stolen yesterday."},
-  {"w": "being / the / crime / is / investigated", "a": "The crime is being investigated."},
-  {"w": "have / arrested / been / two / men", "a": "Two men have been arrested."},
-  {"w": "will / be / the / announced / results / tomorrow", "a": "The results will be announced tomorrow."}]},
-"g2": {
- "title": "Impersonal passive: It is said that… / He is believed to…",
- "text": ["When we report what people in general say, think or believe, especially in news reports, we often use an impersonal passive. The first pattern is It + passive reporting verb + that-clause: ‘It is said that the house is haunted.’ ‘It was reported that two men had escaped.’ Common verbs include say, believe, think, report, expect, know and claim.",
-          "The second pattern makes the person or thing the subject: subject + passive reporting verb + to-infinitive. ‘The house is said to be haunted.’ For an action at the same time we use to + infinitive; for an earlier action we use to have + past participle: ‘The thief is believed to have escaped through the roof.’ For an action in progress we use to be + -ing: ‘He is thought to be hiding in the mountains.’ This structure lets writers report information without saying exactly who said it."],
- "table": [["It + passive + that", "It is believed that the painting is a fake."], ["Subject + passive + to-infinitive", "The painting is believed to be a fake."], ["Earlier action", "He is said to have stolen the jewels."], ["Action in progress", "The suspect is thought to be living abroad."]],
- "mcq": [
-  {"q": "It ______ that the thief was a woman.", "options": ["is said", "says", "is saying"], "a": "A"},
-  {"q": "The ghost is said ______ in the old library.", "options": ["appearing", "to appear", "appear"], "a": "B"},
-  {"q": "The men are believed ______ the country last week.", "options": ["to leave", "to have left", "leaving"], "a": "B"},
-  {"q": "The suspect is thought ______ in a small village now.", "options": ["to be hiding", "to hide", "hidden"], "a": "A"},
-  {"q": "It ______ that the robbers had a key.", "options": ["was reported", "reported", "was reporting"], "a": "A"}],
- "error": [
-  {"s": "It is say that the castle is haunted.", "a": "It is said that the castle is haunted."},
-  {"s": "The thief is believed to escape yesterday.", "a": "The thief is believed to have escaped yesterday."},
-  {"s": "He is thought that he is in Paris.", "a": "He is thought to be in Paris. / It is thought that he is in Paris."},
-  {"s": "The painting is known to be stolen in 1990.", "a": "The painting is known to have been stolen in 1990."},
-  {"s": "It believes that the gang has five members.", "a": "It is believed that the gang has five members."}],
- "build": [
-  {"w": "is / it / said / that / he / is / rich", "a": "It is said that he is rich."},
-  {"w": "said / is / to / he / be / rich", "a": "He is said to be rich."},
-  {"w": "believed / they / are / to / have / escaped", "a": "They are believed to have escaped."},
-  {"w": "is / reported / it / that / nobody / was / hurt", "a": "It is reported that nobody was hurt."}],
- "transform": [
-  {"s": "People say that the lake contains a monster.", "k": "SAID", "a": "The lake is said to contain a monster."},
-  {"s": "Police believe that the thieves entered through the roof.", "k": "HAVE", "a": "The thieves are believed to have entered through the roof."},
-  {"s": "People think that the suspect is staying with friends.", "k": "THOUGHT", "a": "The suspect is thought to be staying with friends."},
-  {"s": "Everyone knows that he took the money.", "k": "KNOWN", "a": "He is known to have taken the money."}]}}
+{
+ "n": 11,
+ "vocab_extra": [
+  {
+   "uz": "(binoga) o‘g‘irlik uchun bostirib kirmoq",
+   "ex": [
+    "Someone broke into our neighbour's flat last night.",
+    "Thieves broke into the shop through the back window."
+   ]
+  },
+  {
+   "uz": "o‘g‘irlamoq",
+   "ex": [
+    "Someone stole my bike from outside the library.",
+    "The painting was stolen in broad daylight."
+   ]
+  },
+  {
+   "uz": "guvoh bo‘lmoq",
+   "ex": [
+    "Did anyone witness the accident?",
+    "She witnessed a robbery on her way home."
+   ]
+  },
+  {
+   "uz": "yo‘qolib qolmoq",
+   "ex": [
+    "Our cat went missing for three days.",
+    "Several documents have gone missing from the office."
+   ]
+  },
+  {
+   "uz": "gumon qilinuvchi; gumon qilmoq",
+   "ex": [
+    "The police arrested two suspects.",
+    "I suspect my brother ate the last piece of cake."
+   ]
+  },
+  {
+   "uz": "tergov qilmoq, o‘rganmoq",
+   "ex": [
+    "Detectives are investigating the robbery.",
+    "The school is investigating the complaint."
+   ]
+  },
+  {
+   "uz": "jinoyat ustida qo‘lga olmoq",
+   "ex": [
+    "The shoplifter was caught red-handed by a security guard.",
+    "I caught my little sister red-handed, eating my chocolate."
+   ]
+  },
+  {
+   "uz": "jazosiz qolmoq",
+   "ex": [
+    "He thought he could get away with cheating.",
+    "Nobody gets away with lying to my grandmother."
+   ]
+  },
+  {
+   "uz": "guvoh ko‘rsatmasi",
+   "ex": [
+    "The only eyewitness account came from a taxi driver.",
+    "Eyewitness accounts are not always reliable."
+   ]
+  },
+  {
+   "uz": "tushunarsiz, boshni qotiradigan",
+   "ex": [
+    "The disappearance of the money was baffling.",
+    "Doctors found her illness completely baffling."
+   ]
+  },
+  {
+   "uz": "g‘alati hodisa",
+   "ex": [
+    "Strange lights in the sky are an odd occurrence in our town.",
+    "Police receive reports of bizarre occurrences every week."
+   ]
+  },
+  {
+   "uz": "tergov boshlamoq",
+   "ex": [
+    "The police have launched an investigation into the fire.",
+    "The company launched an investigation after the data was lost."
+   ]
+  }
+ ],
+ "vocab_gap": [
+  {
+   "s": "Burglars ______ the house while the family was on holiday.",
+   "a": "broke into"
+  },
+  {
+   "s": "The thief was ______ as he was climbing out of the window.",
+   "a": "caught red-handed"
+  },
+  {
+   "s": "My keys have ______ again – have you seen them?",
+   "a": "gone missing"
+  },
+  {
+   "s": "The police have ______ into the disappearance of the paintings.",
+   "a": "launched an investigation"
+  },
+  {
+   "s": "He thought he could ______ it, but the cameras recorded everything.",
+   "a": "get away with"
+  },
+  {
+   "s": "The case was so ______ that even experienced detectives were confused.",
+   "a": "baffling"
+  }
+ ],
+ "word_form": [
+  {
+   "s": "The ______ was arrested at the airport.",
+   "w": "ROB",
+   "a": "robber"
+  },
+  {
+   "s": "There has been a rise in ______ activity in the area.",
+   "w": "CRIME",
+   "a": "criminal"
+  },
+  {
+   "s": "The ______ of the jewels made headlines.",
+   "w": "THIEF",
+   "a": "theft"
+  },
+  {
+   "s": "The police are looking for an ______ to the burglary.",
+   "w": "WITNESS",
+   "a": "eyewitness"
+  },
+  {
+   "s": "He was found ______ and sent to prison for two years.",
+   "w": "GUILT",
+   "a": "guilty"
+  }
+ ],
+ "collocations": [
+  {
+   "q": "The man was ______ of stealing a car.",
+   "options": [
+    "accused",
+    "blamed",
+    "charged with"
+   ],
+   "a": "A"
+  },
+  {
+   "q": "Two men have been ______ in connection with the robbery.",
+   "options": [
+    "arrested",
+    "caught out",
+    "taken off"
+   ],
+   "a": "A"
+  },
+  {
+   "q": "The thief ______ a crime in broad daylight.",
+   "options": [
+    "committed",
+    "did out",
+    "made"
+   ],
+   "a": "A"
+  },
+  {
+   "q": "The judge ______ him to two years in prison.",
+   "options": [
+    "sentenced",
+    "punished for",
+    "gave on"
+   ],
+   "a": "A"
+  }
+ ],
+ "reading_mcq": [
+  {
+   "q": "Why do local newspapers love strange crime stories?",
+   "options": [
+    "They are dangerous.",
+    "They are baffling and readers want to know more.",
+    "They are always true.",
+    "They are cheap to write."
+   ],
+   "a": "B"
+  },
+  {
+   "q": "What did the teenager claim about the bicycles?",
+   "options": [
+    "He had bought them.",
+    "He had only borrowed them.",
+    "He had found them.",
+    "He had never seen them."
+   ],
+   "a": "B"
+  },
+  {
+   "q": "What made the bicycle story genuinely strange?",
+   "options": [
+    "The bicycles were never found.",
+    "The bicycles were found chained outside the library.",
+    "The police caught the wrong person.",
+    "The bicycles were painted red."
+   ],
+   "a": "B"
+  },
+  {
+   "q": "What happened to the car in the supermarket car park?",
+   "options": [
+    "It was found damaged.",
+    "It reappeared, washed and refuelled, with an apology note.",
+    "It was never seen again.",
+    "It was sold online."
+   ],
+   "a": "B"
+  }
+ ],
+ "g1": {
+  "mcq": [
+   {
+    "q": "The bank ______ last night.",
+    "options": [
+     "robbed",
+     "was robbed",
+     "has robbing"
+    ],
+    "a": "B"
+   },
+   {
+    "q": "The suspect ______ by the police at the moment.",
+    "options": [
+     "is questioned",
+     "is being questioned",
+     "questions"
+    ],
+    "a": "B"
+   },
+   {
+    "q": "Three bicycles ______ from this street since May.",
+    "options": [
+     "have been stolen",
+     "have stolen",
+     "were stealing"
+    ],
+    "a": "A"
+   },
+   {
+    "q": "The thief ______ to prison for two years.",
+    "options": [
+     "sent",
+     "was sent",
+     "is sending"
+    ],
+    "a": "B"
+   },
+   {
+    "q": "The case ______ by tomorrow.",
+    "options": [
+     "will solved",
+     "will be solved",
+     "will be solving"
+    ],
+    "a": "B"
+   }
+  ],
+  "error": [
+   {
+    "s": "My wallet was stole on the bus.",
+    "a": "My wallet was stolen on the bus."
+   },
+   {
+    "s": "The window has broken by someone.",
+    "a": "The window has been broken by someone."
+   },
+   {
+    "s": "The suspect is be interviewed now.",
+    "a": "The suspect is being interviewed now."
+   },
+   {
+    "s": "The museum was broke into last year.",
+    "a": "The museum was broken into last year."
+   },
+   {
+    "s": "The thieves were catch on camera.",
+    "a": "The thieves were caught on camera."
+   }
+  ],
+  "build": [
+   {
+    "w": "was / car / my / stolen / yesterday",
+    "a": "My car was stolen yesterday."
+   },
+   {
+    "w": "being / the / crime / is / investigated",
+    "a": "The crime is being investigated."
+   },
+   {
+    "w": "have / arrested / been / two / men",
+    "a": "Two men have been arrested."
+   },
+   {
+    "w": "will / be / the / announced / results / tomorrow",
+    "a": "The results will be announced tomorrow."
+   }
+  ]
+ },
+ "g2": {
+  "title": "Impersonal passive: It is said that… / He is believed to…",
+  "text": [
+   "When we report what people in general say, think or believe, especially in news reports, we often use an impersonal passive. The first pattern is It + passive reporting verb + that-clause: ‘It is said that the house is haunted.’ ‘It was reported that two men had escaped.’ Common verbs include say, believe, think, report, expect, know and claim.",
+   "The second pattern makes the person or thing the subject: subject + passive reporting verb + to-infinitive. ‘The house is said to be haunted.’ For an action at the same time we use to + infinitive; for an earlier action we use to have + past participle: ‘The thief is believed to have escaped through the roof.’ For an action in progress we use to be + -ing: ‘He is thought to be hiding in the mountains.’ This structure lets writers report information without saying exactly who said it."
+  ],
+  "table": [
+   [
+    "It + passive + that",
+    "It is believed that the painting is a fake."
+   ],
+   [
+    "Subject + passive + to-infinitive",
+    "The painting is believed to be a fake."
+   ],
+   [
+    "Earlier action",
+    "He is said to have stolen the jewels."
+   ],
+   [
+    "Action in progress",
+    "The suspect is thought to be living abroad."
+   ]
+  ],
+  "mcq": [
+   {
+    "q": "It ______ that the thief was a woman.",
+    "options": [
+     "is said",
+     "says",
+     "is saying"
+    ],
+    "a": "A"
+   },
+   {
+    "q": "The ghost is said ______ in the old library.",
+    "options": [
+     "appearing",
+     "to appear",
+     "appear"
+    ],
+    "a": "B"
+   },
+   {
+    "q": "The men are believed ______ the country last week.",
+    "options": [
+     "to leave",
+     "to have left",
+     "leaving"
+    ],
+    "a": "B"
+   },
+   {
+    "q": "The suspect is thought ______ in a small village now.",
+    "options": [
+     "to be hiding",
+     "to hide",
+     "hidden"
+    ],
+    "a": "A"
+   },
+   {
+    "q": "It ______ that the robbers had a key.",
+    "options": [
+     "was reported",
+     "reported",
+     "was reporting"
+    ],
+    "a": "A"
+   }
+  ],
+  "error": [
+   {
+    "s": "It is say that the castle is haunted.",
+    "a": "It is said that the castle is haunted."
+   },
+   {
+    "s": "The thief is believed to escape yesterday.",
+    "a": "The thief is believed to have escaped yesterday."
+   },
+   {
+    "s": "He is thought that he is in Paris.",
+    "a": "He is thought to be in Paris. / It is thought that he is in Paris."
+   },
+   {
+    "s": "The painting is known to be stolen in 1990.",
+    "a": "The painting is known to have been stolen in 1990."
+   },
+   {
+    "s": "It believes that the gang has five members.",
+    "a": "It is believed that the gang has five members."
+   }
+  ],
+  "build": [
+   {
+    "w": "is / it / said / that / he / is / rich",
+    "a": "It is said that he is rich."
+   },
+   {
+    "w": "said / is / to / he / be / rich",
+    "a": "He is said to be rich."
+   },
+   {
+    "w": "believed / they / are / to / have / escaped",
+    "a": "They are believed to have escaped."
+   },
+   {
+    "w": "is / reported / it / that / nobody / was / hurt",
+    "a": "It is reported that nobody was hurt."
+   }
+  ],
+  "transform": [
+   {
+    "s": "People say that the lake contains a monster.",
+    "k": "SAID",
+    "a": "The lake is said to contain a monster."
+   },
+   {
+    "s": "Police believe that the thieves entered through the roof.",
+    "k": "HAVE",
+    "a": "The thieves are believed to have entered through the roof."
+   },
+   {
+    "s": "People think that the suspect is staying with friends.",
+    "k": "THOUGHT",
+    "a": "The suspect is thought to be staying with friends."
+   },
+   {
+    "s": "Everyone knows that he took the money.",
+    "k": "KNOWN",
+    "a": "He is known to have taken the money."
+   }
+  ]
+ }
+}
