@@ -1,0 +1,190 @@
+{
+ "n": 9,
+ "topic": "Mystery and Imagination",
+ "title": "Reading the Clues",
+ "warmup": [
+  "Do you enjoy mystery novels, true-crime podcasts, or detective films? Which is your favourite?",
+  "Has anything strange or unexplained ever happened to you or someone you know?",
+  "Do you believe there's a rational explanation for every mystery, or do some things stay unexplained forever?",
+  "If you could solve one famous unsolved mystery, which one would you choose?",
+  "Are you the kind of person who trusts your gut instinct, or do you need solid evidence before you believe something?"
+ ],
+ "vocab": [
+  {
+   "term": "unsolved",
+   "meaning": "not yet explained or worked out, despite investigation"
+  },
+  {
+   "term": "clue",
+   "meaning": "a small piece of information that helps you solve a mystery"
+  },
+  {
+   "term": "disappear without a trace",
+   "meaning": "to vanish completely, leaving no evidence of where you went"
+  },
+  {
+   "term": "suspicious",
+   "meaning": "making you feel that something is wrong, dishonest, or hiding a secret"
+  },
+  {
+   "term": "eyewitness account",
+   "meaning": "a description of an event given by someone who actually saw it happen"
+  },
+  {
+   "term": "crime scene",
+   "meaning": "the place where a crime happened, often examined for evidence"
+  },
+  {
+   "term": "far-fetched",
+   "meaning": "very unlikely and hard to believe"
+  },
+  {
+   "term": "conspiracy theory",
+   "meaning": "an idea that a secret group is responsible for an event, usually without solid proof"
+  },
+  {
+   "term": "hoax",
+   "meaning": "a trick designed to make people believe something false"
+  },
+  {
+   "term": "compelling evidence",
+   "meaning": "proof that is convincing and hard to argue against"
+  },
+  {
+   "term": "coincidence",
+   "meaning": "when two things happen at the same time by chance, seeming connected but not really linked"
+  },
+  {
+   "term": "rational explanation",
+   "meaning": "a logical reason for something strange that doesn't rely on the supernatural"
+  }
+ ],
+ "sample": "Actually, yes. Last winter my neighbour disappeared without a trace for almost a week. It was genuinely suspicious — her car was still in the driveway, but nobody had seen her leave. The police treated her flat like a crime scene and asked everyone for an eyewitness account. People started inventing far-fetched theories, even a small conspiracy theory about her ex-boyfriend. In the end there was a rational explanation: she'd gone to visit her sick mother and forgotten to tell anyone. Honestly, I felt a bit silly for jumping to conclusions.",
+ "speaking": [
+  "Describe a time you felt something was off about a situation before you had any real proof. (try: suspicious)",
+  "Tell your partner about a story or rumour you've heard that later turned out to be completely made up. (try: hoax)",
+  "Talk about a famous case that is still a mystery today — what do investigators lack in order to close it? (try: unsolved / compelling evidence)",
+  "Have you ever noticed a strange coincidence in your life? Describe what happened. (try: coincidence)"
+ ],
+ "article": [
+  "Every culture keeps its own unsolved puzzle alive: a ship found empty at sea, a village that vanished overnight, a message nobody can decode. Some of these cases are centuries old, yet a single fresh detail is enough to put them back in the headlines. These stories refuse to fade, not because they are especially violent or strange, but because they leave a gap that the human mind cannot stand to leave empty. Where solid clues run out, imagination rushes in to fill the silence.",
+  "Consider how a single mystery can spiral. Investigators comb the crime scene for anything that might help, while journalists collect every eyewitness account they can find, even from people who only glimpsed something suspicious from a distance. Within days, amateur detectives online start swapping theories that range from plausible to wildly far-fetched. Someone always proposes a conspiracy theory involving governments, corporations, or shadowy organisations, and once that idea takes hold, it can spread faster than the original facts ever did.",
+  "Not every mysterious story is genuine, of course. Newspaper history is full of elaborate hoaxes — fake photographs of monsters, staged crop circles, letters supposedly written by ghosts — created purely to fool a gullible public, or simply for a laugh. Separating a real puzzle from a deliberate trick takes patience: researchers need compelling evidence, not just an unusual photograph or a dramatic headline, before they can draw any firm conclusion. More often than we like to admit, what looks eerie at first turns out to have a perfectly rational explanation once someone bothers to check the facts, and what felt like fate was really only a coincidence dressed up as destiny.",
+  "And yet a handful of cases stay stubbornly unsolved even after decades of investigation, which is exactly why we can't stop talking about them. A ship's entire crew that seems to disappear without a trace, a code no cryptographer can crack, a light in the sky nobody can identify — these gaps invite us to become storytellers ourselves, weaving explanations out of half-remembered facts and pure imagination. Perhaps that is the real appeal of a good mystery: not the fear it produces, but the freedom to keep guessing. As long as a handful of questions remain open, someone, somewhere, will still be trying to answer them — one clue, one theory, one sleepless night at a time."
+ ],
+ "article_q": [
+  "According to the article, why do unsolved mysteries continue to interest people so much?",
+  "What examples does the writer give of deliberate hoaxes?",
+  "According to the final paragraph, what is \"the real appeal of a good mystery\"?"
+ ],
+ "grammar_text": [
+  "When we don't have enough evidence to know something for certain, we use modal verbs to show how confident we are in a guess. Must + infinitive expresses strong positive certainty — we believe something is almost certainly true based on the available clues (\"The lights were on all night, so someone must be home\"). At the opposite end, can't + infinitive shows strong negative certainty — we're almost sure something is not true (\"He can't be the thief; he was on holiday all week\"). In between these two extremes, might, could and may + infinitive all express possibility — the speaker isn't sure, but thinks something is plausible (\"The noise could be the old pipes, or it might be something in the attic\").",
+  "To speculate about the past — a classic skill for anyone discussing an unsolved case — we use the same modals with a perfect infinitive (have + past participle) instead of a plain infinitive. \"She must have left through the back door\" means we're confident, based on the evidence, that this is what happened, even though nobody actually saw it. \"He can't have known about the will\" expresses near-certainty that something did not happen. And \"They might have missed the last train\" simply offers one possible explanation among several, without claiming to know the truth.",
+  "Note that these are not the \"obligation\" or \"permission\" meanings of must, might and could — here, the modal always expresses the speaker's opinion about how likely something is, not a rule or a request. Also be careful with negatives: to say you're sure something didn't happen, use can't have, not \"mustn't have\" — must has no true negative form with this deductive meaning."
+ ],
+ "grammar_examples": [
+  "The detective frowned at the muddy footprint; whoever left it must have come in through the garden.",
+  "That light in the sky could be a drone, or it might be something nobody has identified yet.",
+  "She can't have heard the alarm, because she was already asleep by ten.",
+  "Given how nervous he looked, the witness must be hiding something from the police.",
+  "The keys weren't in the drawer, so someone might have moved them without telling us.",
+  "He can't be the mysterious caller — his voice sounds completely different."
+ ],
+ "grammar_practice": [
+  "Complete with must, might, could or can't + the correct infinitive form: The door was locked from the inside, so the killer ______ (escape) through the window.",
+  "Rewrite using a modal of deduction: \"I'm almost certain she knew the truth.\" → She ___________________________.",
+  "Gap-fill (two possible causes): The footprints stop at the river, so the man ______ (fall) in, or he ______ (swim) across.",
+  "Rewrite using a modal of deduction: \"It's impossible that he stole the painting — he was in another country.\" → He ____________________________.",
+  "Gap-fill: Look at all these unopened letters — the owner ______ (leave) the house months ago.",
+  "Rewrite using a modal of deduction: \"Perhaps they missed the bus.\" → They ____________________________."
+ ],
+ "grammar_key": [
+  "can't have escaped (or might/could have escaped, if suggesting a possibility rather than ruling it out — but the locked door points to \"can't have escaped\")",
+  "She must have known the truth.",
+  "could have fallen ... might have swum (any logical must/might/could combination is acceptable)",
+  "He can't have stolen the painting.",
+  "must have left",
+  "They might have missed the bus. (could have is also acceptable)"
+ ],
+ "listening_intro": "You will hear two friends, Priya and Sam, discussing a strange story about a house in their old neighbourhood.",
+ "script": [
+  [
+   "A",
+   "Did you hear about the old house on Larch Street? Apparently the new owners are already trying to sell it."
+  ],
+  [
+   "B",
+   "Seriously? They only moved in a few months ago. What happened?"
+  ],
+  [
+   "A",
+   "Well, this is where it gets strange. They say that every night, around three in the morning, they hear footsteps upstairs — even though there's nobody up there."
+  ],
+  [
+   "B",
+   "That's creepy. But there must be a rational explanation. Old houses make all kinds of noises."
+  ],
+  [
+   "A",
+   "That's what I thought too, at first. But then a neighbour mentioned that the previous owner disappeared without a trace back in the nineties. Nobody ever found out what happened to her."
+  ],
+  [
+   "B",
+   "Wait, seriously? So people think it's connected?"
+  ],
+  [
+   "A",
+   "Some do. There's even a conspiracy theory going around that she's still living somewhere nearby under a different name."
+  ],
+  [
+   "B",
+   "That sounds pretty far-fetched to me. Was there ever any compelling evidence, or is it just gossip?"
+  ],
+  [
+   "A",
+   "Honestly, not really. The police treated it as a missing-persons case, but the file's still officially unsolved."
+  ],
+  [
+   "B",
+   "Hmm. Well, the footsteps could just be pipes, or the wind, or an old floorboard settling. It doesn't have to be supernatural."
+  ],
+  [
+   "A",
+   "Maybe. Though the new owners swear they've checked everything — the pipes, the wiring, even the roof."
+  ],
+  [
+   "B",
+   "Then it might have been some kind of hoax the whole time — a story someone made up years ago that just got bigger every time it was retold."
+  ],
+  [
+   "A",
+   "Could be. Or it's a huge coincidence that a house with a missing owner also happens to be a bit noisy at night."
+  ],
+  [
+   "B",
+   "Either way, I wouldn't want to live there. Are you going to go and see it before it sells?"
+  ],
+  [
+   "A",
+   "Actually, yes — this Saturday. Want to come with me?"
+  ],
+  [
+   "B",
+   "Absolutely. I need to see this crime scene of a house for myself."
+  ]
+ ],
+ "listening_q": [
+  "What is strange about the new owners' experience in the house?",
+  "Complete: According to a neighbour, the previous owner ______________ back in the nineties.",
+  "What two possible everyday causes does Sam suggest for the footsteps?",
+  "Is there compelling evidence for the conspiracy theory about the previous owner?",
+  "What are Priya and Sam planning to do this Saturday? a) call the police b) visit the house c) interview the new owners"
+ ],
+ "listening_key": [
+  "They hear footsteps upstairs every night around 3 a.m., even though nobody is up there.",
+  "disappeared without a trace",
+  "Old pipes, the wind, or an old floorboard settling (any two)",
+  "No — there's no compelling evidence, only gossip/rumour; the case is officially unsolved.",
+  "b) visit the house"
+ ]
+}

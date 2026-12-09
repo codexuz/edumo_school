@@ -1,0 +1,82 @@
+{"n": 2,
+"vocab_extra": [
+ {"uz": "sport bilan shug‘ullanmoq", "ex": ["I work out at the gym three times a week.", "She works out at home with online videos."]},
+ {"uz": "badanni qizdirmoq (mashqdan oldin)", "ex": ["Always warm up for ten minutes before you run.", "The singers warmed up their voices backstage."]},
+ {"uz": "jamoaviy ruh", "ex": ["Our coach says team spirit matters more than individual talent.", "The trip helped to build team spirit among the new employees."]},
+ {"uz": "chidamlilik", "ex": ["You need a lot of stamina to run a marathon.", "Long exams test your mental stamina."]},
+ {"uz": "o‘zini oxirigacha zo‘riqtirmoq", "ex": ["Don't push yourself to the limit when you're ill.", "He pushed himself to finish the climb before sunset."]},
+ {"uz": "adrenalin to‘lqini", "ex": ["Skydiving gave me the biggest adrenaline rush of my life.", "Some people love the adrenaline rush of horror films."]},
+ {"uz": "sahna qo‘rquvi", "ex": ["Even famous actors suffer from stage fright.", "Her stage fright disappeared after the first song."]},
+ {"uz": "holdan toymoq / holdan toyish", "ex": ["Students who never rest can burn out before their exams.", "The coach rested his best players to avoid burnout."]},
+ {"uz": "butunlay diqqatini jamlagan holatda", "ex": ["When I'm in the zone, I don't even hear my phone.", "The goalkeeper was completely in the zone and saved everything."]},
+ {"uz": "eng yuqori natija (cho‘qqi holat)", "ex": ["Good sleep is essential for peak performance.", "Athletes plan their training to reach peak performance at the Olympics."]},
+ {"uz": "jonlanmoq", "ex": ["The city comes alive at night during the festival.", "He comes alive when he talks about football."]},
+ {"uz": "ikkinchi nafas (yangi kuch)", "ex": ["I was exhausted at midnight, but then I got a second wind and finished the project.", "The team found a second wind in the last ten minutes."]}],
+"vocab_gap": [
+ {"s": "Before the match, the players ______ by jogging slowly around the pitch.", "a": "warm up"},
+ {"s": "My legs were tired, but after a short rest I got a ______.", "a": "second wind"},
+ {"s": "She suffers from terrible ______, so she hates giving presentations.", "a": "stage fright"},
+ {"s": "You need a lot of ______ to cycle across the country.", "a": "stamina"},
+ {"s": "The quiet village really ______ during the summer festival.", "a": "comes alive"},
+ {"s": "There's a great ______ in our class – everyone helps each other.", "a": "team spirit"}],
+"word_form": [
+ {"s": "The concert was a fantastic ______.", "w": "PERFORM", "a": "performance"},
+ {"s": "She spoke with great ______ about her new training plan.", "w": "ENTHUSIASTIC", "a": "enthusiasm"},
+ {"s": "The final minutes of the match were incredibly ______.", "w": "EXCITE", "a": "exciting"},
+ {"s": "Regular exercise makes your heart much ______.", "w": "STRONG", "a": "stronger"},
+ {"s": "Many top athletes are ______ ambitious.", "w": "EXTREME", "a": "extremely"}],
+"collocations": [
+ {"q": "Running every morning helps me ______ fit.", "options": ["stay", "make", "do"], "a": "A"},
+ {"q": "She ______ a new personal record in the 100 metres.", "options": ["set", "did", "made"], "a": "A"},
+ {"q": "Our team ______ the match 3–1.", "options": ["beat", "won", "gained"], "a": "B"},
+ {"q": "He ______ a lot of effort into his training.", "options": ["put", "made", "gave"], "a": "A"}],
+"reading_mcq": [
+ {"q": "Why can a goal feel exciting even for the fans, according to the writer?", "options": ["Fans warm up before matches.", "Energy seems to spread from person to person.", "Fans have more stamina than players.", "Stadiums play loud music."], "a": "B"},
+ {"q": "What separates good performers from great ones, according to coaches?", "options": ["natural talent", "the discipline to train consistently", "expensive equipment", "luck on the day"], "a": "B"},
+ {"q": "What helps many musicians to deal with stage fright?", "options": ["taking medicine", "trust between band members", "performing alone", "avoiding rehearsals"], "a": "B"},
+ {"q": "What do sports psychologists say about burnout?", "options": ["It is less common than injury.", "It ends more promising careers than injury.", "It only affects musicians.", "It cannot be prevented."], "a": "B"}],
+"g1": {
+ "mcq": [
+  {"q": "I can't afford ______ a new bike this year.", "options": ["buying", "to buy", "buy"], "a": "B"},
+  {"q": "She avoids ______ heavy meals before a race.", "options": ["to eat", "eating", "eat"], "a": "B"},
+  {"q": "They agreed ______ every Saturday morning.", "options": ["training", "to train", "train"], "a": "B"},
+  {"q": "Would you mind ______ the window?", "options": ["opening", "to open", "open"], "a": "A"},
+  {"q": "He is looking forward to ______ in the final.", "options": ["play", "playing", "be playing"], "a": "B"}],
+ "error": [
+  {"s": "I enjoy to swim in the sea in summer.", "a": "I enjoy swimming in the sea in summer."},
+  {"s": "She decided joining a running club.", "a": "She decided to join a running club."},
+  {"s": "We're looking forward to see you at the match.", "a": "We're looking forward to seeing you at the match."},
+  {"s": "He suggested to go for a walk after lunch.", "a": "He suggested going for a walk after lunch."},
+  {"s": "They hope winning the championship next year.", "a": "They hope to win the championship next year."}],
+ "build": [
+  {"w": "practising / she / keeps / every / day", "a": "She keeps practising every day."},
+  {"w": "promised / help / me / he / to / train", "a": "He promised to help me train."},
+  {"w": "can't / waiting / stand / I / queues / in", "a": "I can't stand waiting in queues."},
+  {"w": "manage / did / to / you / finish / race / the / ?", "a": "Did you manage to finish the race?"}]},
+"g2": {
+ "title": "Phrasal verbs: separable and inseparable",
+ "text": ["A phrasal verb is a verb plus a particle (an adverb or preposition), and its meaning is often different from the meaning of the verb alone: work out (exercise), give up (stop), take up (start a hobby). Some phrasal verbs are intransitive and have no object: ‘I work out every morning’, ‘The crowd came alive’.",
+          "Transitive phrasal verbs take an object. Many are separable: the object can go before or after the particle – ‘She took up boxing’ or ‘She took boxing up’. But when the object is a pronoun (it, him, them), it must go between the verb and the particle: ‘She took it up’, never ‘She took up it’. Other phrasal verbs are inseparable, and the object always comes after the particle: ‘I'm looking after my brother’, ‘He got over his injury quickly’. A good dictionary shows which type a verb is."],
+ "table": [["Intransitive", "We warmed up before the race."], ["Separable + noun", "He gave up sugar. / He gave sugar up."], ["Separable + pronoun", "He gave it up."], ["Inseparable", "She got over her stage fright."]],
+ "mcq": [
+  {"q": "My trainer says I need to ______ before I start running.", "options": ["warm up", "warm it up", "warm up it"], "a": "A"},
+  {"q": "I used to play tennis, but I ______ last year.", "options": ["gave it up", "gave up it", "gave it"], "a": "A"},
+  {"q": "It took him months to ______ his knee injury.", "options": ["get it over", "get over", "get over it"], "a": "B"},
+  {"q": "She ______ yoga to help her relax.", "options": ["took up", "took off", "took on"], "a": "A"},
+  {"q": "Can you ______ my bag while I warm up?", "options": ["look after", "look it after", "look up"], "a": "A"}],
+ "error": [
+  {"s": "Those trainers are too old – throw away them.", "a": "Those trainers are too old – throw them away."},
+  {"s": "I took on running when I moved to Tashkent.", "a": "I took up running when I moved to Tashkent."},
+  {"s": "He's looking his little sister after today.", "a": "He's looking after his little sister today."},
+  {"s": "If you feel tired, don't give up it – rest and try again.", "a": "If you feel tired, don't give it up – rest and try again."},
+  {"s": "The match was called because of the rain off.", "a": "The match was called off because of the rain."}],
+ "build": [
+  {"w": "up / she / boxing / took / last / year", "a": "She took up boxing last year."},
+  {"w": "it / give / up / don't", "a": "Don't give it up."},
+  {"w": "work / out / I / every / morning", "a": "I work out every morning."},
+  {"w": "got / he / injury / over / his / quickly", "a": "He got over his injury quickly."}],
+ "transform": [
+  {"s": "She started playing tennis when she was six.", "k": "UP", "a": "She took up tennis when she was six."},
+  {"s": "The race was cancelled because of the storm.", "k": "OFF", "a": "The race was called off because of the storm."},
+  {"s": "He recovered from the flu in a few days.", "k": "OVER", "a": "He got over the flu in a few days."},
+  {"s": "I stopped eating sweets last month.", "k": "GAVE", "a": "I gave up eating sweets last month."}]}}

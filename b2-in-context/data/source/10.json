@@ -1,0 +1,178 @@
+{
+ "n": 10,
+ "topic": "Nothing But the Truth",
+ "title": "The Truth About Lying",
+ "warmup": [
+  "Do you think it's ever okay to tell a white lie? Why or why not?",
+  "Has a friend or family member ever lied to you? What happened, and how did you find out?",
+  "Who is the most honest person you know, and what makes them that way?",
+  "Have you ever kept a secret that was really hard to keep? How did it feel?",
+  "Do you find it easy to trust new people, or does it take you a long time?"
+ ],
+ "vocab": [
+  {
+   "term": "tell the truth",
+   "meaning": "to say exactly what happened, with nothing hidden or changed."
+  },
+  {
+   "term": "honest",
+   "meaning": "describes someone who doesn't lie or cheat, even when it would be easier to."
+  },
+  {
+   "term": "trust someone",
+   "meaning": "to feel confident that a person is telling the truth and won't let you down."
+  },
+  {
+   "term": "lie / tell a lie",
+   "meaning": "to say something you know is false in order to mislead someone."
+  },
+  {
+   "term": "a white lie",
+   "meaning": "a small, harmless lie, often told to be polite or avoid hurting someone."
+  },
+  {
+   "term": "keep a secret",
+   "meaning": "to not tell anyone information that someone else asked you to hide."
+  },
+  {
+   "term": "admit (to something)",
+   "meaning": "to finally agree, often unwillingly, that something is true."
+  },
+  {
+   "term": "deny",
+   "meaning": "to state firmly that something is not true, especially when accused of it."
+  },
+  {
+   "term": "claim",
+   "meaning": "to say that something is true without giving clear proof."
+  },
+  {
+   "term": "insist",
+   "meaning": "to keep firmly repeating something, even when other people doubt it."
+  },
+  {
+   "term": "come clean",
+   "meaning": "to finally admit the truth about something you had been hiding."
+  },
+  {
+   "term": "deceive someone",
+   "meaning": "to make someone believe something false, usually on purpose."
+  }
+ ],
+ "sample": "Honestly, yes — I think a white lie is sometimes kinder than the truth. Last month my friend asked if I liked her haircut, and I didn't, but I couldn't just tell the truth and hurt her. I didn't want to deceive her completely, so I just said it suited her personality. I'd never lie about something serious, though — if someone insists on knowing the real reason I'm upset, I'll admit it rather than deny everything. Small lies protect feelings; big lies break trust, and that's much harder to fix.",
+ "speaking": [
+  "Tell your partner about a time you had to decide whether to tell a white lie or the honest truth. What did you do? (try: white lie)",
+  "Describe someone who once broke your trust. What did they do? (try: trust)",
+  "Talk about a situation where you had to admit you were wrong, even though part of you wanted to deny it. (try: admit / deny)",
+  "Have you ever had to keep a secret that was hard to keep? Tell your partner about it, without revealing the actual secret! (try: keep a secret)"
+ ],
+ "article": [
+  "Ask people if they are honest, and almost everyone will say yes. Yet researchers who study communication estimate that the average adult tells at least one lie a day, and most of us do it so smoothly that we barely notice. Most of these are white lies — small, low-stakes untruths, like telling a colleague their presentation was great when it was merely adequate. We tell them not because we enjoy lying, but because we are trying, in a clumsy way, to protect other people's feelings, or our own.",
+  "The trouble starts when a habit of small dishonesty slides into something bigger. Psychologists who study deception point out that once someone gets away with a minor lie, the next one becomes easier to tell, and easier to justify. A partner who denies flirting with a coworker, a friend who claims they never received your message, an employee who insists a mistake was not their fault: these are the moments that really test a relationship, because they force the other person to decide whether to trust what they are hearing or quietly start checking the facts.",
+  "That decision matters, because trust, once damaged, is remarkably difficult to rebuild. Breaking someone's trust rarely happens through one dramatic betrayal; more often it happens through a string of small evasions that eventually add up. The colleague who has been caught out too many times, the friend who always has a convenient excuse: over time, people simply stop believing them, even when they are, for once, telling the truth. Studies on workplace behaviour suggest that teams recover faster from a single admitted error than from months of half-truths and blame-shifting, largely because a team that trusts its members can move on quickly, while one that does not spends its energy double-checking every claim instead of getting the work done.",
+  "There is, however, a more hopeful pattern. People who choose to come clean early, who admit a mistake before being confronted rather than waiting to be caught, are consistently seen as more trustworthy in the long run, not less. Owning up to something uncomfortable takes more courage than keeping a secret buried, but it tends to pay off: colleagues, friends, and partners forgive an honest confession far more easily than a lie discovered later. In the end, the research suggests something most of us already suspect: it is not the occasional slip that destroys trust, but what we do in the moment right after it."
+ ],
+ "article_q": [
+  "According to the article, why do people usually tell white lies?",
+  "What kind of pattern, according to psychologists, leads to a bigger breakdown of trust over time?",
+  "Why are people who \"come clean\" early generally seen as more trustworthy, according to the article?"
+ ],
+ "grammar_text": [
+  "When we report what someone said, we usually don't repeat their exact words — we use reported (indirect) speech instead. In reported statements, the reporting verb (say, tell, claim, admit, deny, insist) is often followed by \"that\" (which can be omitted), and the tense of the original sentence normally shifts one step back into the past: present simple becomes past simple, present perfect becomes past perfect, \"will\" becomes \"would,\" and so on. This is called backshift. Time and place expressions often change too: \"today\" becomes \"that day,\" \"tomorrow\" becomes \"the next day,\" and \"here\" becomes \"there.\"",
+  "Reported questions and commands follow different patterns. In a reported yes/no question, we use \"if\" or \"whether\" and switch back to normal statement word order, with no auxiliary do/does/did and no question mark: \"Are you lying to me?\" becomes \"She asked if I was lying to her.\" In a reported wh-question, the question word stays, but again the word order becomes that of a statement, not a question: \"Why did you deny it?\" becomes \"He asked why I had denied it.\" Reported commands and requests, meanwhile, use an infinitive after a verb like \"tell,\" \"ask,\" or \"order,\" rather than backshift: \"Tell me the truth!\" becomes \"She told him to tell her the truth.\"",
+  "Choosing the right reporting verb also changes the meaning we communicate. \"Claim\" suggests the speaker may be exaggerating or that the statement might not be true; \"admit\" shows the speaker is confessing something, often reluctantly; \"deny\" means the speaker says something is not true; and \"insist\" shows the speaker being firm, often repeating something despite other people's doubts. These verbs are especially useful in this unit's topic of honesty and lying, because they let us report not just what someone said, but how confidently or honestly they seemed to say it."
+ ],
+ "grammar_examples": [
+  "She admitted that she had lied about her age.",
+  "He denied taking the money, although everyone suspected him.",
+  "The manager insisted that the report was finished on time.",
+  "I asked her if she trusted her new colleague.",
+  "He claimed he had never seen the message.",
+  "The teacher told the students to tell the truth."
+ ],
+ "grammar_practice": [
+  "\"I didn't take your notebook,\" Tom said. → Tom denied ______________________.",
+  "\"I'll finish the project by Friday,\" Sarah said. → Sarah claimed ______________________.",
+  "\"Where were you last night?\" the officer asked me. → The officer asked me ______________________.",
+  "\"Please don't tell anyone,\" she said to me. → She asked me ______________________.",
+  "\"I really did send the email,\" he said. → He insisted ______________________.",
+  "\"Have you ever lied to your best friend?\" she asked him. → She asked him ______________________."
+ ],
+ "grammar_key": [
+  "Tom denied taking my notebook. (or: ...that he had taken my notebook.)",
+  "Sarah claimed that she would finish the project by Friday.",
+  "The officer asked me where I had been the night before.",
+  "She asked me not to tell anyone.",
+  "He insisted that he had sent the email.",
+  "She asked him if/whether he had ever lied to his best friend."
+ ],
+ "listening_intro": "You will hear two friends discussing one of them, Marcus, and a lie he told about where he'd been the night before.",
+ "script": [
+  [
+   "A",
+   "You look stressed. What's going on?"
+  ],
+  [
+   "B",
+   "It's Marcus. He told me he was working late again last night, but then Priya mentioned she saw him at the cinema with some friends. So he lied to me, basically."
+  ],
+  [
+   "A",
+   "Wait, are you sure? Maybe there's a simple explanation."
+  ],
+  [
+   "B",
+   "That's what I thought too, so I asked him about it directly. And he just denied the whole thing! He insisted he'd never even spoken to Priya that day."
+  ],
+  [
+   "A",
+   "Okay, that's a bit worse. So what did you say?"
+  ],
+  [
+   "B",
+   "I told him I didn't believe him, and honestly, I said it felt like he was trying to deceive me. He went quiet for a minute, and then he finally admitted he'd skipped the report he was supposed to finish and gone to the cinema instead."
+  ],
+  [
+   "A",
+   "So it wasn't really about you at all."
+  ],
+  [
+   "B",
+   "Exactly. He claimed he was embarrassed, not dishonest — that he panicked because he'd missed a deadline and didn't want to admit it. He said he was sorry and that he should have just come clean from the start."
+  ],
+  [
+   "A",
+   "Do you believe him now?"
+  ],
+  [
+   "B",
+   "Mostly, yes. It wasn't some huge betrayal, more like a small lie that spiralled out of control. But it still stung, you know? Even a white lie can break your trust a little, especially when someone keeps insisting it isn't true."
+  ],
+  [
+   "A",
+   "That's fair. Honestly, I think how someone reacts once they're caught matters more than the original mistake. At least he didn't keep denying it forever."
+  ],
+  [
+   "B",
+   "True. He promised he'd tell me the truth from now on, even when it's uncomfortable. We'll see if he actually keeps that promise."
+  ],
+  [
+   "A",
+   "Give him a chance. Everyone tells a white lie now and then — the real test is what happens next."
+  ]
+ ],
+ "listening_q": [
+  "What did Marcus originally tell Speaker B he was doing the night before? (short answer)",
+  "Who told Speaker B that she had actually seen Marcus at the cinema? (short answer)",
+  "When Speaker B first confronted Marcus about it, what did he do? a) admitted it immediately b) denied it c) told her the whole truth (multiple choice)",
+  "According to what Marcus finally admitted, why had he really gone to the cinema instead of working? (short answer)",
+  "Complete the sentence: Marcus promised he would tell the truth from now on, even when it's ______________. (gap-fill)"
+ ],
+ "listening_key": [
+  "He told her he was working late (again).",
+  "Priya.",
+  "b) denied it",
+  "He had skipped/avoided finishing a report and missed a deadline, and panicked because he was embarrassed about it.",
+  "uncomfortable"
+ ]
+}

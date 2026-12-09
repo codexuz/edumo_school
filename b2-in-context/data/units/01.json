@@ -1,0 +1,82 @@
+{"n": 1,
+"vocab_extra": [
+ {"uz": "kundalik tartib", "ex": ["My daily routine changed completely when I started university.", "Exercise is now a fixed part of her daily routine."]},
+ {"uz": "o‘rnidan turmoq", "ex": ["On Sundays I rarely get up before ten.", "He had to get up at 4 a.m. to catch the first train."]},
+ {"uz": "ishga/o‘qishga qatnamoq", "ex": ["Thousands of people commute into Tashkent from nearby towns.", "Her commute takes forty minutes by metro."]},
+ {"uz": "belgilangan soatlardagi ish", "ex": ["He left his nine-to-five job to open a small bakery.", "A nine-to-five job gives you stability, but little flexibility."]},
+ {"uz": "bir vaqtda bir necha ish qilmoq", "ex": ["Studies suggest that people who multitask make more mistakes.", "I can't multitask – I need to finish one thing first."]},
+ {"uz": "dam olish vaqti", "ex": ["Even busy managers need some downtime at the weekend.", "I spend my downtime reading or playing the guitar."]},
+ {"uz": "charchoqni chiqarmoq, bo‘shashmoq", "ex": ["A warm bath helps me unwind after work.", "We went to the mountains to unwind for a few days."]},
+ {"uz": "ishni keyinga surmoq", "ex": ["If you procrastinate, the essay will only get harder.", "I always procrastinate when a task feels too big."]},
+ {"uz": "ish va shaxsiy hayot muvozanati", "ex": ["Flexible hours have improved my work-life balance.", "Many young people choose jobs with a better work-life balance, even if the pay is lower."]},
+ {"uz": "chegara belgilamoq", "ex": ["It's important to set boundaries with colleagues who message you at night.", "Parents need to set boundaries for screen time."]},
+ {"uz": "holdan toyish (kuyib qolish)", "ex": ["After two years without a holiday, she was close to burnout.", "Regular breaks can help to prevent burnout."]},
+ {"uz": "odatlariga qattiq bog‘langan odam", "ex": ["My dad is a creature of habit – he has eaten the same breakfast for twenty years.", "As a creature of habit, I find moving house very stressful."]}],
+"vocab_gap": [
+ {"s": "I ______ for an hour each way, so I listen to podcasts on the train.", "a": "commute"},
+ {"s": "Instead of starting my essay, I tidied my room all evening. I always ______ when I'm stressed.", "a": "procrastinate"},
+ {"s": "She works from home, but she has learned to ______ and never answers emails after 6 p.m.", "a": "set boundaries"},
+ {"s": "Long hours and no holidays can easily lead to ______.", "a": "burnout"},
+ {"s": "On Friday evenings I like to ______ with a good film.", "a": "unwind"},
+ {"s": "He's a real ______: he always sits in the same seat on the bus.", "a": "creature of habit"}],
+"word_form": [
+ {"s": "Working long hours without rest can lead to physical ______.", "w": "EXHAUST", "a": "exhaustion"},
+ {"s": "His ______ to work late every day was not healthy.", "w": "WILLING", "a": "willingness"},
+ {"s": "Remote work offers more ______ than a traditional office job.", "w": "FLEXIBLE", "a": "flexibility"},
+ {"s": "Constant ______ from your phone make it hard to concentrate.", "w": "NOTIFY", "a": "notifications"},
+ {"s": "Many employees feel ______ when they cannot switch off from work.", "w": "STRESS", "a": "stressed"}],
+"collocations": [
+ {"q": "Try to ______ a healthy balance between work and rest.", "options": ["strike", "hit", "make"], "a": "A"},
+ {"q": "I need to ______ a break – I've been working for five hours.", "options": ["do", "take", "make"], "a": "B"},
+ {"q": "She has a very ______ schedule this week.", "options": ["packed", "full-up", "crowded"], "a": "A"},
+ {"q": "He finally ______ the habit of checking his phone in bed.", "options": ["broke", "cut", "stopped"], "a": "A"}],
+"reading_mcq": [
+ {"q": "What does the writer say about the traditional daily routine?", "options": ["It is becoming more popular.", "It was similar in many countries.", "It was created by technology companies.", "It always included remote work."], "a": "B"},
+ {"q": "According to the article, technology has", "options": ["given everyone more free time.", "made home and the office less separate.", "solved the problem of burnout.", "helped people to procrastinate less."], "a": "B"},
+ {"q": "Why is setting boundaries so hard, according to psychologists?", "options": ["Work culture often rewards the opposite.", "Apps make it impossible.", "Most people don't want free time.", "Managers forbid it."], "a": "A"},
+ {"q": "What is the writer's main conclusion?", "options": ["Everyone needs the same routine.", "Success should be measured in hours worked.", "A good balance depends on how we choose to use our free time.", "Shorter weeks make workers less productive."], "a": "C"}],
+"g1": {
+ "mcq": [
+  {"q": "When I lived in Samarkand, I ______ walk to school every day.", "options": ["used to", "am used to", "got used to"], "a": "A"},
+  {"q": "Don't worry about the noise – you'll soon ______ it.", "options": ["use to", "get used to", "used to"], "a": "B"},
+  {"q": "She ______ working at night, so the late shift doesn't bother her.", "options": ["is used to", "used to", "uses to"], "a": "A"},
+  {"q": "______ you use to play football at school?", "options": ["Were", "Did", "Do"], "a": "B"},
+  {"q": "It took me a long time to ______ driving on the left.", "options": ["be use to", "get used to", "use to"], "a": "B"}],
+ "error": [
+  {"s": "I use to drink a lot of coffee, but now I prefer tea.", "a": "I used to drink a lot of coffee, but now I prefer tea."},
+  {"s": "He is used to get up early because he's a baker.", "a": "He is used to getting up early because he's a baker."},
+  {"s": "We didn't used to have a car when I was a child.", "a": "We didn't use to have a car when I was a child."},
+  {"s": "Are you getting used to live in a big city?", "a": "Are you getting used to living in a big city?"},
+  {"s": "When she was young, she was used to play the piano every evening.", "a": "When she was young, she used to play the piano every evening."}],
+ "build": [
+  {"w": "used / to / I / commute / never / by / train", "a": "I never used to commute by train."},
+  {"w": "new / still / getting / she's / to / used / her / job", "a": "She's still getting used to her new job."},
+  {"w": "isn't / to / he / used / working / at / weekends", "a": "He isn't used to working at weekends."},
+  {"w": "did / use / to / you / live / near / here / ?", "a": "Did you use to live near here?"}]},
+"g2": {
+ "title": "Present simple and present continuous",
+ "text": ["We use the present simple for habits, routines and permanent situations: ‘I get up at seven’, ‘She works in a bank’. It often appears with frequency adverbs such as always, usually and rarely. We use the present continuous for actions happening now or around now, and for temporary situations: ‘I'm working from home this week’, ‘He's getting used to his new job’.",
+          "Some verbs describe states rather than actions – for example know, believe, prefer, own, need and seem. These state verbs are not normally used in the continuous: we say ‘I need a break’, not ‘I'm needing a break’. A few verbs, such as think and have, can be used in both forms with a change of meaning: ‘I think it's a good idea’ (an opinion) but ‘I'm thinking about changing jobs’ (a process). We can also use always with the present continuous to complain about an annoying habit: ‘He's always checking his phone!’"],
+ "table": [["Routine / permanent", "I commute by metro every day."], ["Temporary / now", "I'm taking the bus this month because the metro is closed."], ["State verb", "I prefer quiet evenings at home."], ["Annoying habit", "You're always interrupting me!"]],
+ "mcq": [
+  {"q": "This week I ______ from home because the office is being painted.", "options": ["work", "am working", "have work"], "a": "B"},
+  {"q": "She ______ to work at 7.30 every morning.", "options": ["is cycling", "cycles", "cycle"], "a": "B"},
+  {"q": "I ______ what you mean, but I don't agree.", "options": ["understand", "am understanding", "understands"], "a": "A"},
+  {"q": "We ______ about moving to the countryside next year.", "options": ["think", "are thinking", "thinks"], "a": "B"},
+  {"q": "Water ______ at 100 degrees Celsius.", "options": ["boils", "is boiling", "boil"], "a": "A"}],
+ "error": [
+  {"s": "I'm not knowing the answer to that question.", "a": "I don't know the answer to that question."},
+  {"s": "Look! The sun shines again.", "a": "Look! The sun is shining again."},
+  {"s": "She usually is taking the bus to work.", "a": "She usually takes the bus to work."},
+  {"s": "How often are you going to the gym?", "a": "How often do you go to the gym?"},
+  {"s": "At the moment he works on a big project, so he's very busy.", "a": "At the moment he is working on a big project, so he's very busy."}],
+ "build": [
+  {"w": "always / you / your / are / phone / checking", "a": "You are always checking your phone!"},
+  {"w": "does / what / usually / at / weekends / do / she", "a": "What does she usually do at weekends?"},
+  {"w": "staying / we / with / are / friends / this / week", "a": "We are staying with friends this week."},
+  {"w": "don't / I / believe / story / his", "a": "I don't believe his story."}],
+ "transform": [
+  {"s": "Working at night is normal for me now.", "k": "USED", "a": "I am used to working at night now."},
+  {"s": "It's my habit to walk to work.", "k": "USUALLY", "a": "I usually walk to work."},
+  {"s": "Mark is living with his parents for now.", "k": "MOMENT", "a": "Mark is living with his parents at the moment."},
+  {"s": "In the past, she didn't enjoy cooking.", "k": "USE", "a": "She didn't use to enjoy cooking."}]}}

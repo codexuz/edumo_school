@@ -1,0 +1,190 @@
+{
+ "n": 6,
+ "topic": "Relative Relationships",
+ "title": "Blood, Bonds & Best Friends",
+ "warmup": [
+  "Who are you closest to in your family, and why do you think that is?",
+  "Do you have any siblings? What's your relationship with them like today?",
+  "Have you ever fallen out with a close friend? What happened, and how did it end?",
+  "What do you think makes a family \"close-knit\"?",
+  "Is there someone you can always confide in? Who is it, and why do you trust them so much?"
+ ],
+ "vocab": [
+  {
+   "term": "get on well with somebody",
+   "meaning": "to have a friendly, easy relationship with someone"
+  },
+  {
+   "term": "sibling",
+   "meaning": "a brother or sister"
+  },
+  {
+   "term": "close-knit",
+   "meaning": "(of a family or group) very close, supportive, and united"
+  },
+  {
+   "term": "fall out with somebody",
+   "meaning": "to have an argument that damages your relationship with someone"
+  },
+  {
+   "term": "make up (with someone)",
+   "meaning": "to become friends again after an argument"
+  },
+  {
+   "term": "in-laws",
+   "meaning": "the family you gain through marriage, such as your partner's parents"
+  },
+  {
+   "term": "see eye to eye (with somebody)",
+   "meaning": "to agree with someone and share the same opinion"
+  },
+  {
+   "term": "drift apart",
+   "meaning": "to gradually become less close to someone over time, often for no single reason"
+  },
+  {
+   "term": "confide in somebody",
+   "meaning": "to share a secret or personal worry with someone you trust"
+  },
+  {
+   "term": "hold a grudge",
+   "meaning": "to stay resentful about something long after it happened"
+  },
+  {
+   "term": "bond (with somebody)",
+   "meaning": "to form a close emotional connection with someone"
+  },
+  {
+   "term": "estranged",
+   "meaning": "no longer speaking to or in contact with a family member, usually after serious conflict"
+  }
+ ],
+ "sample": "I'd say I'm closest to my younger brother — as siblings go, we've always got on well with each other. We grew up in a pretty close-knit family, so we never really drifted apart the way some brothers do. We've fallen out a couple of times, mostly over silly things, but we always make up within a day. He's the one person I confide in when something's actually bothering me, and even when we don't see eye to eye, neither of us holds a grudge.",
+ "speaking": [
+  "Describe a time you fell out with someone close to you and later made up. What happened, and how did you resolve it? (try: fall out, make up)",
+  "Think about your extended family. Would you describe it as close-knit? Why or why not? (try: close-knit)",
+  "Talk about someone you can always rely on for support. What makes them so easy to trust? (try: confide in)",
+  "Do you know anyone who has become estranged from a family member, or who has drifted apart from an old friend? What do you think caused it? (try: estranged / drift apart)"
+ ],
+ "article": [
+  "Ask people what makes a family or a friendship last, and most will struggle to give a straight answer. Yet the patterns are strikingly consistent. Psychologists who study close-knit families point to one recurring feature: members make time for each other, even when life gets busy, and they treat small rituals — a weekly call, a shared meal — as non-negotiable. Siblings who get on well with each other as adults, for instance, usually report having stayed in regular contact through their twenties and thirties, the very years when careers, distance, and new relationships pull people in different directions.",
+  "Friendships, meanwhile, follow a more unpredictable path. Two people can meet, bond almost instantly, and become inseparable for a decade, only to drift apart once one of them moves city, changes jobs, or starts a family. This isn't necessarily anyone's fault; it's often simply what happens when the shared routines that used to hold two people together quietly disappear. Other friendships end more dramatically. A single argument can cause two people to fall out so badly that they stop speaking altogether — though, encouragingly, research suggests that most adults eventually find a way to make up, even if it takes years and an awkward first phone call.",
+  "Family relationships bring their own complications, particularly once marriage enters the picture. Learning to see eye to eye with your in-laws is rarely instant; it tends to develop slowly, through shared meals, small kindnesses, and the occasional compromise over where to spend the holidays. Not every relationship survives this adjustment, however. Some family members become genuinely estranged, cutting off contact for years, usually after a conflict that was never properly resolved and that both sides quietly agreed never to mention again. Therapists note that the people involved often hold a grudge long after the original disagreement has been forgotten by everyone else.",
+  "What seems to separate relationships that last from those that quietly fade is not the absence of conflict — disagreements are inevitable in any close relationship — but the willingness to repair the damage afterwards. The friends and family members people describe as truly irreplaceable are rarely the ones they've never argued with. They're the ones they can still confide in at 2 a.m., the ones who, whatever has happened between them, keep choosing to stay close. It's an unglamorous kind of loyalty, but it's the one that lasts longest."
+ ],
+ "article_q": [
+  "According to the article, what is one common feature of close-knit families?",
+  "Why do many friendships end through \"drifting apart\" rather than a dramatic argument?",
+  "What, according to the article, really separates relationships that last from those that fade?"
+ ],
+ "grammar_text": [
+  "A relative clause adds extra information about a noun using a relative pronoun — who, which, that, whose, where, or when. English has two very different types of relative clause, and mixing them up is one of the most common mistakes at this level.",
+  "A defining relative clause tells us exactly which person or thing we mean; without it, the sentence would be unclear or incomplete. It contains essential information, so it is never separated from the main clause by commas. Use who or that for people, which or that for things, whose for possession, where for places, and when for times: \"The friend who lends you money without asking questions is a friend worth keeping.\" Here, if we removed the relative clause, we wouldn't know which friend the sentence is about. In informal speech and writing, the pronoun can often be dropped when it is the object of the clause: \"The man (that) I confided in turned out to be my cousin's husband.\"",
+  "A non-defining relative clause simply adds extra, non-essential information about someone or something already clearly identified — often a specific person's name. Because this information could be removed without losing the sentence's core meaning, it is always separated from the rest of the sentence by commas. Only who, which, whose, where, and when are used here — never that — and the pronoun can never be omitted: \"My sister, who lives in Canada, calls our grandmother every Sunday.\" Remove the clause and a complete, meaningful sentence remains: \"My sister calls our grandmother every Sunday.\" The comma is the clearest signal of the difference — read a sentence aloud, and if you'd naturally pause, it's probably non-defining."
+ ],
+ "grammar_examples": [
+  "The neighbour who used to babysit me is now one of my closest friends.",
+  "My cousin, whose parents divorced when she was young, has always been close to her stepmother.",
+  "I still remember the year when my grandparents celebrated fifty years of marriage.",
+  "We finally visited the house where my parents first met.",
+  "Her brother, who she hasn't spoken to in years, sent her a birthday message last week.",
+  "The friends that stick by you during hard times are the ones worth keeping."
+ ],
+ "grammar_practice": [
+  "Complete the sentence with the correct relative pronoun: My aunt, ______ husband is a doctor, lives just outside the city.",
+  "Complete the sentence with the correct relative pronoun: The café ______ we used to meet every Friday has just closed down.",
+  "Combine the two sentences into one, using a relative clause: \"My brother lives in Berlin. He hasn't visited us in two years.\"",
+  "Punctuate this sentence correctly, adding commas if necessary: \"My best friend who I've known since kindergarten is getting married next month.\"",
+  "Decide whether the relative clause below is defining or non-defining, and punctuate it correctly: \"The relative that lent me the money was actually my uncle not my father.\"",
+  "Complete the sentence with a suitable relative pronoun: I'll never forget the day ______ my parents finally made up after years of not speaking."
+ ],
+ "grammar_key": [
+  "whose",
+  "where",
+  "My brother, who lives in Berlin, hasn't visited us in two years.",
+  "My best friend, who I've known since kindergarten, is getting married next month. (Non-defining clause — it adds extra information about a specific person, so it needs commas.)",
+  "Defining — no commas around the clause: \"The relative that lent me the money was actually my uncle, not my father.\" (The clause \"that lent me the money\" identifies which relative, so it is essential and takes no commas; the comma before \"not my father\" is unrelated — it just marks a contrast.)",
+  "when"
+ ],
+ "listening_intro": "You will hear two friends, Maya and Tom, catching up over coffee and talking about a family wedding Maya recently attended.",
+ "script": [
+  [
+   "A",
+   "Maya, how was the wedding? You said your cousin was getting married."
+  ],
+  [
+   "B",
+   "It was actually really lovely, but a bit emotional too. My whole family was there — even relatives I hadn't seen in years."
+  ],
+  [
+   "A",
+   "Oh wow. Did that include the aunt you mentioned once, the one you'd fallen out with?"
+  ],
+  [
+   "B",
+   "Aunt Rosa, yeah. We hadn't spoken properly since my grandmother's funeral, honestly. There was some argument about the old family house that nobody ever really resolved."
+  ],
+  [
+   "A",
+   "So what happened at the wedding?"
+  ],
+  [
+   "B",
+   "We ended up sitting at the same table, which my mum probably arranged on purpose. At first it was awkward, but by the end of the night we were actually laughing about old memories."
+  ],
+  [
+   "A",
+   "So you made up?"
+  ],
+  [
+   "B",
+   "More or less. We're not close-knit again overnight, but we agreed to call each other more. It's strange — we used to get on so well when I was a kid."
+  ],
+  [
+   "A",
+   "What changed?"
+  ],
+  [
+   "B",
+   "Honestly, I think we just drifted apart. She moved abroad, I got busy with work, and neither of us made the effort. Then the argument happened, and it became easier to just avoid each other."
+  ],
+  [
+   "A",
+   "That happens more than people admit."
+  ],
+  [
+   "B",
+   "Definitely. My cousin, the one who got married, actually gave a speech about it — about how families don't need to see eye to eye on everything, they just need to keep showing up for each other."
+  ],
+  [
+   "A",
+   "That's a nice way to put it."
+  ],
+  [
+   "B",
+   "It really was. Half the room was in tears, including my dad, who never cries."
+  ],
+  [
+   "A",
+   "Are you going to keep in touch with Aunt Rosa now?"
+  ],
+  [
+   "B",
+   "I hope so. We exchanged numbers again, and she said I could confide in her anytime, like I used to. We'll see. I don't want to hold a grudge over something so old."
+  ]
+ ],
+ "listening_q": [
+  "Why hadn't Maya spoken to Aunt Rosa in years? a) They live in different countries b) They had an unresolved argument about a house c) Aunt Rosa didn't attend family events",
+  "Where did Maya and Aunt Rosa end up sitting at the wedding, and why?",
+  "Complete the sentence: Maya says she and Aunt Rosa didn't fall out on purpose — they simply ______ apart over time.",
+  "What did Maya's cousin say in his/her wedding speech about families?",
+  "True or False: By the end of the conversation, Maya says she wants to hold a grudge against Aunt Rosa."
+ ],
+ "listening_key": [
+  "b) They had an unresolved argument about a house",
+  "At the same table — Maya's mum had probably arranged it on purpose.",
+  "drifted",
+  "That families don't need to see eye to eye on everything; they just need to keep showing up for each other.",
+  "False — she says she doesn't want to hold a grudge over something so old."
+ ]
+}

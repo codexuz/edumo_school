@@ -1,0 +1,186 @@
+{
+ "n": 3,
+ "topic": "A Change for the Better?",
+ "title": "Progress on Trial",
+ "warmup": [
+  "What's one piece of technology you use every day and couldn't live without?",
+  "Do you think life was simpler before smartphones and the internet? Why or why not?",
+  "How do you usually decide whether to buy the latest gadget or stick with what you already have?",
+  "Has a new piece of technology ever made your life more complicated instead of easier?",
+  "What technological change do you think will have the biggest impact on the world in the next ten years?"
+ ],
+ "vocab": [
+  {
+   "term": "gadget",
+   "meaning": "a small device or tool, especially an electronic one, that does something useful or interesting."
+  },
+  {
+   "term": "upgrade",
+   "meaning": "a new, improved version of a product, or the act of getting one."
+  },
+  {
+   "term": "convenient",
+   "meaning": "easy to use, or saving you time and effort."
+  },
+  {
+   "term": "user-friendly",
+   "meaning": "easy for anyone to use, even without special training."
+  },
+  {
+   "term": "keep up with",
+   "meaning": "to stay at the same speed or level as something that is changing quickly."
+  },
+  {
+   "term": "outdated",
+   "meaning": "no longer modern or useful, because something newer has replaced it."
+  },
+  {
+   "term": "drawback",
+   "meaning": "a disadvantage or negative aspect of something."
+  },
+  {
+   "term": "cutting-edge",
+   "meaning": "using the newest and most advanced technology or ideas available."
+  },
+  {
+   "term": "breakthrough",
+   "meaning": "an important discovery or achievement that solves a problem or opens up new possibilities."
+  },
+  {
+   "term": "streamline",
+   "meaning": "to make a process simpler, faster, or more efficient."
+  },
+  {
+   "term": "artificial intelligence (AI)",
+   "meaning": "computer technology designed to perform tasks that normally require human intelligence."
+  },
+  {
+   "term": "obsolete",
+   "meaning": "no longer used or needed because something better now exists."
+  }
+ ],
+ "sample": "Honestly, my phone is the one gadget I couldn't live without. I got the latest upgrade last year, and it's so user-friendly that even my parents can use it. It's incredibly convenient for banking, maps, and messaging friends abroad. The only real drawback is that it makes it hard to keep up with work emails and switch off. Still, without it I'd probably feel completely outdated, so I guess the breakthrough in mobile technology has genuinely changed how I live.",
+ "speaking": [
+  "Describe a time when a new app or device made a task much easier for you. (try: streamline)",
+  "Talk about a piece of technology that felt exciting when it first came out but now seems old. (try: cutting-edge / obsolete)",
+  "Do you find it easy to keep up with new technology, or do you often feel left behind? Explain. (try: keep up with)",
+  "What's one downside of relying on artificial intelligence in everyday life? (try: drawback / artificial intelligence)"
+ ],
+ "article": [
+  "Every generation likes to believe it is living through unprecedented change, but for those of us watching software updates roll out weekly and new gadgets appear before the last one is even unwrapped, the feeling is impossible to ignore. Even people who consider themselves fairly tech-savvy admit to feeling a step behind. A smartphone bought two years ago can already seem clunky next to this year's upgrade, and what was once cutting-edge now looks almost quaint. The question worth asking is not whether technology is changing fast — clearly it is — but whether all of this change actually makes life better.",
+  "In many ways, the case for progress is easy to make. Apps that once required a trip to the bank or a phone call to a company have become so user-friendly that a ten-year-old can manage them. Genuine breakthroughs in medicine, transport, and communication have made daily tasks faster and safer, and processes that used to take hours have been streamlined into a few taps on a screen. Artificial intelligence now drafts emails, translates conversations in real time, and predicts traffic before we've left the house — tasks that would have sounded like science fiction only twenty years ago. For most people, most of the time, these tools genuinely are more convenient than what came before.",
+  "Yet progress has a price, and it is not only financial. The same speed that makes new devices exciting also makes older ones feel outdated almost overnight, encouraging people to throw away perfectly functional products long before they actually stop working. Trying to keep up with every new release can leave anyone feeling permanently behind, chasing a version of \"current\" that keeps moving. There is also a quieter drawback: as more decisions are handed to algorithms, we risk losing the patience — and the skills — needed to do things the slower, more human way. A skill that isn't practised can quietly become obsolete, even when the person who owns it hasn't changed at all.",
+  "Perhaps the fairest conclusion is that technology itself is neutral; it is our relationship with it that decides whether change counts as improvement. In that sense, asking whether a new gadget is truly an improvement matters more than simply asking whether it is new. A device is only as good as the habits it creates, and progress is only \"better\" when we choose, deliberately, what to keep and what to leave behind."
+ ],
+ "article_q": [
+  "According to the article, what is one example of a genuine breakthrough mentioned, and what field does it belong to?",
+  "What \"quieter drawback\" of relying on algorithms does the writer describe?",
+  "What does the writer say ultimately decides whether technological change counts as real improvement?"
+ ],
+ "grammar_text": [
+  "When we talk about progress and change, we constantly compare one thing to another — an old phone to a new one, life today to life ten years ago. Short adjectives (one syllable, or two ending in -y) usually add -er/-est (fast → faster → the fastest; easy → easier → the easiest), while longer adjectives use more/most (convenient → more convenient → the most convenient). To say two things are equal, we use as + adjective + as (This app is as reliable as the old one), and to say they are not equal, not as...as (It isn't as complicated as it looks). We can also soften or strengthen a comparison with expressions of degree: much/far/a lot better, slightly/a little faster, or by far the most useful — these words show *how big* the difference is, not just that a difference exists.",
+  "Two structures are especially useful for describing ongoing change. First, a double comparative shows that two things increase or decrease together: The + comparative..., the + comparative... (The cheaper the technology becomes, the faster people adopt it). Second, remember that superlatives almost always take the (This is the most advanced model on the market), because a superlative points to one specific, unique item within a group.",
+  "Articles follow their own logic in this topic area. We use a/an for a single, non-specific example of something countable — a new gadget, an upgrade, a breakthrough — especially the first time we mention it. We use the once something has already been mentioned, or when there is only one of it in context — the internet, the technology industry, the app I told you about. Uncountable or general ideas like technology, progress, and change usually take no article at all when we speak generally (Technology is evolving quickly), but the appears when we narrow the idea down to something specific (the technology behind this device)."
+ ],
+ "grammar_examples": [
+  "Smartphones today are far more powerful than the models we had ten years ago.",
+  "Working from home isn't as stressful as commuting to an office every day used to be.",
+  "Of all the recent breakthroughs in medicine, this vaccine is by far the most important.",
+  "The more convenient an app is, the faster people tend to trust it.",
+  "This year's upgrade is only slightly better than last year's model, not a completely different product.",
+  "The internet is now as essential as electricity was a century ago."
+ ],
+ "grammar_practice": [
+  "New apps are usually ______ (easy) to use than the ones we had five years ago.",
+  "Of all the gadgets I own, my smartphone is ______ (useful) one.",
+  "Rearrange to make a sentence meaning the two things are equal: reliable / as / streaming services / used to be / during peak hours / aren't / as / they.",
+  "Fill in the correct article (a/an/the/— for no article): I bought ___ new laptop last month, but ___ battery life is disappointing.",
+  "Rewrite using \"the...the...\": When technology becomes simpler, more people use it.",
+  "This update is only ______ (a little) different from the last one — nothing to get excited about."
+ ],
+ "grammar_key": [
+  "easier",
+  "the most useful",
+  "Streaming services aren't as reliable as they used to be during peak hours.",
+  "a; the",
+  "The simpler technology becomes, the more people use it.",
+  "a little"
+ ],
+ "listening_intro": "You will hear two friends, Maya (Speaker A) and Tom (Speaker B), discussing whether Tom should buy a new smart speaker.",
+ "script": [
+  [
+   "A",
+   "Have you decided yet? Are you getting the smart speaker or not?"
+  ],
+  [
+   "B",
+   "I honestly don't know. Part of me wants the upgrade — my current speaker feels so outdated now, and this new one is supposed to be way more user-friendly."
+  ],
+  [
+   "A",
+   "What's stopping you, then?"
+  ],
+  [
+   "B",
+   "The price, mostly. It's almost double what I paid for my last one. And I'm not totally convinced I need something quite that cutting-edge."
+  ],
+  [
+   "A",
+   "Fair enough. What would you actually use it for?"
+  ],
+  [
+   "B",
+   "Mainly the lights and the heating. Right now I have to control everything separately, which is annoying. This one promises to streamline all of it into a single app."
+  ],
+  [
+   "A",
+   "That does sound convenient. Any drawbacks?"
+  ],
+  [
+   "B",
+   "A few reviews mention that the voice recognition isn't perfect yet — it sometimes misunderstands simple commands. And a couple of people said the setup process was more complicated than expected."
+  ],
+  [
+   "A",
+   "Hmm. Would you say it's a genuine breakthrough, or just marketing?"
+  ],
+  [
+   "B",
+   "Somewhere in between, I think. It's not artificial intelligence reinventing the wheel, but it is noticeably smarter than what came before."
+  ],
+  [
+   "A",
+   "If you don't buy it now, will the old one become completely obsolete?"
+  ],
+  [
+   "B",
+   "Not immediately, no. It still works fine — it's just slower. I suppose the real question is whether I want to keep up with every new release or just wait until this generation goes on sale."
+  ],
+  [
+   "A",
+   "That's probably the smarter move, financially at least."
+  ],
+  [
+   "B",
+   "Exactly. I'll wait for the price to drop and see what people say after a few months of actual use."
+  ],
+  [
+   "A",
+   "Sounds like a plan."
+  ]
+ ],
+ "listening_q": [
+  "What two things does Tom currently control separately at home?",
+  "What is the main reason Tom hasn't bought the new speaker yet? A) He dislikes the design B) The price C) His old one is broken D) Maya told him not to",
+  "Gap-fill: According to the reviews, the voice recognition sometimes ______ simple commands.",
+  "Does Tom think the new speaker is a genuine breakthrough, or something closer to marketing? Answer in a short phrase.",
+  "What does Tom decide to do at the end of the conversation? A) Buy the speaker immediately B) Wait for the price to drop C) Keep using the old one forever D) Ask Maya to buy it for him"
+ ],
+ "listening_key": [
+  "The lights and the heating.",
+  "B) The price",
+  "misunderstands",
+  "Somewhere in between / not a full breakthrough, but noticeably smarter than before.",
+  "B) Wait for the price to drop"
+ ]
+}

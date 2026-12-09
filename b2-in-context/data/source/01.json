@@ -1,0 +1,182 @@
+{
+ "n": 1,
+ "topic": "Lifestyle",
+ "title": "The Balancing Act",
+ "warmup": [
+  "What time do you usually get up on a weekday, and does that change at the weekend?",
+  "Would you describe yourself as more of a morning person or a night owl?",
+  "What's one habit in your daily routine that you'd like to change?",
+  "How do you usually unwind after a stressful day?",
+  "Do you think you currently have a good work-life balance? Why or why not?"
+ ],
+ "vocab": [
+  {
+   "term": "daily routine",
+   "meaning": "the usual series of things you do every day, in more or less the same order"
+  },
+  {
+   "term": "get up",
+   "meaning": "to leave your bed after waking up"
+  },
+  {
+   "term": "commute",
+   "meaning": "to travel regularly between your home and your place of work or study"
+  },
+  {
+   "term": "nine-to-five job",
+   "meaning": "a job with fixed, regular office hours, typically Monday to Friday"
+  },
+  {
+   "term": "multitask",
+   "meaning": "to do several tasks at the same time"
+  },
+  {
+   "term": "downtime",
+   "meaning": "free time when you can rest and do nothing productive"
+  },
+  {
+   "term": "unwind",
+   "meaning": "to relax gradually after a period of stress or hard work"
+  },
+  {
+   "term": "procrastinate",
+   "meaning": "to keep delaying something you should be doing"
+  },
+  {
+   "term": "work-life balance",
+   "meaning": "a healthy division of time and energy between your job and your personal life"
+  },
+  {
+   "term": "set boundaries",
+   "meaning": "to make clear rules about what you will and won't accept, especially between work and free time"
+  },
+  {
+   "term": "burnout",
+   "meaning": "a state of complete physical and mental exhaustion caused by long-term stress"
+  },
+  {
+   "term": "creature of habit",
+   "meaning": "someone who likes routine and dislikes changing the way they do things"
+  }
+ ],
+ "sample": "Honestly, my daily routine is pretty predictable — I get up early, and because I commute almost an hour each way to my nine-to-five job, I try to multitask during that time, answering emails or listening to podcasts. By evening I'm exhausted, so I make sure to protect some downtime to unwind, usually just reading or going for a walk. I used to ignore my work-life balance completely, but now I try to set boundaries and switch my phone off after seven.",
+ "speaking": [
+  "Describe your typical daily routine from the moment you wake up to the moment you leave for work or school. (try: daily routine)",
+  "Tell your partner about a time you felt total exhaustion from your job. What caused it and how did you recover? (try: burnout)",
+  "Are you a creature of habit, or do you like to change your routine often? Give examples. (try: creature of habit)",
+  "What limits do you think people should set between work and personal life, and why? (try: set boundaries)"
+ ],
+ "article": [
+  "For most of the twentieth century, a daily routine looked remarkably similar from one country to the next: get up, commute to a nine-to-five job, come home exhausted, sleep, repeat. Today, that model is quietly falling apart. Remote work, four-day weeks and a generation less willing to sacrifice everything for a paycheck have forced companies and individuals alike to ask a simple question: what does a good work-life balance actually look like?",
+  "For many people, the honest answer is that they don't have one yet. Constant email notifications, video calls that bleed into dinner time, and the pressure to multitask across five browser tabs at once have pushed workers toward burnout at rates doctors describe as alarming. Ironically, the same technology that promised to free up our evenings has often done the opposite, blurring the line between the office and the living room until neither space feels fully our own. Some people cope by trying to do everything faster; others simply procrastinate, putting off the tasks that feel overwhelming until the deadline is impossible to ignore.",
+  "Psychologists increasingly argue that the solution isn't better time-management apps but clearer limits. Learning to set boundaries — switching off notifications after six, refusing to answer messages on weekends — sounds simple, yet it is one of the hardest habits to build, precisely because so much of modern work culture quietly rewards the opposite. Protecting genuine downtime, time with no agenda at all, has become almost an act of rebellion. Whether you unwind by running, cooking or simply staring at a wall, researchers say the brain needs unstructured rest to recover from a demanding day. And while some of us are natural creatures of habit who thrive on repetition, others need variety to stay motivated, which is exactly why no single formula for balance works for everyone.",
+  "What is emerging instead is a more personal definition of success: not the number of hours logged, but whether your days actually feel liveable. Companies experimenting with shorter weeks report that employees return more focused, not less productive, once they stop treating exhaustion as a badge of honour. Perhaps the real shift isn't in how many hours we work, but in how deliberately we choose to spend the ones we don't. That, more than any productivity hack, may be the most useful skill of the decade."
+ ],
+ "article_q": [
+  "According to the article, what has pushed workers toward burnout, even though technology promised to give them more free time?",
+  "What examples does the article give of \"setting boundaries\" at work?",
+  "What do companies experimenting with shorter work weeks report about their employees?"
+ ],
+ "grammar_text": [
+  "We use used to + infinitive to talk about past habits or states that are no longer true — actions we repeated regularly in the past, or situations that existed then but don't now. For example, \"I used to get up at six every day\" means this was a repeated action in the past that has since stopped. This structure only exists in the past; there is no present form \"I use to.\" It is completely different from the two structures below, which are not about repeated past actions at all, but about how familiar or comfortable someone feels with something.",
+  "Be used to + noun/gerund (-ing) describes a state of familiarity — something no longer feels strange or difficult because you have experience of it. \"She's used to working night shifts\" means night shifts don't bother her anymore; she is accustomed to them. Because it describes a state, \"be\" can appear in any tense: was used to, is used to, will be used to.",
+  "Get used to + noun/gerund (-ing) describes the process of becoming familiar with something — the change from finding it strange to finding it normal. \"I'm still getting used to my new schedule\" means the adjustment isn't finished yet; it's happening gradually. Learners often confuse these three structures because they look similar on paper. The key is the grammar that follows: \"used to\" is followed by a base verb and refers only to the past, while \"be/get used to\" is followed by a noun or an -ing form and can refer to any point in time."
+ ],
+ "grammar_examples": [
+  "I used to commute two hours a day before I started working from home.",
+  "After six months in the new job, she's finally used to waking up before dawn.",
+  "It took me weeks to get used to the noise of city traffic after living in the countryside.",
+  "We didn't use to eat dinner together, but now it's part of our daily routine.",
+  "He's getting used to the freelance lifestyle, even though the irregular income still worries him.",
+  "They used to be creatures of habit, but travelling for work has completely changed that."
+ ],
+ "grammar_practice": [
+  "My grandfather __________ (get up) at five every morning when he was a farmer, but now he sleeps until eight.",
+  "I've lived in this city for ten years, so I __________ (be / used to) the traffic noise now — I barely notice it.",
+  "Rewrite using \"get used to\": \"At first, working from home felt strange, but after a few months it felt completely normal.\" → I ______________________.",
+  "Choose the correct form: When I was a student, I ___________ (used to / am used to) stay up all night studying.",
+  "Complete with a negative structure: We ______________ (use to) go out much before we had children, but now we try to see friends every weekend.",
+  "Rewrite: \"Waking up at 5 a.m. for training still feels strange to the new athlete.\" → The new athlete _____________________ (not / used to)."
+ ],
+ "grammar_key": [
+  "used to get up",
+  "am used to",
+  "got used to working from home (e.g. \"I got used to working from home after a few months.\")",
+  "used to",
+  "didn't use to",
+  "isn't used to waking up at 5 a.m. for training"
+ ],
+ "listening_intro": "You will hear two old friends, Leo and Maya, catching up about how their daily lives have changed over the past year.",
+ "script": [
+  [
+   "A",
+   "Maya! It's been ages. How's city life treating you?"
+  ],
+  [
+   "B",
+   "Honestly, I don't live in the city anymore — we moved to my partner's hometown about eight months ago."
+  ],
+  [
+   "A",
+   "Wait, really? I remember you used to say you'd never leave the city, that you were a total creature of habit."
+  ],
+  [
+   "B",
+   "I know, I know. But my old routine was killing me. I used to commute almost two hours each way to my nine-to-five job, and by the time I got home I had zero energy for anything else."
+  ],
+  [
+   "A",
+   "So how are you finding it now?"
+  ],
+  [
+   "B",
+   "It took a while to get used to the quiet, honestly. The first few weeks I couldn't sleep — I wasn't used to how silent it was at night. But now I'm used to it, and I actually can't imagine going back."
+  ],
+  [
+   "A",
+   "What about work? Are you still doing the same job?"
+  ],
+  [
+   "B",
+   "Same company, but fully remote now. I've had to learn to set boundaries, though, because when your office is your kitchen table, it's easy to just keep working."
+  ],
+  [
+   "A",
+   "I get that. I still struggle with work-life balance, if I'm honest. I multitask constantly and I think I'm heading straight for burnout."
+  ],
+  [
+   "B",
+   "You should protect some real downtime. Even twenty minutes to unwind before bed makes a difference."
+  ],
+  [
+   "A",
+   "Easier said than done when you're used to being busy all the time."
+  ],
+  [
+   "B",
+   "True. But trust me, once you get used to slowing down, you won't want to go back either."
+  ],
+  [
+   "A",
+   "Maybe I need a change of pace too."
+  ],
+  [
+   "B",
+   "Come visit. You might get used to the quiet faster than you think."
+  ]
+ ],
+ "listening_q": [
+  "Multiple choice: How long was Maya's old commute to work? a) 20 minutes b) almost an hour c) almost two hours each way",
+  "Short answer: What was the first thing Maya found difficult about her new home?",
+  "Gap-fill: Maya says, \"I've had to learn to __________, because when your office is your kitchen table, it's easy to just keep working.\"",
+  "True or False: Leo says he already has a good work-life balance.",
+  "Short answer: According to Maya, what does she suggest Leo do in order to unwind?"
+ ],
+ "listening_key": [
+  "c) almost two hours each way",
+  "The quiet/silence at night — she wasn't used to how silent it was",
+  "set boundaries",
+  "False — he says he struggles with work-life balance and feels close to burnout",
+  "Protect some real downtime, even just twenty minutes before bed, to unwind"
+ ]
+}
