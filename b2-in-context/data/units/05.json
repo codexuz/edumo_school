@@ -1,0 +1,82 @@
+{"n": 5,
+"vocab_extra": [
+ {"uz": "to‘liq / to‘liqsiz stavkali", "ex": ["She works part-time while she studies at university.", "After the baby was born, he went back to full-time work."]},
+ {"uz": "smena", "ex": ["Nurses often work twelve-hour shifts.", "I'm on the early shift this week, so I start at six."]},
+ {"uz": "kiyinish qoidasi", "ex": ["The bank has a strict dress code: suits and ties.", "Our office has no dress code, so I wear jeans."]},
+ {"uz": "topshirish muddati", "ex": ["The deadline for applications is Friday at noon.", "I work best when a deadline is close."]},
+ {"uz": "dam olish kuni (ishdan bo‘sh kun)", "ex": ["I'm taking a day off to move house.", "What do you usually do on your day off?"]},
+ {"uz": "qo‘shimcha ish vaqti", "ex": ["He did ten hours of overtime last week.", "Is overtime paid at your company?"]},
+ {"uz": "qattiq / erkin (qoidalar)", "ex": ["Our manager is strict about being on time.", "The atmosphere in the new office is much more relaxed."]},
+ {"uz": "… ga mas’ul", "ex": ["Who is in charge of the new project?", "She was put in charge of twenty staff."]},
+ {"uz": "ish joyi qoidalari (siyosati)", "ex": ["The company changed its workplace policy on working from home.", "Read the workplace policy before your first day."]},
+ {"uz": "majburiy", "ex": ["Safety training is compulsory for all new staff.", "Wearing a helmet on the building site is compulsory."]},
+ {"uz": "moslashuvchan ish vaqti", "ex": ["Flexitime lets me pick up my children from school.", "Most of our staff use flexitime and start between 8 and 10."]},
+ {"uz": "holdan toyish", "ex": ["Too much overtime can lead to burnout.", "The company offers counselling to staff who show signs of burnout."]}],
+"vocab_gap": [
+ {"s": "The ______ for the report is next Monday, so I'll have to work this weekend.", "a": "deadline"},
+ {"s": "Wearing a uniform is ______ for all hospital staff.", "a": "compulsory"},
+ {"s": "She's ______ the marketing team, so ask her.", "a": "in charge of"},
+ {"s": "Thanks to ______, I can start at ten and finish at six.", "a": "flexitime"},
+ {"s": "I've been working every weekend – I really need a ______.", "a": "day off"},
+ {"s": "The restaurant pays extra for ______ after 11 p.m.", "a": "overtime"}],
+"word_form": [
+ {"s": "Good ______ between colleagues makes work easier.", "w": "COMMUNICATE", "a": "communication"},
+ {"s": "Her ______ is to become a manager within five years.", "w": "AMBITIOUS", "a": "ambition"},
+ {"s": "The new rules were very ______ with the staff.", "w": "POPULAR", "a": "unpopular"},
+ {"s": "He was promoted because he is so ______.", "w": "RELY", "a": "reliable"},
+ {"s": "Visitors need ______ to enter the factory.", "w": "PERMIT", "a": "permission"}],
+"collocations": [
+ {"q": "She ______ for a job at a travel agency.", "options": ["applied", "asked", "requested"], "a": "A"},
+ {"q": "He was ______ the sack for being late every day.", "options": ["given", "made", "done"], "a": "A"},
+ {"q": "I ______ a living as a translator.", "options": ["earn", "win", "gain"], "a": "A"},
+ {"q": "We have to ______ the deadline, or we'll lose the client.", "options": ["meet", "reach", "arrive"], "a": "A"}],
+"reading_mcq": [
+ {"q": "What do almost all employees agree on, according to the article?", "options": ["Dress codes should be strict.", "Unclear or unfair rules make a job miserable.", "Everyone should choose their own hours.", "Uniforms are unnecessary."], "a": "B"},
+ {"q": "Why can't every industry relax its dress code?", "options": ["Some jobs, such as nursing, need uniforms.", "Workers prefer suits.", "It costs too much.", "Managers don't allow change."], "a": "A"},
+ {"q": "What risk does flexible work bring?", "options": ["People work fewer hours.", "Overtime can creep in unnoticed.", "Offices become empty.", "Pay goes down."], "a": "B"},
+ {"q": "What two things make a workplace policy fair, according to employees?", "options": ["high pay and long holidays", "predictability and trust", "strict rules and uniforms", "flexitime and overtime"], "a": "B"}],
+"g1": {
+ "mcq": [
+  {"q": "You ______ smoke anywhere in the building – it's against the law.", "options": ["mustn't", "don't have to", "needn't"], "a": "A"},
+  {"q": "We ______ wear a suit on Fridays – jeans are fine.", "options": ["mustn't", "don't have to", "can't"], "a": "B"},
+  {"q": "Staff ______ to leave early on Christmas Eve.", "options": ["are allowed", "can", "must"], "a": "A"},
+  {"q": "I ______ finish this report by five – my boss needs it.", "options": ["have to", "may", "needn't"], "a": "A"},
+  {"q": "You ______ bring lunch; it's provided.", "options": ["needn't", "mustn't", "can't"], "a": "A"}],
+ "error": [
+  {"s": "You don't have to use your phone during the safety training – it's forbidden.", "a": "You mustn't use your phone during the safety training – it's forbidden."},
+  {"s": "Do we must wear a uniform?", "a": "Do we have to wear a uniform?"},
+  {"s": "Employees are not allow to park here.", "a": "Employees are not allowed to park here."},
+  {"s": "She have to start work at seven.", "a": "She has to start work at seven."},
+  {"s": "You must to sign in at reception.", "a": "You must sign in at reception."}],
+ "build": [
+  {"w": "have / we / to / wear / do / ties / ?", "a": "Do we have to wear ties?"},
+  {"w": "allowed / aren't / visitors / to / take / photos", "a": "Visitors aren't allowed to take photos."},
+  {"w": "mustn't / you / late / be / meeting / for / the", "a": "You mustn't be late for the meeting."},
+  {"w": "needn't / you / come / in / tomorrow", "a": "You needn't come in tomorrow."}]},
+"g2": {
+ "title": "Obligation and permission in the past",
+ "text": ["Must has no past form. To talk about past obligation we use had to: ‘When I worked in the hotel, I had to wear a uniform.’ For a past lack of obligation we use didn't have to or didn't need to: ‘We didn't have to work on Saturdays.’ For past permission we use could or was/were allowed to, and for past prohibition couldn't or wasn't/weren't allowed to: ‘In my old job we weren't allowed to use our phones.’",
+          "There is an important difference between didn't need to and needn't have. Didn't need to + infinitive means something wasn't necessary – and usually we didn't do it: ‘I didn't need to take a taxi, so I walked.’ Needn't have + past participle means we did something, but it wasn't necessary, so the effort was wasted: ‘I needn't have taken a taxi – the office was only five minutes away!’ Should have + past participle shows that something was the right thing to do, but we didn't do it: ‘I should have asked for a day off.’"],
+ "table": [["Past obligation", "I had to finish by six."], ["Not necessary (didn't do it)", "We didn't need to stay late."], ["Not necessary (did it anyway)", "I needn't have printed it – they wanted an email."], ["Past permission / prohibition", "We could leave early. / We weren't allowed to leave."]],
+ "mcq": [
+  {"q": "In my first job, I ______ work every Saturday.", "options": ["had to", "must", "have to"], "a": "A"},
+  {"q": "I ______ so early – the meeting was cancelled! I got up at five for nothing.", "options": ["didn't need to get up", "needn't have got up", "mustn't get up"], "a": "B"},
+  {"q": "We ______ use the company car for personal trips. It was against the rules.", "options": ["weren't allowed to", "didn't need to", "needn't have"], "a": "A"},
+  {"q": "The office was quiet, so I ______ stay late. I went home at five.", "options": ["didn't have to", "needn't have", "couldn't"], "a": "A"},
+  {"q": "You ______ told me about the deadline earlier!", "options": ["should have", "had to", "needn't"], "a": "A"}],
+ "error": [
+  {"s": "Last year we must wear a tie every day.", "a": "Last year we had to wear a tie every day."},
+  {"s": "I needn't have to buy lunch because it was free.", "a": "I didn't need to buy lunch because it was free."},
+  {"s": "We weren't allow to take photos in the factory.", "a": "We weren't allowed to take photos in the factory."},
+  {"s": "She didn't had to work overtime.", "a": "She didn't have to work overtime."},
+  {"s": "You should have tell me you were ill.", "a": "You should have told me you were ill."}],
+ "build": [
+  {"w": "had / we / to / wear / uniform / a", "a": "We had to wear a uniform."},
+  {"w": "needn't / I / have / worried", "a": "I needn't have worried."},
+  {"w": "allowed / weren't / we / to / leave / early", "a": "We weren't allowed to leave early."},
+  {"w": "should / have / you / asked / me", "a": "You should have asked me."}],
+ "transform": [
+  {"s": "It was necessary for us to arrive by eight.", "k": "HAD", "a": "We had to arrive by eight."},
+  {"s": "I cooked dinner, but it wasn't necessary because we ate out.", "k": "NEEDN'T", "a": "I needn't have cooked dinner because we ate out."},
+  {"s": "Staff couldn't use the lift.", "k": "ALLOWED", "a": "Staff weren't allowed to use the lift."},
+  {"s": "It was a mistake not to save the file.", "k": "SHOULD", "a": "I should have saved the file."}]}}

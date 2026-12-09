@@ -1,0 +1,82 @@
+{"n": 4,
+"vocab_extra": [
+ {"uz": "bosh qahramon", "ex": ["The main character is a young doctor in a small village.", "I didn't like the main character at first, but she grew on me."]},
+ {"uz": "syujet", "ex": ["The plot was so complicated that I got lost halfway through.", "Don't tell me the plot – I haven't seen it yet!"]},
+ {"uz": "voqealar … da sodir bo‘lmoq (joy/vaqt)", "ex": ["The novel is set in Bukhara in the nineteenth century.", "Most of the film is set on a train."]},
+ {"uz": "sodir bo‘lmoq, bo‘lib o‘tmoq", "ex": ["The story takes place over a single night.", "The final battle takes place in the mountains."]},
+ {"uz": "kutilmagan burilish", "ex": ["The plot twist at the end left the whole cinema silent.", "I guessed the plot twist after ten minutes."]},
+ {"uz": "o‘ziga tortadigan, qiziqarli", "ex": ["It's a gripping thriller – I read it in one evening.", "The final episode was absolutely gripping."]},
+ {"uz": "eng qiziq joyida to‘xtab qolish", "ex": ["Every chapter ends with a cliffhanger.", "The series finished on a cliffhanger, so we have to wait a year."]},
+ {"uz": "oldindan bilib bo‘ladigan", "ex": ["The ending was so predictable that I left early.", "Romantic comedies are often a bit predictable."]},
+ {"uz": "qahramon rivoji", "ex": ["The book has great character development – the hero really changes.", "Critics praised the character development in the second season."]},
+ {"uz": "hikoya qiluvchi", "ex": ["The narrator is a ten-year-old boy.", "Can we trust the narrator, or is he lying to us?"]},
+ {"uz": "o‘tmishga qaytish epizodi", "ex": ["A flashback shows the hero's childhood.", "The film uses flashbacks to explain the crime."]},
+ {"uz": "ishonarli, aqlga sig‘adigan", "ex": ["The ending wasn't very plausible.", "She gave a plausible explanation for being late."]}],
+"vocab_gap": [
+ {"s": "The film ______ in Tashkent during the 1960s.", "a": "is set"},
+ {"s": "I couldn't stop reading – the book was so ______.", "a": "gripping"},
+ {"s": "Nobody expected the ______ at the end of the final episode.", "a": "plot twist"},
+ {"s": "The story is told by a ______ who is also the killer.", "a": "narrator"},
+ {"s": "His excuse wasn't very ______ – nobody believed him.", "a": "plausible"},
+ {"s": "The episode ended on a ______, so I watched the next one immediately.", "a": "cliffhanger"}],
+"word_form": [
+ {"s": "The film was full of ______ moments.", "w": "MEMORY", "a": "memorable"},
+ {"s": "The ending was completely ______.", "w": "EXPECT", "a": "unexpected"},
+ {"s": "She is the best ______ in our book club.", "w": "STORY", "a": "storyteller"},
+ {"s": "The characters' ______ felt very real.", "w": "RELATION", "a": "relationships"},
+ {"s": "Critics described the novel as ______ original.", "w": "TRUE", "a": "truly"}],
+"collocations": [
+ {"q": "The film ______ the true story of a famous explorer.", "options": ["tells", "says", "speaks"], "a": "A"},
+ {"q": "The book ______ excellent reviews.", "options": ["received", "took", "won over"], "a": "A"},
+ {"q": "It's a story about a man who ______ in love with a ghost.", "options": ["falls", "goes", "gets"], "a": "A"},
+ {"q": "The actors ______ a brilliant performance.", "options": ["gave", "made", "did"], "a": "A"}],
+"reading_mcq": [
+ {"q": "According to the writer, what matters most about a story's setting?", "options": ["It must be in a real place.", "It must feel believable.", "It must be in space.", "It must be modern."], "a": "B"},
+ {"q": "Why do television episodes often end on a cliffhanger?", "options": ["to save money", "to make viewers come back", "to confuse viewers", "to shorten the series"], "a": "B"},
+ {"q": "What can a flashback do, according to the article?", "options": ["replace the narrator", "explain a character's habit or fear quickly", "make the plot longer", "show the future"], "a": "B"},
+ {"q": "What does ‘plausible’ mean in this article?", "options": ["realistic in every detail", "believable within the story's own rules", "full of dragons", "easy to predict"], "a": "B"}],
+"g1": {
+ "mcq": [
+  {"q": "It was ______ exciting film that I watched it twice.", "options": ["such an", "so an", "so"], "a": "A"},
+  {"q": "The ending was ______ sad that everyone cried.", "options": ["such", "so", "such a"], "a": "B"},
+  {"q": "There were ______ many characters that I got confused.", "options": ["such", "so", "very"], "a": "B"},
+  {"q": "She tells ______ funny stories!", "options": ["such", "so", "such a"], "a": "A"},
+  {"q": "The book had ______ much suspense that I couldn't sleep.", "options": ["so", "such", "such a"], "a": "A"}],
+ "error": [
+  {"s": "It was so a good book that I lent it to all my friends.", "a": "It was such a good book that I lent it to all my friends."},
+  {"s": "The film was such boring that I fell asleep.", "a": "The film was so boring that I fell asleep."},
+  {"s": "There were such many twists that I couldn't follow the plot.", "a": "There were so many twists that I couldn't follow the plot."},
+  {"s": "He is so talented writer.", "a": "He is such a talented writer."},
+  {"s": "It was such hot day that we stayed inside and read.", "a": "It was such a hot day that we stayed inside and read."}],
+ "build": [
+  {"w": "such / it / was / a / gripping / story", "a": "It was such a gripping story."},
+  {"w": "so / ending / the / predictable / was", "a": "The ending was so predictable."},
+  {"w": "so / there / many / were / characters", "a": "There were so many characters."},
+  {"w": "such / she / writes / beautiful / descriptions", "a": "She writes such beautiful descriptions."}]},
+"g2": {
+ "title": "Narrative tenses",
+ "text": ["When we tell a story, we use the past simple for the main events in order: ‘She opened the door and saw a letter.’ We use the past continuous for background actions and for an action that was in progress when something else happened: ‘It was raining and the wind was blowing. I was reading when the phone rang.’",
+          "We use the past perfect to go back to an earlier time – to show that one past action happened before another: ‘When the police arrived, the thief had already escaped.’ The past perfect continuous shows that an earlier activity continued for some time before a past moment: ‘She was tired because she had been travelling all day.’ Writers often use these tenses together, especially in flashbacks, so readers always know which events came first."],
+ "table": [["Past simple – main events", "The hero opened the box and gasped."], ["Past continuous – background", "Rain was falling as he walked home."], ["Past perfect – earlier event", "He realised he had lost the key."], ["Past perfect continuous – earlier activity", "They had been waiting for hours."]],
+ "mcq": [
+  {"q": "While I ______ the book, the lights went out.", "options": ["read", "was reading", "had read"], "a": "B"},
+  {"q": "When we got to the cinema, the film ______.", "options": ["already started", "had already started", "has already started"], "a": "B"},
+  {"q": "She ______ the letter, put it in her bag and left.", "options": ["read", "was reading", "had been reading"], "a": "A"},
+  {"q": "His eyes were red because he ______ for hours.", "options": ["cried", "had been crying", "was cry"], "a": "B"},
+  {"q": "I ______ the ending before I saw the film, so it wasn't a surprise.", "options": ["had heard", "was hearing", "hear"], "a": "A"}],
+ "error": [
+  {"s": "When I arrived, the party already finished.", "a": "When I arrived, the party had already finished."},
+  {"s": "I was watching TV when my sister was coming home.", "a": "I was watching TV when my sister came home."},
+  {"s": "She had been knowing him for years before they married.", "a": "She had known him for years before they married."},
+  {"s": "While he walked home, it started to snow.", "a": "While he was walking home, it started to snow."},
+  {"s": "They were tired because they had been walk all day.", "a": "They were tired because they had been walking all day."}],
+ "build": [
+  {"w": "was / the / sun / shining / when / we / left", "a": "The sun was shining when we left."},
+  {"w": "had / she / never / such / seen / a / place", "a": "She had never seen such a place."},
+  {"w": "been / they / waiting / had / for / an / hour", "a": "They had been waiting for an hour."},
+  {"w": "phone / I / rang / was / sleeping / when / the", "a": "I was sleeping when the phone rang."}],
+ "transform": [
+  {"s": "First the guests left. Then we started to tidy up.", "k": "HAD", "a": "When the guests had left, we started to tidy up."},
+  {"s": "I fell asleep in the middle of the film.", "k": "WHILE", "a": "I fell asleep while I was watching the film."},
+  {"s": "She started reading at six and was still reading when I called at nine.", "k": "BEEN", "a": "She had been reading for three hours when I called."},
+  {"s": "This was my first visit to London.", "k": "NEVER", "a": "I had never been to London before."}]}}

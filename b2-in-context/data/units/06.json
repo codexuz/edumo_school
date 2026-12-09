@@ -1,0 +1,82 @@
+{"n": 6,
+"vocab_extra": [
+ {"uz": "kimdir bilan yaxshi munosabatda bo‘lmoq", "ex": ["I get on well with my new flatmates.", "Do you get on well with your boss?"]},
+ {"uz": "aka-uka, opa-singil", "ex": ["I have three siblings, all older than me.", "Siblings often argue but usually stay close."]},
+ {"uz": "ahil, bir-biriga yaqin", "ex": ["We are a close-knit family who eat together every Friday.", "It's a close-knit village where everyone knows each other."]},
+ {"uz": "kimdir bilan urishib qolmoq", "ex": ["She fell out with her best friend over money.", "They fell out years ago and still don't speak."]},
+ {"uz": "yarashmoq", "ex": ["After the argument, the brothers made up quickly.", "Have you made up with your sister yet?"]},
+ {"uz": "qaynona-qaynota va boshqa quda tomon", "ex": ["We spend New Year with my in-laws.", "She gets on surprisingly well with her in-laws."]},
+ {"uz": "fikri bir joydan chiqmoq", "ex": ["My father and I don't always see eye to eye about politics.", "The two partners finally saw eye to eye on the plan."]},
+ {"uz": "asta-sekin uzoqlashib ketmoq", "ex": ["We drifted apart after school ended.", "Many friends drift apart when they move to different cities."]},
+ {"uz": "kimgadir sirini aytmoq, ishonmoq", "ex": ["I can confide in my grandmother about anything.", "He has no one to confide in at work."]},
+ {"uz": "gina saqlamoq", "ex": ["Life is too short to hold a grudge.", "She still holds a grudge against her old teacher."]},
+ {"uz": "yaqinlashmoq, rishta o‘rnatmoq", "ex": ["The team bonded during the camping trip.", "Fathers can bond with babies through play."]},
+ {"uz": "aloqasi uzilgan, begonalashgan", "ex": ["He has been estranged from his brother for ten years.", "The estranged couple met again at their son's wedding."]}],
+"vocab_gap": [
+ {"s": "My cousins and I ______ after we left our village, and now we rarely talk.", "a": "drifted apart"},
+ {"s": "She ______ her best friend and told her everything about the problem.", "a": "confided in"},
+ {"s": "We had a big argument, but we ______ the next day.", "a": "made up"},
+ {"s": "Don't ______ – he apologised, so forgive him.", "a": "hold a grudge"},
+ {"s": "Our family is very ______; we see each other every weekend.", "a": "close-knit"},
+ {"s": "I don't always ______ with my brother, but we respect each other.", "a": "see eye to eye"}],
+"word_form": [
+ {"s": "Their ______ lasted more than fifty years.", "w": "FRIEND", "a": "friendship"},
+ {"s": "Grandparents play an important role in the ______ of children.", "w": "BRING UP", "a": "upbringing"},
+ {"s": "She was ______ about her father's new wife at first.", "w": "SUSPICION", "a": "suspicious"},
+ {"s": "It was a very ______ moment when the brothers finally hugged.", "w": "EMOTION", "a": "emotional"},
+ {"s": "Good ______ is important in every relationship.", "w": "COMMUNICATE", "a": "communication"}],
+"collocations": [
+ {"q": "They ______ friends at university.", "options": ["became", "did", "got on"], "a": "A"},
+ {"q": "I ______ in touch with my old classmates online.", "options": ["keep", "hold", "stay on"], "a": "A"},
+ {"q": "She ______ a strong relationship with her stepmother.", "options": ["has built", "has made up", "has done"], "a": "A"},
+ {"q": "He ______ his promise to call every Sunday.", "options": ["kept", "held", "made up"], "a": "A"}],
+"reading_mcq": [
+ {"q": "What do close-knit families have in common, according to psychologists?", "options": ["They live in the same house.", "They make time for each other and keep small rituals.", "They never argue.", "They have many children."], "a": "B"},
+ {"q": "Why do many friendships drift apart?", "options": ["People become selfish.", "The shared routines that held them together disappear.", "Friends always fall out.", "People stop using social media."], "a": "B"},
+ {"q": "What does research suggest about friends who fall out?", "options": ["They never speak again.", "Most eventually make up.", "They usually become enemies.", "They make up immediately."], "a": "B"},
+ {"q": "How do people usually learn to see eye to eye with their in-laws?", "options": ["immediately after the wedding", "slowly, through shared meals and small kindnesses", "by avoiding them", "by moving away"], "a": "B"}],
+"g1": {
+ "mcq": [
+  {"q": "My aunt, ______ lives in Bukhara, visits us every summer.", "options": ["who", "that", "which"], "a": "A"},
+  {"q": "That's the café ______ we first met.", "options": ["where", "which", "who"], "a": "A"},
+  {"q": "The friend ______ advice I trust most is my sister.", "options": ["whose", "who's", "which"], "a": "A"},
+  {"q": "The present ______ you gave me is beautiful.", "options": ["that", "who", "where"], "a": "A"},
+  {"q": "My grandfather, ______ is ninety, still walks every day.", "options": ["who", "that", "whose"], "a": "A"}],
+ "error": [
+  {"s": "My brother, that lives in Seoul, is a doctor.", "a": "My brother, who lives in Seoul, is a doctor."},
+  {"s": "This is the house which I grew up.", "a": "This is the house where I grew up."},
+  {"s": "The woman who's car was stolen called the police.", "a": "The woman whose car was stolen called the police."},
+  {"s": "I have a friend who she can speak five languages.", "a": "I have a friend who can speak five languages."},
+  {"s": "Samarkand which is very old attracts many tourists.", "a": "Samarkand, which is very old, attracts many tourists."}],
+ "build": [
+  {"w": "the / is / man / who / this / helped / us", "a": "This is the man who helped us."},
+  {"w": "my / whose / friend / dog / is / ill / is / sad", "a": "My friend whose dog is ill is sad."},
+  {"w": "the / where / we / met / remember / I / park", "a": "I remember the park where we met."},
+  {"w": "sister / my / who / lives / abroad / calls / me / often", "a": "My sister, who lives abroad, calls me often."}]},
+"g2": {
+ "title": "Participle clauses",
+ "text": ["A participle clause is a short way of giving extra information without a full relative clause or linking word. An -ing (present participle) clause has an active meaning: ‘The woman sitting next to me is my aunt’ (= who is sitting). A past participle clause has a passive meaning: ‘A book written by my grandfather’ (= which was written).",
+          "Participle clauses can also replace adverbial clauses, especially in writing. They can show time or reason: ‘Walking into the room, I saw my old friend’ (= when I walked). ‘Feeling lonely, he called his brother’ (= because he felt lonely). Having + past participle shows that one action finished before another: ‘Having argued for hours, they finally made up.’ The subject of the participle clause must be the same as the subject of the main clause; otherwise the sentence sounds wrong."],
+ "table": [["Active (-ing)", "People living abroad often miss their families."], ["Passive (-ed)", "Photos taken at the wedding were beautiful."], ["Time / reason", "Not knowing what to say, she stayed quiet."], ["Earlier action", "Having said goodbye, he left."]],
+ "mcq": [
+  {"q": "The man ______ to my father is my uncle.", "options": ["talking", "talked", "having talked"], "a": "A"},
+  {"q": "This is a letter ______ by my grandmother in 1960.", "options": ["writing", "written", "wrote"], "a": "B"},
+  {"q": "______ the news, she called her sister immediately.", "options": ["Heard", "Having heard", "Hear"], "a": "B"},
+  {"q": "______ lonely, he decided to join a club.", "options": ["Feeling", "Felt", "Having feel"], "a": "A"},
+  {"q": "Children ______ in big families often learn to share early.", "options": ["growing up", "grown up", "grew up"], "a": "A"}],
+ "error": [
+  {"s": "The boy played in the garden is my nephew.", "a": "The boy playing in the garden is my nephew."},
+  {"s": "Having finish dinner, we went for a walk.", "a": "Having finished dinner, we went for a walk."},
+  {"s": "The cake making by my mother was delicious.", "a": "The cake made by my mother was delicious."},
+  {"s": "Not know the way, we asked a police officer.", "a": "Not knowing the way, we asked a police officer."},
+  {"s": "Walking home, the rain started.", "a": "Walking home, I got caught in the rain."}],
+ "build": [
+  {"w": "the / photos / at / taken / the / wedding / lovely / are", "a": "The photos taken at the wedding are lovely."},
+  {"w": "having / argued / they / made / up", "a": "Having argued, they made up."},
+  {"w": "the / woman / standing / door / by / the / is / my / aunt", "a": "The woman standing by the door is my aunt."},
+  {"w": "feeling / tired / she / went / to / bed / early", "a": "Feeling tired, she went to bed early."}],
+ "transform": [
+  {"s": "The girl who is wearing the red dress is my cousin.", "k": "WEARING", "a": "The girl wearing the red dress is my cousin."},
+  {"s": "After he had finished his work, he called his mother.", "k": "HAVING", "a": "Having finished his work, he called his mother."},
+  {"s": "The house that was built by my grandfather is still standing.", "k": "BUILT", "a": "The house built by my grandfather is still standing."},
+  {"s": "Because she didn't know anyone, she felt shy.", "k": "KNOWING", "a": "Not knowing anyone, she felt shy."}]}}

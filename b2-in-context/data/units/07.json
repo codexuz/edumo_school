@@ -1,0 +1,82 @@
+{"n": 7,
+"vocab_extra": [
+ {"uz": "arzon xarid (foydali kelishuv)", "ex": ["This coat was a real bargain – half price!", "You can find great bargains at the end of the season."]},
+ {"uz": "… ga pul sarflamoq", "ex": ["How much do you spend on food every week?", "She spends most of her money on books."]},
+ {"uz": "chek, kvitansiya", "ex": ["Keep the receipt in case you need to return it.", "The shop assistant forgot to give me a receipt."]},
+ {"uz": "… uchun pul yig‘moq", "ex": ["I'm saving up for a new laptop.", "They saved up for two years to buy a car."]},
+ {"uz": "o‘ylamay qilingan xarid", "ex": ["The sunglasses were an impulse buy at the airport.", "Supermarkets put sweets by the till to encourage impulse buys."]},
+ {"uz": "arziydi, bunga yarasha", "ex": ["The tickets were expensive, but the concert was worth it.", "Is it worth it to pay extra for a faster phone?"]},
+ {"uz": "pulni qaytarish", "ex": ["The shoes broke after a week, so I asked for a refund.", "You can get a full refund within thirty days."]},
+ {"uz": "savdolashmoq", "ex": ["In the bazaar, people usually haggle over the price.", "I'm terrible at haggling – I always pay too much."]},
+ {"uz": "ixtiyoriy daromad (zarur xarajatlardan keyin qolgan pul)", "ex": ["Students usually have very little disposable income.", "After paying rent, she has about 200 dollars of disposable income."]},
+ {"uz": "(qarz/hisob) to‘plab olmoq", "ex": ["He racked up huge debts on his credit card.", "We racked up a big phone bill while we were abroad."]},
+ {"uz": "iste’mol madaniyati", "ex": ["Consumer culture tells us that buying things will make us happy.", "Black Friday is a symbol of modern consumer culture."]},
+ {"uz": "… ga ko‘p pul sarflamoq (o‘zini siylamoq)", "ex": ["We splashed out on a fancy dinner for our anniversary.", "She splashed out on a designer handbag."]}],
+"vocab_gap": [
+ {"s": "I bought a jacket I didn't need – it was a total ______.", "a": "impulse buy"},
+ {"s": "The phone stopped working, so the shop gave me a full ______.", "a": "refund"},
+ {"s": "We're ______ for a holiday in Turkey next summer.", "a": "saving up"},
+ {"s": "At the market, it's normal to ______ over the price.", "a": "haggle"},
+ {"s": "The meal was expensive, but it was definitely ______.", "a": "worth it"},
+ {"s": "Without a ______, you can't return the item.", "a": "receipt"}],
+"word_form": [
+ {"s": "Online ______ has grown enormously in the last ten years.", "w": "SHOP", "a": "shopping"},
+ {"s": "Many young people find it hard to manage their money ______.", "w": "RESPONSIBLE", "a": "responsibly"},
+ {"s": "The ______ of the new phone is too high for most students.", "w": "COST", "a": "cost"},
+ {"s": "This laptop is ______ – it's much cheaper than the others.", "w": "AFFORD", "a": "affordable"},
+ {"s": "His ______ spending led to serious debt.", "w": "CARE", "a": "careless"}],
+"collocations": [
+ {"q": "I ______ a lot of money last month.", "options": ["wasted", "lost out", "threw"], "a": "A"},
+ {"q": "Can I ______ by card?", "options": ["pay", "buy", "spend"], "a": "A"},
+ {"q": "She ______ into debt after losing her job.", "options": ["got", "made", "did"], "a": "A"},
+ {"q": "We need to ______ back on spending this month.", "options": ["cut", "go", "put"], "a": "A"}],
+"reading_mcq": [
+ {"q": "How do adverts make us feel, according to the writer?", "options": ["that the next purchase will make us complete", "guilty about shopping", "bored with new products", "that we should save money"], "a": "A"},
+ {"q": "Why does a ‘50% off’ sticker work so well?", "options": ["It makes ordinary items seem necessary.", "It is always honest.", "It helps us save money.", "Shops lose money on it."], "a": "A"},
+ {"q": "What do financial advisers say about saving up for a specific goal?", "options": ["It makes people more satisfied.", "It is impossible for most people.", "It takes too long.", "It is worse than buying on a whim."], "a": "A"},
+ {"q": "Why do credit cards make it easy to rack up debt?", "options": ["They have no limits.", "Tapping a card rarely feels like spending real money.", "Banks hide the numbers.", "They are free."], "a": "B"}],
+"g1": {
+ "mcq": [
+  {"q": "I ______ three online orders this week, and none has arrived yet.", "options": ["have made", "have been making", "made"], "a": "A"},
+  {"q": "She looks tired because she ______ around the shops all day.", "options": ["has walked", "has been walking", "walked"], "a": "B"},
+  {"q": "How long ______ for a new flat?", "options": ["have you looked", "have you been looking", "did you look"], "a": "B"},
+  {"q": "We ______ this car since 2019.", "options": ["have had", "have been having", "had"], "a": "A"},
+  {"q": "I ______ my phone yet – I can't find it anywhere.", "options": ["haven't found", "haven't been finding", "didn't find"], "a": "A"}],
+ "error": [
+  {"s": "I have been knowing about the sale for weeks.", "a": "I have known about the sale for weeks."},
+  {"s": "She has bought five dresses since she has arrived.", "a": "She has bought five dresses since she arrived."},
+  {"s": "How many times have you been visiting that shop this month?", "a": "How many times have you visited that shop this month?"},
+  {"s": "I have saved up for a car for two years and I still haven't got enough.", "a": "I have been saving up for a car for two years and I still haven't got enough."},
+  {"s": "We have been bought everything for the party.", "a": "We have bought everything for the party."}],
+ "build": [
+  {"w": "been / I've / saving / for / months", "a": "I've been saving for months."},
+  {"w": "spent / have / you / your / all / money / ?", "a": "Have you spent all your money?"},
+  {"w": "haven't / I / received / refund / my / yet", "a": "I haven't received my refund yet."},
+  {"w": "she / been / has / shopping / all / day", "a": "She has been shopping all day."}]},
+"g2": {
+ "title": "The causative: have / get something done",
+ "text": ["We use the causative when someone else does a job for us, usually because we pay them. The structure is have + object + past participle: ‘I had my phone repaired’ (a technician repaired it, not me). In informal English we often use get instead of have: ‘I'm going to get my hair cut tomorrow.’ The causative can be used in any tense: ‘We're having our kitchen painted’, ‘She has had her car serviced’.",
+          "The causative can also describe something unpleasant that happened to us, often a crime or accident: ‘He had his wallet stolen on the bus.’ Compare: ‘I repaired my bike’ (I did it myself) and ‘I had my bike repaired’ (someone did it for me). With have, we can also use have + person + infinitive to show that we arrange for someone to do something: ‘I'll have the assistant send you a receipt.’"],
+ "table": [["Service we pay for", "I had my suit cleaned."], ["Informal (get)", "We got the TV fixed."], ["Different tenses", "They're having their house painted."], ["Bad experience", "She had her bag stolen."]],
+ "mcq": [
+  {"q": "I ______ my laptop repaired last week – it cost a fortune.", "options": ["had", "made", "did"], "a": "A"},
+  {"q": "She's going to get her hair ______ for the wedding.", "options": ["cut", "cutting", "to cut"], "a": "A"},
+  {"q": "We are ______ our flat painted at the moment.", "options": ["having", "making", "doing"], "a": "A"},
+  {"q": "He had his credit card ______ while he was on holiday.", "options": ["stolen", "stole", "steal"], "a": "A"},
+  {"q": "Where do you usually ______ your car serviced?", "options": ["have", "make", "let"], "a": "A"}],
+ "error": [
+  {"s": "I had repaired my watch at the shop near the station.", "a": "I had my watch repaired at the shop near the station."},
+  {"s": "She gets her nails do every month.", "a": "She gets her nails done every month."},
+  {"s": "We're having our windows clean tomorrow.", "a": "We're having our windows cleaned tomorrow."},
+  {"s": "He got stolen his phone on the metro.", "a": "He got his phone stolen on the metro."},
+  {"s": "I want to have cut my hair shorter.", "a": "I want to have my hair cut shorter."}],
+ "build": [
+  {"w": "had / I / my / eyes / tested", "a": "I had my eyes tested."},
+  {"w": "getting / she's / her / dress / made", "a": "She's getting her dress made."},
+  {"w": "had / bike / his / he / stolen", "a": "He had his bike stolen."},
+  {"w": "you / should / get / checked / that / tooth", "a": "You should get that tooth checked."}],
+ "transform": [
+  {"s": "A mechanic fixed my car yesterday.", "k": "HAD", "a": "I had my car fixed yesterday."},
+  {"s": "Someone stole her purse at the market.", "k": "STOLEN", "a": "She had her purse stolen at the market."},
+  {"s": "A designer is decorating our living room.", "k": "HAVING", "a": "We are having our living room decorated."},
+  {"s": "I'm going to pay someone to deliver the sofa.", "k": "GET", "a": "I'm going to get the sofa delivered."}]}}

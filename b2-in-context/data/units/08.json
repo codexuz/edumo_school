@@ -1,0 +1,82 @@
+{"n": 8,
+"vocab_extra": [
+ {"uz": "diqqatga sazovor joylarni ko‘rmoq", "ex": ["We went sightseeing in Samarkand all day.", "I prefer walking around a city to going sightseeing in a bus."]},
+ {"uz": "oldindan band qilmoq", "ex": ["You should book in advance – the hotel is very popular.", "Train tickets are cheaper if you book in advance."]},
+ {"uz": "yuk me’yori (bagaj normasi)", "ex": ["The luggage allowance on this flight is 20 kilos.", "I had to pay extra because I went over my baggage allowance."]},
+ {"uz": "sayohat rejasi (marshrut)", "ex": ["Our itinerary includes three days in Istanbul.", "The travel agent emailed us the full itinerary."]},
+ {"uz": "tranzit to‘xtash (reyslar orasida)", "ex": ["We had a four-hour layover in Dubai.", "I try to avoid flights with long layovers."]},
+ {"uz": "arzon turar joy", "ex": ["Hostels are the most popular budget accommodation for students.", "We found some clean budget accommodation near the station."]},
+ {"uz": "nafasni to‘xtatadigan manzara", "ex": ["The road through the mountains has breathtaking scenery.", "We stopped every few kilometres to photograph the breathtaking scenery."]},
+ {"uz": "vaqt farqi charchog‘i", "ex": ["I had terrible jet lag after flying to New York.", "It took me three days to get over the jet lag."]},
+ {"uz": "turistlar kam boradigan joyda", "ex": ["We stayed in a village off the beaten track.", "She loves finding restaurants off the beaten track."]},
+ {"uz": "madaniy shok", "ex": ["Moving to Japan was a big culture shock at first.", "Many exchange students experience culture shock in their first month."]},
+ {"uz": "… ga to‘liq sho‘ng‘imoq (berilmoq)", "ex": ["The best way to learn a language is to immerse yourself in it.", "He immersed himself in local life and made many friends."]},
+ {"uz": "sayohatga ishtiyoq", "ex": ["My wanderlust started when I visited Turkey as a child.", "Social media photos feed our wanderlust."]}],
+"vocab_gap": [
+ {"s": "We had a five-hour ______ in Istanbul before our flight to London.", "a": "layover"},
+ {"s": "After the twelve-hour flight, I had terrible ______.", "a": "jet lag"},
+ {"s": "This guesthouse is completely ______, so it's very peaceful.", "a": "off the beaten track"},
+ {"s": "Check the ______ before you pack – some airlines allow only 7 kilos.", "a": "luggage allowance"},
+ {"s": "The view from the mountain top was ______.", "a": "breathtaking"},
+ {"s": "Living with a local family is a great way to ______ the culture.", "a": "immerse yourself in"}],
+"word_form": [
+ {"s": "Our ______ was delayed by three hours.", "w": "DEPART", "a": "departure"},
+ {"s": "The hotel staff were very ______.", "w": "HELP", "a": "helpful"},
+ {"s": "Travelling alone can make you more ______.", "w": "DEPEND", "a": "independent"},
+ {"s": "The town is ______ only by boat.", "w": "ACCESS", "a": "accessible"},
+ {"s": "Our guide was ______ about the history of the city.", "w": "KNOWLEDGE", "a": "knowledgeable"}],
+"collocations": [
+ {"q": "We ______ a trip to the mountains.", "options": ["went on", "made on", "did"], "a": "A"},
+ {"q": "Don't forget to ______ in at the hotel before six.", "options": ["check", "book", "sign"], "a": "A"},
+ {"q": "We ______ the night in a small guesthouse.", "options": ["spent", "passed by", "made"], "a": "A"},
+ {"q": "The flight was ______ because of the storm.", "options": ["cancelled", "stopped", "broken"], "a": "A"}],
+"reading_mcq": [
+ {"q": "What does the writer say about how people plan trips?", "options": ["Everyone books months ahead.", "Some book in advance, and others decide after they land.", "Most people use travel agents.", "Nobody plans anymore."], "a": "B"},
+ {"q": "Why do some travellers choose places off the beaten track?", "options": ["They are cheaper to reach.", "They want real contact with the local culture.", "They are afraid of crowds.", "They have no other choice."], "a": "B"},
+ {"q": "What do seasoned travellers say about culture shock?", "options": ["It lasts the whole trip.", "It fades within days and is often remembered fondly.", "It should be avoided at all costs.", "It only affects young people."], "a": "B"},
+ {"q": "Which of these is NOT mentioned as a difficult part of travel?", "options": ["a cramped layover", "a strict luggage allowance", "jet lag", "losing a passport"], "a": "D"}],
+"g1": {
+ "mcq": [
+  {"q": "Look at those clouds – it ______ rain.", "options": ["will", "is going to", "is raining"], "a": "B"},
+  {"q": "Our flight ______ at 6.45 tomorrow morning.", "options": ["leaves", "will leave", "is leaving to"], "a": "A"},
+  {"q": "I've decided – I ______ study in Germany next year.", "options": ["will", "am going to", "go"], "a": "B"},
+  {"q": "The phone is ringing. I ______ get it.", "options": ["'ll", "'m going to", "get"], "a": "A"},
+  {"q": "We ______ dinner with our hosts tonight – it's all arranged.", "options": ["are having", "will have", "have"], "a": "A"}],
+ "error": [
+  {"s": "I promise I'm going to call you when I will arrive.", "a": "I promise I'll call you when I arrive."},
+  {"s": "The train is leaving at 9.15 every morning.", "a": "The train leaves at 9.15 every morning."},
+  {"s": "We will meet our friends at the airport tomorrow – we arranged it last week.", "a": "We are meeting our friends at the airport tomorrow – we arranged it last week."},
+  {"s": "I think it is raining tomorrow.", "a": "I think it will rain tomorrow."},
+  {"s": "Are you go to visit the museum?", "a": "Are you going to visit the museum?"}],
+ "build": [
+  {"w": "going / we're / to / book / in / advance", "a": "We're going to book in advance."},
+  {"w": "flight / my / at / lands / midnight", "a": "My flight lands at midnight."},
+  {"w": "think / I / you'll / it / love", "a": "I think you'll love it."},
+  {"w": "are / when / leaving / you / ?", "a": "When are you leaving?"}]},
+"g2": {
+ "title": "Future continuous and future perfect",
+ "text": ["We use the future continuous (will be + -ing) for an action that will be in progress at a particular time in the future: ‘This time tomorrow, I'll be flying over the Black Sea.’ It is also a polite way to ask about someone's plans: ‘Will you be using the car this evening?’",
+          "We use the future perfect (will have + past participle) for an action that will be finished before a particular time in the future: ‘By the time you wake up, we'll have landed in Delhi.’ It often appears with by, by then, by the time and before. The future perfect continuous (will have been + -ing) emphasises how long an activity will have continued by a future point: ‘By June, I'll have been travelling for a whole year.’"],
+ "table": [["In progress at a future time", "At 8 p.m. we'll be having dinner in Rome."], ["Polite question about plans", "Will you be staying long?"], ["Finished before a future time", "By Friday, I'll have visited five cities."], ["Duration up to a future time", "Next month, she'll have been living abroad for ten years."]],
+ "mcq": [
+  {"q": "Don't call at nine – we ______ dinner then.", "options": ["will have", "will be having", "will have had"], "a": "B"},
+  {"q": "By the end of the trip, we ______ more than 2,000 kilometres.", "options": ["will drive", "will be driving", "will have driven"], "a": "C"},
+  {"q": "This time next week, I ______ on a beach in Antalya.", "options": ["will lie", "will be lying", "will have lain"], "a": "B"},
+  {"q": "By 2030, she ______ in Canada for ten years.", "options": ["will live", "will have been living", "will be living"], "a": "B"},
+  {"q": "______ you be using your suitcase next week? Can I borrow it?", "options": ["Will", "Are", "Have"], "a": "A"}],
+ "error": [
+  {"s": "By the time you arrive, I will finish packing.", "a": "By the time you arrive, I will have finished packing."},
+  {"s": "This time tomorrow we will sit on the train.", "a": "This time tomorrow we will be sitting on the train."},
+  {"s": "By next summer, he will have visit twenty countries.", "a": "By next summer, he will have visited twenty countries."},
+  {"s": "Will you be stay at the hotel tonight?", "a": "Will you be staying at the hotel tonight?"},
+  {"s": "In June I will have been worked here for five years.", "a": "In June I will have been working here for five years."}],
+ "build": [
+  {"w": "be / we'll / flying / over / the / Alps", "a": "We'll be flying over the Alps."},
+  {"w": "have / by / Friday / she'll / left", "a": "By Friday, she'll have left."},
+  {"w": "will / you / be / waiting / for / us / ?", "a": "Will you be waiting for us?"},
+  {"w": "have / we'll / been / travelling / for / months / six", "a": "We'll have been travelling for six months."}],
+ "transform": [
+  {"s": "Our plane will land before six o'clock.", "k": "LANDED", "a": "Our plane will have landed by six o'clock."},
+  {"s": "At midnight we'll still be in the middle of our journey.", "k": "TRAVELLING", "a": "At midnight we'll still be travelling."},
+  {"s": "I started this course in January. In June it will be six months.", "k": "BEEN", "a": "In June, I'll have been studying on this course for six months."},
+  {"s": "Are you planning to use the car tomorrow?", "k": "USING", "a": "Will you be using the car tomorrow?"}]}}

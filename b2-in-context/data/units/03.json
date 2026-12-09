@@ -1,0 +1,82 @@
+{"n": 3,
+"vocab_extra": [
+ {"uz": "gadjet, kichik qurilma", "ex": ["My grandfather loves kitchen gadgets, but he rarely uses them.", "This little gadget turns any speaker into a smart speaker."]},
+ {"uz": "yangilash; yangi versiya", "ex": ["The free upgrade made my old laptop much faster.", "Is it worth paying for an upgrade every year?"]},
+ {"uz": "qulay", "ex": ["Online banking is very convenient for busy people.", "Is Monday morning a convenient time for the meeting?"]},
+ {"uz": "foydalanish oson", "ex": ["The new app is so user-friendly that my grandmother uses it every day.", "A user-friendly website keeps customers coming back."]},
+ {"uz": "ortda qolmaslik, yetib bormoq", "ex": ["It's hard to keep up with all the new apps.", "She reads the news every morning to keep up with world events."]},
+ {"uz": "eskirgan", "ex": ["The school's computers are badly outdated.", "Some of the information in this textbook is outdated."]},
+ {"uz": "kamchilik", "ex": ["The main drawback of electric cars is the long charging time.", "Living in the city centre has one drawback: the noise."]},
+ {"uz": "eng zamonaviy, ilg‘or", "ex": ["The hospital uses cutting-edge equipment.", "The company is famous for its cutting-edge designs."]},
+ {"uz": "katta kashfiyot, yutuq", "ex": ["Scientists have made a breakthrough in cancer research.", "The talks ended without a breakthrough."]},
+ {"uz": "soddalashtirmoq, samarali qilmoq", "ex": ["The new system will streamline the application process.", "We streamlined our morning routine to save time."]},
+ {"uz": "sun’iy intellekt", "ex": ["Artificial intelligence can now translate speech in real time.", "Some jobs may be replaced by AI in the future."]},
+ {"uz": "butunlay eskirgan, iste’moldan chiqqan", "ex": ["Fax machines are almost obsolete today.", "Without training, your skills can quickly become obsolete."]}],
+"vocab_gap": [
+ {"s": "Paying by phone is much more ______ than carrying cash.", "a": "convenient"},
+ {"s": "My laptop is so ______ that it can't run the new software.", "a": "outdated"},
+ {"s": "Prices change so fast that it's difficult to ______ them.", "a": "keep up with"},
+ {"s": "The only ______ of this phone is its short battery life.", "a": "drawback"},
+ {"s": "Doctors call the new treatment a real ______.", "a": "breakthrough"},
+ {"s": "Video cassettes became ______ when DVDs appeared.", "a": "obsolete"}],
+"word_form": [
+ {"s": "The ______ of the internet changed the way we shop.", "w": "INVENT", "a": "invention"},
+ {"s": "Most smart speakers are ______ cheap nowadays.", "w": "SURPRISE", "a": "surprisingly"},
+ {"s": "We are completely ______ on our phones.", "w": "DEPEND", "a": "dependent"},
+ {"s": "This new model is a big ______ on the old one.", "w": "IMPROVE", "a": "improvement"},
+ {"s": "Some older people find modern technology ______.", "w": "CONFUSE", "a": "confusing"}],
+"collocations": [
+ {"q": "The company ______ a new phone every September.", "options": ["launches", "opens", "starts"], "a": "A"},
+ {"q": "Technology is ______ rapidly.", "options": ["advancing", "growing up", "going ahead"], "a": "A"},
+ {"q": "Please ______ the app to the latest version.", "options": ["update", "renew", "repair"], "a": "A"},
+ {"q": "AI is having a huge ______ on education.", "options": ["impact", "result", "power"], "a": "A"}],
+"reading_mcq": [
+ {"q": "Why do even tech-savvy people feel ‘a step behind’?", "options": ["New devices appear very quickly.", "Phones have become too expensive.", "Apps are hard to use.", "They don't like progress."], "a": "A"},
+ {"q": "Which example of progress does the writer give?", "options": ["Banking tasks are now simple enough for children.", "People visit banks more often.", "Medicine has become slower but safer.", "Traffic has disappeared."], "a": "A"},
+ {"q": "What ‘quieter drawback’ does the writer mention?", "options": ["Devices are getting heavier.", "We may lose patience and skills by handing decisions to algorithms.", "Software updates are too slow.", "Older people refuse to use AI."], "a": "B"},
+ {"q": "According to the writer, what decides whether change is an improvement?", "options": ["the price of technology", "our relationship with technology", "the speed of updates", "the number of gadgets we own"], "a": "B"}],
+"g1": {
+ "mcq": [
+  {"q": "This phone is ______ than my old one.", "options": ["more fast", "faster", "fastest"], "a": "B"},
+  {"q": "It's ______ app I've ever used.", "options": ["the most useful", "the more useful", "most useful"], "a": "A"},
+  {"q": "The new version is ______ than the old one.", "options": ["gooder", "better", "more good"], "a": "B"},
+  {"q": "Today's laptops are ______ than ever before.", "options": ["thinner", "more thin", "thinest"], "a": "A"},
+  {"q": "Traffic is ______ in the morning than at night.", "options": ["worse", "worst", "more bad"], "a": "A"}],
+ "error": [
+  {"s": "My new tablet is more lighter than my old one.", "a": "My new tablet is lighter than my old one."},
+  {"s": "This is the most cheapest smartphone in the shop.", "a": "This is the cheapest smartphone in the shop."},
+  {"s": "Life is busier that it was twenty years ago.", "a": "Life is busier than it was twenty years ago."},
+  {"s": "It was the worse film I've seen this year.", "a": "It was the worst film I've seen this year."},
+  {"s": "Electric cars are becoming more popular and popular.", "a": "Electric cars are becoming more and more popular."}],
+ "build": [
+  {"w": "than / is / mine / phone / your / newer", "a": "Your phone is newer than mine."},
+  {"w": "the / is / this / gadget / useful / most / I / own", "a": "This is the most useful gadget I own."},
+  {"w": "cheaper / are / getting / laptops / and / cheaper", "a": "Laptops are getting cheaper and cheaper."},
+  {"w": "worst / ever / it / was / the / update", "a": "It was the worst update ever."}]},
+"g2": {
+ "title": "Modifying comparatives; the …er, the …er; as … as",
+ "text": ["We can make a comparison stronger or weaker with a modifier before the comparative. For a big difference we use much, far, a lot or considerably: ‘This model is far more expensive.’ For a small difference we use slightly, a bit or a little: ‘It's slightly lighter.’ To say there is no difference, or to compare equal things, we use (not) as + adjective + as: ‘The new phone isn't as reliable as the old one.’ Nowhere near as and nearly as also work well: ‘It's nowhere near as good as the reviews say.’",
+          "To show that two things change together, we use the + comparative, the + comparative: ‘The more you practise, the easier it gets.’ ‘The faster technology changes, the harder it is to keep up.’ Notice that both halves start with the, and the second half often has a short form: ‘The sooner, the better.’ To describe a continuing change, we repeat the comparative: ‘Phones are getting smarter and smarter.’"],
+ "table": [["Big difference", "AI is much/far more powerful than it was."], ["Small difference", "This one is slightly cheaper."], ["Equal / not equal", "It's (not) as fast as the old model."], ["Parallel change", "The older I get, the less I care about gadgets."]],
+ "mcq": [
+  {"q": "The new version is ______ faster – you'll notice the difference immediately.", "options": ["much", "very", "too"], "a": "A"},
+  {"q": "This laptop isn't ______ expensive as I thought.", "options": ["so much", "as", "more"], "a": "B"},
+  {"q": "______ you use the app, the better it understands you.", "options": ["More", "The more", "Most"], "a": "B"},
+  {"q": "My old phone was ______ heavier than this one, but only by a few grams.", "options": ["slightly", "far", "nowhere"], "a": "A"},
+  {"q": "Screens are getting ______.", "options": ["bigger and bigger", "more big", "the bigger"], "a": "A"}],
+ "error": [
+  {"s": "This model is very more expensive than that one.", "a": "This model is much/far more expensive than that one."},
+  {"s": "The more you practise, the more easy it becomes.", "a": "The more you practise, the easier it becomes."},
+  {"s": "My phone isn't as good than yours.", "a": "My phone isn't as good as yours."},
+  {"s": "More you read about AI, the more interested you become.", "a": "The more you read about AI, the more interested you become."},
+  {"s": "The new tablet is a bit more cheaper.", "a": "The new tablet is a bit cheaper."}],
+ "build": [
+  {"w": "the / sooner / the / better", "a": "The sooner, the better."},
+  {"w": "nowhere / it's / near / as / as / good / the / original", "a": "It's nowhere near as good as the original."},
+  {"w": "far / is / this / more / reliable / model", "a": "This model is far more reliable."},
+  {"w": "the / you / the / more / learn / more / you / understand", "a": "The more you learn, the more you understand."}],
+ "transform": [
+  {"s": "My old laptop was slower than this one.", "k": "AS", "a": "My old laptop wasn't as fast as this one."},
+  {"s": "As technology gets cheaper, more people use it.", "k": "THE", "a": "The cheaper technology gets, the more people use it."},
+  {"s": "The new model is a little heavier than the old one.", "k": "SLIGHTLY", "a": "The new model is slightly heavier than the old one."},
+  {"s": "This phone is much worse than the reviews suggest.", "k": "NEAR", "a": "This phone is nowhere near as good as the reviews suggest."}]}}
