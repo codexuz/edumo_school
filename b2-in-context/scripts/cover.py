@@ -112,7 +112,7 @@ body{font-family:"Manrope",sans-serif;-webkit-print-color-adjust:exact;print-col
 .front,.back{position:absolute;top:0;width:297mm;height:420mm;overflow:hidden;background:linear-gradient(180deg,#F7F8FB,#ECEFF5)}
 /* ----- front ----- */
 .logo{position:absolute;left:24mm;top:24mm;width:78mm}
-.badge{position:absolute;right:24mm;top:24mm;background:linear-gradient(120deg,#8A6BF0,#5232C8);color:#fff;font:700 15pt "Unbounded";padding:3.2mm 7mm;
+.badge{position:absolute;right:24mm;top:24mm;background:#5232C8;color:#fff;font:700 15pt "Unbounded";padding:3.2mm 7mm;
   border-radius:3mm}
 .band{position:absolute;left:0;right:0;top:66mm;height:190mm;overflow:hidden;
   background:linear-gradient(120deg,#8A6BF0 0%,#5232C8 45%,#2E1A7A 100%);
