@@ -1,0 +1,82 @@
+{"n": 12,
+"vocab_extra": [
+ {"uz": "sog‘lom/jismoniy formani saqlamoq", "ex": ["She swims every morning to stay in shape.", "It's harder to stay in shape when you work at a desk all day."]},
+ {"uz": "muvozanatli ovqatlanish", "ex": ["A balanced diet includes plenty of fruit and vegetables.", "Athletes need a balanced diet to perform well."]},
+ {"uz": "zararli tez tayyor ovqat", "ex": ["I try not to eat junk food more than once a week.", "Schools have banned junk food from their canteens."]},
+ {"uz": "sport bilan shug‘ullanmoq", "ex": ["He works out before breakfast.", "Do you prefer to work out at home or at the gym?"]},
+ {"uz": "yetarlicha uxlamoq", "ex": ["Teenagers need to get enough sleep to concentrate at school.", "I can't think clearly if I don't get enough sleep."]},
+ {"uz": "juda asabiylashgan", "ex": ["I'm so stressed out about my exams.", "She looked stressed out after the meeting."]},
+ {"uz": "… ni kamaytirmoq", "ex": ["I'm trying to cut down on sugar.", "The doctor told him to cut down on coffee."]},
+ {"uz": "kaloriya yoqmoq", "ex": ["Running burns more calories than walking.", "You burn calories even when you sleep."]},
+ {"uz": "(odatni) tashlamoq", "ex": ["My uncle gave up smoking ten years ago.", "It's hard to give up checking your phone at night."]},
+ {"uz": "kuch to‘plamoq, dam olib tiklanmoq", "ex": ["A weekend in the mountains helped me recharge my batteries.", "Everyone needs time to recharge their batteries."]},
+ {"uz": "sog‘lik va farovonlik", "ex": ["Spending time in nature is good for your wellbeing.", "The company cares about the wellbeing of its staff."]},
+ {"uz": "holdan toyish", "ex": ["Doctors warn that burnout is becoming more common.", "Regular holidays can protect you from burnout."]}],
+"vocab_gap": [
+ {"s": "I've decided to ______ sugar in my tea.", "a": "cut down on"},
+ {"s": "After a busy month, I went to the countryside to ______.", "a": "recharge my batteries"},
+ {"s": "A ______ should include protein, vegetables and whole grains.", "a": "balanced diet"},
+ {"s": "I'm so ______ – I have three deadlines this week.", "a": "stressed out"},
+ {"s": "Swimming is a great way to ______ without hurting your knees.", "a": "burn calories"},
+ {"s": "My father finally ______ smoking last year.", "a": "gave up"}],
+"word_form": [
+ {"s": "Regular exercise improves your physical and mental ______.", "w": "HEALTHY", "a": "health"},
+ {"s": "Too much sugar is ______ for your teeth.", "w": "HARM", "a": "harmful"},
+ {"s": "A good night's sleep helps your ______.", "w": "CONCENTRATE", "a": "concentration"},
+ {"s": "Small changes are often more ______ than big ones.", "w": "SUCCESS", "a": "successful"},
+ {"s": "She felt ______ after her morning run.", "w": "ENERGY", "a": "energetic"}],
+"collocations": [
+ {"q": "I ______ a habit of walking after dinner.", "options": ["have made", "have got into", "have done"], "a": "B"},
+ {"q": "He ______ weight after he stopped eating fast food.", "options": ["lost", "missed", "dropped off"], "a": "A"},
+ {"q": "You should ______ more water every day.", "options": ["drink", "take in", "eat"], "a": "A"},
+ {"q": "Try to ______ a break from screens before bed.", "options": ["take", "make", "do"], "a": "A"}],
+"reading_mcq": [
+ {"q": "Why do many New Year promises fail, according to the writer?", "options": ["People lack willpower.", "People treat wellbeing as all-or-nothing.", "Gyms are too expensive.", "Healthy food is hard to find."], "a": "B"},
+ {"q": "What do health experts increasingly recommend?", "options": ["dramatic changes", "small, sustainable adjustments", "two hours of exercise a day", "avoiding all sugar"], "a": "B"},
+ {"q": "What does lack of sleep affect, according to the article?", "options": ["only concentration", "concentration, mood, appetite and patience", "only appetite", "nothing important"], "a": "B"},
+ {"q": "Why does reaching for sugar or caffeine make things worse?", "options": ["They are expensive.", "Tiredness returns when the effect wears off.", "They cause headaches.", "They help you sleep."], "a": "B"}],
+"g1": {
+ "mcq": [
+  {"q": "I don't get ______ sleep during the week.", "options": ["much", "many", "a few"], "a": "A"},
+  {"q": "There are ______ healthy options on the menu – only two.", "options": ["few", "little", "much"], "a": "A"},
+  {"q": "Add ______ salt – just a little.", "options": ["a few", "a little", "many"], "a": "B"},
+  {"q": "______ of my friends eat junk food every day.", "options": ["None", "No", "Any"], "a": "A"},
+  {"q": "Do you drink ______ water when you exercise?", "options": ["enough", "many", "few"], "a": "A"}],
+ "error": [
+  {"s": "I eat much vegetables every day.", "a": "I eat a lot of vegetables every day."},
+  {"s": "There is too many sugar in this drink.", "a": "There is too much sugar in this drink."},
+  {"s": "She has few free time this week.", "a": "She has little free time this week."},
+  {"s": "Every students should do some exercise.", "a": "Every student should do some exercise."},
+  {"s": "I don't have some energy today.", "a": "I don't have any energy today."}],
+ "build": [
+  {"w": "much / don't / I / drink / coffee", "a": "I don't drink much coffee."},
+  {"w": "a / few / I / have / minutes / left", "a": "I have a few minutes left."},
+  {"w": "enough / do / you / sleep / get / ?", "a": "Do you get enough sleep?"},
+  {"w": "too / much / sugar / there's / in / this", "a": "There's too much sugar in this."}]},
+"g2": {
+ "title": "Conditionals: zero, first, second, third and mixed",
+ "text": ["We use the zero conditional (if + present, present) for general truths: ‘If you don't sleep, you feel tired.’ The first conditional (if + present, will) describes real possibilities in the future: ‘If I eat less sugar, I'll feel better.’ The second conditional (if + past, would) describes unreal or unlikely situations in the present or future: ‘If I had more time, I would cook every day.’",
+          "The third conditional (if + past perfect, would have + past participle) describes imagined situations in the past: ‘If I had gone to bed earlier, I wouldn't have felt so tired.’ Mixed conditionals combine a past condition with a present result: ‘If I had started exercising years ago, I would be fitter now.’ Remember: we don't normally use will or would in the if-clause, and unless means ‘if … not’: ‘You won't improve unless you practise.’"],
+ "table": [["Zero – general truth", "If you heat ice, it melts."], ["First – real future", "If it rains, I'll work out at home."], ["Second – unreal present", "If I were you, I'd see a doctor."], ["Third / mixed – unreal past", "If I'd slept more, I'd have felt better. / …I'd feel better now."]],
+ "mcq": [
+  {"q": "If I ______ more time, I would go to the gym every day.", "options": ["have", "had", "will have"], "a": "B"},
+  {"q": "If you heat water to 100°C, it ______.", "options": ["boils", "would boil", "will have boiled"], "a": "A"},
+  {"q": "If she ______ earlier, she wouldn't have missed the bus.", "options": ["left", "had left", "would leave"], "a": "B"},
+  {"q": "I'll be fitter if I ______ regularly.", "options": ["work out", "will work out", "would work out"], "a": "A"},
+  {"q": "If I hadn't eaten so much junk food, I ______ healthier now.", "options": ["would be", "will be", "would have been"], "a": "A"}],
+ "error": [
+  {"s": "If I will see him, I'll tell him.", "a": "If I see him, I'll tell him."},
+  {"s": "If I would have more money, I would buy a bike.", "a": "If I had more money, I would buy a bike."},
+  {"s": "If she had studied, she would pass the exam last week.", "a": "If she had studied, she would have passed the exam last week."},
+  {"s": "Unless you don't sleep, you'll feel tired.", "a": "Unless you sleep, you'll feel tired. / If you don't sleep, you'll feel tired."},
+  {"s": "If I was you, I would eat more vegetables.", "a": "If I were you, I would eat more vegetables."}],
+ "build": [
+  {"w": "if / I / were / you / I'd / rest", "a": "If I were you, I'd rest."},
+  {"w": "if / it / rains / we'll / stay / home", "a": "If it rains, we'll stay home."},
+  {"w": "would / have / I / come / if / I'd / known", "a": "I would have come if I'd known."},
+  {"w": "unless / you / won't / practise / improve / you", "a": "You won't improve unless you practise."}],
+ "transform": [
+  {"s": "I don't exercise because I don't have time.", "k": "WOULD", "a": "If I had time, I would exercise."},
+  {"s": "She didn't sleep well, so she felt tired.", "k": "HAD", "a": "If she had slept well, she wouldn't have felt tired."},
+  {"s": "You'll get ill if you don't eat properly.", "k": "UNLESS", "a": "You'll get ill unless you eat properly."},
+  {"s": "I didn't take the job, so I'm not living in London now.", "k": "WOULD", "a": "If I had taken the job, I would be living in London now."}]}}

@@ -1,0 +1,82 @@
+{"n": 10,
+"vocab_extra": [
+ {"uz": "rostini aytmoq", "ex": ["Always tell the truth, even when it's difficult.", "I don't think he's telling the truth about the money."]},
+ {"uz": "halol, rostgo‘y", "ex": ["To be honest, I didn't enjoy the film.", "She's the most honest person I know."]},
+ {"uz": "kimgadir ishonmoq", "ex": ["I trust my best friend completely.", "Can we trust the information on this website?"]},
+ {"uz": "yolg‘on gapirmoq", "ex": ["He lied about his age to get the job.", "Children often tell lies to avoid trouble."]},
+ {"uz": "beozor (yaxshi niyatli) yolg‘on", "ex": ["I told a white lie and said I loved the present.", "Is a white lie ever really harmless?"]},
+ {"uz": "sir saqlamoq", "ex": ["Can you keep a secret?", "She kept the secret for twenty years."]},
+ {"uz": "tan olmoq", "ex": ["He finally admitted to breaking the window.", "I admit that I was wrong."]},
+ {"uz": "inkor qilmoq", "ex": ["She denied taking the money.", "The minister denied all the accusations."]},
+ {"uz": "da’vo qilmoq", "ex": ["He claims that he saw a UFO.", "The company claims its product is the best."]},
+ {"uz": "qat’iy turib olmoq", "ex": ["She insisted that she was innocent.", "My mother insisted on paying for dinner."]},
+ {"uz": "rostini aytib bo‘yniga olmoq", "ex": ["He came clean about the accident after a week.", "It's time to come clean and tell your parents."]},
+ {"uz": "kimnidir aldamoq", "ex": ["The advert deceived customers about the price.", "He deceived his friends for years."]}],
+"vocab_gap": [
+ {"s": "I said I loved her cooking – it was just a ______.", "a": "white lie"},
+ {"s": "After weeks of lying, he finally decided to ______.", "a": "come clean"},
+ {"s": "She ______ breaking the vase, but we saw her do it.", "a": "denied"},
+ {"s": "Please don't tell anyone – can you ______?", "a": "keep a secret"},
+ {"s": "He ______ that he had been at home all night, but nobody believed him.", "a": "insisted"},
+ {"s": "The salesman ______ us into paying too much.", "a": "deceived"}],
+"word_form": [
+ {"s": "Her ______ impressed everyone at the interview.", "w": "HONEST", "a": "honesty"},
+ {"s": "He was punished for being ______.", "w": "HONEST", "a": "dishonest"},
+ {"s": "Their ______ broke down because of a single lie.", "w": "RELATION", "a": "relationship"},
+ {"s": "The politician's ______ of the facts angered voters.", "w": "DENY", "a": "denial"},
+ {"s": "She is a very ______ person – you can tell her anything.", "w": "TRUST", "a": "trustworthy"}],
+"collocations": [
+ {"q": "I have to ______ a confession: I ate your chocolate.", "options": ["make", "do", "tell"], "a": "A"},
+ {"q": "He ______ his word and told nobody.", "options": ["kept", "held", "made"], "a": "A"},
+ {"q": "She ______ trust in him after he lied.", "options": ["lost", "missed", "dropped"], "a": "A"},
+ {"q": "Don't ______ promises you can't keep.", "options": ["make", "do", "give out"], "a": "A"}],
+"reading_mcq": [
+ {"q": "Why do most people tell white lies, according to the article?", "options": ["They enjoy lying.", "They want to protect feelings.", "They want money.", "They forget the truth."], "a": "B"},
+ {"q": "What happens after someone gets away with a minor lie?", "options": ["They stop lying.", "The next lie becomes easier.", "They always confess.", "Nobody trusts them again."], "a": "B"},
+ {"q": "How is trust usually broken, according to the writer?", "options": ["through one dramatic betrayal", "through a series of small evasions", "through honest mistakes", "through arguments"], "a": "B"},
+ {"q": "What do workplace studies suggest?", "options": ["Teams never recover from errors.", "Teams recover faster from an admitted error than from a cover-up.", "Admitting errors is always punished.", "Lying improves teamwork."], "a": "B"}],
+"g1": {
+ "mcq": [
+  {"q": "‘I'm tired.’ → She said that she ______ tired.", "options": ["is", "was", "has been"], "a": "B"},
+  {"q": "‘I'll call you.’ → He said he ______ call me.", "options": ["will", "would", "can"], "a": "B"},
+  {"q": "‘Where do you live?’ → She asked me where ______.", "options": ["did I live", "I lived", "do I live"], "a": "B"},
+  {"q": "‘Don't tell anyone.’ → He told me ______ anyone.", "options": ["not to tell", "don't tell", "to not telling"], "a": "A"},
+  {"q": "‘Have you seen Marcus?’ → She asked ______ Marcus.", "options": ["if I had seen", "had I seen", "that I had seen"], "a": "A"}],
+ "error": [
+  {"s": "He said me that he was working late.", "a": "He told me that he was working late."},
+  {"s": "She asked me where was I going.", "a": "She asked me where I was going."},
+  {"s": "They told that they would come at eight.", "a": "They said that they would come at eight."},
+  {"s": "He asked me do I like the film.", "a": "He asked me if/whether I liked the film."},
+  {"s": "She told us to not be late.", "a": "She told us not to be late."}],
+ "build": [
+  {"w": "said / he / he / was / busy", "a": "He said he was busy."},
+  {"w": "asked / she / me / if / I / was / OK", "a": "She asked me if I was OK."},
+  {"w": "told / us / he / to / wait", "a": "He told us to wait."},
+  {"w": "wanted / know / to / she / where / I / had / been", "a": "She wanted to know where I had been."}]},
+"g2": {
+ "title": "Reporting verbs and their patterns",
+ "text": ["Instead of always using say and tell, we can use reporting verbs that show the speaker's purpose or attitude. Each verb has its own pattern, and these patterns are worth learning. Some are followed by to + infinitive: agree, offer, promise, refuse, threaten (‘She promised to keep the secret’). Some take object + to + infinitive: advise, ask, encourage, persuade, remind, warn (‘He warned me not to trust her’).",
+          "Others are followed by -ing: admit, deny, recommend, suggest (‘He denied taking the money’). Some need a preposition + -ing: apologise for, insist on, accuse somebody of, blame somebody for (‘They accused him of lying’). Finally, many verbs can be followed by that + clause: admit, claim, explain, insist, promise (‘She insisted that she was innocent’). Notice that suggest is never followed by an object + infinitive: we say ‘He suggested going home’, not ‘He suggested me to go home’."],
+ "table": [["Verb + to-infinitive", "He refused to answer."], ["Verb + object + to-infinitive", "She persuaded me to tell the truth."], ["Verb + -ing / preposition + -ing", "He admitted lying. / She apologised for lying."], ["Verb + that-clause", "He claimed that he had been at home."]],
+ "mcq": [
+  {"q": "She ______ telling anyone about the plan.", "options": ["denied", "refused", "promised"], "a": "A"},
+  {"q": "He apologised ______ late.", "options": ["to be", "for being", "being"], "a": "B"},
+  {"q": "My friend persuaded me ______ the truth.", "options": ["telling", "to tell", "tell"], "a": "B"},
+  {"q": "The teacher accused him ______.", "options": ["of cheating", "to cheat", "for cheat"], "a": "A"},
+  {"q": "She suggested ______ the police.", "options": ["to call", "calling", "me to call"], "a": "B"}],
+ "error": [
+  {"s": "He denied to steal the car.", "a": "He denied stealing the car."},
+  {"s": "She suggested me to apologise.", "a": "She suggested that I apologise / She suggested apologising."},
+  {"s": "They accused her for lying.", "a": "They accused her of lying."},
+  {"s": "He refused telling us his name.", "a": "He refused to tell us his name."},
+  {"s": "My father insisted to pay the bill.", "a": "My father insisted on paying the bill."}],
+ "build": [
+  {"w": "admitted / she / the / breaking / window", "a": "She admitted breaking the window."},
+  {"w": "warned / he / not / us / to / go", "a": "He warned us not to go."},
+  {"w": "blamed / they / for / me / the / mistake", "a": "They blamed me for the mistake."},
+  {"w": "promised / keep / he / to / secret / the", "a": "He promised to keep the secret."}],
+ "transform": [
+  {"s": "‘I didn't take your phone,’ said Tom.", "k": "DENIED", "a": "Tom denied taking my phone."},
+  {"s": "‘You should tell your parents,’ she said to me.", "k": "ADVISED", "a": "She advised me to tell my parents."},
+  {"s": "‘I'm sorry I lied,’ he said.", "k": "APOLOGISED", "a": "He apologised for lying."},
+  {"s": "‘You cheated in the exam!’ the teacher said to Ali.", "k": "ACCUSED", "a": "The teacher accused Ali of cheating in the exam."}]}}

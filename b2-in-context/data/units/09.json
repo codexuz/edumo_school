@@ -1,0 +1,82 @@
+{"n": 9,
+"vocab_extra": [
+ {"uz": "ochilmagan, hal qilinmagan", "ex": ["The case has remained unsolved for fifty years.", "There are many unsolved mysteries in the history of the Silk Road."]},
+ {"uz": "ishora, iz", "ex": ["The police found an important clue under the window.", "I have no clue where I left my keys."]},
+ {"uz": "iz qoldirmay g‘oyib bo‘lmoq", "ex": ["The plane disappeared without a trace over the ocean.", "My bicycle disappeared without a trace from the garden."]},
+ {"uz": "shubhali", "ex": ["A neighbour noticed a suspicious car outside the bank.", "Don't open suspicious emails from people you don't know."]},
+ {"uz": "guvoh ko‘rsatmasi", "ex": ["Eyewitness accounts of the accident were very different.", "The newspaper published an eyewitness account of the fire."]},
+ {"uz": "jinoyat joyi", "ex": ["Nobody is allowed near the crime scene.", "Detectives searched the crime scene for fingerprints."]},
+ {"uz": "aqlga sig‘maydigan, uzoqdan o‘ylangan", "ex": ["His story sounded far-fetched, but it was true.", "The film's plot is a bit far-fetched."]},
+ {"uz": "fitna nazariyasi", "ex": ["Some people believe a conspiracy theory about the Moon landing.", "Conspiracy theories spread quickly on social media."]},
+ {"uz": "yolg‘on (soxta xabar, hiyla)", "ex": ["The photo of the monster turned out to be a hoax.", "The police said the bomb call was a hoax."]},
+ {"uz": "ishonchli dalil", "ex": ["There is no compelling evidence that ghosts exist.", "The court needs compelling evidence before it can decide."]},
+ {"uz": "tasodif", "ex": ["What a coincidence – we were born on the same day!", "It was pure coincidence that we met again in London."]},
+ {"uz": "mantiqiy izoh", "ex": ["There must be a rational explanation for the strange noises.", "Scientists found a rational explanation for the lights in the sky."]}],
+"vocab_gap": [
+ {"s": "The ship ______ in 1872, and nobody knows what happened.", "a": "disappeared without a trace"},
+ {"s": "The famous photo of the lake monster was later shown to be a ______.", "a": "hoax"},
+ {"s": "Detectives spent hours examining the ______.", "a": "crime scene"},
+ {"s": "Meeting my teacher in a café in Paris was an amazing ______.", "a": "coincidence"},
+ {"s": "His theory about aliens building the pyramids is a bit ______.", "a": "far-fetched"},
+ {"s": "Without ______, the police cannot arrest him.", "a": "compelling evidence"}],
+"word_form": [
+ {"s": "The ______ of the painting from the museum shocked the city.", "w": "APPEAR", "a": "disappearance"},
+ {"s": "The detective gave a ______ explanation of how the crime happened.", "w": "CONVINCE", "a": "convincing"},
+ {"s": "Her story was completely ______.", "w": "BELIEVE", "a": "unbelievable"},
+ {"s": "The ______ of the case took ten years.", "w": "INVESTIGATE", "a": "investigation"},
+ {"s": "There was a ______ silence when the lights went out.", "w": "MYSTERY", "a": "mysterious"}],
+"collocations": [
+ {"q": "The police are trying to ______ the mystery.", "options": ["solve", "answer", "find out"], "a": "A"},
+ {"q": "Detectives ______ a search of the house.", "options": ["carried out", "made up", "did up"], "a": "A"},
+ {"q": "The story ______ a lot of attention online.", "options": ["attracted", "pulled", "won"], "a": "A"},
+ {"q": "The witness ______ a statement to the police.", "options": ["gave", "said", "told"], "a": "A"}],
+"reading_mcq": [
+ {"q": "Why do mysteries stay alive, according to the writer?", "options": ["They are very violent.", "They leave a gap that the mind cannot leave empty.", "Newspapers invent them.", "They are always solved later."], "a": "B"},
+ {"q": "What often happens online after a mystery appears?", "options": ["People ignore it.", "Amateur detectives share theories, some very far-fetched.", "The police close the case.", "Journalists stop writing."], "a": "B"},
+ {"q": "What do researchers need before they can draw firm conclusions?", "options": ["a dramatic headline", "an unusual photograph", "compelling evidence", "a conspiracy theory"], "a": "C"},
+ {"q": "What does the writer suggest about many ‘eerie’ stories?", "options": ["They are always hoaxes.", "They often have a rational explanation.", "They can never be explained.", "They are mostly true."], "a": "B"}],
+"g1": {
+ "mcq": [
+  {"q": "The lights are on – someone ______ be at home.", "options": ["must", "can't", "might not"], "a": "A"},
+  {"q": "That ______ be the thief – he was with me all night.", "options": ["must", "can't", "might"], "a": "B"},
+  {"q": "I'm not sure where she is. She ______ be at the library.", "options": ["might", "must", "can't"], "a": "A"},
+  {"q": "The door was open. The burglar ______ come in that way.", "options": ["must have", "can't have", "must"], "a": "A"},
+  {"q": "He ______ seen the ghost – there are no ghosts!", "options": ["can't have", "must have", "might"], "a": "A"}],
+ "error": [
+  {"s": "She must to be tired after the long journey.", "a": "She must be tired after the long journey."},
+  {"s": "He can't have see the note – it was hidden.", "a": "He can't have seen the note – it was hidden."},
+  {"s": "They mustn't be at home – the car isn't there.", "a": "They can't be at home – the car isn't there."},
+  {"s": "The thief might has escaped through the window.", "a": "The thief might have escaped through the window."},
+  {"s": "It must have been raining last night, because the ground is dry.", "a": "It can't have been raining last night, because the ground is dry."}],
+ "build": [
+  {"w": "have / must / they / left / early", "a": "They must have left early."},
+  {"w": "true / can't / be / that", "a": "That can't be true."},
+  {"w": "might / she / have / forgotten", "a": "She might have forgotten."},
+  {"w": "could / be / a / hoax / it", "a": "It could be a hoax."}]},
+"g2": {
+ "title": "Wish and if only",
+ "text": ["We use wish and if only to talk about situations we would like to be different. For a present situation, we use wish + past simple: ‘I wish I knew the answer’ (but I don't). With be, were is often used for all persons, especially in formal English: ‘I wish I were braver.’ If only is stronger and more emotional: ‘If only we had more time!’",
+          "For regrets about the past, we use wish + past perfect: ‘I wish I hadn't opened that email.’ To complain about someone's annoying behaviour or to say we want something to change in the future, we use wish + would: ‘I wish you would stop telling ghost stories!’ We don't use wish + would about ourselves: we say ‘I wish I could…’, not ‘I wish I would…’."],
+ "table": [["Present situation", "I wish I lived closer to the sea."], ["Past regret", "I wish I had locked the door."], ["Annoyance / wanted change", "I wish he would answer his phone."], ["Ability", "If only I could solve this puzzle!"]],
+ "mcq": [
+  {"q": "I wish I ______ who sent that strange letter.", "options": ["know", "knew", "had know"], "a": "B"},
+  {"q": "If only I ______ the window last night – the cat wouldn't have escaped.", "options": ["closed", "had closed", "would close"], "a": "B"},
+  {"q": "I wish my brother ______ stop reading my messages!", "options": ["would", "will", "had"], "a": "A"},
+  {"q": "She wishes she ______ speak Japanese.", "options": ["can", "could", "would"], "a": "B"},
+  {"q": "I wish I ______ braver when I saw the shadow.", "options": ["had been", "was being", "would be"], "a": "A"}],
+ "error": [
+  {"s": "I wish I have more free time.", "a": "I wish I had more free time."},
+  {"s": "If only I didn't tell him the secret yesterday.", "a": "If only I hadn't told him the secret yesterday."},
+  {"s": "I wish I would be taller.", "a": "I wish I were/was taller."},
+  {"s": "She wishes she can remember the man's face.", "a": "She wishes she could remember the man's face."},
+  {"s": "I wish you will stop making that noise.", "a": "I wish you would stop making that noise."}],
+ "build": [
+  {"w": "wish / I / knew / the / truth", "a": "I wish I knew the truth."},
+  {"w": "only / if / hadn't / we / gone / there", "a": "If only we hadn't gone there."},
+  {"w": "wish / would / I / call / he / back", "a": "I wish he would call back."},
+  {"w": "could / I / wish / I / help / you", "a": "I wish I could help you."}],
+ "transform": [
+  {"s": "I'm sorry I didn't take a photo of the lights.", "k": "WISH", "a": "I wish I had taken a photo of the lights."},
+  {"s": "It's a pity I don't have a car.", "k": "ONLY", "a": "If only I had a car."},
+  {"s": "Please stop interrupting me – it's annoying!", "k": "WOULD", "a": "I wish you would stop interrupting me."},
+  {"s": "I can't remember where I parked.", "k": "COULD", "a": "I wish I could remember where I parked."}]}}
