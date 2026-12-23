@@ -1,4 +1,4 @@
-// Paginate dist/mock.html into two-column A4 pages and print dist/risola_interior.pdf.
+// Paginate dist/mock.html into A4 pages and print dist/kitob_interior.pdf.
 // Each flowing section is broken into atoms (paragraphs, questions, cards, boxes…); atoms fill the columns
 // in order, re-creating their wrapper elements (.part, .split …) in every column they continue into.
 const fs = require('fs');
@@ -101,7 +101,7 @@ const { chromium } = require(fs.existsSync('/opt/node22/lib/node_modules/playwri
   console.log(`pages: ${report.pages}`);
   if (report.problems.length) console.warn(report.problems.join('\n'));
   if (report.still.length) console.warn('OVERFLOW\n' + report.still.join('\n'));
-  await page.pdf({ path: path.join(dist, 'risola_interior.pdf'), width: '210mm', height: '297mm', printBackground: true, preferCSSPageSize: true });
+  await page.pdf({ path: path.join(dist, 'kitob_interior.pdf'), width: '210mm', height: '297mm', printBackground: true, preferCSSPageSize: true });
   await browser.close();
-  console.log('Done: dist/risola_interior.pdf');
+  console.log('Done: dist/kitob_interior.pdf');
 })();

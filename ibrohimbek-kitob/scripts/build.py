@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Build dist/mock.html for the Ibrohimbek monograph-risola (A4, text column + margin column, paginated by render.js).
+"""Build dist/mock.html for the Ibrohimbek monograph (A4, text column + margin column, paginated by render.js).
 
 Structure: cover · title · annotation · contents · preface · intro · Part I–III (part divider, chapter openers,
 chapters) · conclusion · appendices · bibliography · back cover. Content lives in scripts/content.py and
@@ -22,7 +22,7 @@ import motif as M
 ROOT = Path(__file__).resolve().parent.parent
 IMG = ROOT / "assets" / "img"
 DIST = ROOT / "dist"
-YEAR = re.compile(r"(?<![\d№])(18[6-9]\d|19[0-9]\d|20[0-2]\d)(?![\d])")
+YEAR = re.compile(r"(?<![\d№.,])(1[78]\d\d|19\d\d|20[0-2]\d)(?![\d])")
 
 
 # ------------------------------------------------------------------ text helpers
@@ -324,7 +324,7 @@ def part_page(p):
 def cover():
     photo = uri(IMG / "ib_portrait.jpg", sepia=True)
     return f'''<section class="page cover">{M.field_svg(step=70)}
-<div class="ctop"><span>{uz("Ilmiy-ommabop risola")}</span></div>
+<div class="ctop"><span>{uz("Tarixiy-biografik kitob")}</span></div>
 <div class="cmed">{M.cover_medallion(photo)}</div>
 <div class="ctitle"><h1>{uz("Ibrohimbek qo'rboshi")}</h1><div class="years">{C.YEARS}</div><p>{uz(C.SUBTITLE)}</p></div>
 <div class="cband">{M.band_svg()}</div>
@@ -388,7 +388,7 @@ def appendices():
     docs = "".join(f'<div class="doc"><div class="dh">{uz(t)}</div><p>{uz(x)}</p><cite>{uz(s)}</cite></div>' for t, x, s in C.DOCS)
     out += [sec("i1", "1-ilova. Xronologiya (1865–2021)", chrono, "chrono"),
             sec("i2", "2-ilova. Hujjat va guvohliklardan parchalar", docs, "docs",
-                "Quyida risolada tahlil qilingan hujjat, maktub va xotiralardan parchalar jamlandi. Har bir parcha qaysi nashr orqali olinganini ko'rsatadi."),
+                "Quyida kitobda tahlil qilingan hujjat, maktub va xotiralardan parchalar jamlandi. Har bir parcha qaysi nashr orqali olinganini ko'rsatadi."),
             sec("i3", "3-ilova. Manbalardagi farqlar", dis, "dis",
                 "Turli manbalarda turlicha berilgan sana va ma'lumotlar. Har bir variantning muallifi qavs ichida ko'rsatilgan."),
             sec("i4", "4-ilova. Shaxslar ko'rsatkichi", per, "pers"),
@@ -404,7 +404,7 @@ def appendices():
     out.append(f'<section class="page flow" data-rh="Adabiyotlar"><div class="cols one"><div class="col">{mhead("adab", "Foydalanilgan adabiyotlar")}'
                f'<h3>{uz("Ilmiy nashrlar, maqolalar va ensiklopediyalar")}</h3><div class="part refs">{refs}</div>'
                f'<h3>{uz("Videomanbalar")}</h3><div class="part refs">{vids}</div>'
-               f'{mhead("rasm", "Rasmlar manbalari", "Risolada faqat ochiq litsenziyali yoki jamoat mulki bo‘lgan tasvirlar ishlatildi. CC BY-SA 4.0 litsenziyali tasvirlar muallifi ko‘rsatilgan holda berildi.")}'
+               f'{mhead("rasm", "Rasmlar manbalari", "Kitobda faqat ochiq litsenziyali yoki jamoat mulki bo‘lgan tasvirlar ishlatildi. CC BY-SA 4.0 litsenziyali tasvirlar muallifi ko‘rsatilgan holda berildi.")}'
                f'<div class="part imgs">{imgs}</div></div></div>{footer("Adabiyotlar")}</section>')
     return "".join(out)
 
@@ -418,7 +418,7 @@ def back_page():
 
 
 def main():
-    css = (Path(__file__).parent / "risola.css").read_text(encoding="utf-8")
+    css = (Path(__file__).parent / "kitob.css").read_text(encoding="utf-8")
     chapters = {}
     for f in sorted((Path(__file__).parent / "chapters").glob("c*.py")):
         mod = importlib.import_module(f"chapters.{f.stem}")
