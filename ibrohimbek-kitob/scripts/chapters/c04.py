@@ -87,6 +87,11 @@ CH = dict(anchor="c04", num="IV", title="Ko'ktoshlik to'qsaboning o'g'li", years
     ("p", "Shunday qilib, inqilob arafasida Ibrohimbek amirlik ma'muriy-harbiy tizimida quyi darajadagi, ammo o'z "
           "urug'i orasida obro'li mansabdor edi. Uning keyingi unvonlari — devonbegi, to'pchiboshi, lashkarboshi — "
           "amir Said Olimxon tomonidan kurash yillarida berilgan [13]."),
+    ("fig", [("bukhara_sentry.jpg", 60)],
+     "Amir saroyi oldidagi soqchi va eski to'plar. Buxoro. S. M. Prokudin-Gorskiy surati. Surat amirlik "
+     "qo'shinining XX asr boshidagi qiyofasi haqida tasavvur beradi.",
+     "Manba: Wikimedia Commons, «Sentry at the palace, and old cannons. Bukhara 1904»; jamoat mulki. Fayl nomidagi "
+     "1904 yil shubhali: Prokudin-Gorskiy Buxoroda 1907 va 1911 yillarda suratga olgan."),
     ("box", "Unvon va lavozimlar",
      "<b>To'qsabo</b> — harbiy-ma'muriy unvon (B. Irzayev uni polkovnikka tenglashtiradi). "
      "<b>Mirohur</b> — dastlab amir otxonasi boshlig'i, keyinchalik faxriy unvon. "

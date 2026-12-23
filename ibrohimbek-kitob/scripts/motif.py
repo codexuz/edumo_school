@@ -27,7 +27,7 @@ def amulet(cx, cy, s=1.0, fill=INK, stroke=OCHRE):
             f'stroke-width="1.4"/><circle r="1.6" fill="{stroke}"/></g>')
 
 
-def band_svg(width_mm=210, height_mm=15, bg=MADDER, tile=80):
+def band_svg(width_mm=176, height_mm=15, bg=MADDER, tile=80):
     """Full-bleed horizontal embroidery band."""
     h = tile * 0.72
     n = int(width_mm / height_mm * h / tile) + 2
@@ -65,7 +65,7 @@ def cover_medallion(photo_uri, size=300):
             f'preserveAspectRatio="xMidYMid slice" clip-path="url(#ph)"/>{"".join(hooks)}</svg>')
 
 
-def field_svg(w=210, h=297, bg=MADDER, step=46):
+def field_svg(w=176, h=250, bg=MADDER, step=46):
     """Faint all-over pattern for part dividers and covers."""
     parts = [f'<svg class="kfield" viewBox="0 0 {w * 4} {h * 4}" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">',
              f'<rect width="{w * 4}" height="{h * 4}" fill="{bg}"/><g opacity=".16">']

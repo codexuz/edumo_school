@@ -1,4 +1,4 @@
-// Paginate dist/mock.html into A4 pages and print dist/kitob_interior.pdf.
+// Paginate dist/mock.html into B5 pages and print dist/kitob_interior.pdf.
 // Each flowing section is broken into atoms (paragraphs, questions, cards, boxes…); atoms fill the columns
 // in order, re-creating their wrapper elements (.part, .split …) in every column they continue into.
 const fs = require('fs');
@@ -10,7 +10,7 @@ const { chromium } = require(fs.existsSync('/opt/node22/lib/node_modules/playwri
   const startPage = parseInt(process.env.START_PAGE || '1', 10);
   const exe = fs.existsSync('/opt/pw-browsers/chromium') ? '/opt/pw-browsers/chromium' : undefined;
   const browser = await chromium.launch(exe ? { executablePath: exe } : {});
-  const page = await browser.newPage({ viewport: { width: 794, height: 1123 } });
+  const page = await browser.newPage({ viewport: { width: 665, height: 945 } });
   await page.goto('file://' + path.join(dist, 'mock.html'), { waitUntil: 'networkidle', timeout: 120000 });
   await page.emulateMedia({ media: 'print' });
   await page.evaluate(() => document.fonts.ready);
@@ -88,6 +88,11 @@ const { chromium } = require(fs.existsSync('/opt/node22/lib/node_modules/playwri
         nextCol();
       }
     }
+    // book convention: parts, chapters and main sections open on a right-hand (odd) page
+    for (const r of [...document.querySelectorAll('.page.recto')]) {
+      const idx = [...document.querySelectorAll('.page')].indexOf(r);
+      if (idx % 2 === 1) { const bl = document.createElement('section'); bl.className = 'page blank'; r.before(bl); }
+    }
     const pages = [...document.querySelectorAll('.page')];
     pages.forEach((p, i) => { const f = p.querySelector('.pno'); if (f) f.textContent = i + startPage; });
     document.querySelectorAll('[data-toc]').forEach((el) => {
@@ -101,7 +106,7 @@ const { chromium } = require(fs.existsSync('/opt/node22/lib/node_modules/playwri
   console.log(`pages: ${report.pages}`);
   if (report.problems.length) console.warn(report.problems.join('\n'));
   if (report.still.length) console.warn('OVERFLOW\n' + report.still.join('\n'));
-  await page.pdf({ path: path.join(dist, 'kitob_interior.pdf'), width: '210mm', height: '297mm', printBackground: true, preferCSSPageSize: true });
+  await page.pdf({ path: path.join(dist, 'kitob_interior.pdf'), width: '176mm', height: '250mm', printBackground: true, preferCSSPageSize: true });
   await browser.close();
   console.log('Done: dist/kitob_interior.pdf');
 })();

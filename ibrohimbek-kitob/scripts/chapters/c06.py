@@ -107,6 +107,16 @@ CH = dict(anchor="c06", num="VI", title="Anvar posho bilan: ittifoq va ziddiyat"
           "qismlariga zarba bergan; Hayit buni milliy kurashga xiyonat va Anvar halokatining sabablaridan biri deb "
           "baholaydi [13][40]. Bu baho Ibrohimbekning o'z hikoyasiga zid keladi va keyingi tarixshunoslikda bahs "
           "mavzusi bo'lib qolmoqda."),
+    ("p", "Shunga yaqin baho o'zbek adabiyotshunosligida ham uchraydi. Adabiyotshunos Ibrohim Haqqul 1995 yilda "
+          "«Buxoro haqiqati» gazetasida e'lon qilingan maqolasida Cho'lponning Anvar posho halokatidan keyin yozilgan "
+          "«Baljivon» she'rini tahlil qiladi. U Anvar boshlagan ishning muvaffaqiyatsizligi sabablari qatorida sovet "
+          "targ'ibotidan tashqari quyidagilarni ham sanaydi [43]:"),
+    ("quote", "...Ibrohim laqayning badgumonligi, subutsizligi hamda Farg'onadagi fidoyi kuchlarning vaqtida yetib "
+              "kela olmaganligi...",
+     "I. Haqqul, «Qutulish» yulduzi yo'qlikka kirmas... (1995), kirill yozuvidan o'girildi [43]"),
+    ("p", "Haqqul tayangan manbalar — Usmon Xo'ja, Shermatbek xotiralari, turk tadqiqotchilari Sh. S. Oydemir va "
+          "A. Bodomchi asarlari — asosan Anvar posho tarafdorlarining nuqtai nazarini aks ettiradi [43]. Shu sababli "
+          "bu baho ham B. Hayitning xulosasi kabi muhojir va turk tarixshunosligi an'anasiga yaqin turadi."),
     ("h2", "Anvar poshoning halokati (1922 yil 4 avgust)"),
     ("p", "1922 yil 4 avgustda, Qurbon hayiti kunlarida, Anvar posho Baljuvondan 25 km uzoqlikdagi Chegon qishlog'i "
           "yaqinida halok bo'ldi [29][36]. Ingliz tilidagi maqolaga ko'ra, u Dushanbe yaqinidagi Obi Daryo "

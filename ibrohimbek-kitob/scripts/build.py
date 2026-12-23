@@ -302,7 +302,7 @@ def chapter_pages(ch, part_title):
     F.anchor = ch["anchor"]
     body = "".join(F.block(b) for b in blocks)
     secs = "".join(f'<div class="osec"><span>{uz(t)}</span><i></i><b data-toc="{hid}"></b></div>' for hid, t in F.sections)
-    opener = f'''<section class="page opener" id="{ch["anchor"]}">{M.band_svg()}
+    opener = f'''<section class="page opener recto" id="{ch["anchor"]}">{M.band_svg()}
 <div class="onum">{ch["num"]}</div>
 <div class="ohead"><span class="opart">{uz(part_title)}</span><h1>{uz(ch["title"])}</h1>
 <p class="odeck">{uz(ch["deck"])}</p><span class="oyears">{ch["years"]}</span></div>
@@ -314,7 +314,7 @@ def chapter_pages(ch, part_title):
 
 
 def part_page(p):
-    return f'''<section class="page partp" id="part{p["num"]}">{M.field_svg(step=70)}
+    return f'''<section class="page partp recto" id="part{p["num"]}">{M.field_svg(step=70)}
 <div class="pin"><span class="pnum">{p["num"]}-qism</span><h1>{uz(p["title"])}</h1><p class="pdesc">{uz(p["desc"])}</p>
 <blockquote class="pep"><p>{uz(p["epigraph"])}</p><cite>{uz(p["src"])}</cite></blockquote>
 <div class="pch">{"".join(f'<div><b>{c["num"]}</b><span>{uz(c["title"])}</span></div>' for c in p["chapters"])}</div></div></section>'''
@@ -332,10 +332,25 @@ def cover():
 
 
 def title_page():
-    return f'''<section class="page plain tpage">
+    return f'''<section class="page plain tpage recto">
 <div class="tp-mid"><p class="tk">{uz(C.KIND)}</p><h1>{uz(C.TITLE)}</h1><p class="ty">{C.YEARS}</p><p class="sub">{uz(C.SUBTITLE)}</p></div>
 <div class="tp-orn">{M.band_svg(bg="#FFFFFF")}</div>
 <div class="tp-bot">{uz("Toshkent — 2026")}</div></section>'''
+
+
+def half_title():
+    return f'''<section class="page plain htitle recto"><div class="ht"><h1>{uz(C.TITLE)}</h1><p>{C.YEARS}</p></div>
+<div class="ht-orn">{M.band_svg(bg="#FFFFFF")}</div></section>'''
+
+
+def frontispiece():
+    return f'''<section class="page plain front"><figure><img src="{uri(IMG / "ib_portrait.jpg", sepia=True)}">
+<figcaption>{uz("Muhammad Ibrohimbek Chaqaboy o'g'li (1889–1932)")}<span>{uz("Surat sanasi va muallifi noma'lum. Wikimedia Commons («Ibragimbek.jpg»); jamoat mulki.")}</span></figcaption></figure></section>'''
+
+
+def notes_pages(n=2):
+    lines = "".join("<i></i>" for _ in range(24))
+    return "".join(f'<section class="page plain notes"><h4>{uz("Qaydlar uchun")}</h4><div class="nl">{lines}</div></section>' for _ in range(n))
 
 
 def imprint_page():
@@ -386,7 +401,7 @@ def appendices():
     qs = "".join(f'<div class="qrow qh"><b>{uz(ch)}</b></div>' + "".join(f'<div class="qrow"><b>{i}</b><span>{uz(q)}</span></div>' for i, q in enumerate(qq, 1))
                  for ch, qq in C.QUESTIONS)
     docs = "".join(f'<div class="doc"><div class="dh">{uz(t)}</div><p>{uz(x)}</p><cite>{uz(s)}</cite></div>' for t, x, s in C.DOCS)
-    out += [sec("i1", "1-ilova. Xronologiya (1865–2021)", chrono, "chrono"),
+    out += [sec("i1", "1-ilova. Xronologiya (1785–2021)", chrono, "chrono"),
             sec("i2", "2-ilova. Hujjat va guvohliklardan parchalar", docs, "docs",
                 "Quyida kitobda tahlil qilingan hujjat, maktub va xotiralardan parchalar jamlandi. Har bir parcha qaysi nashr orqali olinganini ko'rsatadi."),
             sec("i3", "3-ilova. Manbalardagi farqlar", dis, "dis",
@@ -396,12 +411,14 @@ def appendices():
             sec("i6", "6-ilova. Atamalar lug'ati", glo, "pers"),
             sec("i7", "7-ilova. Savol va topshiriqlar", qs, "qs",
                 "Savollar boblar tartibida berilgan va dars, seminar hamda mustaqil ish uchun mo'ljallangan.")]
-    refs = "".join(f'<div class="rrow"><b>{i}</b><span>{uz(r)}</span></div>' for i, r in enumerate(C.REFS, 1))
+    refs = "".join(f'<div class="rrow"><b>{i}</b><span>{uz(r)}'
+                   + (f'<em class="rn">{uz(C.REF_NOTES[i])}</em>' if i in C.REF_NOTES else '') + '</span></div>'
+                   for i, r in enumerate(C.REFS, 1))
     vids = "".join(f'<div class="rrow"><b>{c}</b><span>{uz(t)}. — YouTube, «{uz(ch)}». https://www.youtube.com/watch?v={v}</span></div>'
                    for c, v, t, ch, n in C.VIDEOS)
     imgs = ('<div class="irow ih"><b>Rasm</b><span>Fayl</span><span>Muallif, manba</span><span>Litsenziya</span></div>'
             + "".join(f'<div class="irow"><b>{uz(a)}</b><span>{uz(b)}</span><span>{uz(c)}</span><span>{uz(d)}</span></div>' for a, b, c, d in C.IMAGES))
-    out.append(f'<section class="page flow" data-rh="Adabiyotlar"><div class="cols one"><div class="col">{mhead("adab", "Foydalanilgan adabiyotlar")}'
+    out.append(f'<section class="page flow" data-rh="Adabiyotlar"><div class="cols one"><div class="col">{mhead("adab", "Foydalanilgan adabiyotlar", "Har bir manbadan keyin u nima ekanligi va kitobda qanday maqsadda ishlatilgani qisqacha izohlangan.")}'
                f'<h3>{uz("Ilmiy nashrlar, maqolalar va ensiklopediyalar")}</h3><div class="part refs">{refs}</div>'
                f'<h3>{uz("Videomanbalar")}</h3><div class="part refs">{vids}</div>'
                f'{mhead("rasm", "Rasmlar manbalari", "Kitobda faqat ochiq litsenziyali yoki jamoat mulki bo‘lgan tasvirlar ishlatildi. CC BY-SA 4.0 litsenziyali tasvirlar muallifi ko‘rsatilgan holda berildi.")}'
@@ -430,7 +447,8 @@ def main():
     intro, s_in = flow_section("kirish", C.INTRO, "Kirish", mhead("kirish", "Kirish"))
     toc += [("m", "sozboshi", "So'zboshi", ""), ("m", "kirish", "Kirish", "")]
     toc += [("sec", h, t, "") for h, t in s_in]
-    body += [pre, intro]
+    rec = lambda h: h.replace('<section class="page flow"', '<section class="page flow recto"', 1)
+    body += [rec(pre), rec(intro)]
     for p in C.PARTS:
         chs = [chapters[a] for a in p["anchors"] if a in chapters]
         p = dict(p, chapters=chs)
@@ -442,11 +460,11 @@ def main():
             toc.append(("ch", ch["anchor"], ch["title"], ch["num"]))
             toc += [("sec", h, t, "") for h, t in secs]
     concl, _ = flow_section("xulosa", C.CONCLUSION, "Xulosa", mhead("xulosa", "Xulosa"))
-    body.append(concl)
+    body.append(rec(concl))
     toc.append(("m", "xulosa", "Xulosa", ""))
     toc += [("m", a, t, "") for a, t in C.APPX_TOC]
-    body.append(appendices())
-    pages = [cover(), title_page(), imprint_page(), toc_section(toc)] + body + [back_page()]
+    body.append(rec(appendices()))
+    pages = [cover(), half_title(), frontispiece(), title_page(), imprint_page(), rec(toc_section(toc))] + body + [notes_pages(), back_page()]
     fonts = ('<link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;0,800;0,900;1,400;1,500;1,700'
              '&family=Alegreya+SC:wght@400;500;700&family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;0,800;1,400&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">')
     DIST.mkdir(exist_ok=True)

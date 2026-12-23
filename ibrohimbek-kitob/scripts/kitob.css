@@ -1,21 +1,21 @@
 /* Ibrohimbek kitobi — Laqay kashtasi palitrasi, Alegreya oilasi, matn ustuni + hoshiya ustuni */
-@page{size:210mm 297mm;margin:0}
+@page{size:176mm 250mm;margin:0}
 *{box-sizing:border-box;margin:0;padding:0}
 :root{
  --ink:#1E1C1A; --madder:#7E2219; --indigo:#22305B; --ochre:#B9832F; --cotton:#F1E6CF; --paper:#F7F2E8;
  --rule:#D9CFBF; --mute:#6B645A;
- --main:116mm; --gap:7mm; --side:49mm;
+ --main:98mm; --gap:5mm; --side:40mm;
 }
 html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
-body{font-family:"Alegreya",Georgia,serif;color:var(--ink);font-size:11pt;line-height:1.5;background:#fff;
+body{font-family:"Alegreya",Georgia,serif;color:var(--ink);font-size:11.2pt;line-height:1.58;background:#fff;
  font-variant-numeric:oldstyle-nums proportional-nums;font-kerning:normal}
-.page{width:210mm;height:297mm;position:relative;overflow:hidden;break-after:page;display:flex;flex-direction:column;
- padding:21mm 15mm 11mm 23mm;background:#fff}
+.page{width:176mm;height:250mm;position:relative;overflow:hidden;break-after:page;display:flex;flex-direction:column;
+ padding:19mm 14mm 9mm 19mm;background:#fff}
 
 /* running head on continuation pages; footer */
-.page.flow::after{content:attr(data-rh);position:absolute;left:23mm;top:10mm;font:500 9.4pt "Alegreya SC";
+.page.flow::after{content:attr(data-rh);position:absolute;left:19mm;top:9mm;font:500 8.8pt "Alegreya SC";
  letter-spacing:.04em;color:var(--mute);text-transform:lowercase}
-.page.flow::before{content:"";position:absolute;left:23mm;right:15mm;top:15.4mm;border-top:.5pt solid var(--rule)}
+.page.flow::before{content:"";position:absolute;left:19mm;right:14mm;top:13.8mm;border-top:.5pt solid var(--rule)}
 footer{display:flex;justify-content:space-between;align-items:baseline;margin-top:3mm;padding-top:2mm}
 footer .fl{font:400 9pt "Alegreya SC";color:var(--mute);text-transform:lowercase;letter-spacing:.03em}
 .pno{font:800 11pt "Alegreya";color:var(--madder);font-variant-numeric:lining-nums}
@@ -25,22 +25,22 @@ footer .fl{font:400 9pt "Alegreya SC";color:var(--mute);text-transform:lowercase
 
 /* ---------- body rows: text + margin ---------- */
 .row{display:grid;grid-template-columns:var(--main) var(--side);column-gap:var(--gap);align-items:start}
-.row p{text-align:justify;hyphens:manual;margin-bottom:2.6mm}
+.row p{text-align:justify;hyphens:manual;margin-bottom:3.2mm}
 .row aside{padding-top:.6mm;display:flex;flex-direction:column;gap:1mm}
-.yr{font:800 19pt/1 "Alegreya";color:var(--madder);font-variant-numeric:lining-nums;letter-spacing:-.01em}
-.mn{font:italic 400 8.6pt/1.35 "Alegreya";color:var(--mute)}
+.yr{font:800 16pt/1 "Alegreya";color:var(--madder);font-variant-numeric:lining-nums;letter-spacing:-.01em}
+.mn{font:italic 400 8.2pt/1.35 "Alegreya";color:var(--mute)}
 .row.li p{padding-left:5.5mm;position:relative;margin-bottom:1.8mm}
 .row.li p::before{content:"";position:absolute;left:.6mm;top:2.1mm;width:2mm;height:2mm;background:var(--ochre);transform:rotate(45deg)}
 sup.ref{font:500 7pt "Alegreya Sans";color:var(--madder);vertical-align:super;line-height:0;margin-left:.4mm;font-variant-numeric:lining-nums}
 sup.ref::before{content:"["}sup.ref::after{content:"]"}
 b{font-weight:700}
 
-h2{width:var(--main);font:800 15.5pt/1.22 "Alegreya";color:var(--indigo);margin:6mm 0 2.6mm;font-variant-numeric:lining-nums}
+h2{width:var(--main);font:800 14.4pt/1.22 "Alegreya";color:var(--indigo);margin:6mm 0 2.6mm;font-variant-numeric:lining-nums}
 h3{width:var(--main);font:italic 700 12.2pt/1.3 "Alegreya";color:var(--madder);margin:3.6mm 0 1.6mm}
 
 /* pull quote (historians, literature) */
 blockquote{display:grid;grid-template-columns:var(--main) var(--side);column-gap:var(--gap);margin:3mm 0 5mm}
-blockquote p{font:italic 500 14.6pt/1.36 "Alegreya";color:var(--indigo);padding-left:6mm;border-left:1.2mm solid var(--madder);text-align:left}
+blockquote p{font:italic 500 13.2pt/1.36 "Alegreya";color:var(--indigo);padding-left:6mm;border-left:1.2mm solid var(--madder);text-align:left}
 blockquote cite{font:italic 400 8.8pt/1.35 "Alegreya";color:var(--mute);align-self:end}
 
 /* archival document: typed sheet */
@@ -54,12 +54,12 @@ blockquote cite{font:italic 400 8.8pt/1.35 "Alegreya";color:var(--mute);align-se
 /* note panel */
 .box{width:var(--main);margin:3.5mm 0 5mm;padding:3.4mm 0 3.6mm;border-top:1.4pt solid var(--indigo);border-bottom:.5pt solid var(--indigo)}
 .box h5{font:700 10.4pt "Alegreya Sans";color:var(--indigo);margin-bottom:1.4mm}
-.box p{font:400 9.6pt/1.46 "Alegreya Sans";text-align:left;margin:0}
+.box p{font:400 9.9pt/1.5 "Alegreya Sans";text-align:left;margin:0}
 
 /* figures */
 .fig{margin:3.5mm 0 5.5mm}
 .fig .imgs{display:flex;gap:4mm;align-items:flex-end}
-.fig img{display:block;max-height:100mm;object-fit:contain}
+.fig img{display:block;max-height:84mm;object-fit:contain}
 .fig.side{display:grid;grid-template-columns:var(--main) var(--side);column-gap:var(--gap);align-items:end}
 .fig.side .imgs{justify-content:flex-start}
 .fig.side figcaption{border-top:1.2pt solid var(--madder);padding-top:1.6mm}
@@ -81,7 +81,7 @@ figcaption .cr{display:block;color:var(--mute);font-size:7.6pt;margin-top:1mm;fo
 .chart .ax{font:400 9.5px "Alegreya Sans";fill:#8A8276}
 
 /* identity card */
-.card{display:grid;grid-template-columns:52mm 1fr;gap:7mm;margin:1mm 0 6mm;padding:5mm 0;border-top:2pt solid var(--indigo);border-bottom:.5pt solid var(--indigo)}
+.card{display:grid;grid-template-columns:42mm 1fr;gap:6mm;margin:1mm 0 6mm;padding:5mm 0;border-top:2pt solid var(--indigo);border-bottom:.5pt solid var(--indigo)}
 .card img{width:100%;display:block}
 .card figcaption{margin-top:1.6mm}
 .card table{border-collapse:collapse;font:400 9.6pt/1.38 "Alegreya Sans";align-self:start}
@@ -97,8 +97,8 @@ figcaption .cr{display:block;color:var(--mute);font-size:7.6pt;margin-top:1mm;fo
 .tbl td:first-child{font-weight:700;width:26%}
 
 /* videos */
-.vid{display:grid;grid-template-columns:27mm 1fr;gap:5mm;padding:3.4mm 0;border-bottom:.5pt solid var(--rule);width:calc(var(--main) + var(--gap) + var(--side))}
-.vq svg{width:27mm;height:27mm;display:block}
+.vid{display:grid;grid-template-columns:24mm 1fr;gap:5mm;padding:3.4mm 0;border-bottom:.5pt solid var(--rule);width:calc(var(--main) + var(--gap) + var(--side))}
+.vq svg{width:24mm;height:24mm;display:block}
 .vc{font:800 9pt "Alegreya Sans";color:var(--madder)}
 .vt h4{font:700 11pt/1.3 "Alegreya";color:var(--indigo);margin:.4mm 0 .8mm}
 .vt p{font:400 9pt/1.38 "Alegreya Sans";margin-bottom:.6mm}
@@ -106,77 +106,77 @@ figcaption .cr{display:block;color:var(--mute);font-size:7.6pt;margin-top:1mm;fo
 .vt p.url{font-size:8pt;color:var(--mute)}
 
 /* ---------- chapter opener ---------- */
-.opener{padding:0 15mm 11mm 23mm}
-.opener .kband{display:block;width:210mm;height:16mm;margin-left:-23mm}
-.onum{font:900 150pt/0.8 "Alegreya";color:var(--madder);margin-top:22mm;font-variant-numeric:lining-nums;letter-spacing:-.04em}
-.ohead{margin-top:8mm;width:var(--main)}
+.opener{padding:0 14mm 9mm 19mm}
+.opener .kband{display:block;width:176mm;height:14mm;margin-left:-19mm}
+.onum{font:900 124pt/0.8 "Alegreya";color:var(--madder);margin-top:16mm;font-variant-numeric:lining-nums;letter-spacing:-.04em}
+.ohead{margin-top:6mm;width:var(--main)}
 .opart{font:500 10.4pt "Alegreya SC";color:var(--mute);text-transform:lowercase;letter-spacing:.03em}
-.ohead h1{font:900 30pt/1.08 "Alegreya";color:var(--indigo);margin:2mm 0 5mm;font-variant-numeric:lining-nums}
-.odeck{font:italic 400 13.6pt/1.42 "Alegreya";color:#3A3630}
+.ohead h1{font:900 25pt/1.08 "Alegreya";color:var(--indigo);margin:2mm 0 5mm;font-variant-numeric:lining-nums}
+.odeck{font:italic 400 12.4pt/1.42 "Alegreya";color:#3A3630}
 .oyears{display:inline-block;margin-top:5mm;font:800 13pt "Alegreya";color:var(--madder);font-variant-numeric:lining-nums}
 .osecs{margin-top:auto;width:calc(var(--main) + 20mm);border-top:1.4pt solid var(--indigo);padding-top:3mm}
 .osecs h6{font:500 10pt "Alegreya SC";text-transform:lowercase;color:var(--madder);margin-bottom:1.6mm}
-.osec{display:flex;align-items:baseline;gap:2mm;font:400 10.4pt/1.55 "Alegreya"}
+.osec{display:flex;align-items:baseline;gap:2mm;font:400 9.8pt/1.5 "Alegreya"}
 .osec i{flex:1;border-bottom:.8pt dotted #B9AE9B}
 .osec b{font:700 10pt "Alegreya";color:var(--madder);font-variant-numeric:lining-nums}
 
 /* ---------- part divider ---------- */
 .partp,.cover{background:var(--madder);color:var(--cotton);padding:0}
 .kfield{position:absolute;inset:0;width:100%;height:100%}
-.pin{position:relative;margin:46mm 22mm 0 26mm}
+.pin{position:relative;margin:36mm 18mm 0 22mm}
 .pnum{font:500 14pt "Alegreya SC";text-transform:lowercase;letter-spacing:.04em;color:#E6C68C}
-.pin h1{font:900 42pt/1.02 "Alegreya";color:var(--cotton);margin:3mm 0 6mm;max-width:150mm}
-.pdesc{font:italic 400 14pt/1.45 "Alegreya";max-width:135mm;color:#F3E7D2}
-.pep{display:block;margin:14mm 0 0;max-width:128mm}
-.pep p{font:italic 500 13pt/1.45 "Alegreya";border-left:1.2mm solid var(--ochre);padding-left:6mm;color:var(--cotton)}
+.pin h1{font:900 36pt/1.02 "Alegreya";color:var(--cotton);margin:3mm 0 6mm;max-width:128mm}
+.pdesc{font:italic 400 12.6pt/1.45 "Alegreya";max-width:118mm;color:#F3E7D2}
+.pep{display:block;margin:11mm 0 0;max-width:112mm}
+.pep p{font:italic 500 12pt/1.45 "Alegreya";border-left:1.2mm solid var(--ochre);padding-left:6mm;color:var(--cotton)}
 .pep cite{display:block;margin:2mm 0 0 7mm;font:400 9pt "Alegreya Sans";color:#E2CFAE}
-.pch{margin-top:16mm;display:flex;flex-direction:column;gap:2mm}
+.pch{margin-top:12mm;display:flex;flex-direction:column;gap:2mm}
 .pch div{display:grid;grid-template-columns:14mm 1fr;align-items:baseline}
 .pch b{font:900 20pt "Alegreya";color:#E6C68C;font-variant-numeric:lining-nums}
-.pch span{font:500 13pt "Alegreya";color:var(--cotton)}
+.pch span{font:500 12pt "Alegreya";color:var(--cotton)}
 
 /* ---------- cover ---------- */
 .cover{align-items:center}
-.ctop{position:relative;width:100%;display:flex;justify-content:center;align-items:center;padding:13mm 16mm 0}
+.ctop{position:relative;width:100%;display:flex;justify-content:center;align-items:center;padding:11mm 14mm 0}
 .ctop span{font:500 11pt "Alegreya SC";text-transform:lowercase;letter-spacing:.06em;color:#E6C68C}
-.cmed{position:relative;margin-top:6mm}
-.medal{width:150mm;height:150mm;display:block}
+.cmed{position:relative;margin-top:5mm}
+.medal{width:124mm;height:124mm;display:block}
 .ctitle{position:relative;text-align:center;margin-top:-2mm}
-.ctitle h1{font:900 46pt/1 "Alegreya";color:var(--cotton);letter-spacing:-.01em}
-.years{font:800 20pt "Alegreya";color:#E6C68C;margin-top:3mm;font-variant-numeric:lining-nums}
-.ctitle p{font:italic 400 14pt "Alegreya";color:#F3E7D2;margin-top:2mm}
-.cband{position:absolute;left:0;right:0;bottom:16mm}
-.cband .kband{display:block;width:210mm;height:16mm}
-.cbot{position:absolute;left:16mm;right:16mm;bottom:6mm;display:flex;justify-content:center;font:500 9.6pt "Alegreya SC";text-transform:lowercase;color:#E6C68C}
-.back .bk{position:relative;margin:40mm 26mm 0}
-.back h2{font:900 30pt "Alegreya";color:var(--cotton);margin:0 0 1mm}
+.ctitle h1{font:900 40pt/1 "Alegreya";color:var(--cotton);letter-spacing:-.01em}
+.years{font:800 18pt "Alegreya";color:#E6C68C;margin-top:3mm;font-variant-numeric:lining-nums}
+.ctitle p{font:italic 400 13pt "Alegreya";color:#F3E7D2;margin-top:2mm}
+.cband{position:absolute;left:0;right:0;bottom:14mm}
+.cband .kband{display:block;width:176mm;height:14mm}
+.cbot{position:absolute;left:14mm;right:14mm;bottom:5mm;display:flex;justify-content:center;font:500 9.6pt "Alegreya SC";text-transform:lowercase;color:#E6C68C}
+.back .bk{position:relative;margin:34mm 22mm 0}
+.back h2{font:900 27pt "Alegreya";color:var(--cotton);margin:0 0 1mm}
 .back .by{font:800 15pt "Alegreya";color:#E6C68C;margin-bottom:8mm;font-variant-numeric:lining-nums}
-.back .bk>p{font:400 11.6pt/1.55 "Alegreya";color:#F3E7D2;margin-bottom:4mm;max-width:140mm}
+.back .bk>p{font:400 11pt/1.55 "Alegreya";color:#F3E7D2;margin-bottom:4mm;max-width:124mm}
 .back .bq{display:flex;gap:7mm;align-items:center;margin-top:12mm;font:400 10pt/1.5 "Alegreya Sans";color:#F3E7D2}
 .back .bq b{color:#E6C68C}
 .back .q{width:30mm;height:30mm;background:var(--cotton);padding:1.6mm}
 .back .q svg{width:100%;height:100%;display:block}
 
 /* ---------- title + imprint ---------- */
-.tpage{padding:22mm 23mm 16mm;align-items:center;text-align:center}
+.tpage{padding:20mm 19mm 14mm;align-items:center;text-align:center}
 .tp-top img{height:12mm}
-.tp-mid{margin-top:52mm}
+.tp-mid{margin-top:40mm}
 .tk{font:500 12pt "Alegreya SC";text-transform:lowercase;color:var(--madder);letter-spacing:.04em}
-.tp-mid h1{font:900 40pt/1.05 "Alegreya";color:var(--indigo);margin-top:5mm}
-.ty{font:800 20pt "Alegreya";color:var(--madder);margin-top:3mm;font-variant-numeric:lining-nums}
-.tp-mid .sub{font:italic 400 15pt "Alegreya";color:#3A3630;margin-top:6mm}
-.tp-orn{margin-top:20mm;width:140mm}
-.tp-orn .kband{display:block;width:140mm;height:14mm}
+.tp-mid h1{font:900 34pt/1.05 "Alegreya";color:var(--indigo);margin-top:5mm}
+.ty{font:800 18pt "Alegreya";color:var(--madder);margin-top:3mm;font-variant-numeric:lining-nums}
+.tp-mid .sub{font:italic 400 13.6pt "Alegreya";color:#3A3630;margin-top:6mm}
+.tp-orn{margin-top:16mm;width:118mm}
+.tp-orn .kband{display:block;width:118mm;height:12mm}
 .tp-bot{margin-top:auto;font:500 11pt/1.6 "Alegreya SC";text-transform:lowercase;color:var(--mute)}
-.imprint{padding:30mm 30mm 18mm 30mm}
+.imprint{padding:22mm 22mm 14mm 22mm}
 .imprint .ab h5{font:500 13pt "Alegreya SC";text-transform:lowercase;color:var(--madder);margin-bottom:3mm}
-.imprint .ab p{font-size:10.6pt;text-align:justify;margin-bottom:3mm}
+.imprint .ab p{font-size:10.2pt;text-align:justify;margin-bottom:3mm}
 .imprint .im{margin-top:auto;border-top:.5pt solid var(--rule);padding-top:4mm}
 .imprint .im p{font:400 8.8pt/1.5 "Alegreya Sans";color:var(--mute);margin-bottom:2mm}
 
 /* ---------- matter heads (preface, intro, appendices) ---------- */
 .mhead{margin:2mm 0 7mm;padding-bottom:4mm;border-bottom:1.4pt solid var(--indigo);width:calc(var(--main) + var(--gap) + var(--side))}
-.mhead h1{font:900 26pt/1.1 "Alegreya";color:var(--indigo);font-variant-numeric:lining-nums}
+.mhead h1{font:900 23pt/1.1 "Alegreya";color:var(--indigo);font-variant-numeric:lining-nums}
 .lead{width:var(--main);font:italic 400 11.4pt/1.45 "Alegreya";color:#3A3630;margin:-2mm 0 5mm}
 
 /* toc */
@@ -191,22 +191,39 @@ figcaption .cr{display:block;color:var(--mute);font-size:7.6pt;margin-top:1mm;fo
 .trow.tm{font:800 12pt/1.5 "Alegreya";color:var(--indigo);margin-top:2mm}
 
 /* appendices */
-.crow{display:grid;grid-template-columns:38mm 1fr;gap:5mm;padding:1.8mm 0;border-bottom:.5pt solid var(--rule);font-size:10pt;line-height:1.42}
+.crow{display:grid;grid-template-columns:34mm 1fr;gap:5mm;padding:2.2mm 0;border-bottom:.5pt solid var(--rule);font-size:10.4pt;line-height:1.46}
 .crow b{font:800 10pt "Alegreya";color:var(--madder);font-variant-numeric:lining-nums}
-.drow{display:grid;grid-template-columns:40mm 1fr 1fr;gap:4mm;padding:2mm 0;border-bottom:.5pt solid var(--rule);font:400 9.4pt/1.4 "Alegreya Sans"}
+.drow{display:grid;grid-template-columns:32mm 1fr 1fr;gap:4mm;padding:2mm 0;border-bottom:.5pt solid var(--rule);font:400 9.4pt/1.4 "Alegreya Sans"}
 .drow b{color:var(--indigo)}
 .drow.dh{font:500 10pt "Alegreya SC";text-transform:lowercase;color:var(--madder);border-top:1.4pt solid var(--indigo);border-bottom:.8pt solid var(--indigo)}
 .drow.dh b{color:var(--madder);font-weight:500}
-.prow{display:grid;grid-template-columns:52mm 1fr;gap:5mm;padding:1.8mm 0;border-bottom:.5pt solid var(--rule);font-size:10pt;line-height:1.42}
+.prow{display:grid;grid-template-columns:44mm 1fr;gap:5mm;padding:2.2mm 0;border-bottom:.5pt solid var(--rule);font-size:10.4pt;line-height:1.46}
 .prow b{font:700 10pt "Alegreya";color:var(--indigo)}
 .qrow{display:grid;grid-template-columns:9mm 1fr;gap:2mm;padding:1.8mm 0;font-size:10.4pt;line-height:1.45}
 .qrow b{font:800 11pt "Alegreya";color:var(--madder);font-variant-numeric:lining-nums}
 .qrow.qh{display:block;margin-top:4mm;border-bottom:.5pt solid var(--rule);padding-bottom:1mm}
 .qrow.qh b{font:500 11.4pt "Alegreya SC";text-transform:lowercase;color:var(--indigo)}
 .rrow{display:grid;grid-template-columns:10mm 1fr;gap:2mm;padding:1.1mm 0;font-size:9.8pt;line-height:1.42}
+.rrow .rn{display:block;font:italic 400 9pt/1.42 "Alegreya";color:var(--mute);margin-top:.6mm}
+.rrow{padding:1.6mm 0}
 .rrow b{font:700 9.4pt "Alegreya Sans";color:var(--madder);font-variant-numeric:lining-nums}
-.irow{display:grid;grid-template-columns:30mm 1.3fr 1fr .9fr;gap:3mm;padding:1.6mm 0;border-bottom:.5pt solid var(--rule);font:400 8.8pt/1.4 "Alegreya Sans"}
+.irow{display:grid;grid-template-columns:22mm 1.3fr 1fr .9fr;gap:3mm;padding:1.6mm 0;border-bottom:.5pt solid var(--rule);font:400 8.8pt/1.4 "Alegreya Sans"}
 .irow.ih{font:500 9.6pt "Alegreya SC";text-transform:lowercase;color:var(--madder);border-top:1.4pt solid var(--indigo);border-bottom:.8pt solid var(--indigo)}
 .irow b{color:var(--indigo)}
 .irow.ih b{color:var(--madder);font-weight:500}
 .docs .doc{width:100%}
+
+/* half-title, frontispiece, notes, blank */
+.htitle{align-items:center;justify-content:center;text-align:center}
+.ht h1{font:900 26pt/1.1 "Alegreya";color:var(--indigo)}
+.ht p{font:800 14pt "Alegreya";color:var(--madder);margin-top:2mm;font-variant-numeric:lining-nums}
+.ht-orn{margin-top:10mm;width:90mm}.ht-orn .kband{display:block;width:90mm;height:10mm}
+.front{padding:22mm 20mm 18mm;justify-content:center;align-items:center}
+.front figure{display:flex;flex-direction:column;align-items:center}
+.front img{width:110mm;max-height:160mm;object-fit:cover;box-shadow:0 0 0 .6pt var(--rule)}
+.front figcaption{margin-top:5mm;text-align:center;font:italic 500 11.5pt/1.4 "Alegreya";color:var(--indigo)}
+.front figcaption span{display:block;margin-top:1.4mm;font:400 8pt "Alegreya Sans";font-style:normal;color:var(--mute)}
+.notes{padding:20mm 16mm 16mm 19mm}
+.notes h4{font:500 12pt "Alegreya SC";text-transform:lowercase;color:var(--madder);margin-bottom:6mm}
+.nl{display:flex;flex-direction:column;gap:0}
+.nl i{display:block;height:8.2mm;border-bottom:.5pt solid var(--rule)}
