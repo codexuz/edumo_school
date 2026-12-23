@@ -19,7 +19,7 @@ const { chromium } = require(fs.existsSync('/opt/node22/lib/node_modules/playwri
   const report = await page.evaluate((startPage) => {
     const over = (c) => c.scrollHeight > c.clientHeight + 1;
     const isWrap = (el) => el.classList.contains('split') || el.classList.contains('part');
-    const isHead = (el) => /^H[2-5]$/.test(el.tagName) || ['phead', 'ins', 'subt', 'atitle', 'exh', 'wbank', 'chead', 'lead', 'intro'].some((k) => el.classList.contains(k));
+    const isHead = (el) => /^H[2-5]$/.test(el.tagName) || ['phead', 'ins', 'subt', 'atitle', 'exh', 'wbank', 'chead', 'lead', 'intro', 'mhead'].some((k) => el.classList.contains(k));
     let sid = 0;
 
     // flatten: atoms = [{node, path: [wrapperSource…]}]
@@ -36,6 +36,7 @@ const { chromium } = require(fs.existsSync('/opt/node22/lib/node_modules/playwri
       const nx = document.createElement('section');
       const one = after.querySelector('.cols').classList.contains('one');
       nx.className = 'page flow cont';
+      if (after.dataset.rh) nx.dataset.rh = after.dataset.rh;
       nx.innerHTML = `<div class="cols${one ? ' one' : ''}"><div class="col"></div>${one ? '' : '<div class="col"></div>'}</div>` + after.querySelector('footer').outerHTML;
       after.after(nx);
       return nx;

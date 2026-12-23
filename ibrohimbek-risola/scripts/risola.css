@@ -1,154 +1,212 @@
+/* Ibrohimbek risola — Laqay kashtasi palitrasi, Alegreya oilasi, matn ustuni + hoshiya ustuni */
 @page{size:210mm 297mm;margin:0}
 *{box-sizing:border-box;margin:0;padding:0}
-:root{--ink:#1B2233;--navy:#14213D;--deep:#0C1629;--gold:#B8892E;--gold2:#D9B26A;--paper:#FBF8F2;--sand:#F3ECDF;--line:#DDD2BD;--muted:#6E6A60;--red:#B3261E;--blue:#2F5BEA}
+:root{
+ --ink:#1E1C1A; --madder:#7E2219; --indigo:#22305B; --ochre:#B9832F; --cotton:#F1E6CF; --paper:#F7F2E8;
+ --rule:#D9CFBF; --mute:#6B645A;
+ --main:116mm; --gap:7mm; --side:49mm;
+}
 html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
-body{font-family:"Noto Serif",Georgia,serif;color:var(--ink);font-size:10.2pt;line-height:1.56;background:#fff}
-.page{width:210mm;height:297mm;position:relative;overflow:hidden;break-after:page;display:flex;flex-direction:column;padding:16mm 19mm 10mm 21mm;background:#fff}
-.page.flow::before,.page.tocp::before{content:"";position:absolute;left:21mm;right:19mm;top:9mm;height:0;border-top:.6pt solid var(--line)}
-.page.flow::after,.page.tocp::after{content:"IBROHIMBEK QO\2018RBOSHI";position:absolute;right:19mm;top:5.6mm;font:600 6.6pt "Inter";letter-spacing:.22em;color:var(--gold)}
-footer{display:flex;justify-content:space-between;align-items:center;font:500 7.6pt "Inter";color:var(--muted);padding-top:2.5mm;border-top:.6pt solid var(--line);margin-top:3mm}
-.pno{font:700 9pt "Playfair Display";color:var(--navy);min-width:8mm;text-align:right}
+body{font-family:"Alegreya",Georgia,serif;color:var(--ink);font-size:11pt;line-height:1.5;background:#fff;
+ font-variant-numeric:oldstyle-nums proportional-nums;font-kerning:normal}
+.page{width:210mm;height:297mm;position:relative;overflow:hidden;break-after:page;display:flex;flex-direction:column;
+ padding:21mm 15mm 11mm 23mm;background:#fff}
 
-.cols{flex:1;min-height:0;display:grid;grid-template-columns:1fr}
+/* running head on continuation pages; footer */
+.page.flow::after{content:attr(data-rh);position:absolute;left:23mm;top:10mm;font:500 9.4pt "Alegreya SC";
+ letter-spacing:.04em;color:var(--mute);text-transform:lowercase}
+.page.flow::before{content:"";position:absolute;left:23mm;right:15mm;top:15.4mm;border-top:.5pt solid var(--rule)}
+footer{display:flex;justify-content:space-between;align-items:baseline;margin-top:3mm;padding-top:2mm}
+footer .fl{font:400 9pt "Alegreya SC";color:var(--mute);text-transform:lowercase;letter-spacing:.03em}
+.pno{font:800 11pt "Alegreya";color:var(--madder);font-variant-numeric:lining-nums}
+
+.cols{flex:1;min-height:0;display:block}
 .col{min-height:0;height:100%;overflow:hidden}
 
-/* chapter head */
-.chead{margin:1mm 0 6mm;position:relative}
-.chead .kick{display:block;font:700 8pt "Inter";letter-spacing:.3em;text-transform:uppercase;color:var(--gold)}
-.chead h1{font:800 22pt/1.18 "Playfair Display";color:var(--navy);margin-top:1.5mm;max-width:150mm}
-.chead .orn{display:block;height:4mm;margin-top:3mm;width:46mm;
- background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 184 16'><path d='M0 8H70M114 8H184' stroke='%23B8892E' stroke-width='1.4'/><g fill='none' stroke='%23B8892E' stroke-width='1.4'><rect x='86' y='2' width='12' height='12'/><rect x='86' y='2' width='12' height='12' transform='rotate(45 92 8)'/></g><circle cx='76' cy='8' r='2' fill='%23B8892E'/><circle cx='108' cy='8' r='2' fill='%23B8892E'/></svg>") no-repeat left center/contain}
-.chead.sm{margin-top:7mm}
-.chead.sm h1{font-size:17pt}
-.lead{font-style:italic;color:#4A4A55;margin-bottom:4mm;font-size:10pt}
+/* ---------- body rows: text + margin ---------- */
+.row{display:grid;grid-template-columns:var(--main) var(--side);column-gap:var(--gap);align-items:start}
+.row p{text-align:justify;hyphens:manual;margin-bottom:2.6mm}
+.row aside{padding-top:.6mm;display:flex;flex-direction:column;gap:1mm}
+.yr{font:800 19pt/1 "Alegreya";color:var(--madder);font-variant-numeric:lining-nums;letter-spacing:-.01em}
+.mn{font:italic 400 8.6pt/1.35 "Alegreya";color:var(--mute)}
+.row.li p{padding-left:5.5mm;position:relative;margin-bottom:1.8mm}
+.row.li p::before{content:"";position:absolute;left:.6mm;top:2.1mm;width:2mm;height:2mm;background:var(--ochre);transform:rotate(45deg)}
+sup.ref{font:500 7pt "Alegreya Sans";color:var(--madder);vertical-align:super;line-height:0;margin-left:.4mm;font-variant-numeric:lining-nums}
+sup.ref::before{content:"["}sup.ref::after{content:"]"}
+b{font-weight:700}
 
-h2{font:700 13.5pt/1.3 "Playfair Display";color:var(--navy);margin:4.5mm 0 2mm;padding-bottom:1mm;border-bottom:.6pt solid var(--line)}
-h3{font:700 11pt "Playfair Display";color:var(--gold);margin:3.5mm 0 1.5mm;font-style:italic}
-p{text-align:justify;margin-bottom:2.4mm;hyphens:manual}
-p.li{padding-left:6mm;position:relative;margin-bottom:1.6mm}
-p.li::before{content:"";position:absolute;left:1.2mm;top:2.2mm;width:1.8mm;height:1.8mm;background:var(--gold);transform:rotate(45deg)}
-sup.ref{font:600 6.4pt "Inter";color:var(--gold);vertical-align:super;line-height:0;margin-left:.3mm}
-b{font-weight:700;color:var(--navy)}
+h2{width:var(--main);font:800 15.5pt/1.22 "Alegreya";color:var(--indigo);margin:6mm 0 2.6mm;font-variant-numeric:lining-nums}
+h3{width:var(--main);font:italic 700 12.2pt/1.3 "Alegreya";color:var(--madder);margin:3.6mm 0 1.6mm}
 
-blockquote{margin:2mm 6mm 4mm;padding:3mm 5mm 3mm 9mm;background:var(--paper);border-left:1mm solid var(--gold);position:relative}
-blockquote::before{content:"\201C";position:absolute;left:2mm;top:-2mm;font:800 26pt "Playfair Display";color:var(--gold2)}
-blockquote p{font:italic 600 11pt/1.45 "Playfair Display";color:var(--navy);text-align:left;margin:0}
-blockquote cite{display:block;margin-top:1.4mm;font:500 7.8pt "Inter";color:var(--muted);font-style:normal}
+/* pull quote (historians, literature) */
+blockquote{display:grid;grid-template-columns:var(--main) var(--side);column-gap:var(--gap);margin:3mm 0 5mm}
+blockquote p{font:italic 500 14.6pt/1.36 "Alegreya";color:var(--indigo);padding-left:6mm;border-left:1.2mm solid var(--madder);text-align:left}
+blockquote cite{font:italic 400 8.8pt/1.35 "Alegreya";color:var(--mute);align-self:end}
 
-.box{background:var(--sand);border:.6pt solid var(--line);border-radius:2mm;padding:3.5mm 5mm;margin:3mm 0 4mm;position:relative}
-.box::before{content:"";position:absolute;left:0;top:3.5mm;bottom:3.5mm;width:.9mm;background:var(--navy)}
-.box h5{font:700 8.4pt "Inter";letter-spacing:.12em;text-transform:uppercase;color:var(--navy);margin-bottom:1.6mm}
-.box p{font-size:9.3pt;line-height:1.5;margin:0}
+/* archival document: typed sheet */
+.doc{width:var(--main);margin:3mm 0 5mm;background:var(--paper);padding:5mm 6mm 4.5mm;position:relative;
+ box-shadow:inset 0 0 0 .5pt #D7CBB4}
+.doc::after{content:"";position:absolute;right:5mm;top:-2.4mm;width:16mm;height:5mm;background:rgba(185,131,47,.35);transform:rotate(3deg)}
+.doc .dh{font:700 8pt "Courier Prime";color:var(--madder);letter-spacing:.02em;margin-bottom:2mm;border-bottom:.5pt dashed #BBAE96;padding-bottom:1.4mm}
+.doc p{font:400 10.2pt/1.5 "Courier Prime";color:#24221F;text-align:left;margin:0}
+.doc cite{display:block;margin-top:2mm;font:italic 400 8.6pt "Alegreya";color:var(--mute)}
 
-.fig{margin:3mm 0 4.5mm;text-align:center}
-.fig .imgs{display:flex;gap:4mm;justify-content:center;align-items:flex-end}
-.fig img{max-height:96mm;object-fit:contain;border:.6pt solid var(--line);padding:1.2mm;background:#fff;box-shadow:0 .6mm 2mm rgba(0,0,0,.08)}
-figcaption{font:400 8.2pt/1.45 "Inter";color:#3B3F4A;text-align:left;margin-top:2mm;padding-left:3mm;border-left:.8mm solid var(--gold)}
-figcaption .cr{display:block;color:var(--muted);font-size:7.2pt;margin-top:.6mm}
-.svgfig svg{width:100%;height:auto;display:block;border:.6pt solid var(--line)}
-.svgfig.chart svg{border:none}
-.map .riv{font:italic 600 10px "Noto Serif";fill:#2F5E96}
-.map .reg{font:700 10.5px "Inter";letter-spacing:.16em;fill:#8C7A57;text-anchor:middle}
-.map .town{font:500 10.5px "Inter";fill:#1B2233;paint-order:stroke;stroke:#F4EFE4;stroke-width:3px}
-.map .town.b{font-weight:700}
-.map .town.i{font-style:italic;font-size:10px}
-.map .lg{font:500 9.5px "Inter";fill:#1B2233}
-.chart .cl{font:600 12px "Inter";fill:#1B2233}
-.chart .cv .n{font:700 13px "Inter";fill:#14213D}
-.chart .cv .nt{font:400 10.5px "Inter";fill:#6E6A60}
-.chart .ax{font:400 9.5px "Inter";fill:#8A8578}
+/* note panel */
+.box{width:var(--main);margin:3.5mm 0 5mm;padding:3.4mm 0 3.6mm;border-top:1.4pt solid var(--indigo);border-bottom:.5pt solid var(--indigo)}
+.box h5{font:700 10.4pt "Alegreya Sans";color:var(--indigo);margin-bottom:1.4mm}
+.box p{font:400 9.6pt/1.46 "Alegreya Sans";text-align:left;margin:0}
 
-/* info card */
-.card{display:grid;grid-template-columns:58mm 1fr;gap:6mm;background:var(--paper);border:.6pt solid var(--line);border-radius:2mm;padding:5mm;margin-bottom:4mm}
-.card figure img{width:100%;border:.6pt solid var(--line);padding:1mm;background:#fff}
-.card figcaption{font-size:7.4pt}
-.card table{border-collapse:collapse;font:400 8.4pt/1.4 "Inter";align-self:center}
-.card th{text-align:left;color:var(--gold);font-weight:700;padding:1.1mm 3mm 1.1mm 0;vertical-align:top;white-space:nowrap;font-size:7.6pt;letter-spacing:.04em;text-transform:uppercase}
-.card td{padding:1.1mm 0;border-bottom:.5pt solid var(--line);color:var(--ink)}
+/* figures */
+.fig{margin:3.5mm 0 5.5mm}
+.fig .imgs{display:flex;gap:4mm;align-items:flex-end}
+.fig img{display:block;max-height:100mm;object-fit:contain}
+.fig.side{display:grid;grid-template-columns:var(--main) var(--side);column-gap:var(--gap);align-items:end}
+.fig.side .imgs{justify-content:flex-start}
+.fig.side figcaption{border-top:1.2pt solid var(--madder);padding-top:1.6mm}
+.fig.full .imgs{justify-content:space-between}
+.fig.full figcaption{width:var(--main);margin-top:2.2mm;border-top:none}
+figcaption{font:400 8.6pt/1.4 "Alegreya Sans";color:#3A3630}
+figcaption .cr{display:block;color:var(--mute);font-size:7.6pt;margin-top:1mm;font-style:italic}
+.svgfig svg{width:100%;height:auto;display:block}
+.svgfig.map svg{outline:.5pt solid var(--rule)}
+.map .riv{font:italic 600 10.5px "Alegreya";fill:#2F5E96}
+.map .reg{font:500 12px "Alegreya SC";letter-spacing:.06em;fill:#8C7A57;text-anchor:middle;text-transform:lowercase}
+.map .town{font:500 10.5px "Alegreya Sans";fill:#1E1C1A;paint-order:stroke;stroke:#F7F3EA;stroke-width:3px}
+.map .town.b{font-weight:800}
+.map .town.i{font-style:italic}
+.map .lg{font:400 9.6px "Alegreya Sans";fill:#1E1C1A}
+.chart .cl{font:500 12px "Alegreya Sans";fill:#1E1C1A}
+.chart .cv .n{font:800 13px "Alegreya Sans";fill:#1E1C1A}
+.chart .cv .nt{font:400 10.5px "Alegreya Sans";fill:#6B645A}
+.chart .ax{font:400 9.5px "Alegreya Sans";fill:#8A8276}
+
+/* identity card */
+.card{display:grid;grid-template-columns:52mm 1fr;gap:7mm;margin:1mm 0 6mm;padding:5mm 0;border-top:2pt solid var(--indigo);border-bottom:.5pt solid var(--indigo)}
+.card img{width:100%;display:block}
+.card figcaption{margin-top:1.6mm}
+.card table{border-collapse:collapse;font:400 9.6pt/1.38 "Alegreya Sans";align-self:start}
+.card th{text-align:left;font:500 9.6pt "Alegreya SC";text-transform:lowercase;color:var(--madder);padding:1.3mm 4mm 1.3mm 0;vertical-align:top;white-space:nowrap}
+.card td{padding:1.3mm 0;border-bottom:.5pt solid var(--rule)}
 
 /* comparison table */
-.tbl{margin:3mm 0 4mm}
-.tcap{font:700 8.4pt "Inter";color:var(--navy);margin-bottom:1.5mm;text-align:left}
-.tbl table{width:100%;border-collapse:collapse;font:400 8.4pt/1.4 "Inter"}
-.tbl th{background:var(--navy);color:#fff;text-align:left;padding:1.8mm 2.5mm;font-weight:600}
-.tbl td{padding:1.8mm 2.5mm;border-bottom:.5pt solid var(--line);vertical-align:top}
-.tbl tr:nth-child(odd) td{background:var(--paper)}
-.tbl td:first-child{font-weight:700;color:var(--navy);width:28%}
+.tbl{margin:3.5mm 0 5mm}
+.tcap{font:700 9.6pt "Alegreya Sans";color:var(--indigo);margin-bottom:1.6mm}
+.tbl table{width:100%;border-collapse:collapse;font:400 9.2pt/1.38 "Alegreya Sans";border-top:1.4pt solid var(--indigo)}
+.tbl th{text-align:left;font:500 9.6pt "Alegreya SC";text-transform:lowercase;color:var(--madder);padding:1.6mm 2.4mm;border-bottom:.8pt solid var(--indigo)}
+.tbl td{padding:1.8mm 2.4mm;border-bottom:.5pt solid var(--rule);vertical-align:top}
+.tbl td:first-child{font-weight:700;width:26%}
 
 /* videos */
-.vrow{display:grid;grid-template-columns:1fr 1fr;gap:4mm;margin-bottom:3mm}
-.vid{display:flex;gap:3mm;border:.6pt solid var(--line);border-radius:2mm;padding:3mm;background:var(--paper)}
-.vq{width:24mm;height:24mm;flex:none;background:#fff;padding:1mm;border:.5pt solid var(--line)}
-.vq svg{width:100%;height:100%;display:block}
-.vc{display:inline-block;background:#C4302B;color:#fff;font:700 7pt "Inter";border-radius:1mm;padding:.2mm 1.6mm;margin-bottom:1mm}
-.vid h4{font:700 8.8pt/1.3 "Inter";color:var(--navy);margin-bottom:.8mm}
-.vid p{font:400 7.6pt/1.35 "Inter";color:#3B3F4A;margin-bottom:.6mm;text-align:left}
-.vid p.ch{font-weight:600;color:#C4302B}
-.vid p.url{font-size:7pt;color:var(--muted)}
+.vid{display:grid;grid-template-columns:27mm 1fr;gap:5mm;padding:3.4mm 0;border-bottom:.5pt solid var(--rule);width:calc(var(--main) + var(--gap) + var(--side))}
+.vq svg{width:27mm;height:27mm;display:block}
+.vc{font:800 9pt "Alegreya Sans";color:var(--madder)}
+.vt h4{font:700 11pt/1.3 "Alegreya";color:var(--indigo);margin:.4mm 0 .8mm}
+.vt p{font:400 9pt/1.38 "Alegreya Sans";margin-bottom:.6mm}
+.vt p.ch{font-weight:700}
+.vt p.url{font-size:8pt;color:var(--mute)}
 
-/* appendices */
-.crow{display:grid;grid-template-columns:36mm 1fr;gap:4mm;padding:1.8mm 0;border-bottom:.5pt solid var(--line);font:400 9pt/1.45 "Noto Serif";position:relative}
-.crow b{font:700 8.6pt "Inter";color:var(--gold);padding-left:5mm}
-.crow b::before{content:"";position:absolute;left:0;top:3.1mm;width:2mm;height:2mm;background:var(--navy);transform:rotate(45deg)}
-.drow{display:grid;grid-template-columns:38mm 1fr 1fr;gap:3mm;padding:1.8mm 2mm;border-bottom:.5pt solid var(--line);font:400 8.6pt/1.4 "Inter"}
-.drow:nth-child(even){background:var(--paper)}
-.drow b{color:var(--navy)}
-.drow.dh{background:var(--navy)!important;color:#fff;font-weight:700}
-.drow.dh b,.irow.ih b{color:#fff}
-.prow{display:grid;grid-template-columns:52mm 1fr;gap:4mm;padding:1.8mm 0;border-bottom:.5pt solid var(--line);font:400 9pt/1.45 "Noto Serif"}
-.prow b{font:700 8.8pt "Inter";color:var(--navy)}
-.qrow{display:grid;grid-template-columns:9mm 1fr;gap:3mm;padding:2.2mm 0;border-bottom:.5pt dashed var(--line);font-size:9.6pt}
-.qrow b{font:800 13pt "Playfair Display";color:var(--gold);text-align:center}
-.rrow{display:grid;grid-template-columns:10mm 1fr;gap:2mm;padding:1mm 0;font:400 8.4pt/1.42 "Noto Serif";text-align:left}
-.rrow b{font:700 8pt "Inter";color:var(--gold)}
-.irow{display:grid;grid-template-columns:26mm 1.4fr 1fr .9fr;gap:3mm;padding:1.6mm 2mm;border-bottom:.5pt solid var(--line);font:400 7.8pt/1.4 "Inter"}
-.irow.ih{background:var(--navy);color:#fff;font-weight:700}
-.irow b{color:var(--navy)}
+/* ---------- chapter opener ---------- */
+.opener{padding:0 15mm 11mm 23mm}
+.opener .kband{display:block;width:210mm;height:16mm;margin-left:-23mm}
+.onum{font:900 150pt/0.8 "Alegreya";color:var(--madder);margin-top:22mm;font-variant-numeric:lining-nums;letter-spacing:-.04em}
+.ohead{margin-top:8mm;width:var(--main)}
+.opart{font:500 10.4pt "Alegreya SC";color:var(--mute);text-transform:lowercase;letter-spacing:.03em}
+.ohead h1{font:900 30pt/1.08 "Alegreya";color:var(--indigo);margin:2mm 0 5mm;font-variant-numeric:lining-nums}
+.odeck{font:italic 400 13.6pt/1.42 "Alegreya";color:#3A3630}
+.oyears{display:inline-block;margin-top:5mm;font:800 13pt "Alegreya";color:var(--madder);font-variant-numeric:lining-nums}
+.osecs{margin-top:auto;width:calc(var(--main) + 20mm);border-top:1.4pt solid var(--indigo);padding-top:3mm}
+.osecs h6{font:500 10pt "Alegreya SC";text-transform:lowercase;color:var(--madder);margin-bottom:1.6mm}
+.osec{display:flex;align-items:baseline;gap:2mm;font:400 10.4pt/1.55 "Alegreya"}
+.osec i{flex:1;border-bottom:.8pt dotted #B9AE9B}
+.osec b{font:700 10pt "Alegreya";color:var(--madder);font-variant-numeric:lining-nums}
 
-/* title page */
-.tpage{padding:18mm 22mm}
-.tp-top{display:flex;justify-content:space-between;align-items:center;border-bottom:.6pt solid var(--line);padding-bottom:4mm}
-.tp-top img{height:11mm}
-.tp-top span{font:600 7.6pt "Inter";letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
-.tp-mid{text-align:center;margin:30mm 0 18mm}
-.tp-mid .kick{font:700 8.4pt "Inter";letter-spacing:.32em;text-transform:uppercase;color:var(--gold)}
-.tp-mid h1{font:800 36pt/1.1 "Playfair Display";color:var(--navy);margin-top:5mm}
-.tp-mid h2{font:600 18pt "Playfair Display";color:var(--gold);margin-top:2mm;font-style:italic}
-.tp-mid .sub{font:italic 12pt "Noto Serif";color:#4A4A55;text-align:center;margin-top:5mm}
-.tp-abs{background:var(--paper);border:.6pt solid var(--line);border-radius:2mm;padding:6mm 7mm}
-.tp-abs h5{font:700 8.4pt "Inter";letter-spacing:.2em;text-transform:uppercase;color:var(--navy);margin-bottom:2mm}
-.tp-abs p{font-size:9.4pt}
-.tp-abs .kw,.tp-abs .aud{font-size:8.8pt;margin:0 0 1.2mm}
-.tp-bot{margin-top:auto;font:400 7.8pt/1.5 "Inter";color:var(--muted);text-align:center}
+/* ---------- part divider ---------- */
+.partp,.cover{background:var(--madder);color:var(--cotton);padding:0}
+.kfield{position:absolute;inset:0;width:100%;height:100%}
+.pin{position:relative;margin:46mm 22mm 0 26mm}
+.pnum{font:500 14pt "Alegreya SC";text-transform:lowercase;letter-spacing:.04em;color:#E6C68C}
+.pin h1{font:900 42pt/1.02 "Alegreya";color:var(--cotton);margin:3mm 0 6mm;max-width:150mm}
+.pdesc{font:italic 400 14pt/1.45 "Alegreya";max-width:135mm;color:#F3E7D2}
+.pep{display:block;margin:14mm 0 0;max-width:128mm}
+.pep p{font:italic 500 13pt/1.45 "Alegreya";border-left:1.2mm solid var(--ochre);padding-left:6mm;color:var(--cotton)}
+.pep cite{display:block;margin:2mm 0 0 7mm;font:400 9pt "Alegreya Sans";color:#E2CFAE}
+.pch{margin-top:16mm;display:flex;flex-direction:column;gap:2mm}
+.pch div{display:grid;grid-template-columns:14mm 1fr;align-items:baseline}
+.pch b{font:900 20pt "Alegreya";color:#E6C68C;font-variant-numeric:lining-nums}
+.pch span{font:500 13pt "Alegreya";color:var(--cotton)}
+
+/* ---------- cover ---------- */
+.cover{align-items:center}
+.ctop{position:relative;width:100%;display:flex;justify-content:center;align-items:center;padding:13mm 16mm 0}
+.ctop span{font:500 11pt "Alegreya SC";text-transform:lowercase;letter-spacing:.06em;color:#E6C68C}
+.cmed{position:relative;margin-top:6mm}
+.medal{width:150mm;height:150mm;display:block}
+.ctitle{position:relative;text-align:center;margin-top:-2mm}
+.ctitle h1{font:900 46pt/1 "Alegreya";color:var(--cotton);letter-spacing:-.01em}
+.years{font:800 20pt "Alegreya";color:#E6C68C;margin-top:3mm;font-variant-numeric:lining-nums}
+.ctitle p{font:italic 400 14pt "Alegreya";color:#F3E7D2;margin-top:2mm}
+.cband{position:absolute;left:0;right:0;bottom:16mm}
+.cband .kband{display:block;width:210mm;height:16mm}
+.cbot{position:absolute;left:16mm;right:16mm;bottom:6mm;display:flex;justify-content:center;font:500 9.6pt "Alegreya SC";text-transform:lowercase;color:#E6C68C}
+.back .bk{position:relative;margin:40mm 26mm 0}
+.back h2{font:900 30pt "Alegreya";color:var(--cotton);margin:0 0 1mm}
+.back .by{font:800 15pt "Alegreya";color:#E6C68C;margin-bottom:8mm;font-variant-numeric:lining-nums}
+.back .bk>p{font:400 11.6pt/1.55 "Alegreya";color:#F3E7D2;margin-bottom:4mm;max-width:140mm}
+.back .bq{display:flex;gap:7mm;align-items:center;margin-top:12mm;font:400 10pt/1.5 "Alegreya Sans";color:#F3E7D2}
+.back .bq b{color:#E6C68C}
+.back .q{width:30mm;height:30mm;background:var(--cotton);padding:1.6mm}
+.back .q svg{width:100%;height:100%;display:block}
+
+/* ---------- title + imprint ---------- */
+.tpage{padding:22mm 23mm 16mm;align-items:center;text-align:center}
+.tp-top img{height:12mm}
+.tp-mid{margin-top:52mm}
+.tk{font:500 12pt "Alegreya SC";text-transform:lowercase;color:var(--madder);letter-spacing:.04em}
+.tp-mid h1{font:900 40pt/1.05 "Alegreya";color:var(--indigo);margin-top:5mm}
+.ty{font:800 20pt "Alegreya";color:var(--madder);margin-top:3mm;font-variant-numeric:lining-nums}
+.tp-mid .sub{font:italic 400 15pt "Alegreya";color:#3A3630;margin-top:6mm}
+.tp-orn{margin-top:20mm;width:140mm}
+.tp-orn .kband{display:block;width:140mm;height:14mm}
+.tp-bot{margin-top:auto;font:500 11pt/1.6 "Alegreya SC";text-transform:lowercase;color:var(--mute)}
+.imprint{padding:30mm 30mm 18mm 30mm}
+.imprint .ab h5{font:500 13pt "Alegreya SC";text-transform:lowercase;color:var(--madder);margin-bottom:3mm}
+.imprint .ab p{font-size:10.6pt;text-align:justify;margin-bottom:3mm}
+.imprint .im{margin-top:auto;border-top:.5pt solid var(--rule);padding-top:4mm}
+.imprint .im p{font:400 8.8pt/1.5 "Alegreya Sans";color:var(--mute);margin-bottom:2mm}
+
+/* ---------- matter heads (preface, intro, appendices) ---------- */
+.mhead{margin:2mm 0 7mm;padding-bottom:4mm;border-bottom:1.4pt solid var(--indigo);width:calc(var(--main) + var(--gap) + var(--side))}
+.mhead h1{font:900 26pt/1.1 "Alegreya";color:var(--indigo);font-variant-numeric:lining-nums}
+.lead{width:var(--main);font:italic 400 11.4pt/1.45 "Alegreya";color:#3A3630;margin:-2mm 0 5mm}
 
 /* toc */
-.toc{display:flex;flex-direction:column;gap:2.4mm;margin-top:4mm}
-.trow{display:flex;align-items:baseline;gap:2mm;font:600 11.5pt "Playfair Display";color:var(--navy)}
-.trow i{flex:1;border-bottom:1.2pt dotted #BFB39A;transform:translateY(-1mm)}
-.trow b{font:700 10pt "Inter";color:var(--gold)}
-.trow.sub{font:400 10pt "Noto Serif";padding-left:7mm;color:var(--ink)}
+.trow{display:flex;align-items:baseline;gap:2mm}
+.trow i{flex:1;border-bottom:.8pt dotted #B9AE9B}
+.trow b{font:700 10pt "Alegreya";color:var(--madder);font-variant-numeric:lining-nums;min-width:7mm;text-align:right}
+.trow.tp{margin:5mm 0 1.6mm;font:500 12pt "Alegreya SC";text-transform:lowercase;color:var(--madder);letter-spacing:.03em;border-bottom:.5pt solid var(--rule);padding-bottom:1mm}
+.trow.tc{font:800 12pt/1.4 "Alegreya";color:var(--indigo);margin-top:2.2mm}
+.trow.tc em{font:900 12pt "Alegreya";font-style:normal;color:var(--madder);width:8mm;flex:none;font-variant-numeric:lining-nums}
+.trow.ts{font:400 10pt/1.5 "Alegreya";padding-left:10mm;color:#3A3630}
+.trow.ts b{font-weight:400;color:var(--mute)}
+.trow.tm{font:800 12pt/1.5 "Alegreya";color:var(--indigo);margin-top:2mm}
 
-/* cover */
-.cover{background:radial-gradient(120% 80% at 50% 30%,#1C2E55 0%,#0C1629 70%);color:#fff;padding:14mm 16mm;align-items:center}
-.cgirih{position:absolute;inset:0;opacity:.10;background-size:22mm 22mm;
- background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><g fill='none' stroke='%23D9B26A' stroke-width='1.4'><rect x='20' y='20' width='24' height='24'/><rect x='20' y='20' width='24' height='24' transform='rotate(45 32 32)'/><circle cx='32' cy='32' r='6'/><path d='M32 15V0M32 49v15M15 32H0M49 32h15M0 0l8 8M64 0l-8 8M0 64l8-8M64 64l-8-8'/></g></svg>")}
-.cover::after{content:"";position:absolute;inset:7mm;border:.8pt solid rgba(217,178,106,.55);pointer-events:none}
-.ctop{position:relative;width:100%;display:flex;justify-content:space-between;align-items:center}
-.clogo{height:11mm}
-.ctop span{font:700 7.8pt "Inter";letter-spacing:.3em;color:var(--gold2)}
-.arch{position:relative;margin-top:12mm;width:92mm;height:112mm;border-radius:46mm 46mm 2mm 2mm;overflow:hidden;border:1.2mm solid var(--gold2);box-shadow:0 0 0 1.6mm #0C1629,0 0 0 2.2mm rgba(217,178,106,.6),0 6mm 18mm rgba(0,0,0,.5)}
-.arch img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;filter:sepia(.55) contrast(1.08) brightness(.96)}
-.ctitle{position:relative;text-align:center;margin-top:10mm}
-.ctitle h1{font:800 38pt/1.05 "Playfair Display";letter-spacing:.04em;color:#fff}
-.years{display:flex;align-items:center;justify-content:center;gap:5mm;font:600 17pt "Playfair Display";color:var(--gold2);margin-top:3mm;font-style:italic}
-.years i{display:block;width:22mm;border-top:.8pt solid var(--gold2)}
-.ctitle p{font:italic 12.5pt "Noto Serif";color:#E9E1CF;text-align:center;margin-top:3mm}
-.cbot{position:relative;margin-top:auto;width:100%;display:flex;justify-content:space-between;font:500 8pt "Inter";color:#CFC6B2;letter-spacing:.06em;padding:0 2mm 1mm}
-.cbot b{color:var(--gold2);font-weight:700;color:var(--gold2)}
-.back .bk{position:relative;margin:auto 6mm;text-align:left}
-.back h2{font:800 22pt "Playfair Display";color:#fff;border:none;margin:8mm 0 5mm}
-.back p{color:#E9E1CF;font-size:10.4pt;line-height:1.6}
-.back .bq{display:flex;gap:6mm;align-items:center;margin-top:10mm;font:500 9pt/1.5 "Inter";color:#E9E1CF}
-.back .bq b{color:var(--gold2)}
-.back .q{width:30mm;height:30mm;background:#fff;padding:1.5mm;border-radius:1.5mm}
-.back .q svg{width:100%;height:100%;display:block}
+/* appendices */
+.crow{display:grid;grid-template-columns:38mm 1fr;gap:5mm;padding:1.8mm 0;border-bottom:.5pt solid var(--rule);font-size:10pt;line-height:1.42}
+.crow b{font:800 10pt "Alegreya";color:var(--madder);font-variant-numeric:lining-nums}
+.drow{display:grid;grid-template-columns:40mm 1fr 1fr;gap:4mm;padding:2mm 0;border-bottom:.5pt solid var(--rule);font:400 9.4pt/1.4 "Alegreya Sans"}
+.drow b{color:var(--indigo)}
+.drow.dh{font:500 10pt "Alegreya SC";text-transform:lowercase;color:var(--madder);border-top:1.4pt solid var(--indigo);border-bottom:.8pt solid var(--indigo)}
+.drow.dh b{color:var(--madder);font-weight:500}
+.prow{display:grid;grid-template-columns:52mm 1fr;gap:5mm;padding:1.8mm 0;border-bottom:.5pt solid var(--rule);font-size:10pt;line-height:1.42}
+.prow b{font:700 10pt "Alegreya";color:var(--indigo)}
+.qrow{display:grid;grid-template-columns:9mm 1fr;gap:2mm;padding:1.8mm 0;font-size:10.4pt;line-height:1.45}
+.qrow b{font:800 11pt "Alegreya";color:var(--madder);font-variant-numeric:lining-nums}
+.qrow.qh{display:block;margin-top:4mm;border-bottom:.5pt solid var(--rule);padding-bottom:1mm}
+.qrow.qh b{font:500 11.4pt "Alegreya SC";text-transform:lowercase;color:var(--indigo)}
+.rrow{display:grid;grid-template-columns:10mm 1fr;gap:2mm;padding:1.1mm 0;font-size:9.8pt;line-height:1.42}
+.rrow b{font:700 9.4pt "Alegreya Sans";color:var(--madder);font-variant-numeric:lining-nums}
+.irow{display:grid;grid-template-columns:30mm 1.3fr 1fr .9fr;gap:3mm;padding:1.6mm 0;border-bottom:.5pt solid var(--rule);font:400 8.8pt/1.4 "Alegreya Sans"}
+.irow.ih{font:500 9.6pt "Alegreya SC";text-transform:lowercase;color:var(--madder);border-top:1.4pt solid var(--indigo);border-bottom:.8pt solid var(--indigo)}
+.irow b{color:var(--indigo)}
+.irow.ih b{color:var(--madder);font-weight:500}
+.docs .doc{width:100%}

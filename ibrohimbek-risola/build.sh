@@ -9,7 +9,7 @@ from pypdf import PdfReader, PdfWriter
 w = PdfWriter()
 for p in PdfReader("dist/risola_interior.pdf").pages:
     w.add_page(p)
-w.add_metadata({"/Title": "Ibrohimbek qo‘rboshi (1889–1932): hayoti, kurashi va tarixiy taqdiri", "/Author": "Impulse o‘quv markazi"})
+w.add_metadata({"/Title": "Ibrohimbek qo‘rboshi (1889–1932): hayoti, kurashi va tarixiy taqdiri"})
 w.compress_identical_objects()
 with open("dist/Ibrohimbek_qorboshi_ilmiy_risola.pdf", "wb") as f:
     w.write(f)

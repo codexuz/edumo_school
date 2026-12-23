@@ -333,7 +333,7 @@ CH5 = [
     ("p", "Q. Rajabovning yozishicha, 1931 yil 12 iyunda Oqbosh tog'idagi so'nggi jangda Ibrohimbek yaralangan "
           "[1][21]. 19 iyunda sovet otliqlari tunash joyida qolgan guruhni to'satdan bosib, 11 qo'rboshini asirga "
           "oldi; Ibrohimbek bir necha soqchisi bilan qochib qutuldi [12][21]."),
-    ("svg", "chart", "7-rasm. 1931 yilgi operatsiya yakunlari OGPU hisobotlari bo'yicha (qo'rboshilar va oddiy "
+    ("svg", "ogpu1931", "7-rasm. 1931 yilgi operatsiya yakunlari OGPU hisobotlari bo'yicha (qo'rboshilar va oddiy "
             "jangchilar birga, kishi). Manba: [21] (A. Kartashov va Q. Rajabov ma'lumotlari asosida)."),
     ("p", "Raqamlarga sovet maxsus xizmatlarining hisobotlari sifatida tanqidiy yondashish zarur. Shunga qaramay, "
           "ular harakatning yakuniy bosqichida «taslim bo'lganlar» soni halok bo'lganlar va asirlardan ancha ko'p "
@@ -633,3 +633,16 @@ IMAGES = [
     ("6-rasm", "Защитный жилет басмача.jpg", "Asħab, Wikimedia Commons", "CC BY-SA 4.0"),
     ("1- va 7-rasmlar", "Sxematik xarita va diagramma", "Risola muallifi", "—"),
 ]
+
+# ---- temporary shim (replaced by full structure) ----
+PREFACE = INTRO[:2]
+PARTS = [dict(num=1, title="Davr va makon", desc="Tavsif.", epigraph="Epigraf matni.", src="Manba", anchors=["c01"]),
+         dict(num=2, title="Hayot yo'li", desc="Tavsif.", epigraph="Epigraf.", src="Manba", anchors=["c04", "c05", "c08", "c09"]),
+         dict(num=3, title="Xotira", desc="Tavsif.", epigraph="Epigraf.", src="Manba", anchors=["c11", "c13"])]
+APPX_TOC = [("i1", "1-ilova. Xronologiya"), ("adab", "Foydalanilgan adabiyotlar")]
+PLACES = [("Ko'ktosh", "qishloq")]
+DOCS = [("OGPU telegrammasi", "Matn", "Rajabov [1]")]
+AUDIENCE = "talabalar"
+IMPRINT = ["Toshkent, 2026."]
+BLURB = ["Blurb."]
+QUESTIONS = [("Umumiy savollar", QUESTIONS)]
