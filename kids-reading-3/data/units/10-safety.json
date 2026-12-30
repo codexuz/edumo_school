@@ -1,0 +1,176 @@
+{
+ "n": 10,
+ "title": "Safe Streets",
+ "topic": "Staying safe",
+ "emoji": "🦺",
+ "color": "lime",
+ "text_type": "essay",
+ "before": {
+  "words": [
+   [
+    "seat belt",
+    "xavfsizlik kamari",
+    "🚗"
+   ],
+   [
+    "helmet",
+    "dubulg‘a",
+    "⛑️"
+   ],
+   [
+    "crosswalk",
+    "piyodalar yo‘lagi",
+    "🚸"
+   ],
+   [
+    "rules",
+    "qoidalar",
+    "📋"
+   ],
+   [
+    "accident",
+    "baxtsiz hodisa",
+    "💥"
+   ],
+   [
+    "careful",
+    "ehtiyotkor",
+    "⚠️"
+   ]
+  ],
+  "predict": "What safety rules do you follow every day?"
+ },
+ "text": {
+  "title": "Why Safety Rules Are Important",
+  "meta": "An essay by Shohruh, Class 7B",
+  "picture": "🚦🚲⛑️",
+  "paragraphs": [
+   "Some people think safety **rules** are boring. I don't agree. I learned that rules are important when I had an **accident** last year.",
+   "It was a sunny afternoon. I was riding my bike home from school. I was going fast, and I was listening to music. I wasn't wearing a **helmet**. Suddenly a car came out of a garage. I fell off my bike and hit my head. Luckily, it wasn't serious.",
+   "While I was sitting on the ground, a police officer came. “Were you looking at the street?” she asked. “No, I wasn't,” I said. I felt really stupid.",
+   "Now I always wear a helmet. In the car, I wear my **seat belt**. When I cross the street, I use the **crosswalk** and look both ways. At the lake, I wear a life vest.",
+   "Accidents happen very fast. Please be **careful** and follow the rules. They can save your life!"
+  ]
+ },
+ "tf": [
+  [
+   "Shohruh thinks safety rules are boring.",
+   false
+  ],
+  [
+   "The accident happened on a rainy morning.",
+   false
+  ],
+  [
+   "Shohruh was listening to music.",
+   true
+  ],
+  [
+   "He was wearing a helmet.",
+   false
+  ],
+  [
+   "Now he wears a life vest at the lake.",
+   true
+  ]
+ ],
+ "mcq": [
+  {
+   "q": "Where was Shohruh going?",
+   "options": [
+    "to school",
+    "home from school",
+    "to the lake"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Where did the car come from?",
+   "options": [
+    "a garage",
+    "a school",
+    "a park"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Who came while he was sitting on the ground?",
+   "options": [
+    "his dad",
+    "a teacher",
+    "a police officer"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "What does Shohruh do when he crosses the street?",
+   "options": [
+    "runs fast",
+    "uses the crosswalk",
+    "listens to music"
+   ],
+   "answer": 1
+  }
+ ],
+ "match": [
+  [
+   "bike",
+   "🚲"
+  ],
+  [
+   "car",
+   "🚗"
+  ],
+  [
+   "music",
+   "🎧"
+  ],
+  [
+   "police officer",
+   "👮‍♀️"
+  ],
+  [
+   "traffic light",
+   "🚦"
+  ]
+ ],
+ "gaps": [
+  [
+   "I was riding my ___ home from school.",
+   "bike"
+  ],
+  [
+   "I fell off my bike and hit my ___.",
+   "head"
+  ],
+  [
+   "Luckily, it wasn't ___.",
+   "serious"
+  ],
+  [
+   "When I cross the street, I look both ___.",
+   "ways"
+  ],
+  [
+   "Rules can save your ___!",
+   "life"
+  ]
+ ],
+ "wordsearch": [
+  "HELMET",
+  "BELT",
+  "RULES",
+  "SAFE",
+  "BIKE",
+  "CAR",
+  "STREET",
+  "CAREFUL"
+ ],
+ "about_you": [
+  "What do you wear when you ride a bike?",
+  "What were you doing at 5 o'clock yesterday?",
+  "What safety rule is the most important for you?"
+ ],
+ "draw": "Draw a picture of a safe street. Write two safety rules.",
+ "fun_fact": "A bike helmet can make a serious head injury about 70% less likely!"
+}

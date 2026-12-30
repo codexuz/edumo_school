@@ -1,0 +1,178 @@
+{
+ "n": 11,
+ "title": "Where were you going yesterday?",
+ "emoji": "🎧",
+ "color": "sky",
+ "grammar": "The past continuous: information questions · negative yes/no questions",
+ "vocab_topic": "Expressing musical tastes",
+ "words": [
+  [
+   "rock music",
+   "rok musiqa",
+   "🎸"
+  ],
+  [
+   "hip-hop music",
+   "xip-xop musiqa",
+   "🎤"
+  ],
+  [
+   "Latin music",
+   "lotin musiqasi",
+   "💃"
+  ],
+  [
+   "classical music",
+   "mumtoz musiqa",
+   "🎻"
+  ],
+  [
+   "traditional music",
+   "an’anaviy musiqa",
+   "🪘"
+  ],
+  [
+   "jazz",
+   "jaz",
+   "🎷"
+  ],
+  [
+   "pop music",
+   "pop musiqa",
+   "🎶"
+  ],
+  [
+   "I'm really into …",
+   "… ga juda qiziqaman",
+   "👍"
+  ],
+  [
+   "I'm a real … fan",
+   "… ning haqiqiy muxlisiman",
+   "⭐"
+  ],
+  [
+   "I'm crazy about …",
+   "… ni juda yaxshi ko‘raman",
+   "😍"
+  ],
+  [
+   "I'm not into …",
+   "… ga qiziqmayman",
+   "👎"
+  ],
+  [
+   "I can't stand …",
+   "… ni umuman yoqtirmayman",
+   "🙉"
+  ]
+ ],
+ "pair_game": "Hum or tap a kind of music. Your partner guesses: “Is it rock? Is it jazz?” Then swap!",
+ "grammar_box": {
+  "title": "Past continuous questions",
+  "rows": [
+   [
+    "What",
+    "were you doing?",
+    "**What were** you **doing** at 6? — I **was listening** to music."
+   ],
+   [
+    "Where",
+    "was she going?",
+    "**Where was** she **going**? — To a concert."
+   ],
+   [
+    "Who",
+    "were they talking to?",
+    "**Who were** they **talking** to?"
+   ],
+   [
+    "Negative questions",
+    "Weren’t you …? / Wasn’t she …?",
+    "**Weren’t** you at the concert? (I think you were!)"
+   ],
+   [
+    "Tastes",
+    "I’m into … / I can’t stand …",
+    "I’m **crazy about** pop."
+   ]
+  ],
+  "tip": "Use negative questions when you think the answer is yes: Wasn’t that your song?"
+ },
+ "questions": [
+  "What kind of music are you into?",
+  "Is there any music you can't stand? Why?",
+  "Who is your favourite singer or band?",
+  "What were you listening to yesterday?",
+  "Where were you going the last time you listened to music?",
+  "Do you play a musical instrument?",
+  "What music do your parents like?",
+  "Do you like traditional Uzbek music? Why or why not?",
+  "Were you ever at a concert? Who was playing?",
+  "What song makes you happy?"
+ ],
+ "starters": [
+  "I’m really into …",
+  "I can’t stand … because it’s too …",
+  "My favourite singer / band is …",
+  "Yesterday I was listening to …",
+  "I was going to … and listening to …",
+  "Yes, I play the … / No, I don’t.",
+  "My mom is into … and my dad …",
+  "Yes, I do. It’s … / I’m not into it because …",
+  "Yes, I was. … was playing. / No, never.",
+  "… makes me happy."
+ ],
+ "samples": [
+  [
+   "What kind of music are you into?",
+   "I’m **crazy about** hip-hop and pop. I’m not **into** jazz — it’s too slow for me."
+  ],
+  [
+   "What were you listening to yesterday?",
+   "I **was listening** to a new pop song on my phone. I **was walking** to school with my headphones."
+  ],
+  [
+   "What music do your parents like?",
+   "My dad is a **real** rock **fan**. My mom **can’t stand** rock — she’s **really into** classical music."
+  ]
+ ],
+ "survey": {
+  "title": "Class survey",
+  "question": "What kind of music are you into?",
+  "columns": [
+   "Name",
+   "Music"
+  ]
+ },
+ "game": {
+  "type": "find",
+  "title": "Find someone who…",
+  "rules": "Ask: “Are you into …?” / “What were you doing …?” If the answer is “Yes”, write the name.",
+  "items": [
+   "is crazy about pop music",
+   "can’t stand rock music",
+   "plays a musical instrument",
+   "was listening to music this morning",
+   "is a real fan of a singer",
+   "likes traditional music",
+   "was singing yesterday",
+   "was at a concert this year"
+  ]
+ },
+ "mini_talk": {
+  "title": "My music",
+  "plan": [
+   "Say the music you’re into",
+   "Say a singer or band you love",
+   "Say music you can’t stand",
+   "Say what you were listening to yesterday"
+  ],
+  "model": "I’m **really into** pop and Latin music. I’m a **real** Shakira **fan** — I love dancing to her songs! I **can’t stand** heavy rock because it’s too loud. Yesterday I **was listening** to music while I **was doing** my homework. My mom said, “**Weren’t** you studying?” I laughed!"
+ },
+ "cando": [
+  "name kinds of music",
+  "say what music I like and don't like",
+  "ask questions with was / were + -ing"
+ ]
+}

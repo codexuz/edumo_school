@@ -1,0 +1,178 @@
+{
+ "n": 10,
+ "title": "Were you wearing your seat belt?",
+ "emoji": "🦺",
+ "color": "lime",
+ "grammar": "The past continuous · past continuous and simple past",
+ "vocab_topic": "Staying safe",
+ "words": [
+  [
+   "wear a seat belt",
+   "xavfsizlik kamarini taqmoq",
+   "🚗"
+  ],
+  [
+   "wear a helmet",
+   "dubulg‘a kiymoq",
+   "⛑️"
+  ],
+  [
+   "wear a life vest",
+   "qutqaruv jiletini kiymoq",
+   "🦺"
+  ],
+  [
+   "look both ways",
+   "ikki tomonga qaramoq",
+   "👀"
+  ],
+  [
+   "follow the rules",
+   "qoidalarga amal qilmoq",
+   "📋"
+  ],
+  [
+   "a traffic light",
+   "svetofor",
+   "🚦"
+  ],
+  [
+   "a crosswalk",
+   "piyodalar o‘tish joyi",
+   "🚸"
+  ],
+  [
+   "be careful",
+   "ehtiyot bo‘lmoq",
+   "⚠️"
+  ],
+  [
+   "an accident",
+   "baxtsiz hodisa",
+   "💥"
+  ],
+  [
+   "a bike",
+   "velosiped",
+   "🚲"
+  ],
+  [
+   "a skateboard",
+   "skeytbord",
+   "🛹"
+  ],
+  [
+   "a boat",
+   "qayiq",
+   "⛵"
+  ]
+ ],
+ "pair_game": "Say a place (car, boat, bike, street). Your partner says a safety rule: “Wear a helmet!” Then swap!",
+ "grammar_box": {
+  "title": "The past continuous",
+  "rows": [
+   [
+    "I / He / She",
+    "was + -ing",
+    "I **was riding** my bike."
+   ],
+   [
+    "You / We / They",
+    "were + -ing",
+    "They **were crossing** the street."
+   ],
+   [
+    "Negative",
+    "wasn’t / weren’t + -ing",
+    "He **wasn’t wearing** a helmet."
+   ],
+   [
+    "Question",
+    "Was / Were … -ing?",
+    "**Were** you **wearing** your seat belt?"
+   ],
+   [
+    "+ simple past",
+    "was -ing … when + past",
+    "I **was walking** home **when** it **started** to rain."
+   ]
+  ],
+  "tip": "Past continuous = a longer action; simple past = a short action that stops it."
+ },
+ "questions": [
+  "How do you stay safe on the street?",
+  "Do you always wear a seat belt in the car?",
+  "Do you wear a helmet when you ride a bike or skateboard?",
+  "What were you doing at 8 o'clock last night?",
+  "What were you doing when your teacher came into class today?",
+  "What safety rules does your school have?",
+  "Can you swim? Do you wear a life vest in a boat?",
+  "Did you ever see an accident? What happened?",
+  "Why do some people not follow the rules?",
+  "What safety advice can you give a younger child?"
+ ],
+ "starters": [
+  "I look both ways and I …",
+  "Yes, always. / Not always. Sometimes I …",
+  "Yes, I do. / No, I don’t, but I should.",
+  "At 8 o’clock I was …",
+  "I was … when the teacher came in.",
+  "At school we must …",
+  "Yes, I can. I wear … / No, I can’t.",
+  "Yes, I did. A car was … when … / No, never.",
+  "I think they … because …",
+  "I say: “Always … and never …”"
+ ],
+ "samples": [
+  [
+   "What were you doing at 8 o'clock last night?",
+   "I **was doing** my homework, and my brother **was watching** TV. My mom **was cooking** dinner."
+  ],
+  [
+   "Do you always wear a seat belt in the car?",
+   "Yes, always! Last year we **were driving** to Samarkand **when** a car **stopped** in front of us. My seat belt **kept** me safe."
+  ],
+  [
+   "What safety advice can you give a younger child?",
+   "**Look both ways** before you cross the street, and **wear a helmet** on your bike. **Follow the rules**!"
+  ]
+ ],
+ "survey": {
+  "title": "Class survey",
+  "question": "What were you doing at 7 o’clock yesterday evening?",
+  "columns": [
+   "Name",
+   "Activity"
+  ]
+ },
+ "game": {
+  "type": "spinner",
+  "title": "Spin and remember",
+  "rules": "Spin. Say what you were doing at that time yesterday: “At … I was …ing.”",
+  "items": [
+   "7:00 a.m.",
+   "8:30 a.m.",
+   "10:00 a.m.",
+   "1:00 p.m.",
+   "4:00 p.m.",
+   "6:00 p.m.",
+   "8:00 p.m.",
+   "10:00 p.m."
+  ]
+ },
+ "mini_talk": {
+  "title": "A close call",
+  "plan": [
+   "Say where you were going",
+   "Say what you were doing",
+   "Say what happened (simple past)",
+   "Say what safety rule helped"
+  ],
+  "model": "Last spring I **was riding** my bike to school. I **was wearing** my helmet. A cat **ran** into the street, and I **fell** off my bike. My head **hit** the ground, but I **was** OK because of my helmet. Now I always tell my friends: **wear a helmet**!"
+ },
+ "cando": [
+  "talk about staying safe",
+  "use was / were + -ing",
+  "use the past continuous with when"
+ ]
+}

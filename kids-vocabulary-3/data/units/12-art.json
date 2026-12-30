@@ -1,0 +1,231 @@
+{
+ "n": 12,
+ "title": "Art club",
+ "topic": "Art",
+ "color": "rose",
+ "icon": "mdi:palette",
+ "words": [
+  [
+   "a painting",
+   "rangli rasm",
+   "mdi:image-frame"
+  ],
+  [
+   "a drawing",
+   "qalamda chizilgan rasm",
+   "mdi:draw"
+  ],
+  [
+   "a sculpture",
+   "haykal",
+   "mdi:human-greeting-variant"
+  ],
+  [
+   "a photograph / a photo",
+   "fotosurat",
+   "mdi:image"
+  ],
+  [
+   "a collage",
+   "kollaj",
+   "mdi:view-dashboard"
+  ],
+  [
+   "a digital image",
+   "raqamli tasvir",
+   "mdi:monitor-shimmer"
+  ],
+  [
+   "an artist",
+   "rassom",
+   "mdi:account-tie-hat"
+  ],
+  [
+   "paint",
+   "bo‘yoq",
+   "mdi:format-paint"
+  ],
+  [
+   "a brush",
+   "mo‘yqalam",
+   "mdi:brush"
+  ],
+  [
+   "a pencil",
+   "qalam",
+   "mdi:pencil"
+  ],
+  [
+   "a camera",
+   "fotoapparat",
+   "mdi:camera"
+  ],
+  [
+   "an art show",
+   "rasm ko‘rgazmasi",
+   "mdi:palette"
+  ]
+ ],
+ "match": [
+  [
+   "a sculpture",
+   "art made from stone, wood or metal"
+  ],
+  [
+   "a collage",
+   "a picture made from many small pieces of paper"
+  ],
+  [
+   "a photograph",
+   "a picture you take with a camera"
+  ],
+  [
+   "a drawing",
+   "a picture you make with a pencil"
+  ],
+  [
+   "a digital image",
+   "a picture you make on a computer"
+  ],
+  [
+   "an artist",
+   "a person who makes art"
+  ]
+ ],
+ "spell": [
+  "painting",
+  "drawing",
+  "sculpture",
+  "collage",
+  "artist",
+  "camera"
+ ],
+ "odd": [
+  [
+   [
+    "painting",
+    "drawing",
+    "collage",
+    "spoon"
+   ],
+   3
+  ],
+  [
+   [
+    "brush",
+    "paint",
+    "pencil",
+    "soup"
+   ],
+   3
+  ],
+  [
+   [
+    "mine",
+    "yours",
+    "hers",
+    "they"
+   ],
+   3
+  ],
+  [
+   [
+    "camera",
+    "photo",
+    "picture",
+    "shoe"
+   ],
+   3
+  ]
+ ],
+ "gaps": [
+  [
+   "She paints with a ___ and blue paint.",
+   "brush"
+  ],
+  [
+   "Take a ___ of me with your camera!",
+   "photo"
+  ],
+  [
+   "He made a ___ from old magazines.",
+   "collage"
+  ],
+  [
+   "My drawing is in the school art ___.",
+   "show"
+  ],
+  [
+   "Picasso was a famous ___.",
+   "artist"
+  ],
+  [
+   "This ___ is made of stone. It's very heavy.",
+   "sculpture"
+  ]
+ ],
+ "power": {
+  "title": "Whose …? It's mine!",
+  "uz": "Egalik olmoshlari: my → mine, your → yours …",
+  "items": [
+   [
+    "This is my drawing. It's ___.",
+    "mine"
+   ],
+   [
+    "That's your brush. It's ___.",
+    "yours"
+   ],
+   [
+    "That's her photo. It's ___.",
+    "hers"
+   ],
+   [
+    "This is our collage. It's ___.",
+    "ours"
+   ],
+   [
+    "Those are their paintings. They're ___.",
+    "theirs"
+   ],
+   [
+    "___ camera is this? — It's Ali's.",
+    "Whose"
+   ]
+  ]
+ },
+ "phrases": [
+  [
+   "What do you think of my drawing?",
+   "Rasmim haqida nima deb o‘ylaysan?"
+  ],
+  [
+   "It's beautiful! You're really talented.",
+   "Juda chiroyli! Sen juda iste’dodlisan."
+  ],
+  [
+   "Thanks! That's nice of you.",
+   "Rahmat! Bu juda yoqimli."
+  ]
+ ],
+ "search": [
+  "ART",
+  "PAINT",
+  "BRUSH",
+  "PHOTO",
+  "DRAWING",
+  "COLLAGE",
+  "ARTIST",
+  "CAMERA"
+ ],
+ "you": [
+  "What kind of art do you like?",
+  "Can you draw well?",
+  "Whose art do you like in your class?"
+ ],
+ "can": [
+  "I can name kinds of art.",
+  "I can ask Whose …? and answer It's mine.",
+  "I can give a compliment."
+ ]
+}

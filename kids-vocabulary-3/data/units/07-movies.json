@@ -1,0 +1,266 @@
+{
+ "n": 7,
+ "title": "Movie night",
+ "topic": "Movies · Adjectives for movies",
+ "color": "yellow",
+ "icon": "mdi:movie-open",
+ "words": [
+  [
+   "an action movie",
+   "jangari film",
+   "mdi:car-sports"
+  ],
+  [
+   "a love story",
+   "sevgi haqidagi film",
+   "mdi:heart"
+  ],
+  [
+   "a comedy",
+   "komediya",
+   "mdi:emoticon-lol"
+  ],
+  [
+   "a sci-fi movie",
+   "ilmiy-fantastik film",
+   "mdi:rocket-launch"
+  ],
+  [
+   "an animated movie",
+   "multfilm",
+   "mdi:animation-play"
+  ],
+  [
+   "a horror movie",
+   "qo‘rqinchli film",
+   "mdi:ghost"
+  ],
+  [
+   "a musical",
+   "myuzikl",
+   "mdi:music-note"
+  ],
+  [
+   "exciting",
+   "hayajonli",
+   "mdi:lightning-bolt"
+  ],
+  [
+   "boring",
+   "zerikarli",
+   "mdi:sleep"
+  ],
+  [
+   "interesting",
+   "qiziqarli",
+   "mdi:lightbulb-on"
+  ],
+  [
+   "funny",
+   "kulgili",
+   "mdi:emoticon-happy"
+  ],
+  [
+   "scary",
+   "qo‘rqinchli",
+   "mdi:emoticon-frown"
+  ],
+  [
+   "serious",
+   "jiddiy",
+   "mdi:emoticon-neutral"
+  ],
+  [
+   "silly",
+   "bema’ni, tentakcha",
+   "mdi:emoticon-tongue"
+  ],
+  [
+   "ridiculous",
+   "juda bema’ni",
+   "mdi:emoticon-confused"
+  ],
+  [
+   "awful",
+   "juda yomon",
+   "mdi:thumb-down"
+  ],
+  [
+   "weird",
+   "g‘alati",
+   "mdi:alien"
+  ],
+  [
+   "great",
+   "ajoyib",
+   "mdi:thumb-up"
+  ],
+  [
+   "awesome",
+   "zo‘r",
+   "mdi:star-face"
+  ]
+ ],
+ "match": [
+  [
+   "a comedy",
+   "a movie that makes you laugh"
+  ],
+  [
+   "a horror movie",
+   "a very scary movie"
+  ],
+  [
+   "a musical",
+   "a movie with a lot of songs"
+  ],
+  [
+   "a sci-fi movie",
+   "a movie about space and the future"
+  ],
+  [
+   "an animated movie",
+   "a cartoon movie"
+  ],
+  [
+   "a love story",
+   "a movie about two people in love"
+  ]
+ ],
+ "spell": [
+  "comedy",
+  "musical",
+  "horror",
+  "boring",
+  "funny",
+  "scary"
+ ],
+ "odd": [
+  [
+   [
+    "comedy",
+    "musical",
+    "horror movie",
+    "popcorn"
+   ],
+   3
+  ],
+  [
+   [
+    "funny",
+    "exciting",
+    "boring",
+    "yesterday"
+   ],
+   3
+  ],
+  [
+   [
+    "great",
+    "awesome",
+    "awful",
+    "excellent"
+   ],
+   2
+  ],
+  [
+   [
+    "scary",
+    "weird",
+    "silly",
+    "sandwich"
+   ],
+   3
+  ]
+ ],
+ "gaps": [
+  [
+   "I laughed a lot. The comedy was really ___.",
+   "funny"
+  ],
+  [
+   "I closed my eyes. The horror movie was so ___!",
+   "scary"
+  ],
+  [
+   "Nothing happened in the movie. It was ___.",
+   "boring"
+  ],
+  [
+   "There were a lot of songs in the ___.",
+   "musical"
+  ],
+  [
+   "The documentary about sharks was very ___.",
+   "interesting"
+  ],
+  [
+   "Cars, fights, fast music — an action movie is ___!",
+   "exciting"
+  ]
+ ],
+ "power": {
+  "title": "was / were",
+  "uz": "O‘tgan zamon: I / he / she / it — was; you / we / they — were.",
+  "items": [
+   [
+    "The movie ___ funny.",
+    "was"
+   ],
+   [
+    "We ___ at the movies last night.",
+    "were"
+   ],
+   [
+    "___ you at home yesterday?",
+    "Were"
+   ],
+   [
+    "The songs ___ great.",
+    "were"
+   ],
+   [
+    "I ___ bored. (−)",
+    "wasn't"
+   ],
+   [
+    "___ the popcorn good?",
+    "Was"
+   ]
+  ]
+ },
+ "phrases": [
+  [
+   "What was the movie about?",
+   "Film nima haqida edi?"
+  ],
+  [
+   "It was a sci-fi movie about a robot.",
+   "Bu robot haqidagi ilmiy-fantastik film edi."
+  ],
+  [
+   "It was awesome!",
+   "Zo‘r edi!"
+  ]
+ ],
+ "search": [
+  "COMEDY",
+  "MUSICAL",
+  "HORROR",
+  "FUNNY",
+  "SCARY",
+  "BORING",
+  "WEIRD",
+  "GREAT"
+ ],
+ "you": [
+  "What kind of movies do you like?",
+  "What was the last movie you saw?",
+  "Was it exciting or boring?"
+ ],
+ "can": [
+  "I can name movie genres.",
+  "I can describe a movie: funny, scary …",
+  "I can use was and were."
+ ]
+}

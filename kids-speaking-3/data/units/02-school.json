@@ -1,0 +1,176 @@
+{
+ "n": 2,
+ "title": "How do I get to the gym?",
+ "emoji": "🏫",
+ "color": "orange",
+ "grammar": "be going to: information questions",
+ "vocab_topic": "Places at school · Locations and directions in a building",
+ "words": [
+  [
+   "the main office",
+   "ma’muriyat xonasi",
+   "🗂️"
+  ],
+  [
+   "the cafeteria",
+   "maktab oshxonasi",
+   "🍝"
+  ],
+  [
+   "the auditorium",
+   "majlislar zali",
+   "🎭"
+  ],
+  [
+   "the gym",
+   "sport zali",
+   "🏀"
+  ],
+  [
+   "the computer lab",
+   "kompyuter xonasi",
+   "💻"
+  ],
+  [
+   "the science lab",
+   "laboratoriya",
+   "🧪"
+  ],
+  [
+   "the library",
+   "kutubxona",
+   "📚"
+  ],
+  [
+   "lockers",
+   "shkafchalar",
+   "🔐"
+  ],
+  [
+   "upstairs",
+   "yuqori qavatda",
+   "⬆️"
+  ],
+  [
+   "downstairs",
+   "pastki qavatda",
+   "⬇️"
+  ],
+  [
+   "turn left",
+   "chapga buriling",
+   "⬅️"
+  ],
+  [
+   "turn right",
+   "o‘ngga buriling",
+   "➡️"
+  ]
+ ],
+ "pair_game": "Say a place. Your partner says where it is in your school: “It’s upstairs, next to …”. Then swap!",
+ "grammar_box": {
+  "title": "Wh- questions with be going to",
+  "rows": [
+   [
+    "Where",
+    "are you going to …?",
+    "**Where are** you **going to** eat lunch?"
+   ],
+   [
+    "When",
+    "is she going to …?",
+    "**When is** she **going to** go to the library?"
+   ],
+   [
+    "What",
+    "are they going to …?",
+    "**What are** they **going to** do in the gym?"
+   ],
+   [
+    "How long",
+    "are you going to …?",
+    "**How long are** you **going to** stay? — For an hour."
+   ],
+   [
+    "Who",
+    "is going to …?",
+    "**Who is going to** visit us? — My cousin."
+   ]
+  ],
+  "tip": "Word order: Wh- + am / is / are + person + going to + verb"
+ },
+ "questions": [
+  "What is your favourite place at school? Why?",
+  "Where is the library in your school? Is it upstairs or downstairs?",
+  "How do you get from your classroom to the gym?",
+  "Where are you going to eat lunch today?",
+  "What are you going to do in the computer lab this week?",
+  "Is there an auditorium in your school? What happens there?",
+  "Do you have lockers at school? What do you keep in them?",
+  "What's next to your classroom?",
+  "When are you going to visit the library?",
+  "How long are you going to stay at school today?"
+ ],
+ "starters": [
+  "My favourite place is … because …",
+  "The library is … . It’s next to …",
+  "Go down the hall and turn …",
+  "I’m going to eat lunch in …",
+  "We’re going to …",
+  "Yes, there is. / No, there isn’t. We …",
+  "Yes, we do. I keep … / No, we don’t.",
+  "… is next to my classroom.",
+  "I’m going to visit it on …",
+  "I’m going to stay until …"
+ ],
+ "samples": [
+  [
+   "How do you get from your classroom to the gym?",
+   "**Go down the hall** and **take the stairs**. The gym is **downstairs**, **across from** the cafeteria."
+  ],
+  [
+   "Where are you going to eat lunch today?",
+   "I’m **going to eat** lunch in the cafeteria with my friends. It’s **on the first floor**."
+  ],
+  [
+   "What's next to your classroom?",
+   "The science lab is **next to** my classroom, and the library is **across from** it."
+  ]
+ ],
+ "survey": {
+  "title": "Class survey",
+  "question": "What is your favourite place at school?",
+  "columns": [
+   "Name",
+   "Place"
+  ]
+ },
+ "game": {
+  "type": "dice",
+  "title": "Roll and ask",
+  "rules": "Roll the dice. Ask your partner the question with the number. Answer with a full sentence.",
+  "items": [
+   "Where are you going to go after school?",
+   "How do I get to the library?",
+   "What are you going to do in the gym?",
+   "Where is the cafeteria?",
+   "When are you going to do your homework?",
+   "Who is going to meet you after school?"
+  ]
+ },
+ "mini_talk": {
+  "title": "My school",
+  "plan": [
+   "Name your school",
+   "Say three places and where they are",
+   "Give directions to one place",
+   "Say your favourite place"
+  ],
+  "model": "My school is School 12. It has three floors. The library is **upstairs**, **next to** the computer lab. The cafeteria is **on the first floor**. To get to the gym, **go down the hall** and **turn left**. My favourite place is the gym because I love basketball."
+ },
+ "cando": [
+  "name places at school",
+  "ask for and give directions",
+  "ask Wh- questions with be going to"
+ ]
+}

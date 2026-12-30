@@ -1,0 +1,176 @@
+{
+ "n": 8,
+ "title": "She hurt her shoulder",
+ "emoji": "🩹",
+ "color": "red",
+ "grammar": "The simple past tense",
+ "vocab_topic": "Parts of the body · Injuries",
+ "words": [
+  [
+   "back",
+   "bel, orqa",
+   "🔙"
+  ],
+  [
+   "leg",
+   "oyoq",
+   "🦵"
+  ],
+  [
+   "neck",
+   "bo‘yin",
+   "🧣"
+  ],
+  [
+   "shoulder",
+   "yelka",
+   "🤷"
+  ],
+  [
+   "arm",
+   "qo‘l",
+   "💪"
+  ],
+  [
+   "wrist",
+   "bilak",
+   "⌚"
+  ],
+  [
+   "hand",
+   "kaft, qo‘l",
+   "✋"
+  ],
+  [
+   "finger",
+   "barmoq",
+   "☝️"
+  ],
+  [
+   "knee",
+   "tizza",
+   "🦿"
+  ],
+  [
+   "foot / feet",
+   "oyoq panjasi",
+   "🦶"
+  ],
+  [
+   "break my arm",
+   "qo‘limni sindirmoq",
+   "🦴"
+  ],
+  [
+   "cut my finger",
+   "barmog‘imni kesmoq",
+   "🔪"
+  ]
+ ],
+ "pair_game": "Play “Simon says”: “Simon says touch your knee!” Your partner touches it. Then swap!",
+ "grammar_box": {
+  "title": "The simple past",
+  "rows": [
+   [
+    "Regular",
+    "verb + -ed",
+    "I **burned** my hand."
+   ],
+   [
+    "Irregular",
+    "special form",
+    "She **broke** her arm. He **fell**."
+   ],
+   [
+    "Negative",
+    "didn’t + verb",
+    "I **didn’t hurt** my leg."
+   ],
+   [
+    "Common irregulars",
+    "break → broke, fall → fell",
+    "cut → **cut**, hurt → **hurt**"
+   ],
+   [
+    "Concern",
+    "I’m sorry to hear that.",
+    "Oh no! **Are you OK?**"
+   ]
+  ],
+  "tip": "After didn’t use the base verb: I didn’t break (NOT didn’t broke)."
+ },
+ "questions": [
+  "Did you ever hurt yourself? What happened?",
+  "Did you ever break your arm or leg?",
+  "What do you do when you cut your finger?",
+  "What sports can hurt your knees or ankles?",
+  "Who helps you when you get hurt?",
+  "Did you go to the doctor last year? Why?",
+  "How do you keep your body strong?",
+  "Which part of your body do you use most in your favourite sport?",
+  "What do you say when your friend gets hurt?",
+  "Tell about a funny accident in your family."
+ ],
+ "starters": [
+  "Yes. I hurt my … when I …",
+  "Yes, I broke my … / No, I never broke …",
+  "I wash it and put on a …",
+  "Soccer and … can hurt your …",
+  "My … helps me. He / She …",
+  "Yes, I went because … / No, I didn’t.",
+  "I eat … and I …",
+  "I use my … most.",
+  "I say: “Oh no! Are you OK?”",
+  "One day my … fell and …"
+ ],
+ "samples": [
+  [
+   "Did you ever hurt yourself?",
+   "Yes. Last winter I **fell** on the ice and **hurt** my **ankle**. I **didn’t walk** for a week!"
+  ],
+  [
+   "Did you ever break your arm or leg?",
+   "No, I didn’t, but my brother **broke** his **arm** when he **fell** off his bike. He **wore** a cast for a month."
+  ],
+  [
+   "What do you say when your friend gets hurt?",
+   "I say “**Oh no! Are you OK?**” Then I help him and **call** a teacher."
+  ]
+ ],
+ "survey": {
+  "title": "Class survey",
+  "question": "Did you ever hurt yourself? What did you hurt?",
+  "columns": [
+   "Name",
+   "Injury"
+  ]
+ },
+ "game": {
+  "type": "dice",
+  "title": "Roll and tell",
+  "rules": "Roll the dice. Tell a short true or made-up story in the past. Your partner says: “I’m sorry to hear that!”",
+  "items": [
+   "I hurt my … when I …",
+   "I broke my … last …",
+   "I cut my finger while I …",
+   "I burned my hand on …",
+   "I fell off my … and …",
+   "My friend hurt his / her … in a …"
+  ]
+ },
+ "mini_talk": {
+  "title": "An accident story",
+  "plan": [
+   "Say when and where it happened",
+   "Say what you were doing",
+   "Say what you hurt",
+   "Say what happened next"
+  ],
+  "model": "Last summer I **went** to the mountains with my family. We **walked** a lot. On the second day I **fell** on some rocks and **hurt** my **knee**. My dad **carried** me to the car. We **went** to the doctor. It **wasn’t** broken, and I **was** OK after a week."
+ },
+ "cando": [
+  "name parts of the body",
+  "talk about injuries in the past",
+  "express concern"
+ ]
+}

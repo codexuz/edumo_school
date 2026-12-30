@@ -1,0 +1,178 @@
+{
+ "n": 7,
+ "title": "Were you at the movies?",
+ "emoji": "🎬",
+ "color": "yellow",
+ "grammar": "The past tense of be · past time expressions",
+ "vocab_topic": "Movie genres · Adjectives to describe movies, books and other media",
+ "words": [
+  [
+   "an action movie",
+   "jangari film",
+   "💥"
+  ],
+  [
+   "a love story",
+   "sevgi haqidagi film",
+   "❤️"
+  ],
+  [
+   "a comedy",
+   "komediya",
+   "😂"
+  ],
+  [
+   "a sci-fi movie",
+   "ilmiy-fantastik film",
+   "🚀"
+  ],
+  [
+   "an animated movie",
+   "multfilm",
+   "🧸"
+  ],
+  [
+   "a horror movie",
+   "qo‘rqinchli film",
+   "👻"
+  ],
+  [
+   "a musical",
+   "myuzikl",
+   "🎵"
+  ],
+  [
+   "exciting",
+   "hayajonli",
+   "🤩"
+  ],
+  [
+   "boring",
+   "zerikarli",
+   "🥱"
+  ],
+  [
+   "funny",
+   "kulgili",
+   "😄"
+  ],
+  [
+   "scary",
+   "qo‘rqinchli",
+   "😱"
+  ],
+  [
+   "awesome",
+   "zo‘r",
+   "🌟"
+  ]
+ ],
+ "pair_game": "Make a face (happy, scared, bored …). Your partner says the adjective and a movie type. Then swap!",
+ "grammar_box": {
+  "title": "was / were",
+  "rows": [
+   [
+    "I / He / She / It",
+    "was / wasn’t",
+    "The movie **was** funny."
+   ],
+   [
+    "You / We / They",
+    "were / weren’t",
+    "We **were** at the cinema."
+   ],
+   [
+    "Yes / No questions",
+    "Was … ? / Were … ?",
+    "**Were** you at home? — No, I **wasn’t**."
+   ],
+   [
+    "Wh- questions",
+    "Where / How was …?",
+    "**How was** the movie? — It **was** awesome!"
+   ],
+   [
+    "Time words",
+    "yesterday, last …, … ago",
+    "**last night**, **two days ago**"
+   ]
+  ],
+  "tip": "was for one person or thing, were for you and more than one: The songs were great."
+ },
+ "questions": [
+  "What kind of movies do you like? Why?",
+  "What was the last movie you saw? Was it good?",
+  "Where were you last Saturday night?",
+  "Were you at the cinema last month? What did you watch?",
+  "What is the funniest movie you know?",
+  "Are horror movies too scary for you?",
+  "Who is your favourite actor or actress?",
+  "What was your favourite cartoon when you were little?",
+  "Was there a movie or book that was really boring for you?",
+  "Do you like watching movies at home or at the cinema?"
+ ],
+ "starters": [
+  "I like … movies because they’re …",
+  "The last movie was … . It was …",
+  "Last Saturday night I was …",
+  "Yes, I was. I watched … / No, I wasn’t.",
+  "The funniest movie I know is …",
+  "Yes, they are! / No, they’re not. I …",
+  "My favourite actor is … because …",
+  "My favourite cartoon was …",
+  "Yes, … was really boring. / No, …",
+  "I like watching movies at … because …"
+ ],
+ "samples": [
+  [
+   "What was the last movie you saw?",
+   "The last movie was a sci-fi movie about robots. It **was** really **exciting**, and the music **was** **awesome**."
+  ],
+  [
+   "Where were you last Saturday night?",
+   "I **was** at the cinema with my cousins. We **were** there for three hours!"
+  ],
+  [
+   "What was your favourite cartoon when you were little?",
+   "My favourite cartoon **was** “Masha and the Bear”. It **was** **funny** and a little **silly**."
+  ]
+ ],
+ "survey": {
+  "title": "Class survey",
+  "question": "What kind of movies do you like best?",
+  "columns": [
+   "Name",
+   "Movie type"
+  ]
+ },
+ "game": {
+  "type": "find",
+  "title": "Find someone who…",
+  "rules": "Ask: “Were you …?” / “Was your …?” If the answer is “Yes”, write the name.",
+  "items": [
+   "was at the cinema last month",
+   "was at home last night",
+   "was scared in a horror movie",
+   "was in a school play",
+   "was late for school this week",
+   "was at a party last weekend",
+   "was born in summer",
+   "was very tired yesterday"
+  ]
+ },
+ "mini_talk": {
+  "title": "A movie review",
+  "plan": [
+   "Say the name and type of movie",
+   "Say where and when you saw it",
+   "Say 2–3 adjectives about it",
+   "Say if your friends should watch it"
+  ],
+  "model": "Last Friday I **was** at the cinema with my sister. We saw an animated movie about a brave little fox. It **was** really **funny** and **exciting**. The songs **were** **great**, too. The ending **was** a little sad, but I loved it. You should watch it!"
+ },
+ "cando": [
+  "name movie genres",
+  "describe movies with adjectives",
+  "talk about the past with was / were"
+ ]
+}

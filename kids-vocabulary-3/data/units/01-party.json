@@ -1,0 +1,231 @@
+{
+ "n": 1,
+ "title": "Party time!",
+ "topic": "Party activities and supplies",
+ "color": "green",
+ "icon": "mdi:party-popper",
+ "words": [
+  [
+   "send out invitations",
+   "taklifnomalar jo‘natmoq",
+   "mdi:email-fast"
+  ],
+  [
+   "buy refreshments",
+   "yegulik va ichimlik olmoq",
+   "mdi:cart"
+  ],
+  [
+   "put up decorations",
+   "bezaklar osmoq",
+   "mdi:party-popper"
+  ],
+  [
+   "make a cake",
+   "tort tayyorlamoq",
+   "mdi:cake-variant"
+  ],
+  [
+   "a balloon",
+   "havo shari",
+   "mdi:balloon"
+  ],
+  [
+   "a spoon",
+   "qoshiq",
+   "mdi:silverware-spoon"
+  ],
+  [
+   "a cup",
+   "chashka",
+   "mdi:cup"
+  ],
+  [
+   "a tablecloth",
+   "dasturxon",
+   "mdi:table-furniture"
+  ],
+  [
+   "a napkin",
+   "salfetka",
+   "mdi:paper-roll"
+  ],
+  [
+   "a plate",
+   "likopcha",
+   "mdi:circle-double"
+  ],
+  [
+   "a fork",
+   "sanchqi",
+   "mdi:silverware-fork"
+  ],
+  [
+   "a knife",
+   "pichoq",
+   "mdi:knife"
+  ]
+ ],
+ "match": [
+  [
+   "a balloon",
+   "you fill it with air"
+  ],
+  [
+   "a napkin",
+   "you clean your hands and mouth with it"
+  ],
+  [
+   "a tablecloth",
+   "it goes on the table first"
+  ],
+  [
+   "send out invitations",
+   "ask people to come to your party"
+  ],
+  [
+   "buy refreshments",
+   "get food and drinks"
+  ],
+  [
+   "put up decorations",
+   "make the room look nice"
+  ]
+ ],
+ "spell": [
+  "balloon",
+  "spoon",
+  "plate",
+  "knife",
+  "napkin",
+  "invitation"
+ ],
+ "odd": [
+  [
+   [
+    "fork",
+    "knife",
+    "spoon",
+    "balloon"
+   ],
+   3
+  ],
+  [
+   [
+    "plate",
+    "cup",
+    "cake",
+    "napkin"
+   ],
+   2
+  ],
+  [
+   [
+    "make",
+    "buy",
+    "put up",
+    "sleep"
+   ],
+   3
+  ],
+  [
+   [
+    "cake",
+    "juice",
+    "chips",
+    "tablecloth"
+   ],
+   3
+  ]
+ ],
+ "gaps": [
+  [
+   "Let's ___ the decorations on Friday.",
+   "put up"
+  ],
+  [
+   "We need twenty paper ___ for the cake.",
+   "plates"
+  ],
+  [
+   "Mom is going to make a chocolate ___.",
+   "cake"
+  ],
+  [
+   "Can you send out the ___ today?",
+   "invitations"
+  ],
+  [
+   "Eat your soup with a ___.",
+   "spoon"
+  ],
+  [
+   "The red ___ is flying in the wind!",
+   "balloon"
+  ]
+ ],
+ "power": {
+  "title": "be going to",
+  "uz": "Kelajakdagi reja: am / is / are + going to + fe’l.",
+  "items": [
+   [
+    "I ___ going to make a cake.",
+    "am"
+   ],
+   [
+    "She ___ going to buy cups.",
+    "is"
+   ],
+   [
+    "We ___ going to put up decorations.",
+    "are"
+   ],
+   [
+    "They / send out invitations",
+    "They are going to send out invitations."
+   ],
+   [
+    "He / buy refreshments",
+    "He is going to buy refreshments."
+   ],
+   [
+    "I / not / invite twenty friends",
+    "I'm not going to invite twenty friends."
+   ]
+  ]
+ },
+ "phrases": [
+  [
+   "Can I help with the party?",
+   "Bazmga yordam bersam bo‘ladimi?"
+  ],
+  [
+   "Sure! Can you bring some plates?",
+   "Albatta! Likopcha olib kela olasanmi?"
+  ],
+  [
+   "Thanks for offering!",
+   "Taklifing uchun rahmat!"
+  ]
+ ],
+ "search": [
+  "CAKE",
+  "SPOON",
+  "FORK",
+  "KNIFE",
+  "PLATE",
+  "CUP",
+  "NAPKIN",
+  "BALLOON"
+ ],
+ "you": [
+  "When is your next party?",
+  "What are you going to bring to a party?",
+  "What decorations do you like?"
+ ],
+ "can": [
+  "I can name party things.",
+  "I can say plans with be going to.",
+  "I can offer to help with a party."
+ ]
+}

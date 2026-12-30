@@ -1,0 +1,177 @@
+{
+ "n": 9,
+ "title": "Did you hear about the storm?",
+ "emoji": "⛈️",
+ "color": "indigo",
+ "grammar": "The simple past tense: questions",
+ "vocab_topic": "Severe weather and weather-related events · How to prepare for severe weather",
+ "words": [
+  [
+   "rain",
+   "yomg‘ir",
+   "🌧️"
+  ],
+  [
+   "hail",
+   "do‘l",
+   "🧊"
+  ],
+  [
+   "snow",
+   "qor",
+   "❄️"
+  ],
+  [
+   "wind",
+   "shamol",
+   "💨"
+  ],
+  [
+   "lightning",
+   "chaqmoq",
+   "⚡"
+  ],
+  [
+   "thunder",
+   "momaqaldiroq",
+   "🔊"
+  ],
+  [
+   "a hurricane",
+   "dovul",
+   "🌀"
+  ],
+  [
+   "a tornado",
+   "quyun",
+   "🌪️"
+  ],
+  [
+   "a flood",
+   "suv toshqini",
+   "🌊"
+  ],
+  [
+   "a drought",
+   "qurg‘oqchilik",
+   "🏜️"
+  ],
+  [
+   "stay inside",
+   "uyda qolmoq",
+   "🏠"
+  ],
+  [
+   "buy supplies",
+   "zarur narsalar olmoq",
+   "🔦"
+  ]
+ ],
+ "pair_game": "Make the sound of the weather (wind, rain, thunder). Your partner guesses the word. Then swap!",
+ "grammar_box": {
+  "title": "Past questions with did",
+  "rows": [
+   [
+    "Yes / No",
+    "Did + person + verb?",
+    "**Did** you **hear** the thunder?"
+   ],
+   [
+    "Short answers",
+    "Yes, I did. / No, I didn’t.",
+    "**Did** it **snow**? — **Yes, it did.**"
+   ],
+   [
+    "Wh- questions",
+    "Wh- + did + person + verb?",
+    "**What did** you **do**? **Where did** they **go**?"
+   ],
+   [
+    "Question about the subject",
+    "Who / What + past verb?",
+    "**What happened**? **Who called** you?"
+   ]
+  ],
+  "tip": "Did + base verb: Did you see? (NOT Did you saw?)"
+ },
+ "questions": [
+  "What weather do you like? What weather don't you like?",
+  "Was there ever a big storm in your town? What happened?",
+  "Did it snow a lot last winter?",
+  "What did you do the last time there was a thunderstorm?",
+  "Are you scared of thunder and lightning?",
+  "What supplies should a family buy before a storm?",
+  "Did you ever see hail? Was it big?",
+  "What happens in a drought?",
+  "Which is worse: a flood or a tornado? Why?",
+  "How do you find out about the weather?"
+ ],
+ "starters": [
+  "I like … weather but I don’t like …",
+  "Yes, there was a … . The wind …",
+  "Yes, it did. We … / No, it didn’t.",
+  "I stayed inside and …",
+  "Yes, I am a little. / No, I’m not.",
+  "They should buy …",
+  "Yes, I did. It was … / No, I never …",
+  "In a drought there is no …",
+  "I think … is worse because …",
+  "I watch the weather report on …"
+ ],
+ "samples": [
+  [
+   "What did you do the last time there was a thunderstorm?",
+   "I **stayed inside** with my family. We **closed** the windows and **played** board games. The **thunder** was really loud!"
+  ],
+  [
+   "Did it snow a lot last winter?",
+   "Yes, it **did**. There was a **blizzard** in January. Schools **closed** for two days."
+  ],
+  [
+   "What supplies should a family buy before a storm?",
+   "They should **buy** water, food, batteries and a flashlight. **Did** you **buy** supplies last time?"
+  ]
+ ],
+ "survey": {
+  "title": "Class survey",
+  "question": "What weather do you like best?",
+  "columns": [
+   "Name",
+   "Weather"
+  ]
+ },
+ "game": {
+  "type": "board",
+  "title": "Storm survivor",
+  "rules": "Roll and move. Ask your partner a past question with Did … ? or a Wh- word. Answer to stay on the square!",
+  "items": [
+   "Did you see snow last winter?",
+   "What did you do yesterday?",
+   "Did it rain last week?",
+   "Where did you go last summer?",
+   "Did you hear thunder this year?",
+   "What did you eat for breakfast?",
+   "Name 3 things to buy before a storm.",
+   "Did you watch the weather report today?",
+   "What did you wear yesterday?",
+   "Name 2 kinds of storms.",
+   "Who did you talk to last night?",
+   "Did you ever stay home because of snow?"
+  ]
+ },
+ "mini_talk": {
+  "title": "My storm story",
+  "plan": [
+   "Say when it happened",
+   "Describe the weather",
+   "Say what your family did",
+   "Say how you felt"
+  ],
+  "model": "Two years ago there was a big **thunderstorm** in our town. The **wind** was very strong, and we saw a lot of **lightning**. My dad **closed** all the windows. We **stayed inside** and **watched** the weather report. Some trees **fell** on the street. I **was** scared, but we **were** all OK."
+ },
+ "cando": [
+  "name kinds of severe weather",
+  "say how to prepare for a storm",
+  "ask questions in the past with did"
+ ]
+}

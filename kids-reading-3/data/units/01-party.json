@@ -1,0 +1,176 @@
+{
+ "n": 1,
+ "title": "The Big Surprise",
+ "topic": "Planning a party",
+ "emoji": "🎉",
+ "color": "green",
+ "text_type": "article",
+ "before": {
+  "words": [
+   [
+    "invitation",
+    "taklifnoma",
+    "💌"
+   ],
+   [
+    "decorations",
+    "bezaklar",
+    "🎊"
+   ],
+   [
+    "balloon",
+    "havo shari",
+    "🎈"
+   ],
+   [
+    "cake",
+    "tort",
+    "🎂"
+   ],
+   [
+    "napkin",
+    "salfetka",
+    "🧻"
+   ],
+   [
+    "secret",
+    "sir",
+    "🤫"
+   ]
+  ],
+  "predict": "Look at the title and the picture. Who is the surprise party for?"
+ },
+ "text": {
+  "title": "Kids Plan a Surprise Party",
+  "meta": "Young Times magazine · Our school news",
+  "picture": "🎂🎈🤫",
+  "paragraphs": [
+   "Next Friday, Mrs. Karimova is going to retire. She is the music teacher at School 7, and she taught there for thirty years. Her students are going to have a surprise party for her. It is a big **secret**!",
+   "Class 7A has a plan. Nodira is going to make the **invitations**. She is going to send them out to all the teachers on Monday. Timur and Jasur are going to buy refreshments: juice, fruit and cookies.",
+   "On Friday morning, three girls are going to put up **decorations** in the auditorium. They are going to use a hundred **balloons**! Aziza's mom is going to make a huge chocolate **cake** with a piano on it.",
+   "“We aren't going to forget the plates, cups and **napkins** this time,” laughs Timur. “Last year we forgot the forks!”",
+   "At three o'clock, the principal is going to bring Mrs. Karimova to the auditorium. Then everyone is going to shout “Surprise!” and sing her favourite song."
+  ]
+ },
+ "tf": [
+  [
+   "Mrs. Karimova is a music teacher.",
+   true
+  ],
+  [
+   "Nodira is going to buy juice and cookies.",
+   false
+  ],
+  [
+   "The party is going to be in the gym.",
+   false
+  ],
+  [
+   "Aziza's mom is going to make the cake.",
+   true
+  ],
+  [
+   "Last year the students forgot the forks.",
+   true
+  ]
+ ],
+ "mcq": [
+  {
+   "q": "How long did Mrs. Karimova teach at School 7?",
+   "options": [
+    "three years",
+    "thirteen years",
+    "thirty years"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "When is Nodira going to send out the invitations?",
+   "options": [
+    "on Monday",
+    "on Friday",
+    "on Sunday"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "What is going to be on the cake?",
+   "options": [
+    "a guitar",
+    "a piano",
+    "a balloon"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Who is going to bring Mrs. Karimova to the party?",
+   "options": [
+    "Timur",
+    "the principal",
+    "Aziza's mom"
+   ],
+   "answer": 1
+  }
+ ],
+ "match": [
+  [
+   "balloons",
+   "🎈"
+  ],
+  [
+   "cake",
+   "🎂"
+  ],
+  [
+   "piano",
+   "🎹"
+  ],
+  [
+   "cookies",
+   "🍪"
+  ],
+  [
+   "fork",
+   "🍴"
+  ]
+ ],
+ "gaps": [
+  [
+   "Mrs. Karimova is going to ___ next Friday.",
+   "retire"
+  ],
+  [
+   "Timur and Jasur are going to buy ___.",
+   "refreshments"
+  ],
+  [
+   "The girls are going to use a hundred ___.",
+   "balloons"
+  ],
+  [
+   "The party is going to be in the ___.",
+   "auditorium"
+  ],
+  [
+   "Everyone is going to shout “___!”",
+   "Surprise"
+  ]
+ ],
+ "wordsearch": [
+  "CAKE",
+  "PARTY",
+  "SECRET",
+  "BALLOON",
+  "CUPS",
+  "PLATES",
+  "JUICE",
+  "SING"
+ ],
+ "about_you": [
+  "What are you going to do for your next birthday?",
+  "Did you ever have a surprise party?",
+  "What food are you going to buy for a party?"
+ ],
+ "draw": "Draw an invitation to a party. Write where and when the party is going to be.",
+ "fun_fact": "The song “Happy Birthday to You” is one of the most popular songs in English!"
+}

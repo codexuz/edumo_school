@@ -1,0 +1,231 @@
+{
+ "n": 10,
+ "title": "Safety first",
+ "topic": "Staying safe",
+ "color": "lime",
+ "icon": "mdi:shield-check",
+ "words": [
+  [
+   "wear a seat belt",
+   "xavfsizlik kamarini taqmoq",
+   "mdi:seatbelt"
+  ],
+  [
+   "wear a helmet",
+   "dubulg‘a kiymoq",
+   "mdi:racing-helmet"
+  ],
+  [
+   "wear a life vest",
+   "qutqaruv jiletini kiymoq",
+   "mdi:lifebuoy"
+  ],
+  [
+   "look both ways",
+   "ikki tomonga qaramoq",
+   "mdi:eye"
+  ],
+  [
+   "follow the rules",
+   "qoidalarga amal qilmoq",
+   "mdi:clipboard-check"
+  ],
+  [
+   "a traffic light",
+   "svetofor",
+   "mdi:traffic-light"
+  ],
+  [
+   "a crosswalk",
+   "piyodalar o‘tish joyi",
+   "mdi:walk"
+  ],
+  [
+   "be careful",
+   "ehtiyot bo‘lmoq",
+   "mdi:alert"
+  ],
+  [
+   "an accident",
+   "baxtsiz hodisa",
+   "mdi:car-emergency"
+  ],
+  [
+   "a bike",
+   "velosiped",
+   "mdi:bicycle"
+  ],
+  [
+   "a car",
+   "mashina",
+   "mdi:car"
+  ],
+  [
+   "a boat",
+   "qayiq",
+   "mdi:sail-boat"
+  ]
+ ],
+ "match": [
+  [
+   "wear a seat belt",
+   "do this in a car"
+  ],
+  [
+   "wear a helmet",
+   "do this on a bike"
+  ],
+  [
+   "wear a life vest",
+   "do this in a boat"
+  ],
+  [
+   "look both ways",
+   "do this before you cross the street"
+  ],
+  [
+   "a traffic light",
+   "it's red, yellow and green"
+  ],
+  [
+   "an accident",
+   "when cars hit each other"
+  ]
+ ],
+ "spell": [
+  "helmet",
+  "seat belt",
+  "life vest",
+  "careful",
+  "rules",
+  "accident"
+ ],
+ "odd": [
+  [
+   [
+    "helmet",
+    "seat belt",
+    "life vest",
+    "pizza"
+   ],
+   3
+  ],
+  [
+   [
+    "car",
+    "bike",
+    "boat",
+    "tree"
+   ],
+   3
+  ],
+  [
+   [
+    "red",
+    "yellow",
+    "green",
+    "fast"
+   ],
+   3
+  ],
+  [
+   [
+    "careful",
+    "safe",
+    "dangerous",
+    "sleepy"
+   ],
+   3
+  ]
+ ],
+ "gaps": [
+  [
+   "Always wear a ___ when you ride your bike.",
+   "helmet"
+  ],
+  [
+   "Put on your seat ___ before Dad starts the car.",
+   "belt"
+  ],
+  [
+   "Look both ___ before you cross the street.",
+   "ways"
+  ],
+  [
+   "The light is red. Stop and wait at the ___.",
+   "crosswalk"
+  ],
+  [
+   "Wear a life ___ when you go kayaking.",
+   "vest"
+  ],
+  [
+   "Please ___ the rules at the pool.",
+   "follow"
+  ]
+ ],
+ "power": {
+  "title": "was / were + -ing",
+  "uz": "O‘tgan davomli zamon: was / were + fe’l-ing.",
+  "items": [
+   [
+    "I ___ riding my bike. (ride)",
+    "was riding"
+   ],
+   [
+    "They ___ crossing the street. (cross)",
+    "were crossing"
+   ],
+   [
+    "She ___ wearing a helmet. (wear)",
+    "was wearing"
+   ],
+   [
+    "We ___ driving to school. (drive)",
+    "were driving"
+   ],
+   [
+    "He ___ texting. (text)",
+    "was texting"
+   ],
+   [
+    "You ___ looking at your phone. (look)",
+    "were looking"
+   ]
+  ]
+ },
+ "phrases": [
+  [
+   "Guess what happened yesterday!",
+   "Kecha nima bo‘lganini top-chi!"
+  ],
+  [
+   "Oh no! Were you wearing your seat belt?",
+   "Voy! Kamaringni taqib olganmiding?"
+  ],
+  [
+   "Of course! We're all OK.",
+   "Albatta! Hammamiz yaxshimiz."
+  ]
+ ],
+ "search": [
+  "HELMET",
+  "BELT",
+  "VEST",
+  "RULES",
+  "CAREFUL",
+  "BIKE",
+  "BOAT",
+  "CAR"
+ ],
+ "you": [
+  "What do you wear when you ride a bike?",
+  "What do you do before you cross the street?",
+  "Were you ever in a scary situation?"
+ ],
+ "can": [
+  "I can talk about staying safe.",
+  "I can use was / were + -ing.",
+  "I can express concern: Oh no! Are you OK?"
+ ]
+}

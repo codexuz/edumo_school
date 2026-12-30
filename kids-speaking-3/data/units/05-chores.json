@@ -1,0 +1,176 @@
+{
+ "n": 5,
+ "title": "I'll help you clean up",
+ "emoji": "🧹",
+ "color": "purple",
+ "grammar": "will for requests and offers to help · object pronouns after prepositions",
+ "vocab_topic": "Ways to help at home",
+ "words": [
+  [
+   "make my bed",
+   "o‘rnimni yig‘ishtirmoq",
+   "🛏️"
+  ],
+  [
+   "clean up my room",
+   "xonamni yig‘ishtirmoq",
+   "🧹"
+  ],
+  [
+   "feed the cat",
+   "mushukka ovqat bermoq",
+   "🐱"
+  ],
+  [
+   "walk the dog",
+   "itni sayr qildirmoq",
+   "🐕"
+  ],
+  [
+   "set the table",
+   "dasturxon tuzamoq",
+   "🍽️"
+  ],
+  [
+   "wash the dishes",
+   "idish yuvmoq",
+   "🧽"
+  ],
+  [
+   "take out the garbage",
+   "chiqindini chiqarmoq",
+   "🗑️"
+  ],
+  [
+   "do the laundry",
+   "kir yuvmoq",
+   "🧺"
+  ],
+  [
+   "help",
+   "yordam bermoq",
+   "🤝"
+  ],
+  [
+   "a favor",
+   "iltimos, yaxshilik",
+   "🙏"
+  ],
+  [
+   "messy",
+   "tartibsiz",
+   "🌪️"
+  ],
+  [
+   "clean",
+   "toza",
+   "✨"
+  ]
+ ],
+ "pair_game": "Mime a chore. Your partner offers: “I’ll wash the dishes for you!” Then swap!",
+ "grammar_box": {
+  "title": "will for offers and requests",
+  "rows": [
+   [
+    "Offer",
+    "I’ll …",
+    "**I’ll** walk the dog for you."
+   ],
+   [
+    "Request",
+    "Will you …?",
+    "**Will you** set the table, please?"
+   ],
+   [
+    "Answer",
+    "Sure. / OK.",
+    "**Sure**, I’ll do it now."
+   ],
+   [
+    "Object pronouns",
+    "me, you, him, her, it, us, them",
+    "Can you come with **me**?"
+   ],
+   [
+    "after for / with",
+    "+ object pronoun",
+    "This is for **her**. I’ll go with **them**."
+   ]
+  ],
+  "tip": "After a preposition use me, him, her, us, them (NOT I, he, she …)."
+ },
+ "questions": [
+  "How do you help at home?",
+  "Do you make your bed every morning?",
+  "Who washes the dishes in your family?",
+  "Do you have a pet? Who feeds it?",
+  "What chore do you like? What chore don't you like?",
+  "Is your room clean or messy now?",
+  "Who do you help the most at home?",
+  "Will you help your parents this weekend? How?",
+  "What do you say when a friend asks you for a favor?",
+  "What chores do your brothers or sisters do?"
+ ],
+ "starters": [
+  "I help at home. I …",
+  "Yes, I do. / No, I don’t. Sometimes I …",
+  "My … washes the dishes.",
+  "Yes, I have a … . I feed it. / No, I don’t.",
+  "I like … but I don’t like …",
+  "It’s … . I’ll clean it up …",
+  "I help my … the most. I … with him / her.",
+  "Yes, I will. I’ll …",
+  "I say: “Sure, I’ll …”",
+  "My brother / sister …"
+ ],
+ "samples": [
+  [
+   "How do you help at home?",
+   "I **set the table** for dinner and I **take out the garbage**. On Sundays I **do the laundry** with my mom."
+  ],
+  [
+   "Will you help your parents this weekend?",
+   "Yes, I will. **I’ll wash the dishes** and **I’ll walk the dog** with my dad. I’ll go with **him** to the park."
+  ],
+  [
+   "Is your room clean or messy now?",
+   "It’s very **messy**! There are books everywhere. **I’ll clean it up** after school."
+  ]
+ ],
+ "survey": {
+  "title": "Class survey",
+  "question": "What chore do you do at home?",
+  "columns": [
+   "Name",
+   "Chore"
+  ]
+ },
+ "game": {
+  "type": "guess",
+  "title": "Guess the chore",
+  "rules": "Read a card. Your partner guesses the chore. Then make an offer: “I’ll … for you!”",
+  "items": [
+   "You need water and soap. You clean plates and cups.",
+   "You go outside. Your pet is happy.",
+   "You put plates, forks and cups on the table.",
+   "You use a washing machine. Your clothes are clean.",
+   "You put the bag outside. It’s full of trash.",
+   "You do it in the morning. Your blanket and pillow look nice."
+  ]
+ },
+ "mini_talk": {
+  "title": "A day of helping",
+  "plan": [
+   "Say who needs help",
+   "Say 3 things you’ll do",
+   "Use for / with + me, him, her …",
+   "Say how they feel"
+  ],
+  "model": "My mom is very busy this weekend, so I’**ll help her**. In the morning **I’ll make my bed** and **clean up my room**. Then **I’ll walk the dog** with my little brother — he loves going with **me**. After dinner **I’ll wash the dishes** for **her**. She’ll be very happy!"
+ },
+ "cando": [
+  "name ways to help at home",
+  "offer and ask for help with will",
+  "use me, him, her, us, them"
+ ]
+}

@@ -1,0 +1,182 @@
+{
+ "n": 11,
+ "title": "Live on Music TV!",
+ "topic": "Music tastes",
+ "emoji": "🎧",
+ "color": "sky",
+ "text_type": "interview",
+ "before": {
+  "words": [
+   [
+    "band",
+    "guruh (musiqa)",
+    "🎸"
+   ],
+   [
+    "concert",
+    "konsert",
+    "🎤"
+   ],
+   [
+    "fan",
+    "muxlis",
+    "⭐"
+   ],
+   [
+    "classical",
+    "mumtoz",
+    "🎻"
+   ],
+   [
+    "traditional",
+    "an’anaviy",
+    "🪘"
+   ],
+   [
+    "stage",
+    "sahna",
+    "🎭"
+   ]
+  ],
+  "predict": "Who do you think the TV show is talking to?"
+ },
+ "text": {
+  "title": "Teen Music Live — Tonight's Guests",
+  "meta": "A live TV interview · Channel 5",
+  "picture": "📺🎸🎻",
+  "paragraphs": [
+   "Host: Good evening! Tonight's guests are the twins Kamron and Shirin. They play in a young **band** called Silk Road Sound. Welcome!",
+   "Shirin: Thanks! We're very happy to be here.",
+   "Host: You two are very different, right?",
+   "Kamron: Yes! I'm really into rock music. I play the electric guitar. Shirin is crazy about **classical** music.",
+   "Shirin: That's right. I play the violin. But we both love **traditional** Uzbek music, so our band mixes all three!",
+   "Host: Where were you going when you had the idea for the band?",
+   "Kamron: We were driving to our grandma's village. Grandpa was playing the doira, and Shirin was playing her violin in the car!",
+   "Host: Weren't you scared at your first **concert**?",
+   "Shirin: Yes! My hands were shaking on the **stage**. But the audience was great.",
+   "Host: Is there any music you can't stand?",
+   "Kamron: I'm not a real jazz **fan**. Sorry, jazz lovers!"
+  ]
+ },
+ "tf": [
+  [
+   "Kamron and Shirin are twins.",
+   true
+  ],
+  [
+   "Kamron plays the violin.",
+   false
+  ],
+  [
+   "Their band mixes rock, classical and traditional music.",
+   true
+  ],
+  [
+   "They had the idea at school.",
+   false
+  ],
+  [
+   "Kamron is a big jazz fan.",
+   false
+  ]
+ ],
+ "mcq": [
+  {
+   "q": "What is the name of their band?",
+   "options": [
+    "Silk Road Sound",
+    "Rock Twins",
+    "Grandma's Band"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Where were they going when they had the idea?",
+   "options": [
+    "to a concert",
+    "to their grandma's village",
+    "to school"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "What was Grandpa playing?",
+   "options": [
+    "the guitar",
+    "the piano",
+    "the doira"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "How did Shirin feel at the first concert?",
+   "options": [
+    "bored",
+    "scared",
+    "angry"
+   ],
+   "answer": 1
+  }
+ ],
+ "match": [
+  [
+   "guitar",
+   "🎸"
+  ],
+  [
+   "violin",
+   "🎻"
+  ],
+  [
+   "car",
+   "🚗"
+  ],
+  [
+   "TV",
+   "📺"
+  ],
+  [
+   "drum",
+   "🥁"
+  ]
+ ],
+ "gaps": [
+  [
+   "Kamron plays the electric ___.",
+   "guitar"
+  ],
+  [
+   "Shirin plays the ___.",
+   "violin"
+  ],
+  [
+   "They were driving to their grandma's ___.",
+   "village"
+  ],
+  [
+   "Shirin's hands were ___ on the stage.",
+   "shaking"
+  ],
+  [
+   "The ___ was great.",
+   "audience"
+  ]
+ ],
+ "wordsearch": [
+  "ROCK",
+  "JAZZ",
+  "BAND",
+  "FAN",
+  "GUITAR",
+  "VIOLIN",
+  "STAGE",
+  "MUSIC"
+ ],
+ "about_you": [
+  "What kind of music are you into?",
+  "Is there any music you can't stand?",
+  "What were you listening to yesterday?"
+ ],
+ "draw": "Draw a poster for a concert. Write the band name and the kind of music.",
+ "fun_fact": "The doira is a traditional Uzbek frame drum. It's more than 1,000 years old!"
+}

@@ -1,0 +1,176 @@
+{
+ "n": 2,
+ "title": "Welcome to Our School!",
+ "topic": "Places and directions at school",
+ "emoji": "🏫",
+ "color": "orange",
+ "text_type": "handbook",
+ "before": {
+  "words": [
+   [
+    "library",
+    "kutubxona",
+    "📚"
+   ],
+   [
+    "cafeteria",
+    "oshxona",
+    "🍝"
+   ],
+   [
+    "locker",
+    "shkafcha",
+    "🔐"
+   ],
+   [
+    "upstairs",
+    "yuqorida",
+    "⬆️"
+   ],
+   [
+    "downstairs",
+    "pastda",
+    "⬇️"
+   ],
+   [
+    "hall",
+    "yo‘lak",
+    "🚪"
+   ]
+  ],
+  "predict": "Who reads a school handbook? What can you learn from it?"
+ },
+ "text": {
+  "title": "New Student Handbook",
+  "meta": "Green Hill School · Page 3: Finding your way",
+  "picture": "🗺️🏫📘",
+  "paragraphs": [
+   "Welcome to Green Hill School! Our building has two floors. This page will help you find your way on your first day.",
+   "When you come in the front door, the main office is on the right. Go there first and get your timetable. The **cafeteria** is on the left. Lunch is at 12:30.",
+   "Go down the **hall** and you will see the **lockers**. Every student has a **locker** with a number. Don't forget your key! The gym is at the end of the hall, next to the lockers.",
+   "The **library** and the computer lab are **upstairs**. Take the stairs across from the main office and turn right. The library is open from 8:00 to 4:00. Be quiet there, please!",
+   "The science lab is **downstairs**, under the gym. You can only go there with a teacher. Are you lost? Don't worry. Ask a student with a green badge. They are going to help you!"
+  ]
+ },
+ "tf": [
+  [
+   "The school has three floors.",
+   false
+  ],
+  [
+   "The main office is on the right.",
+   true
+  ],
+  [
+   "The gym is next to the lockers.",
+   true
+  ],
+  [
+   "The library is downstairs.",
+   false
+  ],
+  [
+   "Students can go to the science lab alone.",
+   false
+  ]
+ ],
+ "mcq": [
+  {
+   "q": "Where should new students go first?",
+   "options": [
+    "the main office",
+    "the gym",
+    "the library"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "What time is lunch?",
+   "options": [
+    "12:00",
+    "12:30",
+    "1:30"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Where is the science lab?",
+   "options": [
+    "upstairs",
+    "next to the office",
+    "under the gym"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Who can help lost students?",
+   "options": [
+    "students with a green badge",
+    "the cook",
+    "the librarian"
+   ],
+   "answer": 0
+  }
+ ],
+ "match": [
+  [
+   "key",
+   "🔑"
+  ],
+  [
+   "stairs",
+   "🪜"
+  ],
+  [
+   "computer",
+   "💻"
+  ],
+  [
+   "door",
+   "🚪"
+  ],
+  [
+   "badge",
+   "📛"
+  ]
+ ],
+ "gaps": [
+  [
+   "The cafeteria is on the ___.",
+   "left"
+  ],
+  [
+   "Every locker has a ___.",
+   "number"
+  ],
+  [
+   "The library is open from 8:00 to ___.",
+   "4:00"
+  ],
+  [
+   "Please be ___ in the library.",
+   "quiet"
+  ],
+  [
+   "You can only go to the science lab with a ___.",
+   "teacher"
+  ]
+ ],
+ "wordsearch": [
+  "GYM",
+  "HALL",
+  "LAB",
+  "OFFICE",
+  "LOCKER",
+  "LIBRARY",
+  "STAIRS",
+  "LEFT"
+ ],
+ "about_you": [
+  "Where is the library in your school?",
+  "How do you get from your classroom to the cafeteria?",
+  "What is your favourite place at school?"
+ ],
+ "draw": "Draw a map of your school's first floor. Write the names of three places.",
+ "fun_fact": "The world's biggest school, in India, has more than 50,000 students!"
+}

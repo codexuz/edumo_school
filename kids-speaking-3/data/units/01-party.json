@@ -1,0 +1,178 @@
+{
+ "n": 1,
+ "title": "We're going to have a party!",
+ "emoji": "🎉",
+ "color": "green",
+ "grammar": "be going to for the future",
+ "vocab_topic": "Party activities and supplies",
+ "words": [
+  [
+   "send out invitations",
+   "taklifnomalar jo‘natmoq",
+   "💌"
+  ],
+  [
+   "buy refreshments",
+   "yegulik va ichimlik olmoq",
+   "🛒"
+  ],
+  [
+   "put up decorations",
+   "bezaklar osmoq",
+   "🎊"
+  ],
+  [
+   "make a cake",
+   "tort tayyorlamoq",
+   "🎂"
+  ],
+  [
+   "a balloon",
+   "havo shari",
+   "🎈"
+  ],
+  [
+   "a spoon",
+   "qoshiq",
+   "🥄"
+  ],
+  [
+   "a cup",
+   "chashka",
+   "☕"
+  ],
+  [
+   "a tablecloth",
+   "dasturxon",
+   "🧺"
+  ],
+  [
+   "a napkin",
+   "salfetka",
+   "🧻"
+  ],
+  [
+   "a plate",
+   "likopcha",
+   "🍽️"
+  ],
+  [
+   "a fork",
+   "sanchqi",
+   "🍴"
+  ],
+  [
+   "a knife",
+   "pichoq",
+   "🔪"
+  ]
+ ],
+ "pair_game": "Mime a party job (make a cake, put up decorations …). Your partner guesses. Then swap!",
+ "grammar_box": {
+  "title": "be going to",
+  "rows": [
+   [
+    "I",
+    "am going to",
+    "I’m **going to make** a cake."
+   ],
+   [
+    "He / She",
+    "is going to",
+    "She’s **going to buy** cups."
+   ],
+   [
+    "We / You / They",
+    "are going to",
+    "We’re **going to put up** balloons."
+   ],
+   [
+    "not",
+    "isn’t / aren’t going to",
+    "They **aren’t going to** come."
+   ],
+   [
+    "Questions",
+    "Are you going to …?",
+    "**Are you going to** have a party? Yes, I am."
+   ]
+  ],
+  "tip": "Use be going to for plans (rejalar uchun): I’m going to invite my friends."
+ },
+ "questions": [
+  "When is your birthday? Are you going to have a party?",
+  "Who are you going to invite to your next party?",
+  "What food are you going to buy for a party?",
+  "Are you going to make a cake? What kind of cake?",
+  "What decorations are you going to put up?",
+  "What are you going to do this weekend?",
+  "Who usually helps you with a party at home?",
+  "What is the best party you remember? Why?",
+  "What games are you going to play at your party?",
+  "What are you going to wear to a party?"
+ ],
+ "starters": [
+  "My birthday is in … . I’m going to …",
+  "I’m going to invite …",
+  "I’m going to buy …",
+  "Yes, I’m going to make a … cake. / No, I’m not.",
+  "I’m going to put up …",
+  "This weekend I’m going to …",
+  "… usually helps me. He / She …",
+  "The best party was … because …",
+  "We’re going to play …",
+  "I’m going to wear …"
+ ],
+ "samples": [
+  [
+   "Who are you going to invite to your next party?",
+   "I’m **going to invite** my cousins and three friends from school. My best friend Aziz **is going to come**, too."
+  ],
+  [
+   "What food are you going to buy for a party?",
+   "We’re **going to buy** juice, chips and fruit. My mom **is going to make** plov."
+  ],
+  [
+   "What are you going to do this weekend?",
+   "I’m **going to visit** my grandma. On Sunday I’m **going to play** soccer with my friends."
+  ]
+ ],
+ "survey": {
+  "title": "Class survey",
+  "question": "What are you going to do this weekend?",
+  "columns": [
+   "Name",
+   "Plan"
+  ]
+ },
+ "game": {
+  "type": "find",
+  "title": "Find someone who…",
+  "rules": "Walk around. Ask: “Are you going to …?” If the answer is “Yes, I am”, write the name.",
+  "items": [
+   "is going to have a party this month",
+   "is going to make a cake",
+   "is going to visit a friend this weekend",
+   "is going to watch a movie tonight",
+   "is going to buy something new",
+   "is going to play soccer tomorrow",
+   "is going to clean his / her room",
+   "is going to eat plov this week"
+  ]
+ },
+ "mini_talk": {
+  "title": "My party plan",
+  "plan": [
+   "Say when the party is",
+   "Say who you’re going to invite",
+   "Say what food you’re going to have",
+   "Say what you’re going to do"
+  ],
+  "model": "My birthday is on Saturday. I’m **going to have** a party at home. I’m **going to invite** six friends. My mom and I **are going to make** a big chocolate cake, and we’re **going to put up** balloons. We’re **going to play** games and dance. It’s **going to be** fun!"
+ },
+ "cando": [
+  "talk about plans with be going to",
+  "name party things",
+  "offer to help with a party"
+ ]
+}

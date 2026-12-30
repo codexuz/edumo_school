@@ -1,0 +1,927 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Read Time! 3</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:ital,wght@0,500;0,700;0,800;0,900;1,500;1,700&family=Patrick+Hand&display=block"><style>:root{--blue:#1E90FF;--blue-d:#0B63CE;--navy:#13235B;--ink:#1F2A44;--muted:#6B7690;
+ --green:#22C55E;--green-l:#E8F9EE;--yellow:#F5B800;--yellow-l:#FFF6D6;--blue2:#2F9BFF;--blue-l:#E6F3FF;
+ --pink:#F0549A;--pink-l:#FFE8F2;--orange:#FF8A1F;--orange-l:#FFF0E0;--purple:#8B5CF6;--purple-l:#F1EBFF;--teal:#14B8A6;--teal-l:#E2F8F5}
+@page{size:148mm 210mm;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{font-family:Nunito,"DejaVu Sans",sans-serif;color:var(--ink);font-size:9pt;line-height:1.38;background:#fff}
+h1,h2,h3,.secno,.kicker,.count,.pno,.tab{font-family:Fredoka,Nunito,sans-serif}
+.page{width:148mm;height:210mm;position:relative;overflow:hidden;break-after:page;display:flex;flex-direction:column;padding:8mm 9mm 5mm;
+ background:#fff radial-gradient(circle at 100% 0,#F3F8FF 0,#F3F8FF 22mm,transparent 22.2mm)}
+.page:last-child{break-after:auto}
+.content{flex:1;display:flex;flex-direction:column;gap:2.6mm;min-height:0}
+footer{display:flex;justify-content:space-between;align-items:center;font-size:6.8pt;color:var(--muted);padding-top:3px;font-weight:700}
+footer span:first-child{display:flex;align-items:center;gap:4px}
+.pno{background:var(--navy);color:#fff;border-radius:999px;padding:1px 8px;font-size:8pt}
+.tab{position:absolute;right:0;top:9mm;width:11mm;height:12mm;border-radius:8px 0 0 8px;display:flex;align-items:center;justify-content:center;
+ font-size:16pt;font-weight:700;color:#fff;background:var(--tc)}
+.green{--tc:var(--green);--tl:var(--green-l)}
+
+/* colour helpers */
+.c-green{--c:var(--green);--cl:var(--green-l)}.c-yellow{--c:var(--yellow);--cl:var(--yellow-l)}.c-blue{--c:var(--blue2);--cl:var(--blue-l)}
+.c-pink{--c:var(--pink);--cl:var(--pink-l)}.c-orange{--c:var(--orange);--cl:var(--orange-l)}.c-purple{--c:var(--purple);--cl:var(--purple-l)}
+.c-teal{--c:var(--teal);--cl:var(--teal-l)}
+
+/* unit head */
+.uhead{display:flex;align-items:center;justify-content:space-between;border-radius:18px;padding:8px 14px;background:var(--tc);color:#fff;
+ box-shadow:0 4px 0 rgba(0,0,0,.08);margin-right:6mm}
+.utitle small{font-family:Fredoka;font-size:8pt;letter-spacing:.2em;font-weight:600;opacity:.9}
+.utitle h1{font-size:30pt;line-height:1;font-weight:700;letter-spacing:.01em;text-shadow:0 3px 0 rgba(0,0,0,.12)}
+.uemo{font-size:30pt}
+
+/* section header (sticker style) */
+.sec{display:flex;flex-direction:column;gap:2px}
+.sechead{display:flex;align-items:center;gap:8px}
+.secno{width:26px;height:26px;border-radius:50%;background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:center;font-size:12pt;font-weight:700;flex:none}
+.sechead h2{background:var(--c);color:#fff;font-size:14pt;font-weight:700;border-radius:999px;padding:2px 14px 3px;letter-spacing:.01em;
+ box-shadow:0 3px 0 rgba(0,0,0,.12);text-transform:uppercase}
+.secemo{font-size:15pt}
+.count{margin-left:auto;background:var(--cl);color:var(--ink);border-radius:999px;padding:1px 9px;font-size:8.4pt;font-weight:600;border:1.5px solid var(--c)}
+.secuz{font-size:7.8pt;font-weight:700;color:#5A6482;font-style:italic;padding-left:34px}
+h3.sub{font-size:10pt;font-weight:600;color:var(--navy)}
+
+/* QR */
+.qr{display:flex;align-items:center;gap:6px}
+.qrimg{width:14mm;height:14mm;flex:none;background:#fff;border-radius:4px}
+.qrimg svg{display:block}
+.qr b{font-size:7.8pt;color:var(--navy);display:block}
+.qr small{font-size:6.8pt;color:var(--muted)}
+.content>.qr{align-self:flex-start;background:var(--green-l);border-radius:12px;padding:4px 10px 4px 5px}
+
+/* 1 vocabulary */
+.wgrid{display:flex;flex-direction:column;gap:2.4mm;flex:1}
+.wgroup{background:var(--green-l);border-radius:14px;padding:6px 9px}
+.wgroup h3{font-size:9.6pt;font-weight:600;color:#15803D;margin-bottom:3px}
+.wgroup ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:2px 10px}
+.wgroup li{display:grid;grid-template-columns:auto 1fr auto;align-items:baseline;gap:5px;font-size:8.8pt;border-bottom:1.5px dotted #A7E3BC;padding:2px 0}
+.wgroup li b{font-weight:800;color:var(--navy)}
+.wgroup li span{color:#4B5670;font-size:8pt;text-align:right}
+.box{width:9px;height:9px;border:1.5px solid #9AA4BC;border-radius:3px;display:inline-block;flex:none}
+
+/* 2 story */
+.storybox{background:var(--yellow-l);border:2px solid #F7D774;border-radius:16px;padding:8px 12px;flex:1;position:relative;
+ box-shadow:0 4px 0 #F7D774}
+.stitle{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:4px}
+.stitle h3{font-size:12pt;font-weight:700;color:#8A6400}
+.storybox p{font-size:9.3pt;line-height:1.45;margin-bottom:5px;text-align:justify}
+mark{background:linear-gradient(transparent 55%,#FFD84D 55%);font-weight:800;color:var(--navy);padding:0 1px}
+.reads{display:flex;align-items:center;gap:6px;font-size:8.4pt;font-weight:800;color:var(--navy)}
+.reads span{background:#fff;border:1.5px solid var(--yellow);border-radius:999px;padding:1px 8px;font-weight:700;font-size:7.8pt}
+.tf{background:#F6F8FC;border-radius:14px;padding:6px 10px}
+.tf h3{font-size:10pt;font-weight:600;color:var(--navy);margin-bottom:2px}
+.tf ul{list-style:none}
+.tf li{display:flex;justify-content:space-between;align-items:center;padding:3px 0;border-bottom:1px dashed #D8DEEA;font-size:8.8pt}
+.tfb{display:flex;gap:4px}
+.tfb i{font-style:normal;width:18px;height:18px;border-radius:50%;border:1.5px solid #9AA4BC;display:flex;align-items:center;justify-content:center;font-size:7.4pt;font-weight:900;color:#9AA4BC}
+
+/* 3 remember + 4 phrases */
+.bank{display:flex;flex-wrap:wrap;gap:4px;justify-content:center;background:var(--blue-l);border:2px dashed var(--blue2);border-radius:14px;padding:6px}
+.bank span{background:#fff;border-radius:999px;padding:1px 9px;font-weight:800;color:#0B63CE;font-size:8.4pt;box-shadow:0 2px 0 #B9DAFF}
+.gaps{padding-left:16px;font-size:9pt}
+.gaps li{padding:2.6px 0}
+.gaps li::marker{font-family:Fredoka;font-weight:700;color:var(--blue2)}
+.gapline{display:inline-block;width:27mm;border-bottom:2px solid var(--blue2);margin:0 2px;vertical-align:-2px}
+.phr{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:5px 8px;flex:1;align-content:start}
+.phr li{display:flex;flex-direction:column;gap:2px}
+.bubble{background:var(--pink-l);border:2px solid var(--pink);border-radius:14px 14px 14px 4px;padding:4px 8px;font-weight:800;color:#9D174D;font-size:8.6pt;position:relative}
+.phr li span{font-size:7.6pt;color:#5A6482;font-style:italic;padding-left:6px}
+
+/* 5 questions */
+.qlist{list-style:none;display:flex;flex-direction:column;gap:3px}
+.qlist li{display:flex;align-items:center;gap:7px;background:var(--orange-l);border-radius:12px;padding:5px 8px;font-size:9.4pt;font-weight:700}
+.qn{width:20px;height:20px;border-radius:50%;background:var(--orange);color:#fff;display:flex;align-items:center;justify-content:center;font-family:Fredoka;font-size:9pt;flex:none}
+.tipstrip{background:var(--navy);color:#fff;border-radius:12px;padding:5px 10px;font-size:8.6pt;font-weight:800}
+.tipstrip span{display:block;font-weight:600;font-size:7.6pt;opacity:.8;font-style:italic}
+.ans{border:2px solid var(--orange);border-radius:14px;padding:5px 9px;background:#fff}
+.ans b{font-size:8.6pt;color:#C2410C}
+.ans p{font-size:8.8pt}
+
+/* 6 speaking */
+.speech{background:var(--purple-l);border-radius:16px;padding:8px 12px;border:2px solid #C9B6FB;box-shadow:0 4px 0 #C9B6FB}
+.shead{display:flex;justify-content:space-between;align-items:center;margin-bottom:4px}
+.shead>b{font-family:Fredoka;font-size:11pt;color:#6D28D9;font-weight:600}
+.speech p{font-size:9.4pt;line-height:1.55}
+.speech mark{background:linear-gradient(transparent 55%,#D9C9FF 55%)}
+.chars{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:5px;flex:1}
+.chars li{display:flex;align-items:center;gap:7px;border:2px solid #E3D8FD;border-radius:14px;padding:6px 8px;background:#fff}
+.cemo{font-size:18pt}
+.chars b{font-family:Fredoka;font-size:10pt;font-weight:600;color:#5B21B6;display:block}
+.chars small{font-size:7.4pt;color:#5A6482;line-height:1.25;display:block}
+.chars .box{margin-left:auto;width:13px;height:13px}
+
+/* 7 assistant */
+.atopic{font-size:9.4pt}
+.atopic b{font-family:Fredoka;font-weight:600;color:var(--teal);font-size:11pt}
+.ablock{border-radius:14px;padding:5px 10px;background:var(--teal-l)}
+.ablock h3{font-size:9.6pt;font-weight:600;color:#0F766E;display:flex;gap:6px;align-items:baseline}
+.ablock h3 small{font-family:Nunito;font-size:7.4pt;color:#5A6482;font-style:italic;font-weight:700}
+.ablock ul{list-style:none}
+.ablock li{font-size:8.8pt;padding:1.5px 0}
+.ablock li b{font-weight:800}
+.ablock li span{color:#5A6482;font-style:italic;font-size:7.8pt;margin-left:5px}
+.challenge{display:flex;align-items:center;gap:8px;background:var(--orange-l);border:2px dashed var(--orange);border-radius:14px;padding:6px 10px}
+.challenge>span{font-size:20pt}
+.challenge b{font-family:Fredoka;font-weight:600;font-size:10pt;color:#C2410C;display:block}
+.challenge small{font-size:7.4pt;color:#5A6482}
+.tries{margin-left:auto;display:grid;grid-template-columns:repeat(3,1fr);gap:3px;text-align:center}
+.tries i{width:12mm;height:8mm;border:1.5px solid var(--orange);border-radius:7px;background:#fff}
+.tries small{grid-column:1/-1;font-size:6.4pt}
+.cando{background:var(--yellow-l);border-radius:14px;padding:6px 10px;margin-top:auto}
+.cando h3{font-size:10pt;font-weight:600;color:#8A6400}
+.cando ul{list-style:none}
+.cando li{font-size:8.8pt;font-weight:700;padding:1.5px 0;display:flex;gap:5px}
+
+/* cover */
+.cover{background:linear-gradient(160deg,#2F9BFF 0%,#1E90FF 35%,#0B63CE 75%,#13235B 100%);color:#fff;padding:0}
+.cover .dots{position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.18) 1.2px,transparent 1.3px);background-size:6mm 6mm}
+.cover .blob{position:absolute;border-radius:50%}
+.cover .b1{width:80mm;height:80mm;right:-25mm;top:-20mm;background:#FFD84D;opacity:.95}
+.cover .b2{width:50mm;height:50mm;left:-18mm;bottom:38mm;background:#F0549A;opacity:.9}
+.ctitle{position:absolute;left:11mm;right:11mm;top:42mm}
+.kicker{display:inline-block;background:#fff;color:var(--blue-d);font-weight:700;font-size:8pt;letter-spacing:.14em;padding:3px 11px;border-radius:999px;box-shadow:0 3px 0 rgba(0,0,0,.15)}
+.ctitle h1{font-size:62pt;line-height:.9;font-weight:700;margin-top:8px;text-shadow:0 5px 0 rgba(0,0,0,.18)}
+.ctitle h1 span{font-size:40pt}
+.ctitle p{font-size:11pt;font-weight:700;margin-top:10px}
+.ctitle p b{background:#FFD84D;color:var(--navy);border-radius:6px;padding:0 5px}
+.ctitle p.uz{font-size:8.6pt;font-style:italic;opacity:.85;font-weight:600;margin-top:3px}
+.cstick{position:absolute;left:11mm;right:11mm;bottom:24mm;display:flex;flex-wrap:wrap;gap:5px}
+.cstick span{background:var(--c);color:#fff;font-family:Fredoka;font-weight:600;font-size:9pt;border-radius:999px;padding:3px 10px;box-shadow:0 3px 0 rgba(0,0,0,.18);transform:rotate(-2deg)}
+.cstick span:nth-child(even){transform:rotate(2deg)}
+.cfoot{position:absolute;left:11mm;right:11mm;bottom:10mm;font-size:8.4pt;font-weight:800;border-top:1.5px solid rgba(255,255,255,.35);padding-top:6px}
+
+/* how page */
+.howhead{display:flex;justify-content:space-between;align-items:center}
+.howhead h1{font-size:24pt;line-height:1;color:var(--navy);font-weight:700}
+.howhead span{font-size:32pt}
+.howintro{font-size:9pt;font-weight:700}
+.howintro span{display:block;font-weight:600;font-style:italic;color:#5A6482;font-size:8pt}
+.howlist{list-style:none;display:flex;flex-direction:column;gap:4px;flex:1}
+.howlist li{display:flex;align-items:center;gap:8px;background:var(--cl);border-left:5px solid var(--c);border-radius:0 14px 14px 0;padding:5px 9px;flex:1}
+.howlist b{font-family:Fredoka;font-weight:600;font-size:11pt;color:var(--navy);display:block}
+.howlist small{font-size:7.8pt;color:#4B5670;font-weight:600}
+.golden{background:var(--navy);color:#fff;border-radius:14px;padding:7px 11px;font-size:8.8pt;font-weight:700}
+.golden span{display:block;font-size:7.8pt;opacity:.8;font-style:italic}
+/* fillers */
+.storybox{flex:none}
+.retell,.mine,.survey{background:#F6F8FC;border-radius:14px;padding:6px 10px;display:flex;flex-direction:column}
+.retell h3,.mine h3,.survey h3{font-size:10pt;font-weight:600;color:var(--navy);display:flex;flex-direction:column}
+.retell h3 small,.mine h3 small,.survey h3 small{font-family:Nunito;font-size:7.4pt;font-weight:700;font-style:italic;color:#5A6482}
+.retell{flex:1}
+.keys{display:flex;flex-wrap:wrap;gap:4px;margin-top:4px}
+.keys span{background:#fff;border:1.5px solid var(--yellow);border-radius:999px;padding:1px 8px;font-size:8.1pt;font-weight:800}
+.mine{flex:1}
+.mine .line{display:block;flex:1;min-height:7mm;border-bottom:1.5px dashed #C3CBDB}
+.survey table{width:100%;border-collapse:collapse;font-size:8pt;margin-top:3px}
+.survey th{text-align:left;color:var(--muted);font-size:7pt;padding:2px 4px;border-bottom:1.5px solid #D8DEEA}
+.survey td{height:6mm;border-bottom:1px dashed #D8DEEA}
+.survey td:first-child{width:22mm;border-right:1px dashed #D8DEEA}
+.survey{flex:1}
+.chars{flex:none}
+.chars li{padding:7px 8px}
+.phr{flex:none}
+.qlist li{padding:5.5px 8px}
+/* colour emoji everywhere */
+.em{font-family:"Noto Color Emoji","Apple Color Emoji","Segoe UI Emoji",sans-serif!important;font-style:normal;font-weight:400;letter-spacing:0;text-shadow:none}
+/* unit tab colours */
+.orange{--tc:var(--orange);--tl:var(--orange-l)}.blue{--tc:var(--blue2);--tl:var(--blue-l)}.pink{--tc:var(--pink);--tl:var(--pink-l)}
+.purple{--tc:var(--purple);--tl:var(--purple-l)}.teal{--tc:var(--teal);--tl:var(--teal-l)}.yellow{--tc:#E0A800;--tl:var(--yellow-l)}
+.red{--tc:#EF4444;--tl:#FEECEC}.indigo{--tc:#4F46E5;--tl:#ECEBFF}.lime{--tc:#65A30D;--tl:#F0F8E4}.sky{--tc:#0284C7;--tl:#E3F3FB}.rose{--tc:#E11D48;--tl:#FFE7EC}
+/* ===== Talk Time! (kids) additions on top of the Speak Up! styles ===== */
+.gapd{font-style:normal;color:var(--muted);letter-spacing:.05em}
+.topics{display:flex;flex-direction:column;gap:2px;font-size:7.6pt;font-weight:700;color:#4B5670;margin-top:-1mm}
+.topics span{background:var(--tl);border-radius:999px;padding:1px 9px;align-self:flex-start}
+
+/* 1 word bank cards */
+.wcards{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:2.4mm;flex:1}
+.wcards li{background:#fff;border:2px solid #CDEFD9;border-radius:16px;display:flex;flex-direction:column;align-items:center;justify-content:center;
+ padding:4px 3px;position:relative;box-shadow:0 3px 0 #CDEFD9;text-align:center}
+.wcards li:nth-child(3n+2){border-color:#FFD9B3;box-shadow:0 3px 0 #FFD9B3}
+.wcards li:nth-child(3n){border-color:#C9E2FF;box-shadow:0 3px 0 #C9E2FF}
+.wemo{font-size:24pt;line-height:1.1}
+.wcards b{font-family:Fredoka;font-weight:600;font-size:10.5pt;color:var(--navy);line-height:1.1;margin-top:2px}
+.wcards small{font-size:7.6pt;color:#5A6482;font-weight:700}
+.wcards .box{position:absolute;top:5px;right:5px}
+.pairgame{display:flex;align-items:center;gap:8px;background:var(--yellow-l);border:2px dashed var(--yellow);border-radius:14px;padding:5px 10px}
+.pairgame>span{font-size:16pt}
+.pairgame b{font-family:Fredoka;font-weight:600;font-size:10.5pt;color:#8A6400;display:block}
+.pairgame small{font-size:8pt;font-weight:700;color:#5A6482}
+.pairgame div{flex:1;text-align:center}
+
+/* 2 grammar helper */
+.gbox{background:var(--blue-l);border:2px solid #B9DAFF;border-radius:16px;padding:6px 10px;box-shadow:0 3px 0 #B9DAFF}
+.gbox h3{font-size:11pt;font-weight:600;color:#0B63CE;margin-bottom:2px}
+.gbox table{width:100%;border-collapse:separate;border-spacing:0 3px;font-size:8.8pt}
+.gbox td{background:#fff;padding:3px 7px}
+.gbox td:first-child{border-radius:9px 0 0 9px;width:18%}
+.gbox td:nth-child(2){width:24%}
+.gbox td:last-child{border-radius:0 9px 9px 0}
+.gbox td b{color:var(--navy);font-weight:900}
+.gf{background:#2F9BFF;color:#fff;border-radius:999px;padding:0 8px;font-weight:800;white-space:nowrap}
+.gtip{font-size:8.2pt;font-weight:700;color:#0B4A99;margin-top:2px}
+
+/* 3/4 question lists with starters */
+.klist{list-style:none;display:flex;flex-direction:column;gap:2.2mm;flex:1}
+.klist li{display:flex;gap:7px;align-items:flex-start;background:var(--orange-l);border-radius:14px;padding:5px 9px}
+.klist li p{font-size:9.3pt;font-weight:800;color:var(--ink);line-height:1.3}
+.klist .starter{font-size:8.3pt;font-weight:700;color:#9A4A00;margin-top:2px}
+.klist .qn{margin-top:1px}
+.klist.pink li{background:var(--pink-l)}
+.klist.pink .qn{background:var(--pink)}
+.klist.pink .starter{color:#9D174D}
+.samples{display:flex;flex-direction:column;gap:2px}
+.samples .ans{border-color:var(--pink);padding:3px 9px}
+.samples .ans b{color:#9D174D;font-size:8.2pt}
+.samples .ans p{font-size:8.6pt}
+.survey{flex:1}
+.survey h3{flex-direction:row}
+.survey td{height:5.6mm}
+
+/* 6 game */
+.game{background:var(--yellow-l);border:2px solid #F7D774;border-radius:16px;padding:6px 9px;box-shadow:0 4px 0 #F7D774}
+.game h3{font-size:11.5pt;font-weight:700;color:#8A6400}
+.game .rules{font-size:8.2pt;font-weight:700;color:#5A6482;margin-bottom:4px}
+.nameline{display:block;border-bottom:1.6px dashed #C9A93B;height:5mm;margin-top:1px}
+.gfind{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:4px 8px}
+.gfind li{background:#fff;border-radius:10px;padding:3px 7px;font-size:8.5pt;font-weight:800}
+.gdice{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:4px 8px}
+.gdice li{display:flex;align-items:center;gap:6px;background:#fff;border-radius:12px;padding:4px 7px;font-size:8.6pt;font-weight:800}
+.die{width:9mm;height:9mm;flex:none}
+.die rect{fill:#fff;stroke:#13235B;stroke-width:6}
+.die circle{fill:#EF4444}
+.gboard{display:flex;flex-direction:column;gap:3px}
+.brow{list-style:none;display:flex;gap:3px}
+.brow.rev{flex-direction:row-reverse}
+.brow li{flex:1;background:#fff;border:2px solid var(--bc,#F7D774);border-radius:10px;padding:3px 5px;font-size:7.8pt;font-weight:800;min-height:13mm;
+ display:flex;flex-direction:column;justify-content:center;line-height:1.2}
+.brow li b{font-family:Fredoka;color:#fff;background:var(--bc);border-radius:999px;width:15px;height:15px;font-size:7.4pt;display:flex;
+ align-items:center;justify-content:center;margin-bottom:1px}
+.brow .startc,.brow .finishc{background:var(--navy);color:#fff;border-color:var(--navy);font-family:Fredoka;font-size:10pt;align-items:center;text-align:center}
+.gspin{display:flex;gap:8px;align-items:center}
+.wheelbox{flex:0 0 38mm;text-align:center}
+.wheel{width:38mm;height:38mm}
+.wheel text{font-family:Fredoka;font-size:9px;font-weight:700;fill:#fff;text-anchor:middle}
+.wheelbox small{font-size:7pt;font-weight:700;color:#5A6482}
+.gspin ol{list-style:none;flex:1;display:flex;flex-direction:column;gap:2px}
+.gspin li{display:flex;gap:5px;align-items:center;background:#fff;border-radius:9px;padding:2px 6px;font-size:8.3pt;font-weight:800}
+.gspin li b{font-family:Fredoka;color:#fff;border-radius:50%;width:15px;height:15px;font-size:8pt;display:flex;align-items:center;justify-content:center;flex:none}
+.gbingo{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:4px}
+.gbingo li{background:#fff;border:2.5px solid #F7D774;border-radius:12px;min-height:15mm;display:flex;align-items:center;justify-content:center;
+ text-align:center;padding:3px 5px;font-size:8.2pt;font-weight:800;line-height:1.2}
+.gbingo li:nth-child(5){border-color:var(--pink)}
+.gguess{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:4px 8px}
+.gguess li{background:#fff;border-radius:12px;padding:4px 7px;display:grid;grid-template-columns:auto 1fr;gap:0 5px;align-items:start}
+.gguess li>span{font-size:14pt;grid-row:span 2}
+.gguess p{font-size:8.2pt;font-weight:800;line-height:1.25}
+
+/* 7 mini talk */
+.mini{background:var(--teal-l);border-radius:16px;padding:6px 10px;border:2px solid #A7E8DF}
+.mini h3{font-size:11pt;font-weight:600;color:#0F766E}
+.steps{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:3px 8px;margin:3px 0}
+.steps li{display:flex;gap:5px;align-items:center;font-size:8.6pt;font-weight:800}
+.steps span{background:var(--teal);color:#fff;font-family:Fredoka;border-radius:50%;width:16px;height:16px;display:flex;align-items:center;justify-content:center;font-size:8pt;flex:none}
+.model{font-size:8.7pt;background:#fff;border-radius:10px;padding:4px 8px}
+.model mark{background:linear-gradient(transparent 55%,#99F0E4 55%)}
+.timer{display:flex;align-items:center;gap:5px;font-size:8.4pt;font-weight:800;color:#0F766E;margin-top:4px}
+.timer i{width:10mm;height:6mm;border:1.6px solid var(--teal);border-radius:6px;background:#fff}
+.cando h3 small{font-family:Nunito;font-size:7.4pt;font-style:italic;color:#8A6400;font-weight:700;margin-left:4px}
+.stars{color:#F5B800;font-size:11pt;letter-spacing:1px;margin-right:4px;line-height:1}
+
+/* cover extras */
+.cover .b3{width:36mm;height:36mm;right:12mm;bottom:70mm;background:#22C55E;opacity:.9}
+.floaters span{position:absolute;font-size:24pt}
+.floaters span:nth-child(1){right:20mm;top:16mm;font-size:34pt;transform:rotate(-12deg)}
+.floaters span:nth-child(2){left:14mm;top:14mm}
+.floaters span:nth-child(3){right:16mm;top:120mm;font-size:20pt}
+.floaters span:nth-child(4){left:96mm;top:112mm;transform:rotate(14deg)}
+.floaters span:nth-child(5){left:16mm;top:122mm;font-size:22pt}
+/* let the game fill the free space on its page */
+.game{flex:1;display:flex;flex-direction:column}
+.game>ul,.game>.gboard,.game>.gspin{flex:1}
+.gfind,.gdice,.gguess,.gbingo{grid-auto-rows:1fr}
+.gfind li,.gguess li{display:flex;flex-direction:column;justify-content:center}
+.gguess li{display:grid;align-content:center}
+.gdice li{font-size:9.2pt}
+.gboard{display:flex;flex-direction:column}
+.gboard .brow{flex:1}
+.gspin{align-items:stretch}
+.gspin ol{justify-content:space-around}
+.wheelbox{display:flex;flex-direction:column;justify-content:center}
+.cando{margin-top:0}
+.ctitle h1 .three{font-size:62pt;color:#FFD84D;font-weight:700;margin-left:2px}
+/* ===== Read Time! additions ===== */
+.wcards.six{grid-template-columns:repeat(6,1fr);flex:none;gap:1.6mm}
+.wcards.six li{padding:3px 1px;border-radius:12px}
+.wcards.six .wemo{font-size:17pt}
+.wcards.six b{font-size:8.4pt}
+.wcards.six small{font-size:6.6pt}
+.predict{background:var(--yellow-l);border-radius:12px;padding:4px 10px;font-size:8.8pt;font-weight:800;color:#8A6400;align-self:flex-start;
+ border:2px dashed var(--yellow)}
+
+/* text window */
+.twin{flex:1;border-radius:16px;overflow:hidden;border:2.5px solid var(--tc);box-shadow:0 4px 0 var(--tc);display:flex;flex-direction:column;background:#fff}
+.tbar{background:var(--tc);color:#fff;display:flex;align-items:center;gap:8px;padding:3px 10px;font-family:Fredoka;font-weight:600;font-size:9pt}
+.dots3{display:flex;gap:3px}.dots3 i{width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,.75)}
+.tbody{padding:6px 11px 7px;flex:1;display:flex;flex-direction:column;background:var(--tl)}
+.thead{display:flex;justify-content:space-between;align-items:center;gap:6px}
+.thead h3{font-size:12.5pt;font-weight:700;color:var(--navy);line-height:1.1}
+.tpic{font-size:20pt;white-space:nowrap}
+.meta{font-size:7.8pt;font-weight:800;color:var(--muted);border-bottom:1.5px dashed #C3CBDB;padding-bottom:2px;margin-bottom:3px}
+.ttext p{font-size:9.6pt;line-height:1.48;margin-bottom:4px}
+.ttext mark{background:linear-gradient(transparent 55%,#FFD84D 55%)}
+/* per-type touches */
+.t-diary .tbody{background:#FFFDF4 repeating-linear-gradient(transparent 0,transparent 13.6pt,#E4E9F5 13.6pt,#E4E9F5 14.2pt)}
+.t-diary .ttext p,.t-letter .ttext p{font-family:"Patrick Hand",Nunito,cursive;font-size:11.4pt;line-height:1.25}
+.t-letter .tbody{background:#FFFBF0}
+.t-poster .tbody{text-align:center;border:3px dashed var(--tc);margin:5px;border-radius:12px;background:#fff}
+.t-poster .thead{justify-content:center;flex-direction:column}
+.t-poster .thead h3{font-size:15pt;color:var(--tc)}
+.t-chat .ttext{display:flex;flex-direction:column;gap:3px}
+.bub{max-width:82%;border-radius:12px 12px 12px 3px;padding:3px 8px;font-size:9.1pt;line-height:1.35;background:#fff;align-self:flex-start;
+ box-shadow:0 1.5px 0 rgba(0,0,0,.08)}
+.bub.me{align-self:flex-end;border-radius:12px 12px 3px 12px;background:var(--tc);color:#fff}
+.bub.me mark{background:rgba(255,255,255,.28);color:#fff}
+.bub b{display:block;font-family:Fredoka;font-weight:600;font-size:7.6pt;opacity:.75}
+.t-interview .ttext b,.t-quiz .ttext b{color:var(--tc);font-family:Fredoka;font-weight:600}
+
+/* check page */
+.tflist{list-style:none;display:flex;flex-direction:column;gap:2px}
+.tflist li{display:flex;align-items:center;gap:7px;background:var(--orange-l);border-radius:11px;padding:3px 8px;font-size:9pt;font-weight:700}
+.tflist .q{flex:1}
+.mcq{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:3px 6px}
+.mcq li{background:var(--pink-l);border-radius:12px;padding:4px 7px}
+.mcq li p{font-size:8.6pt;font-weight:800;display:flex;gap:5px;align-items:flex-start;line-height:1.25}
+.mcq .qn{background:var(--pink);width:17px;height:17px;font-size:8pt}
+.opts{display:flex;flex-direction:column;gap:1px;margin-top:2px}
+.opts span{font-size:8.4pt;font-weight:700;display:flex;gap:5px;align-items:center}
+.opts b{width:15px;height:15px;border-radius:50%;border:1.6px solid var(--pink);color:#9D174D;display:flex;align-items:center;justify-content:center;
+ font-size:7.2pt;flex:none}
+.matchbox{display:flex;justify-content:space-between;background:var(--purple-l);border-radius:14px;padding:4px 14px}
+.matchbox ul{list-style:none;display:flex;flex-direction:column;gap:1px}
+.matchbox li{display:flex;align-items:center;gap:6px;font-weight:800;font-size:9.4pt;height:7mm}
+.matchbox ul:first-child li{justify-content:flex-start}
+.mn,.ml{font-family:Fredoka;width:16px;height:16px;border-radius:50%;background:var(--purple);color:#fff;font-size:8pt;display:flex;align-items:center;justify-content:center}
+.ml{background:#fff;color:var(--purple);border:1.6px solid var(--purple)}
+.mp{font-size:15pt}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--purple);margin-left:10px}
+.matchbox .r .dot{margin:0 10px 0 0}
+.bank{border-color:var(--teal);background:var(--teal-l)}
+.bank span{color:#0F766E;box-shadow:0 2px 0 #A7E8DF}
+.gaps li::marker{color:var(--teal)}
+.gapline{border-color:var(--teal)}
+
+/* fun page */
+.wsearch{display:flex;gap:8px;align-items:center;background:var(--yellow-l);border-radius:16px;padding:6px 10px;border:2px solid #F7D774;box-shadow:0 4px 0 #F7D774}
+.wsearch table{border-collapse:separate;border-spacing:2px}
+.wsearch td{width:6.4mm;height:6.4mm;text-align:center;font-family:Fredoka;font-weight:600;font-size:10pt;color:var(--navy);background:#fff;border-radius:5px}
+.wsearch ul{list-style:none;flex:1;display:flex;flex-direction:column;gap:3px}
+.wsearch li{font-family:Fredoka;font-weight:600;font-size:10pt;color:#8A6400;display:flex;align-items:center;gap:6px}
+.wsearch .box{width:11px;height:11px;border-color:#C9A93B}
+.you{list-style:none;display:flex;flex-direction:column;gap:2px}
+.you p{font-size:9pt;font-weight:800}
+.wline{display:block;border-bottom:1.6px dashed #C3CBDB;height:6.5mm}
+.drawbox{flex:1;background:var(--pink-l);border-radius:16px;padding:5px 10px;display:flex;flex-direction:column}
+.drawbox p{font-size:8.8pt;font-weight:800;color:#9D174D}
+.canvas{flex:1;background:#fff;border:2px dashed var(--pink);border-radius:12px;margin:4px 0;min-height:25mm}
+.funfact{display:flex;gap:7px;align-items:center;background:var(--navy);color:#fff;border-radius:14px;padding:5px 10px}
+.funfact>span{font-size:16pt}
+.funfact p{font-size:8.4pt;font-weight:700}
+.funfact b{color:#FFD84D}
+.rstars{display:flex;gap:6px;align-items:center;font-size:8.4pt;font-weight:800}
+.rstars span{border:1.6px solid #D8DEEA;border-radius:999px;padding:1px 8px}
+
+/* answer key */
+.keygrid{display:grid;grid-template-columns:1fr 1fr;gap:2.4mm;flex:1;align-content:start}
+.kunit{background:var(--tl);border-radius:12px;padding:4px 8px}
+.kunit h3{font-size:9pt;font-weight:600;color:var(--navy);display:flex;gap:5px;align-items:center;line-height:1.15;margin-bottom:1px}
+.kunit h3 span{background:var(--tc);color:#fff;border-radius:50%;width:15px;height:15px;display:flex;align-items:center;justify-content:center;font-size:7.6pt;flex:none}
+.kunit p{font-size:7.3pt;line-height:1.35}
+.kunit b{color:var(--navy)}
+
+/* cover colours */
+.rcover{background:linear-gradient(160deg,#22C55E 0%,#14B8A6 40%,#0B63CE 85%,#13235B 100%)}
+.rcover .b1{background:#FF8A1F}
+
+/* 4-page layout: give the roomy pages more air */
+.tflist li{padding:4.5px 8px;font-size:9.4pt}
+.mcq li{padding:6px 8px}
+.matchbox li{height:8.5mm}
+.gaps li{padding:4px 0}
+.wsearch td{width:7.2mm;height:7.2mm;font-size:11pt}
+.you{gap:5px}
+.you p{font-size:9.6pt}
+.wline{height:8mm}
+.canvas{min-height:60mm}
+/* let overflow inside the text window show up in the overflow check */
+.twin{overflow:visible}
+.tbar{border-radius:13px 13px 0 0}
+.tbody{border-radius:0 0 13px 13px}
+/* compact chat bubbles: name inline */
+.t-chat .ttext{gap:2px}
+.bub{font-size:8.8pt;line-height:1.3;padding:2px 8px;max-width:88%}
+.bub b{display:inline;font-size:8pt;opacity:.8;margin-right:4px}
+.bub b::after{content:":"}
+/* chats: two columns of bubbles, read down the left column then the right */
+.t-chat .ttext{display:block;column-count:2;column-gap:4mm;column-rule:1.5px dashed #C3CBDB}
+.t-chat .bub{display:block;width:fit-content;max-width:100%;break-inside:avoid;margin-bottom:3px}
+.t-chat .bub.me{margin-left:auto}
+.t-interview .ttext p,.t-website .ttext p{margin-bottom:1px;line-height:1.42}
+</style></head><body><section class="page cover rcover"><div class="dots"></div><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+ <div class="floaters"><span><span class="em">📚</span></span><span><span class="em">🔍</span></span><span><span class="em">⭐</span></span><span><span class="em">📖</span></span><span><span class="em">✏️</span></span></div>
+ <div class="ctitle"><span class="kicker">TEEN2TEEN 3 · READING</span>
+  <h1>Read<br>Time! <b class="three">3</b> <span><span class="em">📖</span></span></h1>
+  <p>12 fun texts · puzzles · <b>games &amp; stars!</b></p>
+  <p class="uz">Qiziqarli matnlar, savollar va boshqotirmalar bilan ingliz tilida o‘qishni o‘rganamiz!</p></div>
+ <div class="cstick"><span class="c-green"><span class="em">👀</span> Before You Read</span><span class="c-blue"><span class="em">📖</span> Read</span><span class="c-orange"><span class="em">✅</span> True or False?</span><span class="c-pink"><span class="em">🔘</span> Choose the Answer</span><span class="c-purple"><span class="em">🔗</span> Match</span><span class="c-teal"><span class="em">✏️</span> Fill the Gaps</span><span class="c-yellow"><span class="em">🔍</span> Word Search</span><span class="c-blue"><span class="em">🙋</span> About You</span><span class="c-pink"><span class="em">🎨</span> Draw & Write</span></div>
+ <div class="cfoot"><span class="em">🧒</span> For young learners · A2 · <span class="em">🇺</span><span class="em">🇿</span> Uzbek support · <span class="em">✅</span> Answer key</div>
+</section><section class="page"><div class="content">
+ <div class="howhead"><h1>How to use<br>this book</h1><span><span class="em">🗺️</span></span></div>
+ <p class="howintro">Every unit has 4 pages and 9 steps: read, check, then play!
+  <span>Har bir unit 4 sahifa va 9 bosqichdan iborat: o‘qing, tekshiring, keyin o‘ynang!</span></p>
+ <ol class="howlist"><li class="c-green"><span class="secno">1</span><div><b><span class="em">👀</span> Before You Read</b><small>Rasmlarga qarang va so‘zlarni o‘qing. Matn nima haqida deb o‘ylaysiz?</small></div></li><li class="c-blue"><span class="secno">2</span><div><b><span class="em">📖</span> Read</b><small>Matnni 2 marta o‘qing: avval jim, keyin ovoz chiqarib.</small></div></li><li class="c-orange"><span class="secno">3</span><div><b><span class="em">✅</span> True or False?</b><small>To‘g‘ri bo‘lsa T, noto‘g‘ri bo‘lsa F ni belgilang.</small></div></li><li class="c-pink"><span class="secno">4</span><div><b><span class="em">🔘</span> Choose the Answer</b><small>To‘g‘ri javobni aylana ichiga oling.</small></div></li><li class="c-purple"><span class="secno">5</span><div><b><span class="em">🔗</span> Match</b><small>So‘zni rasm bilan chiziq orqali bog‘lang.</small></div></li><li class="c-teal"><span class="secno">6</span><div><b><span class="em">✏️</span> Fill the Gaps</b><small>So‘zlar qutisidan foydalanib bo‘sh joylarni to‘ldiring.</small></div></li><li class="c-yellow"><span class="secno">7</span><div><b><span class="em">🔍</span> Word Search</b><small>Matndagi 8 ta so‘zni toping va belgilang.</small></div></li><li class="c-blue"><span class="secno">8</span><div><b><span class="em">🙋</span> About You</b><small>O‘zingiz haqingizda bitta gap yozing.</small></div></li><li class="c-pink"><span class="secno">9</span><div><b><span class="em">🎨</span> Draw & Write</b><small>Rasm chizing va 2 ta gap yozing.</small></div></li></ol>
+ <div class="golden"><b><span class="em">🥇</span> Golden rule:</b> read the text <u>two times</u> before you answer!
+  <span>Javob berishdan oldin matnni ikki marta o‘qing!</span></div>
+</div><footer><span>Read Time! 3 · Teen2Teen 3</span><span class="pno">2</span></footer></section><section class="page green "><span class="tab green">1</span>
+ <div class="content"><div class="uhead green"><div class="utitle"><small>UNIT 1 · PLANNING A PARTY</small><h1>The Big Surprise</h1></div><span class="uemo"><span class="em">🎉</span></span></div>
+ <div class="sec c-green"><div class="sechead"><span class="secno">1</span><h2>Before You Read</h2><span class="secemo"><span class="em">👀</span></span></div>
+  <p class="secuz">Rasmlarga qarang va so‘zlarni o‘qing. Matn nima haqida deb o‘ylaysiz?</p></div>
+ <ul class="wcards six"><li><span class="wemo"><span class="em">💌</span></span><b>invitation</b><small>taklifnoma</small></li><li><span class="wemo"><span class="em">🎊</span></span><b>decorations</b><small>bezaklar</small></li><li><span class="wemo"><span class="em">🎈</span></span><b>balloon</b><small>havo shari</small></li><li><span class="wemo"><span class="em">🎂</span></span><b>cake</b><small>tort</small></li><li><span class="wemo"><span class="em">🧻</span></span><b>napkin</b><small>salfetka</small></li><li><span class="wemo"><span class="em">🤫</span></span><b>secret</b><small>sir</small></li></ul>
+ <p class="predict"><span class="em">🤔</span> Look at the title and the picture. Who is the surprise party for?</p>
+ <div class="sec c-blue"><div class="sechead"><span class="secno">2</span><h2>Read</h2><span class="secemo"><span class="em">📖</span></span></div>
+  <p class="secuz">Matnni 2 marta o‘qing: avval jim, keyin ovoz chiqarib.</p></div>
+ <div class="twin t-article"><div class="tbar"><span class="dots3"><i></i><i></i><i></i></span><span><span class="em">📰</span> Article</span></div><div class="tbody"><div class="thead"><h3>Kids Plan a Surprise Party</h3><span class="tpic"><span class="em">🎂</span><span class="em">🎈</span><span class="em">🤫</span></span></div><div class="meta">Young Times magazine · Our school news</div><div class="ttext"><p>Next Friday, Mrs. Karimova is going to retire. She is the music teacher at School 7, and she taught there for thirty years. Her students are going to have a surprise party for her. It is a big <mark>secret</mark>!</p><p>Class 7A has a plan. Nodira is going to make the <mark>invitations</mark>. She is going to send them out to all the teachers on Monday. Timur and Jasur are going to buy refreshments: juice, fruit and cookies.</p><p>On Friday morning, three girls are going to put up <mark>decorations</mark> in the auditorium. They are going to use a hundred <mark>balloons</mark>! Aziza&#x27;s mom is going to make a huge chocolate <mark>cake</mark> with a piano on it.</p><p>“We aren&#x27;t going to forget the plates, cups and <mark>napkins</mark> this time,” laughs Timur. “Last year we forgot the forks!”</p><p>At three o&#x27;clock, the principal is going to bring Mrs. Karimova to the auditorium. Then everyone is going to shout “Surprise!” and sing her favourite song.</p></div></div></div></div>
+ <footer><span>Read Time! 3 · Teen2Teen 3</span><span class="pno">3</span></footer>
+</section><section class="page green "><span class="tab green">1</span>
+ <div class="content"><div class="sec c-orange"><div class="sechead"><span class="secno">3</span><h2>True or False?</h2><span class="secemo"><span class="em">✅</span></span></div>
+  <p class="secuz">To‘g‘ri bo‘lsa T, noto‘g‘ri bo‘lsa F ni belgilang.</p></div>
+ <ul class="tflist"><li><span class="qn">1</span><span class="q">Mrs. Karimova is a music teacher.</span><span class="tfb"><i>T</i><i>F</i></span></li><li><span class="qn">2</span><span class="q">Nodira is going to buy juice and cookies.</span><span class="tfb"><i>T</i><i>F</i></span></li><li><span class="qn">3</span><span class="q">The party is going to be in the gym.</span><span class="tfb"><i>T</i><i>F</i></span></li><li><span class="qn">4</span><span class="q">Aziza&#x27;s mom is going to make the cake.</span><span class="tfb"><i>T</i><i>F</i></span></li><li><span class="qn">5</span><span class="q">Last year the students forgot the forks.</span><span class="tfb"><i>T</i><i>F</i></span></li></ul>
+ <div class="sec c-pink"><div class="sechead"><span class="secno">4</span><h2>Choose the Answer</h2><span class="secemo"><span class="em">🔘</span></span></div>
+  <p class="secuz">To‘g‘ri javobni aylana ichiga oling.</p></div>
+ <ol class="mcq"><li><p><span class="qn">1</span>How long did Mrs. Karimova teach at School 7?</p><div class="opts"><span><b>a</b>three years</span><span><b>b</b>thirteen years</span><span><b>c</b>thirty years</span></div></li><li><p><span class="qn">2</span>When is Nodira going to send out the invitations?</p><div class="opts"><span><b>a</b>on Monday</span><span><b>b</b>on Friday</span><span><b>c</b>on Sunday</span></div></li><li><p><span class="qn">3</span>What is going to be on the cake?</p><div class="opts"><span><b>a</b>a guitar</span><span><b>b</b>a piano</span><span><b>c</b>a balloon</span></div></li><li><p><span class="qn">4</span>Who is going to bring Mrs. Karimova to the party?</p><div class="opts"><span><b>a</b>Timur</span><span><b>b</b>the principal</span><span><b>c</b>Aziza&#x27;s mom</span></div></li></ol>
+ <div class="sec c-purple"><div class="sechead"><span class="secno">5</span><h2>Match</h2><span class="secemo"><span class="em">🔗</span></span></div>
+  <p class="secuz">So‘zni rasm bilan chiziq orqali bog‘lang.</p></div>
+ <div class="matchbox"><ul><li><span class="mn">1</span>balloons<i class="dot"></i></li><li><span class="mn">2</span>cake<i class="dot"></i></li><li><span class="mn">3</span>piano<i class="dot"></i></li><li><span class="mn">4</span>cookies<i class="dot"></i></li><li><span class="mn">5</span>fork<i class="dot"></i></li></ul><ul class="r"><li><i class="dot"></i><span class="mp"><span class="em">🍴</span></span><span class="ml">a</span></li><li><i class="dot"></i><span class="mp"><span class="em">🎈</span></span><span class="ml">b</span></li><li><i class="dot"></i><span class="mp"><span class="em">🍪</span></span><span class="ml">c</span></li><li><i class="dot"></i><span class="mp"><span class="em">🎂</span></span><span class="ml">d</span></li><li><i class="dot"></i><span class="mp"><span class="em">🎹</span></span><span class="ml">e</span></li></ul></div></div>
+ <footer><span>Read Time! 3 · Teen2Teen 3</span><span class="pno">4</span></footer>
+</section><section class="page green "><span class="tab green">1</span>
+ <div class="content"><div class="sec c-teal"><div class="sechead"><span class="secno">6</span><h2>Fill the Gaps</h2><span class="secemo"><span class="em">✏️</span></span></div>
+  <p class="secuz">So‘zlar qutisidan foydalanib bo‘sh joylarni to‘ldiring.</p></div>
+ <div class="bank"><span>Surprise</span><span>retire</span><span>auditorium</span><span>refreshments</span><span>balloons</span></div>
+ <ol class="gaps"><li>Mrs. Karimova is going to <span class=gapline></span> next Friday.</li><li>Timur and Jasur are going to buy <span class=gapline></span>.</li><li>The girls are going to use a hundred <span class=gapline></span>.</li><li>The party is going to be in the <span class=gapline></span>.</li><li>Everyone is going to shout “<span class=gapline></span>!”</li></ol>
+ <div class="sec c-yellow"><div class="sechead"><span class="secno">7</span><h2>Word Search</h2><span class="secemo"><span class="em">🔍</span></span></div>
+  <p class="secuz">Matndagi 8 ta so‘zni toping va belgilang.</p></div>
+ <div class="wsearch"><table><tr><td>J</td><td>U</td><td>I</td><td>C</td><td>E</td><td>H</td><td>M</td><td>S</td><td>H</td><td>H</td></tr><tr><td>P</td><td>K</td><td>A</td><td>O</td><td>T</td><td>Y</td><td>D</td><td>E</td><td>F</td><td>Y</td></tr><tr><td>K</td><td>D</td><td>L</td><td>S</td><td>O</td><td>S</td><td>G</td><td>C</td><td>K</td><td>K</td></tr><tr><td>U</td><td>R</td><td>S</td><td>N</td><td>U</td><td>B</td><td>P</td><td>R</td><td>S</td><td>R</td></tr><tr><td>C</td><td>H</td><td>N</td><td>O</td><td>F</td><td>M</td><td>L</td><td>E</td><td>I</td><td>T</td></tr><tr><td>C</td><td>A</td><td>M</td><td>C</td><td>P</td><td>S</td><td>A</td><td>T</td><td>N</td><td>D</td></tr><tr><td>U</td><td>F</td><td>K</td><td>P</td><td>A</td><td>R</td><td>T</td><td>Y</td><td>G</td><td>S</td></tr><tr><td>P</td><td>N</td><td>M</td><td>E</td><td>R</td><td>A</td><td>E</td><td>R</td><td>B</td><td>K</td></tr><tr><td>S</td><td>W</td><td>U</td><td>U</td><td>N</td><td>Y</td><td>S</td><td>F</td><td>F</td><td>S</td></tr><tr><td>B</td><td>A</td><td>L</td><td>L</td><td>O</td><td>O</td><td>N</td><td>H</td><td>A</td><td>G</td></tr></table><ul><li><i class="box"></i>cake</li><li><i class="box"></i>party</li><li><i class="box"></i>secret</li><li><i class="box"></i>balloon</li><li><i class="box"></i>cups</li><li><i class="box"></i>plates</li><li><i class="box"></i>juice</li><li><i class="box"></i>sing</li></ul></div>
+ <div class="funfact"><span><span class="em">💡</span></span><p><b>Fun fact!</b> The song “Happy Birthday to You” is one of the most popular songs in English!</p></div></div>
+ <footer><span>Read Time! 3 · Teen2Teen 3</span><span class="pno">5</span></footer>
+</section><section class="page green "><span class="tab green">1</span>
+ <div class="content"><div class="sec c-blue"><div class="sechead"><span class="secno">8</span><h2>About You</h2><span class="secemo"><span class="em">🙋</span></span></div>
+  <p class="secuz">O‘zingiz haqingizda bitta gap yozing.</p></div>
+ <ul class="you"><li><p>1. What are you going to do for your next birthday?</p><i class="wline"></i></li><li><p>2. Did you ever have a surprise party?</p><i class="wline"></i></li><li><p>3. What food are you going to buy for a party?</p><i class="wline"></i></li></ul>
+ <div class="sec c-pink"><div class="sechead"><span class="secno">9</span><h2>Draw & Write</h2><span class="secemo"><span class="em">🎨</span></span></div>
+  <p class="secuz">Rasm chizing va 2 ta gap yozing.</p></div>
+ <div class="drawbox"><p>Draw an invitation to a party. Write where and when the party is going to be.</p><div class="canvas"></div><i class="wline"></i><i class="wline"></i></div>
+ <div class="rstars"><b>How did I do?</b><span><span class="em">😀</span> Great!</span><span><span class="em">🙂</span> Good</span><span><span class="em">🤔</span> I need practice</span></div></div>
+ <footer><span>Read Time! 3 · Teen2Teen 3</span><span class="pno">6</span></footer>
+</section><section class="page orange "><span class="tab orange">2</span>
+ <div class="content"><div class="uhead orange"><div class="utitle"><small>UNIT 2 · PLACES AND DIRECTIONS AT SCHOOL</small><h1>Welcome to Our School!</h1></div><span class="uemo"><span class="em">🏫</span></span></div>
+ <div class="sec c-green"><div class="sechead"><span class="secno">1</span><h2>Before You Read</h2><span class="secemo"><span class="em">👀</span></span></div>
+  <p class="secuz">Rasmlarga qarang va so‘zlarni o‘qing. Matn nima haqida deb o‘ylaysiz?</p></div>
+ <ul class="wcards six"><li><span class="wemo"><span class="em">📚</span></span><b>library</b><small>kutubxona</small></li><li><span class="wemo"><span class="em">🍝</span></span><b>cafeteria</b><small>oshxona</small></li><li><span class="wemo"><span class="em">🔐</span></span><b>locker</b><small>shkafcha</small></li><li><span class="wemo"><span class="em">⬆️</span></span><b>upstairs</b><small>yuqorida</small></li><li><span class="wemo"><span class="em">⬇️</span></span><b>downstairs</b><small>pastda</small></li><li><span class="wemo"><span class="em">🚪</span></span><b>hall</b><small>yo‘lak</small></li></ul>
+ <p class="predict"><span class="em">🤔</span> Who reads a school handbook? What can you learn from it?</p>
+ <div class="sec c-blue"><div class="sechead"><span class="secno">2</span><h2>Read</h2><span class="secemo"><span class="em">📖</span></span></div>
+  <p class="secuz">Matnni 2 marta o‘qing: avval jim, keyin ovoz chiqarib.</p></div>
+ <div class="twin t-handbook"><div class="tbar"><span class="dots3"><i></i><i></i><i></i></span><span><span class="em">📘</span> School handbook</span></div><div class="tbody"><div class="thead"><h3>New Student Handbook</h3><span class="tpic"><span class="em">🗺️</span><span class="em">🏫</span><span class="em">📘</span></span></div><div class="meta">Green Hill School · Page 3: Finding your way</div><div class="ttext"><p>Welcome to Green Hill School! Our building has two floors. This page will help you find your way on your first day.</p><p>When you come in the front door, the main office is on the right. Go there first and get your timetable. The <mark>cafeteria</mark> is on the left. Lunch is at 12:30.</p><p>Go down the <mark>hall</mark> and you will see the <mark>lockers</mark>. Every student has a <mark>locker</mark> with a number. Don&#x27;t forget your key! The gym is at the end of the hall, next to the lockers.</p><p>The <mark>library</mark> and the computer lab are <mark>upstairs</mark>. Take the stairs across from the main office and turn right. The library is open from 8:00 to 4:00. Be quiet there, please!</p><p>The science lab is <mark>downstairs</mark>, under the gym. You can only go there with a teacher. Are you lost? Don&#x27;t worry. Ask a student with a green badge. They are going to help you!</p></div></div></div></div>
+ <footer><span>Read Time! 3 · Teen2Teen 3</span><span class="pno">7</span></footer>
+</section><section class="page orange "><span class="tab orange">2</span>
+ <div class="content"><div class="sec c-orange"><div class="sechead"><span class="secno">3</span><h2>True or False?</h2><span class="secemo"><span class="em">✅</span></span></div>
+  <p class="secuz">To‘g‘ri bo‘lsa T, noto‘g‘ri bo‘lsa F ni belgilang.</p></div>
+ <ul class="tflist"><li><span class="qn">1</span><span class="q">The school has three floors.</span><span class="tfb"><i>T</i><i>F</i></span></li><li><span class="qn">2</span><span class="q">The main office is on the right.</span><span class="tfb"><i>T</i><i>F</i></span></li><li><span class="qn">3</span><span class="q">The gym is next to the lockers.</span><span class="tfb"><i>T</i><i>F</i></span></li><li><span class="qn">4</span><span class="q">The library is downstairs.</span><span class="tfb"><i>T</i><i>F</i></span></li><li><span class="qn">5</span><span class="q">Students can go to the science lab alone.</span><span class="tfb"><i>T</i><i>F</i></span></li></ul>
+ <div class="sec c-pink"><div class="sechead"><span class="secno">4</span><h2>Choose the Answer</h2><span class="secemo"><span class="em">🔘</span></span></div>
+  <p class="secuz">To‘g‘ri javobni aylana ichiga oling.</p></div>
+ <ol class="mcq"><li><p><span class="qn">1</span>Where should new students go first?</p><div class="opts"><span><b>a</b>the main office</span><span><b>b</b>the gym</span><span><b>c</b>the library</span></div></li><li><p><span class="qn">2</span>What time is lunch?</p><div class="opts"><span><b>a</b>12:00</span><span><b>b</b>12:30</span><span><b>c</b>1:30</span></div></li><li><p><span class="qn">3</span>Where is the science lab?</p><div class="opts"><span><b>a</b>upstairs</span><span><b>b</b>next to the office</span><span><b>c</b>under the gym</span></div></li><li><p><span class="qn">4</span>Who can help lost students?</p><div class="opts"><span><b>a</b>students with a green badge</span><span><b>b</b>the cook</span><span><b>c</b>the librarian</span></div></li></ol>
+ <div class="sec c-purple"><div class="sechead"><span class="secno">5</span><h2>Match</h2><span class="secemo"><span class="em">🔗</span></span></div>
+  <p class="secuz">So‘zni rasm bilan chiziq orqali bog‘lang.</p></div>
+ <div class="matchbox"><ul><li><span class="mn">1</span>key<i class="dot"></i></li><li><span class="mn">2</span>stairs<i class="dot"></i></li><li><span class="mn">3</span>computer<i class="dot"></i></li><li><span class="mn">4</span>door<i class="dot"></i></li><li><span class="mn">5</span>badge<i class="dot"></i></li></ul><ul class="r"><li><i class="dot"></i><span class="mp"><span class="em">📛</span></span><span class="ml">a</span></li><li><i class="dot"></i><span class="mp"><span class="em">💻</span></span><span class="ml">b</span></li><li><i class="dot"></i><span class="mp"><span class="em">🚪</span></span><span class="ml">c</span></li><li><i class="dot"></i><span class="mp"><span class="em">🪜</span></span><span class="ml">d</span></li><li><i class="dot"></i><span class="mp"><span class="em">🔑</span></span><span class="ml">e</span></li></ul></div></div>
+ <footer><span>Read Time! 3 · Teen2Teen 3</span><span class="pno">8</span></footer>
+</section><section class="page orange "><span class="tab orange">2</span>
+ <div class="content"><div class="sec c-teal"><div class="sechead"><span class="secno">6</span><h2>Fill the Gaps</h2><span class="secemo"><span class="em">✏️</span></span></div>
+  <p class="secuz">So‘zlar qutisidan foydalanib bo‘sh joylarni to‘ldiring.</p></div>
+ <div class="bank"><span>teacher</span><span>4:00</span><span>quiet</span><span>number</span><span>left</span></div>
+ <ol class="gaps"><li>The cafeteria is on the <span class=gapline></span>.</li><li>Every locker has a <span class=gapline></span>.</li><li>The library is open from 8:00 to <span class=gapline></span>.</li><li>Please be <span class=gapline></span> in the library.</li><li>You can only go to the science lab with a <span class=gapline></span>.</li></ol>
+ <div class="sec c-yellow"><div class="sechead"><span class="secno">7</span><h2>Word Search</h2><span class="secemo"><span class="em">🔍</span></span></div>
+  <p class="secuz">Matndagi 8 ta so‘zni toping va belgilang.</p></div>
+ <div class="wsearch"><table><tr><td>H</td><td>L</td><td>F</td><td>W</td><td>I</td><td>R</td><td>K</td><td>K</td><td>S</td><td>T</td></tr><tr><td>L</td><td>I</td><td>B</td><td>R</td><td>A</td><td>R</td><td>Y</td><td>S</td><td>S</td><td>Y</td></tr><tr><td>W</td><td>U</td><td>S</td><td>T</td><td>A</td><td>I</td><td>R</td><td>S</td><td>O</td><td>K</td></tr><tr><td>G</td><td>R</td><td>S</td><td>M</td><td>L</td><td>W</td><td>C</td><td>L</td><td>A</td><td>G</td></tr><tr><td>D</td><td>B</td><td>U</td><td>O</td><td>Y</td><td>O</td><td>L</td><td>B</td><td>I</td><td>U</td></tr><tr><td>H</td><td>D</td><td>S</td><td>F</td><td>E</td><td>G</td><td>C</td><td>E</td><td>I</td><td>H</td></tr><tr><td>G</td><td>B</td><td>O</td><td>F</td><td>B</td><td>Y</td><td>H</td><td>K</td><td>F</td><td>B</td></tr><tr><td>M</td><td>M</td><td>F</td><td>I</td><td>H</td><td>M</td><td>A</td><td>L</td><td>E</td><td>T</td></tr><tr><td>A</td><td>C</td><td>D</td><td>C</td><td>C</td><td>A</td><td>L</td><td>B</td><td>A</td><td>R</td></tr><tr><td>A</td><td>M</td><td>I</td><td>E</td><td>E</td><td>F</td><td>L</td><td>F</td><td>S</td><td>B</td></tr></table><ul><li><i class="box"></i>gym</li><li><i class="box"></i>hall</li><li><i class="box"></i>lab</li><li><i class="box"></i>office</li><li><i class="box"></i>locker</li><li><i class="box"></i>library</li><li><i class="box"></i>stairs</li><li><i class="box"></i>left</li></ul></div>
+ <div class="funfact"><span><span class="em">💡</span></span><p><b>Fun fact!</b> The world&#x27;s biggest school, in India, has more than 50,000 students!</p></div></div>
+ <footer><span>Read Time! 3 · Teen2Teen 3</span><span class="pno">9</span></footer>
+</section><section class="page orange "><span class="tab orange">2</span>
+ <div class="content"><div class="sec c-blue"><div class="sechead"><span class="secno">8</span><h2>About You</h2><span class="secemo"><span class="em">🙋</span></span></div>
+  <p class="secuz">O‘zingiz haqingizda bitta gap yozing.</p></div>
+ <ul class="you"><li><p>1. Where is the library in your school?</p><i class="wline"></i></li><li><p>2. How do you get from your classroom to the cafeteria?</p><i class="wline"></i></li><li><p>3. What is your favourite place at school?</p><i class="wline"></i></li></ul>
+ <div class="sec c-pink"><div class="sechead"><span class="secno">9</span><h2>Draw & Write</h2><span class="secemo"><span class="em">🎨</span></span></div>
+  <p class="secuz">Rasm chizing va 2 ta gap yozing.</p></div>
+ <div class="drawbox"><p>Draw a map of your school&#x27;s first floor. Write the names of three places.</p><div class="canvas"></div><i class="wline"></i><i class="wline"></i></div>
+ <div class="rstars"><b>How did I do?</b><span><span class="em">😀</span> Great!</span><span><span class="em">🙂</span> Good</span><span><span class="em">🤔</span> I need practice</span></div></div>
+ <footer><span>Read Time! 3 · Teen2Teen 3</span><span class="pno">10</span></footer>
+</section><section class="page blue "><span class="tab blue">3</span>
+ <div class="content"><div class="uhead blue"><div class="utitle"><small>UNIT 3 · SNACKS AND FOOD</small><h1>The Best Snack in the World</h1></div><span class="uemo"><span class="em">🥨</span></span></div>
+ <div class="sec c-green"><div class="sechead"><span class="secno">1</span><h2>Before You Read</h2><span class="secemo"><span class="em">👀</span></span></div>
+  <p class="secuz">Rasmlarga qarang va so‘zlarni o‘qing. Matn nima haqida deb o‘ylaysiz?</p></div>
+ <ul class="wcards six"><li><span class="wemo"><span class="em">🍬</span></span><b>sweet</b><small>shirin</small></li><li><span class="wemo"><span class="em">🧂</span></span><b>salty</b><small>sho‘r</small></li><li><span class="wemo"><span class="em">🍋</span></span><b>sour</b><small>nordon</small></li><li><span class="wemo"><span class="em">🌶️</span></span><b>spicy</b><small>achchiq</small></li><li><span class="wemo"><span class="em">🥨</span></span><b>crunchy</b><small>qarsildoq</small></li><li><span class="wemo"><span class="em">🍉</span></span><b>juicy</b><small>sersuv</small></li></ul>
+ <p class="predict"><span class="em">🤔</span> What do you think is the best snack in the world?</p>
+ <div class="sec c-blue"><div class="sechead"><span class="secno">2</span><h2>Read</h2><span class="secemo"><span class="em">📖</span></span></div>
+  <p class="secuz">Matnni 2 marta o‘qing: avval jim, keyin ovoz chiqarib.</p></div>
+ <div class="twin t-blog"><div class="tbar"><span class="dots3"><i></i><i></i><i></i></span><span><span class="em">🌐</span> Blog</span></div><div class="tbody"><div class="thead"><h3>Snack Test Saturday!</h3><span class="tpic"><span class="em">🍿</span><span class="em">🥭</span><span class="em">🥨</span></span></div><div class="meta">Malika&#x27;s food blog · 14 comments</div><div class="ttext"><p>Hi, snack fans! Every Saturday, my brother Sardor and I have a snack test. We try different snacks and give them stars. This week we tested five snacks.</p><p>First, we tried pretzels. They were <mark>salty</mark> and <mark>crunchy</mark>, but there were only a few in the bag. Then we tried green mangoes with chili. Wow! They were <mark>sour</mark> and very <mark>spicy</mark>! Sardor drank a lot of water.</p><p>Next, we tried my grandma&#x27;s apricot cookies. They were the <mark>sweetest</mark> snack of the day. We ate many of them!</p><p>Number four was popcorn. Popcorn is the easiest snack to make, and it is very cheap. We put a little salt on it.</p><p>The last snack was watermelon. It was the <mark>juiciest</mark> fruit in the world! There was juice on my shirt and on the table.</p><p>So, what was the winner? Sardor chose the mango with chili, but I chose Grandma&#x27;s cookies. What is the best snack for you? Write a comment!</p></div></div></div></div>
+ <footer><span>Read Time! 3 · Teen2Teen 3</span><span class="pno">11</span></footer>
+</section><section class="page blue "><span class="tab blue">3</span>
+ <div class="content"><div class="sec c-orange"><div class="sechead"><span class="secno">3</span><h2>True or False?</h2><span class="secemo"><span class="em">✅</span></span></div>
+  <p class="secuz">To‘g‘ri bo‘lsa T, noto‘g‘ri bo‘lsa F ni belgilang.</p></div>
+ <ul class="tflist"><li><span class="qn">1</span><span class="q">Malika and Sardor have a snack test every Sunday.</span><span class="tfb"><i>T</i><i>F</i></span></li><li><span class="qn">2</span><span class="q">There were only a few pretzels in the bag.</span><span class="tfb"><i>T</i><i>F</i></span></li><li><span class="qn">3</span><span class="q">The mangoes with chili were sweet.</span><span class="tfb"><i>T</i><i>F</i></span></li><li><span class="qn">4</span><span class="q">Popcorn is cheap.</span><span class="tfb"><i>T</i><i>F</i></span></li><li><span class="qn">5</span><span class="q">Malika and Sardor chose the same winner.</span><span class="tfb"><i>T</i><i>F</i></span></li></ul>
+ <div class="sec c-pink"><div class="sechead"><span class="secno">4</span><h2>Choose the Answer</h2><span class="secemo"><span class="em">🔘</span></span></div>
+  <p class="secuz">To‘g‘ri javobni aylana ichiga oling.</p></div>
+ <ol class="mcq"><li><p><span class="qn">1</span>How many snacks did they test this week?</p><div class="opts"><span><b>a</b>three</span><span><b>b</b>five</span><span><b>c</b>seven</span></div></li><li><p><span class="qn">2</span>Who made the apricot cookies?</p><div class="opts"><span><b>a</b>Malika</span><span><b>b</b>Sardor</span><span><b>c</b>Grandma</span></div></li><li><p><span class="qn">3</span>What did they put on the popcorn?</p><div class="opts"><span><b>a</b>a little salt</span><span><b>b</b>a lot of sugar</span><span><b>c</b>chili</span></div></li><li><p><span class="qn">4</span>Which snack did Sardor choose?</p><div class="opts"><span><b>a</b>the cookies</span><span><b>b</b>the watermelon</span><span><b>c</b>the mango with chili</span></div></li></ol>
+ <div class="sec c-purple"><div class="sechead"><span class="secno">5</span><h2>Match</h2><span class="secemo"><span class="em">🔗</span></span></div>
+  <p class="secuz">So‘zni rasm bilan chiziq orqali bog‘lang.</p></div>
+ <div class="matchbox"><ul><li><span class="mn">1</span>mango<i class="dot"></i></li><li><span class="mn">2</span>popcorn<i class="dot"></i></li><li><span class="mn">3</span>watermelon<i class="dot"></i></li><li><span class="mn">4</span>pretzel<i class="dot"></i></li><li><span class="mn">5</span>water<i class="dot"></i></li></ul><ul class="r"><li><i class="dot"></i><span class="mp"><span class="em">🥭</span></span><span class="ml">a</span></li><li><i class="dot"></i><span class="mp"><span class="em">💧</span></span><span class="ml">b</span></li><li><i class="dot"></i><span class="mp"><span class="em">🍉</span></span><span class="ml">c</span></li><li><i class="dot"></i><span class="mp"><span class="em">🥨</span></span><span class="ml">d</span></li><li><i class="dot"></i><span class="mp"><span class="em">🍿</span></span><span class="ml">e</span></li></ul></div></div>
+ <footer><span>Read Time! 3 · Teen2Teen 3</span><span class="pno">12</span></footer>
+</section><section class="page blue "><span class="tab blue">3</span>
+ <div class="content"><div class="sec c-teal"><div class="sechead"><span class="secno">6</span><h2>Fill the Gaps</h2><span class="secemo"><span class="em">✏️</span></span></div>
+  <p class="secuz">So‘zlar qutisidan foydalanib bo‘sh joylarni to‘ldiring.</p></div>
+ <div class="bank"><span>crunchy</span><span>shirt</span><span>sweetest</span><span>easiest</span><span>water</span></div>
+ <ol class="gaps"><li>The pretzels were salty and <span class=gapline></span>.</li><li>Sardor drank a lot of <span class=gapline></span>.</li><li>The cookies were the <span class=gapline></span> snack of the day.</li><li>Popcorn is the <span class=gapline></span> snack to make.</li><li>There was juice on Malika&#x27;s <span class=gapline></span>.</li></ol>
+ <div class="sec c-yellow"><div class="sechead"><span class="secno">7</span><h2>Word Search</h2><span class="secemo"><span class="em">🔍</span></span></div>
+  <p class="secuz">Matndagi 8 ta so‘zni toping va belgilang.</p></div>
+ <div class="wsearch"><table><tr><td>O</td><td>J</td><td>M</td><td>N</td><td>U</td><td>P</td><td>E</td><td>M</td><td>D</td><td>B</td></tr><tr><td>E</td><td>R</td><td>U</td><td>A</td><td>G</td><td>I</td><td>O</td><td>Y</td><td>K</td><td>O</td></tr><tr><td>S</td><td>N</td><td>U</td><td>I</td><td>N</td><td>M</td><td>T</td><td>U</td><td>S</td><td>O</td></tr><tr><td>U</td><td>H</td><td>S</td><td>L</td><td>C</td><td>G</td><td>A</td><td>I</td><td>W</td><td>P</td></tr><tr><td>W</td><td>F</td><td>A</td><td>L</td><td>T</td><td>Y</td><td>O</td><td>U</td><td>E</td><td>O</td></tr><tr><td>S</td><td>U</td><td>L</td><td>S</td><td>D</td><td>Y</td><td>G</td><td>Y</td><td>E</td><td>P</td></tr><tr><td>P</td><td>U</td><td>T</td><td>I</td><td>O</td><td>K</td><td>D</td><td>C</td><td>T</td><td>C</td></tr><tr><td>I</td><td>R</td><td>Y</td><td>Y</td><td>R</td><td>U</td><td>C</td><td>M</td><td>C</td><td>O</td></tr><tr><td>C</td><td>O</td><td>E</td><td>A</td><td>K</td><td>O</td><td>R</td><td>O</td><td>D</td><td>R</td></tr><tr><td>Y</td><td>C</td><td>O</td><td>O</td><td>K</td><td>I</td><td>E</td><td>S</td><td>B</td><td>N</td></tr></table><ul><li><i class="box"></i>sweet</li><li><i class="box"></i>salty</li><li><i class="box"></i>sour</li><li><i class="box"></i>spicy</li><li><i class="box"></i>juicy</li><li><i class="box"></i>mango</li><li><i class="box"></i>cookies</li><li><i class="box"></i>popcorn</li></ul></div>
+ <div class="funfact"><span><span class="em">💡</span></span><p><b>Fun fact!</b> People in the USA eat about 17 billion litres of popcorn every year!</p></div></div>
+ <footer><span>Read Time! 3 · Teen2Teen 3</span><span class="pno">13</span></footer>
+</section><section class="page blue "><span class="tab blue">3</span>
+ <div class="content"><div class="sec c-blue"><div class="sechead"><span class="secno">8</span><h2>About You</h2><span class="secemo"><span class="em">🙋</span></span></div>
+  <p class="secuz">O‘zingiz haqingizda bitta gap yozing.</p></div>
+ <ul class="you"><li><p>1. What is your favourite snack?</p><i class="wline"></i></li><li><p>2. What is the sweetest food you know?</p><i class="wline"></i></li><li><p>3. Do you like spicy food?</p><i class="wline"></i></li></ul>
+ <div class="sec c-pink"><div class="sechead"><span class="secno">9</span><h2>Draw & Write</h2><span class="secemo"><span class="em">🎨</span></span></div>
+  <p class="secuz">Rasm chizing va 2 ta gap yozing.</p></div>
+ <div class="drawbox"><p>Draw your favourite snack. Write two adjectives about it.</p><div class="canvas"></div><i class="wline"></i><i class="wline"></i></div>
+ <div class="rstars"><b>How did I do?</b><span><span class="em">😀</span> Great!</span><span><span class="em">🙂</span> Good</span><span><span class="em">🤔</span> I need practice</span></div></div>
+ <footer><span>Read Time! 3 · Teen2Teen 3</span><span class="pno">14</span></footer>
+</section><section class="page pink "><span class="tab pink">4</span>
+ <div class="content"><div class="uhead pink"><div class="utitle"><small>UNIT 4 · SPORTS AND PREDICTIONS</small><h1>The Future Champion</h1></div><span class="uemo"><span class="em">⚽</span></span></div>
+ <div class="sec c-green"><div class="sechead"><span class="secno">1</span><h2>Before You Read</h2><span class="secemo"><span class="em">👀</span></span></div>
+  <p class="secuz">Rasmlarga qarang va so‘zlarni o‘qing. Matn nima haqida deb o‘ylaysiz?</p></div>
+ <ul class="wcards six"><li><span class="wemo"><span class="em">⚽</span></span><b>kick</b><small>tepmoq</small></li><li><span class="wemo"><span class="em">🥅</span></span><b>score</b><small>gol urmoq</small></li><li><span class="wemo"><span class="em">👥</span></span><b>team</b><small>jamoa</small></li><li><span class="wemo"><span class="em">🏆</span></span><b>win</b><small>yutmoq</small></li><li><span class="wemo"><span class="em">😞</span></span><b>lose</b><small>yutqazmoq</small></li><li><span class="wemo"><span class="em">🔁</span></span><b>practise</b><small>mashq qilmoq</small></li></ul>
+ <p class="predict"><span class="em">🤔</span> Read the title. What sport do you think this girl plays?</p>
+ <div class="sec c-blue"><div class="sechead"><span class="secno">2</span><h2>Read</h2><span class="secemo"><span class="em">📖</span></span></div>
+  <p class="secuz">Matnni 2 marta o‘qing: avval jim, keyin ovoz chiqarib.</p></div>
+ <div class="twin t-interview"><div class="tbar"><span class="dots3"><i></i><i></i><i></i></span><span><span class="em">🎤</span> Interview</span></div><div class="tbody"><div class="thead"><h3>Meet Zarina, 13, Soccer Star</h3><span class="tpic"><span class="em">⚽</span><span class="em">👧</span><span class="em">🏆</span></span></div><div class="meta">An interview for the school newspaper</div><div class="ttext"><p><b>Reporter:</b> Zarina, you scored three goals last Saturday! How did you feel?</p><p><b>Zarina:</b> I was so happy! I <mark>kick</mark> the ball with my left foot, and the other team wasn&#x27;t ready for that.</p><p><b>Reporter:</b> How often do you <mark>practise</mark>?</p><p><b>Zarina:</b> Five days a week, after school. On Sundays I rest.</p><p><b>Reporter:</b> Your <mark>team</mark> is going to play in the city final next month. Will you <mark>win</mark>?</p><p><b>Zarina:</b> We&#x27;ll probably win. Our players can pass the ball really well, and our goalkeeper catches everything! But the other team is strong too. Maybe it will be a difficult game.</p><p><b>Reporter:</b> What will you do if you <mark>lose</mark>?</p><p><b>Zarina:</b> We definitely won&#x27;t cry! We&#x27;ll practise more and try again next year.</p><p><b>Reporter:</b> What about the future? Will you play for Uzbekistan one day?</p><p><b>Zarina:</b> I hope so! I think I&#x27;ll be a professional player. I&#x27;ll definitely work hard.</p></div></div></div></div>
+ <footer><span>Read Time! 3 · Teen2Teen 3</span><span class="pno">15</span></footer>
+</section><section class="page pink "><span class="tab pink">4</span>
+ <div class="content"><div class="sec c-orange"><div class="sechead"><span class="secno">3</span><h2>True or False?</h2><span class="secemo"><span class="em">✅</span></span></div>
+  <p class="secuz">To‘g‘ri bo‘lsa T, noto‘g‘ri bo‘lsa F ni belgilang.</p></div>
+ <ul class="tflist"><li><span class="qn">1</span><span class="q">Zarina scored three goals last Saturday.</span><span class="tfb"><i>T</i><i>F</i></span></li><li><span class="qn">2</span><span class="q">Zarina kicks the ball with her right foot.</span><span class="tfb"><i>T</i><i>F</i></span></li><li><span class="qn">3</span><span class="q">She practises seven days a week.</span><span class="tfb"><i>T</i><i>F</i></span></li><li><span class="qn">4</span><span class="q">The city final is next month.</span><span class="tfb"><i>T</i><i>F</i></span></li><li><span class="qn">5</span><span class="q">Zarina wants to be a professional player.</span><span class="tfb"><i>T</i><i>F</i></span></li></ul>
+ <div class="sec c-pink"><div class="sechead"><span class="secno">4</span><h2>Choose the Answer</h2><span class="secemo"><span class="em">🔘</span></span></div>
+  <p class="secuz">To‘g‘ri javobni aylana ichiga oling.</p></div>
+ <ol class="mcq"><li><p><span class="qn">1</span>When does Zarina rest?</p><div class="opts"><span><b>a</b>on Saturdays</span><span><b>b</b>on Sundays</span><span><b>c</b>on Fridays</span></div></li><li><p><span class="qn">2</span>What can Zarina&#x27;s team do really well?</p><div class="opts"><span><b>a</b>pass the ball</span><span><b>b</b>throw the ball</span><span><b>c</b>hit the ball</span></div></li><li><p><span class="qn">3</span>What will the team do if they lose?</p><div class="opts"><span><b>a</b>cry</span><span><b>b</b>stop playing</span><span><b>c</b>practise more</span></div></li><li><p><span class="qn">4</span>How sure is Zarina that her team will win?</p><div class="opts"><span><b>a</b>100% sure</span><span><b>b</b>pretty sure (probably)</span><span><b>c</b>not sure at all</span></div></li></ol>
+ <div class="sec c-purple"><div class="sechead"><span class="secno">5</span><h2>Match</h2><span class="secemo"><span class="em">🔗</span></span></div>
+  <p class="secuz">So‘zni rasm bilan chiziq orqali bog‘lang.</p></div>
+ <div class="matchbox"><ul><li><span class="mn">1</span>goal<i class="dot"></i></li><li><span class="mn">2</span>ball<i class="dot"></i></li><li><span class="mn">3</span>foot<i class="dot"></i></li><li><span class="mn">4</span>trophy<i class="dot"></i></li><li><span class="mn">5</span>newspaper<i class="dot"></i></li></ul><ul class="r"><li><i class="dot"></i><span class="mp"><span class="em">🏆</span></span><span class="ml">a</span></li><li><i class="dot"></i><span class="mp"><span class="em">📰</span></span><span class="ml">b</span></li><li><i class="dot"></i><span class="mp"><span class="em">🦶</span></span><span class="ml">c</span></li><li><i class="dot"></i><span class="mp"><span class="em">⚽</span></span><span class="ml">d</span></li><li><i class="dot"></i><span class="mp"><span class="em">🥅</span></span><span class="ml">e</span></li></ul></div></div>
+ <footer><span>Read Time! 3 · Teen2Teen 3</span><span class="pno">16</span></footer>
+</section><section class="page pink "><span class="tab pink">4</span>
+ <div class="content"><div class="sec c-teal"><div class="sechead"><span class="secno">6</span><h2>Fill the Gaps</h2><span class="secemo"><span class="em">✏️</span></span></div>
+  <p class="secuz">So‘zlar qutisidan foydalanib bo‘sh joylarni to‘ldiring.</p></div>
+ <div class="bank"><span>year</span><span>hard</span><span>catches</span><span>final</span><span>week</span></div>
+ <ol class="gaps"><li>Zarina practises five days a <span class=gapline></span>.</li><li>The team is going to play in the city <span class=gapline></span>.</li><li>Their goalkeeper <span class=gapline></span> everything.</li><li>If they lose, they will try again next <span class=gapline></span>.</li><li>Zarina will definitely work <span class=gapline></span>.</li></ol>
+ <div class="sec c-yellow"><div class="sechead"><span class="secno">7</span><h2>Word Search</h2><span class="secemo"><span class="em">🔍</span></span></div>
+  <p class="secuz">Matndagi 8 ta so‘zni toping va belgilang.</p></div>
+ <div class="wsearch"><table><tr><td>N</td><td>S</td><td>H</td><td>F</td><td>H</td><td>R</td><td>I</td><td>C</td><td>T</td><td>K</td></tr><tr><td>F</td><td>I</td><td>N</td><td>A</td><td>L</td><td>A</td><td>K</td><td>U</td><td>K</td><td>S</td></tr><tr><td>G</td><td>O</td><td>O</td><td>W</td><td>K</td><td>P</td><td>O</td><td>P</td><td>F</td><td>H</td></tr><tr><td>K</td><td>I</td><td>B</td><td>C</td><td>B</td><td>A</td><td>P</td><td>Y</td><td>I</td><td>S</td></tr><tr><td>C</td><td>A</td><td>T</td><td>C</td><td>H</td><td>S</td><td>L</td><td>O</td><td>S</td><td>E</td></tr><tr><td>T</td><td>Y</td><td>R</td><td>L</td><td>E</td><td>S</td><td>G</td><td>C</td><td>O</td><td>G</td></tr><tr><td>G</td><td>Y</td><td>Y</td><td>P</td><td>K</td><td>I</td><td>C</td><td>K</td><td>I</td><td>F</td></tr><tr><td>O</td><td>M</td><td>O</td><td>U</td><td>L</td><td>Y</td><td>T</td><td>G</td><td>L</td><td>D</td></tr><tr><td>A</td><td>B</td><td>H</td><td>I</td><td>T</td><td>E</td><td>A</td><td>M</td><td>U</td><td>W</td></tr><tr><td>L</td><td>H</td><td>D</td><td>L</td><td>F</td><td>W</td><td>I</td><td>N</td><td>K</td><td>P</td></tr></table><ul><li><i class="box"></i>kick</li><li><i class="box"></i>goal</li><li><i class="box"></i>team</li><li><i class="box"></i>win</li><li><i class="box"></i>lose</li><li><i class="box"></i>pass</li><li><i class="box"></i>catch</li><li><i class="box"></i>final</li></ul></div>
+ <div class="funfact"><span><span class="em">💡</span></span><p><b>Fun fact!</b> A soccer ball has 32 panels: 12 pentagons and 20 hexagons!</p></div></div>
+ <footer><span>Read Time! 3 · Teen2Teen 3</span><span class="pno">17</span></footer>
+</section><section class="page pink "><span class="tab pink">4</span>
+ <div class="content"><div class="sec c-blue"><div class="sechead"><span class="secno">8</span><h2>About You</h2><span class="secemo"><span class="em">🙋</span></span></div>
+  <p class="secuz">O‘zingiz haqingizda bitta gap yozing.</p></div>
+ <ul class="you"><li><p>1. What sport do you play or watch?</p><i class="wline"></i></li><li><p>2. Who will win the next big game, do you think?</p><i class="wline"></i></li><li><p>3. Will you be a famous athlete one day?</p><i class="wline"></i></li></ul>
+ <div class="sec c-pink"><div class="sechead"><span class="secno">9</span><h2>Draw & Write</h2><span class="secemo"><span class="em">🎨</span></span></div>
+  <p class="secuz">Rasm chizing va 2 ta gap yozing.</p></div>
+ <div class="drawbox"><p>Draw yourself playing your favourite sport. Write two predictions with will.</p><div class="canvas"></div><i class="wline"></i><i class="wline"></i></div>
+ <div class="rstars"><b>How did I do?</b><span><span class="em">😀</span> Great!</span><span><span class="em">🙂</span> Good</span><span><span class="em">🤔</span> I need practice</span></div></div>
+ <footer><span>Read Time! 3 · Teen2Teen 3</span><span class="pno">18</span></footer>
+</section><section class="page purple "><span class="tab purple">5</span>
+ <div class="content"><div class="uhead purple"><div class="utitle"><small>UNIT 5 · HELPING AT HOME</small><h1>The Helping Week</h1></div><span class="uemo"><span class="em">🧹</span></span></div>
+ <div class="sec c-green"><div class="sechead"><span class="secno">1</span><h2>Before You Read</h2><span class="secemo"><span class="em">👀</span></span></div>
+  <p class="secuz">Rasmlarga qarang va so‘zlarni o‘qing. Matn nima haqida deb o‘ylaysiz?</p></div>
+ <ul class="wcards six"><li><span class="wemo"><span class="em">🍽️</span></span><b>dishes</b><small>idishlar</small></li><li><span class="wemo"><span class="em">🗑️</span></span><b>garbage</b><small>chiqindi</small></li><li><span class="wemo"><span class="em">🧺</span></span><b>laundry</b><small>kir</small></li><li><span class="wemo"><span class="em">🐱</span></span><b>feed</b><small>ovqat bermoq</small></li><li><span class="wemo"><span class="em">🙏</span></span><b>favor</b><small>yaxshilik, iltimos</small></li><li><span class="wemo"><span class="em">🌪️</span></span><b>messy</b><small>tartibsiz</small></li></ul>
+ <p class="predict"><span class="em">🤔</span> How do you think children can help at home?</p>
+ <div class="sec c-blue"><div class="sechead"><span class="secno">2</span><h2>Read</h2><span class="secemo"><span class="em">📖</span></span></div>
+  <p class="secuz">Matnni 2 marta o‘qing: avval jim, keyin ovoz chiqarib.</p></div>
+ <div class="twin t-article"><div class="tbar"><span class="dots3"><i></i><i></i><i></i></span><span><span class="em">📰</span> Article</span></div><div class="tbody"><div class="thead"><h3>Can Kids Help More at Home?</h3><span class="tpic"><span class="em">🧹</span><span class="em">🧽</span><span class="em">🐕</span></span></div><div class="meta">Family Life magazine · Real stories</div><div class="ttext"><p>Last month, Kamola&#x27;s mom broke her arm. “I couldn&#x27;t wash the <mark>dishes</mark> or cook,” she says. “I was worried.” But her three children had an idea. “Don&#x27;t worry, Mom. We&#x27;ll help you!” they said.</p><p>They made a plan called “The Helping Week”. Kamola, 12, said, “I&#x27;ll cook breakfast and wash the dishes.” Her brother Akmal, 10, said, “I&#x27;ll take out the <mark>garbage</mark> and <mark>feed</mark> the cat.” Little Nigora, 7, said, “I&#x27;ll make my bed every day!”</p><p>It wasn&#x27;t easy. On Tuesday, Akmal forgot the cat, and on Wednesday the kitchen was very <mark>messy</mark>. But they didn&#x27;t stop. On Saturday they did the <mark>laundry</mark> together.</p><p>When Grandpa called, he asked, “Can you do me a <mark>favor</mark>? Will you walk my dog this week?” “Sure!” said Akmal. “I&#x27;ll do it with Nigora.”</p><p>Now Mom&#x27;s arm is better, but the children still help. “The Helping Week never ended!” she laughs.</p></div></div></div></div>
+ <footer><span>Read Time! 3 · Teen2Teen 3</span><span class="pno">19</span></footer>
+</section><section class="page purple "><span class="tab purple">5</span>
+ <div class="content"><div class="sec c-orange"><div class="sechead"><span class="secno">3</span><h2>True or False?</h2><span class="secemo"><span class="em">✅</span></span></div>
+  <p class="secuz">To‘g‘ri bo‘lsa T, noto‘g‘ri bo‘lsa F ni belgilang.</p></div>
+ <ul class="tflist"><li><span class="qn">1</span><span class="q">Kamola&#x27;s mom broke her leg.</span><span class="tfb"><i>T</i><i>F</i></span></li><li><span class="qn">2</span><span class="q">Kamola is the oldest child.</span><span class="tfb"><i>T</i><i>F</i></span></li><li><span class="qn">3</span><span class="q">Akmal forgot the cat on Tuesday.</span><span class="tfb"><i>T</i><i>F</i></span></li><li><span class="qn">4</span><span class="q">The children did the laundry on Monday.</span><span class="tfb"><i>T</i><i>F</i></span></li><li><span class="qn">5</span><span class="q">The children still help at home.</span><span class="tfb"><i>T</i><i>F</i></span></li></ul>
+ <div class="sec c-pink"><div class="sechead"><span class="secno">4</span><h2>Choose the Answer</h2><span class="secemo"><span class="em">🔘</span></span></div>
+  <p class="secuz">To‘g‘ri javobni aylana ichiga oling.</p></div>
+ <ol class="mcq"><li><p><span class="qn">1</span>Who said, “I&#x27;ll cook breakfast”?</p><div class="opts"><span><b>a</b>Kamola</span><span><b>b</b>Akmal</span><span><b>c</b>Nigora</span></div></li><li><p><span class="qn">2</span>What did Nigora do every day?</p><div class="opts"><span><b>a</b>fed the cat</span><span><b>b</b>made her bed</span><span><b>c</b>took out the garbage</span></div></li><li><p><span class="qn">3</span>What favor did Grandpa ask?</p><div class="opts"><span><b>a</b>to wash his car</span><span><b>b</b>to walk his dog</span><span><b>c</b>to cook dinner</span></div></li><li><p><span class="qn">4</span>Who will walk the dog with Akmal?</p><div class="opts"><span><b>a</b>Kamola</span><span><b>b</b>Mom</span><span><b>c</b>Nigora</span></div></li></ol>
+ <div class="sec c-purple"><div class="sechead"><span class="secno">5</span><h2>Match</h2><span class="secemo"><span class="em">🔗</span></span></div>
+  <p class="secuz">So‘zni rasm bilan chiziq orqali bog‘lang.</p></div>
+ <div class="matchbox"><ul><li><span class="mn">1</span>cat<i class="dot"></i></li><li><span class="mn">2</span>dog<i class="dot"></i></li><li><span class="mn">3</span>bed<i class="dot"></i></li><li><span class="mn">4</span>kitchen<i class="dot"></i></li><li><span class="mn">5</span>arm<i class="dot"></i></li></ul><ul class="r"><li><i class="dot"></i><span class="mp"><span class="em">🍳</span></span><span class="ml">a</span></li><li><i class="dot"></i><span class="mp"><span class="em">🐕</span></span><span class="ml">b</span></li><li><i class="dot"></i><span class="mp"><span class="em">🐱</span></span><span class="ml">c</span></li><li><i class="dot"></i><span class="mp"><span class="em">🛏️</span></span><span class="ml">d</span></li><li><i class="dot"></i><span class="mp"><span class="em">💪</span></span><span class="ml">e</span></li></ul></div></div>
+ <footer><span>Read Time! 3 · Teen2Teen 3</span><span class="pno">20</span></footer>
+</section><section class="page purple "><span class="tab purple">5</span>
+ <div class="content"><div class="sec c-teal"><div class="sechead"><span class="secno">6</span><h2>Fill the Gaps</h2><span class="secemo"><span class="em">✏️</span></span></div>
+  <p class="secuz">So‘zlar qutisidan foydalanib bo‘sh joylarni to‘ldiring.</p></div>
+ <div class="bank"><span>laundry</span><span>garbage</span><span>cook</span><span>messy</span><span>ended</span></div>
+ <ol class="gaps"><li>Kamola&#x27;s mom couldn&#x27;t wash the dishes or <span class=gapline></span>.</li><li>Akmal said, “I&#x27;ll take out the <span class=gapline></span>.”</li><li>On Wednesday the kitchen was very <span class=gapline></span>.</li><li>On Saturday they did the <span class=gapline></span> together.</li><li>“The Helping Week never <span class=gapline></span>!”</li></ol>
+ <div class="sec c-yellow"><div class="sechead"><span class="secno">7</span><h2>Word Search</h2><span class="secemo"><span class="em">🔍</span></span></div>
+  <p class="secuz">Matndagi 8 ta so‘zni toping va belgilang.</p></div>
+ <div class="wsearch"><table><tr><td>L</td><td>C</td><td>K</td><td>M</td><td>M</td><td>K</td><td>R</td><td>L</td><td>F</td><td>B</td></tr><tr><td>R</td><td>R</td><td>F</td><td>B</td><td>E</td><td>I</td><td>A</td><td>M</td><td>N</td><td>E</td></tr><tr><td>A</td><td>T</td><td>D</td><td>O</td><td>M</td><td>S</td><td>F</td><td>E</td><td>E</td><td>D</td></tr><tr><td>N</td><td>U</td><td>O</td><td>I</td><td>A</td><td>P</td><td>S</td><td>B</td><td>F</td><td>W</td></tr><tr><td>G</td><td>D</td><td>G</td><td>H</td><td>S</td><td>H</td><td>P</td><td>Y</td><td>M</td><td>S</td></tr><tr><td>M</td><td>S</td><td>I</td><td>P</td><td>E</td><td>H</td><td>D</td><td>U</td><td>M</td><td>K</td></tr><tr><td>B</td><td>O</td><td>C</td><td>G</td><td>L</td><td>L</td><td>E</td><td>S</td><td>W</td><td>M</td></tr><tr><td>E</td><td>L</td><td>I</td><td>T</td><td>C</td><td>K</td><td>P</td><td>S</td><td>L</td><td>K</td></tr><tr><td>F</td><td>C</td><td>Y</td><td>C</td><td>A</td><td>T</td><td>E</td><td>K</td><td>R</td><td>F</td></tr><tr><td>B</td><td>C</td><td>O</td><td>O</td><td>K</td><td>C</td><td>W</td><td>T</td><td>N</td><td>B</td></tr></table><ul><li><i class="box"></i>dishes</li><li><i class="box"></i>cat</li><li><i class="box"></i>dog</li><li><i class="box"></i>bed</li><li><i class="box"></i>cook</li><li><i class="box"></i>messy</li><li><i class="box"></i>help</li><li><i class="box"></i>feed</li></ul></div>
+ <div class="funfact"><span><span class="em">💡</span></span><p><b>Fun fact!</b> Studies say children who do chores often do better at school!</p></div></div>
+ <footer><span>Read Time! 3 · Teen2Teen 3</span><span class="pno">21</span></footer>
+</section><section class="page purple "><span class="tab purple">5</span>
+ <div class="content"><div class="sec c-blue"><div class="sechead"><span class="secno">8</span><h2>About You</h2><span class="secemo"><span class="em">🙋</span></span></div>
+  <p class="secuz">O‘zingiz haqingizda bitta gap yozing.</p></div>
+ <ul class="you"><li><p>1. How do you help at home?</p><i class="wline"></i></li><li><p>2. What chore don&#x27;t you like?</p><i class="wline"></i></li><li><p>3. What will you do for your family this weekend?</p><i class="wline"></i></li></ul>
+ <div class="sec c-pink"><div class="sechead"><span class="secno">9</span><h2>Draw & Write</h2><span class="secemo"><span class="em">🎨</span></span></div>
+  <p class="secuz">Rasm chizing va 2 ta gap yozing.</p></div>
+ <div class="drawbox"><p>Draw yourself doing a chore. Write: I&#x27;ll … for my family.</p><div class="canvas"></div><i class="wline"></i><i class="wline"></i></div>
+ <div class="rstars"><b>How did I do?</b><span><span class="em">😀</span> Great!</span><span><span class="em">🙂</span> Good</span><span><span class="em">🤔</span> I need practice</span></div></div>
+ <footer><span>Read Time! 3 · Teen2Teen 3</span><span class="pno">22</span></footer>
+</section><section class="page teal "><span class="tab teal">6</span>
+ <div class="content"><div class="uhead teal"><div class="utitle"><small>UNIT 6 · OUTDOOR SPORTS</small><h1>Adventure Camp</h1></div><span class="uemo"><span class="em">🏕️</span></span></div>
+ <div class="sec c-green"><div class="sechead"><span class="secno">1</span><h2>Before You Read</h2><span class="secemo"><span class="em">👀</span></span></div>
+  <p class="secuz">Rasmlarga qarang va so‘zlarni o‘qing. Matn nima haqida deb o‘ylaysiz?</p></div>
+ <ul class="wcards six"><li><span class="wemo"><span class="em">⛺</span></span><b>tent</b><small>chodir</small></li><li><span class="wemo"><span class="em">🛶</span></span><b>kayak</b><small>kayak</small></li><li><span class="wemo"><span class="em">🥾</span></span><b>hiking</b><small>piyoda sayohat</small></li><li><span class="wemo"><span class="em">🎣</span></span><b>fishing</b><small>baliq ovlash</small></li><li><span class="wemo"><span class="em">🏞️</span></span><b>lake</b><small>ko‘l</small></li><li><span class="wemo"><span class="em">🤿</span></span><b>snorkel</b><small>suv trubkasi</small></li></ul>
+ <p class="predict"><span class="em">🤔</span> What can you do at an adventure camp?</p>
+ <div class="sec c-blue"><div class="sechead"><span class="secno">2</span><h2>Read</h2><span class="secemo"><span class="em">📖</span></span></div>
+  <p class="secuz">Matnni 2 marta o‘qing: avval jim, keyin ovoz chiqarib.</p></div>
+ <div class="twin t-blog"><div class="tbar"><span class="dots3"><i></i><i></i><i></i></span><span><span class="em">🌐</span> Blog</span></div><div class="tbody"><div class="thead"><h3>Come to Chorvoq Camp!</h3><span class="tpic"><span class="em">🏕️</span><span class="em">🛶</span><span class="em">🌲</span></span></div><div class="meta">Camp blog by Bekzod, camp leader</div><div class="ttext"><p>Hello, future campers! I&#x27;m Bekzod, and I&#x27;m a leader at Chorvoq Adventure Camp. Our camp is next to a beautiful blue <mark>lake</mark> in the mountains. If you visit, you&#x27;ll have the best summer ever!</p><p>In the morning, we go <mark>hiking</mark>. If you bring good hiking boots, your feet won&#x27;t hurt. In the afternoon, we go kayaking on the lake. Don&#x27;t worry — if you can&#x27;t swim, we&#x27;ll give you a life vest.</p><p>Do you like fish? If you get up at six o&#x27;clock, you can go <mark>fishing</mark> with me. Last week a girl caught a really big fish!</p><p>The water is very clear, so we also go snorkeling. If you look carefully, you&#x27;ll see a lot of small fish.</p><p>At night, we sleep in <mark>tents</mark> and tell stories near the campfire. If it rains, we&#x27;ll play games in the big wooden house.</p><p>Camp starts on July 1st. If you write to us before June 15th, you&#x27;ll get a free camp T-shirt!</p></div></div></div></div>
+ <footer><span>Read Time! 3 · Teen2Teen 3</span><span class="pno">23</span></footer>
+</section><section class="page teal "><span class="tab teal">6</span>
+ <div class="content"><div class="sec c-orange"><div class="sechead"><span class="secno">3</span><h2>True or False?</h2><span class="secemo"><span class="em">✅</span></span></div>
+  <p class="secuz">To‘g‘ri bo‘lsa T, noto‘g‘ri bo‘lsa F ni belgilang.</p></div>
+ <ul class="tflist"><li><span class="qn">1</span><span class="q">The camp is next to a lake.</span><span class="tfb"><i>T</i><i>F</i></span></li><li><span class="qn">2</span><span class="q">Campers go kayaking in the morning.</span><span class="tfb"><i>T</i><i>F</i></span></li><li><span class="qn">3</span><span class="q">You need to swim well to go kayaking.</span><span class="tfb"><i>T</i><i>F</i></span></li><li><span class="qn">4</span><span class="q">Campers sleep in tents.</span><span class="tfb"><i>T</i><i>F</i></span></li><li><span class="qn">5</span><span class="q">Camp starts on June 15th.</span><span class="tfb"><i>T</i><i>F</i></span></li></ul>
+ <div class="sec c-pink"><div class="sechead"><span class="secno">4</span><h2>Choose the Answer</h2><span class="secemo"><span class="em">🔘</span></span></div>
+  <p class="secuz">To‘g‘ri javobni aylana ichiga oling.</p></div>
+ <ol class="mcq"><li><p><span class="qn">1</span>What time do they go fishing?</p><div class="opts"><span><b>a</b>at six o&#x27;clock</span><span><b>b</b>at noon</span><span><b>c</b>at night</span></div></li><li><p><span class="qn">2</span>What will they do if it rains?</p><div class="opts"><span><b>a</b>go hiking</span><span><b>b</b>play games in the wooden house</span><span><b>c</b>go home</span></div></li><li><p><span class="qn">3</span>Why can campers go snorkeling?</p><div class="opts"><span><b>a</b>The water is warm.</span><span><b>b</b>The water is very clear.</span><span><b>c</b>There are no fish.</span></div></li><li><p><span class="qn">4</span>What do you get if you write before June 15th?</p><div class="opts"><span><b>a</b>a free tent</span><span><b>b</b>a free T-shirt</span><span><b>c</b>a free fishing rod</span></div></li></ol>
+ <div class="sec c-purple"><div class="sechead"><span class="secno">5</span><h2>Match</h2><span class="secemo"><span class="em">🔗</span></span></div>
+  <p class="secuz">So‘zni rasm bilan chiziq orqali bog‘lang.</p></div>
+ <div class="matchbox"><ul><li><span class="mn">1</span>tent<i class="dot"></i></li><li><span class="mn">2</span>fish<i class="dot"></i></li><li><span class="mn">3</span>mountains<i class="dot"></i></li><li><span class="mn">4</span>campfire<i class="dot"></i></li><li><span class="mn">5</span>T-shirt<i class="dot"></i></li></ul><ul class="r"><li><i class="dot"></i><span class="mp"><span class="em">🔥</span></span><span class="ml">a</span></li><li><i class="dot"></i><span class="mp"><span class="em">🐟</span></span><span class="ml">b</span></li><li><i class="dot"></i><span class="mp"><span class="em">⛰️</span></span><span class="ml">c</span></li><li><i class="dot"></i><span class="mp"><span class="em">👕</span></span><span class="ml">d</span></li><li><i class="dot"></i><span class="mp"><span class="em">⛺</span></span><span class="ml">e</span></li></ul></div></div>
+ <footer><span>Read Time! 3 · Teen2Teen 3</span><span class="pno">24</span></footer>
+</section><section class="page teal "><span class="tab teal">6</span>
+ <div class="content"><div class="sec c-teal"><div class="sechead"><span class="secno">6</span><h2>Fill the Gaps</h2><span class="secemo"><span class="em">✏️</span></span></div>
+  <p class="secuz">So‘zlar qutisidan foydalanib bo‘sh joylarni to‘ldiring.</p></div>
+ <div class="bank"><span>campfire</span><span>vest</span><span>fish</span><span>July</span><span>hurt</span></div>
+ <ol class="gaps"><li>If you bring good hiking boots, your feet won&#x27;t <span class=gapline></span>.</li><li>If you can&#x27;t swim, they&#x27;ll give you a life <span class=gapline></span>.</li><li>Last week a girl caught a really big <span class=gapline></span>.</li><li>At night they tell stories near the <span class=gapline></span>.</li><li>Camp starts on <span class=gapline></span> 1st.</li></ol>
+ <div class="sec c-yellow"><div class="sechead"><span class="secno">7</span><h2>Word Search</h2><span class="secemo"><span class="em">🔍</span></span></div>
+  <p class="secuz">Matndagi 8 ta so‘zni toping va belgilang.</p></div>
+ <div class="wsearch"><table><tr><td>H</td><td>G</td><td>S</td><td>S</td><td>U</td><td>Y</td><td>L</td><td>S</td><td>A</td><td>Y</td></tr><tr><td>I</td><td>M</td><td>H</td><td>W</td><td>N</td><td>O</td><td>K</td><td>A</td><td>M</td><td>U</td></tr><tr><td>K</td><td>F</td><td>B</td><td>C</td><td>D</td><td>O</td><td>C</td><td>S</td><td>K</td><td>S</td></tr><tr><td>I</td><td>I</td><td>G</td><td>O</td><td>A</td><td>D</td><td>R</td><td>W</td><td>I</td><td>E</td></tr><tr><td>N</td><td>S</td><td>K</td><td>G</td><td>O</td><td>M</td><td>N</td><td>K</td><td>R</td><td>H</td></tr><tr><td>G</td><td>H</td><td>E</td><td>W</td><td>G</td><td>T</td><td>P</td><td>S</td><td>E</td><td>A</td></tr><tr><td>G</td><td>F</td><td>A</td><td>Y</td><td>L</td><td>T</td><td>S</td><td>T</td><td>W</td><td>L</td></tr><tr><td>W</td><td>K</td><td>M</td><td>N</td><td>S</td><td>N</td><td>E</td><td>K</td><td>E</td><td>R</td></tr><tr><td>B</td><td>F</td><td>O</td><td>W</td><td>N</td><td>D</td><td>P</td><td>N</td><td>H</td><td>C</td></tr><tr><td>W</td><td>P</td><td>P</td><td>K</td><td>A</td><td>Y</td><td>A</td><td>K</td><td>T</td><td>N</td></tr></table><ul><li><i class="box"></i>tent</li><li><i class="box"></i>kayak</li><li><i class="box"></i>lake</li><li><i class="box"></i>fish</li><li><i class="box"></i>hiking</li><li><i class="box"></i>camp</li><li><i class="box"></i>boots</li><li><i class="box"></i>snorkel</li></ul></div>
+ <div class="funfact"><span><span class="em">💡</span></span><p><b>Fun fact!</b> Chorvoq is a big lake in the mountains near Tashkent!</p></div></div>
+ <footer><span>Read Time! 3 · Teen2Teen 3</span><span class="pno">25</span></footer>
+</section><section class="page teal "><span class="tab teal">6</span>
+ <div class="content"><div class="sec c-blue"><div class="sechead"><span class="secno">8</span><h2>About You</h2><span class="secemo"><span class="em">🙋</span></span></div>
+  <p class="secuz">O‘zingiz haqingizda bitta gap yozing.</p></div>
+ <ul class="you"><li><p>1. What outdoor activity do you like?</p><i class="wline"></i></li><li><p>2. Did you ever sleep in a tent?</p><i class="wline"></i></li><li><p>3. If it&#x27;s sunny this weekend, what will you do?</p><i class="wline"></i></li></ul>
+ <div class="sec c-pink"><div class="sechead"><span class="secno">9</span><h2>Draw & Write</h2><span class="secemo"><span class="em">🎨</span></span></div>
+  <p class="secuz">Rasm chizing va 2 ta gap yozing.</p></div>
+ <div class="drawbox"><p>Draw a camp poster. Write one sentence with If you …, you&#x27;ll …</p><div class="canvas"></div><i class="wline"></i><i class="wline"></i></div>
+ <div class="rstars"><b>How did I do?</b><span><span class="em">😀</span> Great!</span><span><span class="em">🙂</span> Good</span><span><span class="em">🤔</span> I need practice</span></div></div>
+ <footer><span>Read Time! 3 · Teen2Teen 3</span><span class="pno">26</span></footer>
+</section><section class="page yellow "><span class="tab yellow">7</span>
+ <div class="content"><div class="uhead yellow"><div class="utitle"><small>UNIT 7 · MOVIES AND MEDIA</small><h1>Movie Weekend</h1></div><span class="uemo"><span class="em">🎬</span></span></div>
+ <div class="sec c-green"><div class="sechead"><span class="secno">1</span><h2>Before You Read</h2><span class="secemo"><span class="em">👀</span></span></div>
+  <p class="secuz">Rasmlarga qarang va so‘zlarni o‘qing. Matn nima haqida deb o‘ylaysiz?</p></div>
+ <ul class="wcards six"><li><span class="wemo"><span class="em">😂</span></span><b>comedy</b><small>komediya</small></li><li><span class="wemo"><span class="em">👻</span></span><b>horror</b><small>qo‘rqinchli</small></li><li><span class="wemo"><span class="em">🤩</span></span><b>exciting</b><small>hayajonli</small></li><li><span class="wemo"><span class="em">🥱</span></span><b>boring</b><small>zerikarli</small></li><li><span class="wemo"><span class="em">😱</span></span><b>scary</b><small>qo‘rqinchli</small></li><li><span class="wemo"><span class="em">🎭</span></span><b>actor</b><small>aktyor</small></li></ul>
+ <p class="predict"><span class="em">🤔</span> What kind of movies do teenagers like? Guess!</p>
+ <div class="sec c-blue"><div class="sechead"><span class="secno">2</span><h2>Read</h2><span class="secemo"><span class="em">📖</span></span></div>
+  <p class="secuz">Matnni 2 marta o‘qing: avval jim, keyin ovoz chiqarib.</p></div>
+ <div class="twin t-article"><div class="tbar"><span class="dots3"><i></i><i></i><i></i></span><span><span class="em">📰</span> Article</span></div><div class="tbody"><div class="thead"><h3>What Was the Best Movie This Month?</h3><span class="tpic"><span class="em">🎬</span><span class="em">🍿</span><span class="em">⭐</span></span></div><div class="meta">Teen Screen magazine · Readers&#x27; reviews</div><div class="ttext"><p>Last month we asked our readers, “Where were you last weekend, and what did you watch?” Here are three answers.</p><p>Dilnoza, 13: “I was at the cinema with my best friend on Saturday. We saw a sci-fi movie about a girl on Mars. It was really <mark>exciting</mark>! The special effects were awesome. Five stars!”</p><p>Rustam, 14: “My cousins and I were at home on Friday night. We watched a <mark>horror</mark> movie. My little cousin was very <mark>scared</mark> and hid under a blanket! The story was a bit silly, but the music was <mark>scary</mark>.”</p><p>Lola, 12: “I was at my grandparents&#x27; house. We watched an old <mark>comedy</mark> on TV. My grandpa laughed a lot because the <mark>actors</mark> were so funny. But the movie was very long, and some parts were <mark>boring</mark>.”</p><p>So, the winner of the month was the sci-fi movie. Three days ago it was also the number one movie in the country!</p></div></div></div></div>
+ <footer><span>Read Time! 3 · Teen2Teen 3</span><span class="pno">27</span></footer>
+</section><section class="page yellow "><span class="tab yellow">7</span>
+ <div class="content"><div class="sec c-orange"><div class="sechead"><span class="secno">3</span><h2>True or False?</h2><span class="secemo"><span class="em">✅</span></span></div>
+  <p class="secuz">To‘g‘ri bo‘lsa T, noto‘g‘ri bo‘lsa F ni belgilang.</p></div>
+ <ul class="tflist"><li><span class="qn">1</span><span class="q">Dilnoza was at the cinema on Saturday.</span><span class="tfb"><i>T</i><i>F</i></span></li><li><span class="qn">2</span><span class="q">The sci-fi movie was about a boy on the Moon.</span><span class="tfb"><i>T</i><i>F</i></span></li><li><span class="qn">3</span><span class="q">Rustam watched the horror movie at the cinema.</span><span class="tfb"><i>T</i><i>F</i></span></li><li><span class="qn">4</span><span class="q">Lola&#x27;s grandpa laughed a lot.</span><span class="tfb"><i>T</i><i>F</i></span></li><li><span class="qn">5</span><span class="q">The comedy was short.</span><span class="tfb"><i>T</i><i>F</i></span></li></ul>
+ <div class="sec c-pink"><div class="sechead"><span class="secno">4</span><h2>Choose the Answer</h2><span class="secemo"><span class="em">🔘</span></span></div>
+  <p class="secuz">To‘g‘ri javobni aylana ichiga oling.</p></div>
+ <ol class="mcq"><li><p><span class="qn">1</span>Who was Dilnoza with?</p><div class="opts"><span><b>a</b>her cousins</span><span><b>b</b>her best friend</span><span><b>c</b>her grandparents</span></div></li><li><p><span class="qn">2</span>What did Rustam&#x27;s little cousin do?</p><div class="opts"><span><b>a</b>hid under a blanket</span><span><b>b</b>fell asleep</span><span><b>c</b>laughed a lot</span></div></li><li><p><span class="qn">3</span>Where did Lola watch the comedy?</p><div class="opts"><span><b>a</b>at the cinema</span><span><b>b</b>at school</span><span><b>c</b>at her grandparents&#x27; house</span></div></li><li><p><span class="qn">4</span>What was the winner of the month?</p><div class="opts"><span><b>a</b>the comedy</span><span><b>b</b>the horror movie</span><span><b>c</b>the sci-fi movie</span></div></li></ol>
+ <div class="sec c-purple"><div class="sechead"><span class="secno">5</span><h2>Match</h2><span class="secemo"><span class="em">🔗</span></span></div>
+  <p class="secuz">So‘zni rasm bilan chiziq orqali bog‘lang.</p></div>
+ <div class="matchbox"><ul><li><span class="mn">1</span>cinema<i class="dot"></i></li><li><span class="mn">2</span>Mars<i class="dot"></i></li><li><span class="mn">3</span>blanket<i class="dot"></i></li><li><span class="mn">4</span>TV<i class="dot"></i></li><li><span class="mn">5</span>star<i class="dot"></i></li></ul><ul class="r"><li><i class="dot"></i><span class="mp"><span class="em">📺</span></span><span class="ml">a</span></li><li><i class="dot"></i><span class="mp"><span class="em">⭐</span></span><span class="ml">b</span></li><li><i class="dot"></i><span class="mp"><span class="em">🔴</span></span><span class="ml">c</span></li><li><i class="dot"></i><span class="mp"><span class="em">🛌</span></span><span class="ml">d</span></li><li><i class="dot"></i><span class="mp"><span class="em">🎦</span></span><span class="ml">e</span></li></ul></div></div>
+ <footer><span>Read Time! 3 · Teen2Teen 3</span><span class="pno">28</span></footer>
+</section><section class="page yellow "><span class="tab yellow">7</span>
+ <div class="content"><div class="sec c-teal"><div class="sechead"><span class="secno">6</span><h2>Fill the Gaps</h2><span class="secemo"><span class="em">✏️</span></span></div>
+  <p class="secuz">So‘zlar qutisidan foydalanib bo‘sh joylarni to‘ldiring.</p></div>
+ <div class="bank"><span>TV</span><span>ago</span><span>scared</span><span>silly</span><span>awesome</span></div>
+ <ol class="gaps"><li>The special effects were <span class=gapline></span>.</li><li>Rustam&#x27;s little cousin was very <span class=gapline></span>.</li><li>The story was a bit <span class=gapline></span>, but the music was scary.</li><li>Lola watched an old comedy on <span class=gapline></span>.</li><li>Three days <span class=gapline></span> it was the number one movie.</li></ol>
+ <div class="sec c-yellow"><div class="sechead"><span class="secno">7</span><h2>Word Search</h2><span class="secemo"><span class="em">🔍</span></span></div>
+  <p class="secuz">Matndagi 8 ta so‘zni toping va belgilang.</p></div>
+ <div class="wsearch"><table><tr><td>H</td><td>C</td><td>T</td><td>U</td><td>L</td><td>L</td><td>M</td><td>W</td><td>R</td><td>C</td></tr><tr><td>U</td><td>O</td><td>P</td><td>C</td><td>C</td><td>I</td><td>C</td><td>R</td><td>F</td><td>I</td></tr><tr><td>C</td><td>B</td><td>R</td><td>K</td><td>Y</td><td>U</td><td>O</td><td>P</td><td>U</td><td>N</td></tr><tr><td>A</td><td>B</td><td>K</td><td>R</td><td>N</td><td>M</td><td>M</td><td>A</td><td>N</td><td>E</td></tr><tr><td>C</td><td>O</td><td>P</td><td>S</td><td>O</td><td>M</td><td>E</td><td>F</td><td>N</td><td>M</td></tr><tr><td>T</td><td>R</td><td>W</td><td>D</td><td>C</td><td>R</td><td>D</td><td>R</td><td>Y</td><td>A</td></tr><tr><td>O</td><td>I</td><td>B</td><td>G</td><td>K</td><td>A</td><td>Y</td><td>E</td><td>H</td><td>N</td></tr><tr><td>R</td><td>N</td><td>N</td><td>R</td><td>C</td><td>F</td><td>R</td><td>P</td><td>N</td><td>T</td></tr><tr><td>I</td><td>G</td><td>E</td><td>O</td><td>T</td><td>I</td><td>O</td><td>Y</td><td>M</td><td>N</td></tr><tr><td>H</td><td>E</td><td>M</td><td>O</td><td>V</td><td>I</td><td>E</td><td>C</td><td>F</td><td>E</td></tr></table><ul><li><i class="box"></i>comedy</li><li><i class="box"></i>horror</li><li><i class="box"></i>scary</li><li><i class="box"></i>funny</li><li><i class="box"></i>boring</li><li><i class="box"></i>movie</li><li><i class="box"></i>actor</li><li><i class="box"></i>cinema</li></ul></div>
+ <div class="funfact"><span><span class="em">💡</span></span><p><b>Fun fact!</b> The first animated movie with sound and colour was made in 1937!</p></div></div>
+ <footer><span>Read Time! 3 · Teen2Teen 3</span><span class="pno">29</span></footer>
+</section><section class="page yellow "><span class="tab yellow">7</span>
+ <div class="content"><div class="sec c-blue"><div class="sechead"><span class="secno">8</span><h2>About You</h2><span class="secemo"><span class="em">🙋</span></span></div>
+  <p class="secuz">O‘zingiz haqingizda bitta gap yozing.</p></div>
+ <ul class="you"><li><p>1. Where were you last weekend?</p><i class="wline"></i></li><li><p>2. What was the last movie you watched?</p><i class="wline"></i></li><li><p>3. Was it funny, scary or boring?</p><i class="wline"></i></li></ul>
+ <div class="sec c-pink"><div class="sechead"><span class="secno">9</span><h2>Draw & Write</h2><span class="secemo"><span class="em">🎨</span></span></div>
+  <p class="secuz">Rasm chizing va 2 ta gap yozing.</p></div>
+ <div class="drawbox"><p>Draw a poster for your favourite movie. Write two adjectives about it.</p><div class="canvas"></div><i class="wline"></i><i class="wline"></i></div>
+ <div class="rstars"><b>How did I do?</b><span><span class="em">😀</span> Great!</span><span><span class="em">🙂</span> Good</span><span><span class="em">🤔</span> I need practice</span></div></div>
+ <footer><span>Read Time! 3 · Teen2Teen 3</span><span class="pno">30</span></footer>
+</section><section class="page red "><span class="tab red">8</span>
+ <div class="content"><div class="uhead red"><div class="utitle"><small>UNIT 8 · THE BODY AND INJURIES</small><h1>Never Give Up!</h1></div><span class="uemo"><span class="em">🩹</span></span></div>
+ <div class="sec c-green"><div class="sechead"><span class="secno">1</span><h2>Before You Read</h2><span class="secemo"><span class="em">👀</span></span></div>
+  <p class="secuz">Rasmlarga qarang va so‘zlarni o‘qing. Matn nima haqida deb o‘ylaysiz?</p></div>
+ <ul class="wcards six"><li><span class="wemo"><span class="em">🩹</span></span><b>injury</b><small>jarohat</small></li><li><span class="wemo"><span class="em">🦵</span></span><b>knee</b><small>tizza</small></li><li><span class="wemo"><span class="em">🤷</span></span><b>shoulder</b><small>yelka</small></li><li><span class="wemo"><span class="em">🦴</span></span><b>break</b><small>sindirmoq</small></li><li><span class="wemo"><span class="em">🏥</span></span><b>hospital</b><small>shifoxona</small></li><li><span class="wemo"><span class="em">🏆</span></span><b>champion</b><small>chempion</small></li></ul>
+ <p class="predict"><span class="em">🤔</span> Read the title. What do you think happened to these athletes?</p>
+ <div class="sec c-blue"><div class="sechead"><span class="secno">2</span><h2>Read</h2><span class="secemo"><span class="em">📖</span></span></div>
+  <p class="secuz">Matnni 2 marta o‘qing: avval jim, keyin ovoz chiqarib.</p></div>
+ <div class="twin t-bio"><div class="tbar"><span class="dots3"><i></i><i></i><i></i></span><span><span class="em">🏅</span> Biographies</span></div><div class="tbody"><div class="thead"><h3>Two Brave Athletes</h3><span class="tpic"><span class="em">🏅</span><span class="em">🩹</span><span class="em">💪</span></span></div><div class="meta">Sports heroes · Two short life stories</div><div class="ttext"><p>Aisha Rahimova (a gymnast): Aisha started gymnastics when she was five. At fourteen, she was one of the best young gymnasts in the country. Then, one day in training, she fell and hurt her <mark>shoulder</mark> very badly. She stayed in the <mark>hospital</mark> for a week, and she didn&#x27;t train for six months. Every day she did small exercises with her arm. A year later, she won a gold medal!</p><p><b>Diyor Saidov (a runner):</b> Diyor loved running. He ran ten kilometres every morning before school. When he was sixteen, he <mark>broke</mark> his leg and hurt his <mark>knee</mark> in a bike accident. The doctors said, “Maybe you won&#x27;t run again.” But Diyor didn&#x27;t stop. First he walked, then he swam, and then he started to run slowly. Two years later, he became the city <mark>champion</mark>.</p><p>Both athletes say the same thing: “An <mark>injury</mark> is not the end. Never give up!”</p></div></div></div></div>
+ <footer><span>Read Time! 3 · Teen2Teen 3</span><span class="pno">31</span></footer>
+</section><section class="page red "><span class="tab red">8</span>
+ <div class="content"><div class="sec c-orange"><div class="sechead"><span class="secno">3</span><h2>True or False?</h2><span class="secemo"><span class="em">✅</span></span></div>
+  <p class="secuz">To‘g‘ri bo‘lsa T, noto‘g‘ri bo‘lsa F ni belgilang.</p></div>
+ <ul class="tflist"><li><span class="qn">1</span><span class="q">Aisha started gymnastics when she was five.</span><span class="tfb"><i>T</i><i>F</i></span></li><li><span class="qn">2</span><span class="q">Aisha hurt her knee.</span><span class="tfb"><i>T</i><i>F</i></span></li><li><span class="qn">3</span><span class="q">Aisha stayed in the hospital for a month.</span><span class="tfb"><i>T</i><i>F</i></span></li><li><span class="qn">4</span><span class="q">Diyor broke his leg in a bike accident.</span><span class="tfb"><i>T</i><i>F</i></span></li><li><span class="qn">5</span><span class="q">Diyor became the city champion two years later.</span><span class="tfb"><i>T</i><i>F</i></span></li></ul>
+ <div class="sec c-pink"><div class="sechead"><span class="secno">4</span><h2>Choose the Answer</h2><span class="secemo"><span class="em">🔘</span></span></div>
+  <p class="secuz">To‘g‘ri javobni aylana ichiga oling.</p></div>
+ <ol class="mcq"><li><p><span class="qn">1</span>How long didn&#x27;t Aisha train?</p><div class="opts"><span><b>a</b>one week</span><span><b>b</b>six months</span><span><b>c</b>two years</span></div></li><li><p><span class="qn">2</span>What did Aisha win a year later?</p><div class="opts"><span><b>a</b>a gold medal</span><span><b>b</b>a bike</span><span><b>c</b>a silver cup</span></div></li><li><p><span class="qn">3</span>How far did Diyor run every morning?</p><div class="opts"><span><b>a</b>two kilometres</span><span><b>b</b>five kilometres</span><span><b>c</b>ten kilometres</span></div></li><li><p><span class="qn">4</span>What did Diyor do first after the accident?</p><div class="opts"><span><b>a</b>he swam</span><span><b>b</b>he walked</span><span><b>c</b>he ran</span></div></li></ol>
+ <div class="sec c-purple"><div class="sechead"><span class="secno">5</span><h2>Match</h2><span class="secemo"><span class="em">🔗</span></span></div>
+  <p class="secuz">So‘zni rasm bilan chiziq orqali bog‘lang.</p></div>
+ <div class="matchbox"><ul><li><span class="mn">1</span>medal<i class="dot"></i></li><li><span class="mn">2</span>bike<i class="dot"></i></li><li><span class="mn">3</span>leg<i class="dot"></i></li><li><span class="mn">4</span>arm<i class="dot"></i></li><li><span class="mn">5</span>doctor<i class="dot"></i></li></ul><ul class="r"><li><i class="dot"></i><span class="mp"><span class="em">💪</span></span><span class="ml">a</span></li><li><i class="dot"></i><span class="mp"><span class="em">🦵</span></span><span class="ml">b</span></li><li><i class="dot"></i><span class="mp"><span class="em">🚲</span></span><span class="ml">c</span></li><li><i class="dot"></i><span class="mp"><span class="em">🥇</span></span><span class="ml">d</span></li><li><i class="dot"></i><span class="mp"><span class="em">🧑‍⚕️</span></span><span class="ml">e</span></li></ul></div></div>
+ <footer><span>Read Time! 3 · Teen2Teen 3</span><span class="pno">32</span></footer>
+</section><section class="page red "><span class="tab red">8</span>
+ <div class="content"><div class="sec c-teal"><div class="sechead"><span class="secno">6</span><h2>Fill the Gaps</h2><span class="secemo"><span class="em">✏️</span></span></div>
+  <p class="secuz">So‘zlar qutisidan foydalanib bo‘sh joylarni to‘ldiring.</p></div>
+ <div class="bank"><span>swam</span><span>school</span><span>arm</span><span>badly</span><span>end</span></div>
+ <ol class="gaps"><li>Aisha fell and hurt her shoulder very <span class=gapline></span>.</li><li>Every day she did small exercises with her <span class=gapline></span>.</li><li>Diyor ran every morning before <span class=gapline></span>.</li><li>First he walked, then he <span class=gapline></span>.</li><li>“An injury is not the <span class=gapline></span>.”</li></ol>
+ <div class="sec c-yellow"><div class="sechead"><span class="secno">7</span><h2>Word Search</h2><span class="secemo"><span class="em">🔍</span></span></div>
+  <p class="secuz">Matndagi 8 ta so‘zni toping va belgilang.</p></div>
+ <div class="wsearch"><table><tr><td>C</td><td>N</td><td>W</td><td>N</td><td>D</td><td>B</td><td>L</td><td>H</td><td>C</td><td>R</td></tr><tr><td>H</td><td>K</td><td>N</td><td>E</td><td>E</td><td>Y</td><td>S</td><td>G</td><td>U</td><td>E</td></tr><tr><td>U</td><td>W</td><td>C</td><td>T</td><td>B</td><td>R</td><td>G</td><td>E</td><td>U</td><td>P</td></tr><tr><td>R</td><td>U</td><td>P</td><td>K</td><td>T</td><td>M</td><td>E</td><td>D</td><td>A</td><td>L</td></tr><tr><td>T</td><td>A</td><td>M</td><td>O</td><td>E</td><td>F</td><td>L</td><td>W</td><td>D</td><td>T</td></tr><tr><td>F</td><td>L</td><td>R</td><td>B</td><td>R</td><td>O</td><td>K</td><td>E</td><td>M</td><td>Y</td></tr><tr><td>E</td><td>R</td><td>S</td><td>M</td><td>W</td><td>G</td><td>K</td><td>E</td><td>G</td><td>M</td></tr><tr><td>L</td><td>S</td><td>K</td><td>S</td><td>C</td><td>S</td><td>T</td><td>H</td><td>M</td><td>H</td></tr><tr><td>L</td><td>B</td><td>A</td><td>C</td><td>K</td><td>A</td><td>K</td><td>L</td><td>H</td><td>I</td></tr><tr><td>B</td><td>O</td><td>I</td><td>N</td><td>K</td><td>O</td><td>F</td><td>N</td><td>D</td><td>F</td></tr></table><ul><li><i class="box"></i>knee</li><li><i class="box"></i>leg</li><li><i class="box"></i>arm</li><li><i class="box"></i>back</li><li><i class="box"></i>broke</li><li><i class="box"></i>fell</li><li><i class="box"></i>medal</li><li><i class="box"></i>hurt</li></ul></div>
+ <div class="funfact"><span><span class="em">💡</span></span><p><b>Fun fact!</b> Your body has 206 bones. More than half of them are in your hands and feet!</p></div></div>
+ <footer><span>Read Time! 3 · Teen2Teen 3</span><span class="pno">33</span></footer>
+</section><section class="page red "><span class="tab red">8</span>
+ <div class="content"><div class="sec c-blue"><div class="sechead"><span class="secno">8</span><h2>About You</h2><span class="secemo"><span class="em">🙋</span></span></div>
+  <p class="secuz">O‘zingiz haqingizda bitta gap yozing.</p></div>
+ <ul class="you"><li><p>1. Did you ever hurt yourself? What happened?</p><i class="wline"></i></li><li><p>2. What sport do you like best?</p><i class="wline"></i></li><li><p>3. Who is your favourite athlete?</p><i class="wline"></i></li></ul>
+ <div class="sec c-pink"><div class="sechead"><span class="secno">9</span><h2>Draw & Write</h2><span class="secemo"><span class="em">🎨</span></span></div>
+  <p class="secuz">Rasm chizing va 2 ta gap yozing.</p></div>
+ <div class="drawbox"><p>Draw a hero athlete. Write two sentences about his or her life in the past.</p><div class="canvas"></div><i class="wline"></i><i class="wline"></i></div>
+ <div class="rstars"><b>How did I do?</b><span><span class="em">😀</span> Great!</span><span><span class="em">🙂</span> Good</span><span><span class="em">🤔</span> I need practice</span></div></div>
+ <footer><span>Read Time! 3 · Teen2Teen 3</span><span class="pno">34</span></footer>
+</section><section class="page indigo "><span class="tab indigo">9</span>
+ <div class="content"><div class="uhead indigo"><div class="utitle"><small>UNIT 9 · SEVERE WEATHER</small><h1>Storm Alert!</h1></div><span class="uemo"><span class="em">⛈️</span></span></div>
+ <div class="sec c-green"><div class="sechead"><span class="secno">1</span><h2>Before You Read</h2><span class="secemo"><span class="em">👀</span></span></div>
+  <p class="secuz">Rasmlarga qarang va so‘zlarni o‘qing. Matn nima haqida deb o‘ylaysiz?</p></div>
+ <ul class="wcards six"><li><span class="wemo"><span class="em">⛈️</span></span><b>storm</b><small>bo‘ron</small></li><li><span class="wemo"><span class="em">⚡</span></span><b>lightning</b><small>chaqmoq</small></li><li><span class="wemo"><span class="em">🌊</span></span><b>flood</b><small>suv toshqini</small></li><li><span class="wemo"><span class="em">🔦</span></span><b>supplies</b><small>zarur narsalar</small></li><li><span class="wemo"><span class="em">🏠</span></span><b>shelter</b><small>panoh</small></li><li><span class="wemo"><span class="em">🔦</span></span><b>flashlight</b><small>fonar</small></li></ul>
+ <p class="predict"><span class="em">🤔</span> What should you do before a big storm?</p>
+ <div class="sec c-blue"><div class="sechead"><span class="secno">2</span><h2>Read</h2><span class="secemo"><span class="em">📖</span></span></div>
+  <p class="secuz">Matnni 2 marta o‘qing: avval jim, keyin ovoz chiqarib.</p></div>
+ <div class="twin t-website"><div class="tbar"><span class="dots3"><i></i><i></i><i></i></span><span><span class="em">🌐</span> Website</span></div><div class="tbody"><div class="thead"><h3>Be Ready for Severe Weather</h3><span class="tpic"><span class="em">🌪️</span><span class="em">⚡</span><span class="em">🔦</span></span></div><div class="meta">www.weather-safe-kids.org · Questions and answers</div><div class="ttext"><p>Question: Did you hear about the big <mark>storm</mark> in our city last week?</p><p>Answer: Yes! There were strong winds, heavy rain and a lot of <mark>lightning</mark>. In some streets there was a <mark>flood</mark>. Some trees fell, and many homes didn&#x27;t have electricity for a day.</p><p>Question: What did people do?</p><p>Answer: Smart families watched the weather report and were ready. They bought <mark>supplies</mark>: water, food, batteries and a <mark>flashlight</mark>. They closed the windows and stayed inside.</p><p>Question: What should you do in a thunderstorm?</p><p>Answer: Stay inside and take <mark>shelter</mark>. Don&#x27;t stand under a tree. Don&#x27;t swim. Don&#x27;t use the computer if it is plugged in.</p><p>Question: What about a flood?</p><p>Answer: Go to a high place. Never walk or ride a bike in flood water — it is very dangerous. If the police tell you to evacuate, leave quickly with your family.</p><p>Remember: the best way to stay safe is to be ready!</p></div></div></div></div>
+ <footer><span>Read Time! 3 · Teen2Teen 3</span><span class="pno">35</span></footer>
+</section><section class="page indigo "><span class="tab indigo">9</span>
+ <div class="content"><div class="sec c-orange"><div class="sechead"><span class="secno">3</span><h2>True or False?</h2><span class="secemo"><span class="em">✅</span></span></div>
+  <p class="secuz">To‘g‘ri bo‘lsa T, noto‘g‘ri bo‘lsa F ni belgilang.</p></div>
+ <ul class="tflist"><li><span class="qn">1</span><span class="q">The storm was last week.</span><span class="tfb"><i>T</i><i>F</i></span></li><li><span class="qn">2</span><span class="q">There was a lot of snow.</span><span class="tfb"><i>T</i><i>F</i></span></li><li><span class="qn">3</span><span class="q">Some homes didn&#x27;t have electricity for a day.</span><span class="tfb"><i>T</i><i>F</i></span></li><li><span class="qn">4</span><span class="q">It&#x27;s OK to stand under a tree in a thunderstorm.</span><span class="tfb"><i>T</i><i>F</i></span></li><li><span class="qn">5</span><span class="q">You should go to a high place in a flood.</span><span class="tfb"><i>T</i><i>F</i></span></li></ul>
+ <div class="sec c-pink"><div class="sechead"><span class="secno">4</span><h2>Choose the Answer</h2><span class="secemo"><span class="em">🔘</span></span></div>
+  <p class="secuz">To‘g‘ri javobni aylana ichiga oling.</p></div>
+ <ol class="mcq"><li><p><span class="qn">1</span>What did smart families do?</p><div class="opts"><span><b>a</b>went swimming</span><span><b>b</b>watched the weather report</span><span><b>c</b>opened the windows</span></div></li><li><p><span class="qn">2</span>Which is NOT on the supplies list?</p><div class="opts"><span><b>a</b>batteries</span><span><b>b</b>a flashlight</span><span><b>c</b>a kite</span></div></li><li><p><span class="qn">3</span>What should you do if the police tell you to evacuate?</p><div class="opts"><span><b>a</b>stay inside</span><span><b>b</b>leave quickly</span><span><b>c</b>call a friend</span></div></li><li><p><span class="qn">4</span>What is the best way to stay safe?</p><div class="opts"><span><b>a</b>to be ready</span><span><b>b</b>to go outside</span><span><b>c</b>to sleep</span></div></li></ol>
+ <div class="sec c-purple"><div class="sechead"><span class="secno">5</span><h2>Match</h2><span class="secemo"><span class="em">🔗</span></span></div>
+  <p class="secuz">So‘zni rasm bilan chiziq orqali bog‘lang.</p></div>
+ <div class="matchbox"><ul><li><span class="mn">1</span>rain<i class="dot"></i></li><li><span class="mn">2</span>tree<i class="dot"></i></li><li><span class="mn">3</span>battery<i class="dot"></i></li><li><span class="mn">4</span>police<i class="dot"></i></li><li><span class="mn">5</span>water<i class="dot"></i></li></ul><ul class="r"><li><i class="dot"></i><span class="mp"><span class="em">🌧️</span></span><span class="ml">a</span></li><li><i class="dot"></i><span class="mp"><span class="em">🔋</span></span><span class="ml">b</span></li><li><i class="dot"></i><span class="mp"><span class="em">🌳</span></span><span class="ml">c</span></li><li><i class="dot"></i><span class="mp"><span class="em">💧</span></span><span class="ml">d</span></li><li><i class="dot"></i><span class="mp"><span class="em">👮</span></span><span class="ml">e</span></li></ul></div></div>
+ <footer><span>Read Time! 3 · Teen2Teen 3</span><span class="pno">36</span></footer>
+</section><section class="page indigo "><span class="tab indigo">9</span>
+ <div class="content"><div class="sec c-teal"><div class="sechead"><span class="secno">6</span><h2>Fill the Gaps</h2><span class="secemo"><span class="em">✏️</span></span></div>
+  <p class="secuz">So‘zlar qutisidan foydalanib bo‘sh joylarni to‘ldiring.</p></div>
+ <div class="bank"><span>flood</span><span>inside</span><span>trees</span><span>dangerous</span><span>tree</span></div>
+ <ol class="gaps"><li>In some streets there was a <span class=gapline></span>.</li><li>Some <span class=gapline></span> fell.</li><li>They closed the windows and stayed <span class=gapline></span>.</li><li>Don&#x27;t stand under a <span class=gapline></span>.</li><li>Flood water is very <span class=gapline></span>.</li></ol>
+ <div class="sec c-yellow"><div class="sechead"><span class="secno">7</span><h2>Word Search</h2><span class="secemo"><span class="em">🔍</span></span></div>
+  <p class="secuz">Matndagi 8 ta so‘zni toping va belgilang.</p></div>
+ <div class="wsearch"><table><tr><td>G</td><td>A</td><td>F</td><td>O</td><td>B</td><td>N</td><td>W</td><td>R</td><td>E</td><td>A</td></tr><tr><td>H</td><td>O</td><td>S</td><td>L</td><td>D</td><td>W</td><td>A</td><td>I</td><td>D</td><td>U</td></tr><tr><td>G</td><td>G</td><td>T</td><td>L</td><td>O</td><td>A</td><td>C</td><td>E</td><td>N</td><td>T</td></tr><tr><td>A</td><td>S</td><td>O</td><td>C</td><td>U</td><td>O</td><td>T</td><td>R</td><td>T</td><td>D</td></tr><tr><td>G</td><td>O</td><td>R</td><td>C</td><td>N</td><td>P</td><td>D</td><td>R</td><td>G</td><td>Y</td></tr><tr><td>W</td><td>C</td><td>M</td><td>U</td><td>E</td><td>O</td><td>F</td><td>W</td><td>E</td><td>B</td></tr><tr><td>S</td><td>A</td><td>B</td><td>I</td><td>T</td><td>L</td><td>W</td><td>E</td><td>I</td><td>E</td></tr><tr><td>A</td><td>U</td><td>T</td><td>B</td><td>D</td><td>I</td><td>N</td><td>H</td><td>F</td><td>W</td></tr><tr><td>F</td><td>S</td><td>B</td><td>E</td><td>M</td><td>C</td><td>R</td><td>A</td><td>I</td><td>N</td></tr><tr><td>E</td><td>S</td><td>U</td><td>U</td><td>R</td><td>E</td><td>C</td><td>M</td><td>D</td><td>U</td></tr></table><ul><li><i class="box"></i>storm</li><li><i class="box"></i>rain</li><li><i class="box"></i>wind</li><li><i class="box"></i>flood</li><li><i class="box"></i>tree</li><li><i class="box"></i>safe</li><li><i class="box"></i>water</li><li><i class="box"></i>police</li></ul></div>
+ <div class="funfact"><span><span class="em">💡</span></span><p><b>Fun fact!</b> Lightning is hotter than the surface of the Sun!</p></div></div>
+ <footer><span>Read Time! 3 · Teen2Teen 3</span><span class="pno">37</span></footer>
+</section><section class="page indigo "><span class="tab indigo">9</span>
+ <div class="content"><div class="sec c-blue"><div class="sechead"><span class="secno">8</span><h2>About You</h2><span class="secemo"><span class="em">🙋</span></span></div>
+  <p class="secuz">O‘zingiz haqingizda bitta gap yozing.</p></div>
+ <ul class="you"><li><p>1. Was there ever a big storm in your town?</p><i class="wline"></i></li><li><p>2. What did you do during the storm?</p><i class="wline"></i></li><li><p>3. What supplies does your family have at home?</p><i class="wline"></i></li></ul>
+ <div class="sec c-pink"><div class="sechead"><span class="secno">9</span><h2>Draw & Write</h2><span class="secemo"><span class="em">🎨</span></span></div>
+  <p class="secuz">Rasm chizing va 2 ta gap yozing.</p></div>
+ <div class="drawbox"><p>Draw a safety poster for a storm. Write three rules.</p><div class="canvas"></div><i class="wline"></i><i class="wline"></i></div>
+ <div class="rstars"><b>How did I do?</b><span><span class="em">😀</span> Great!</span><span><span class="em">🙂</span> Good</span><span><span class="em">🤔</span> I need practice</span></div></div>
+ <footer><span>Read Time! 3 · Teen2Teen 3</span><span class="pno">38</span></footer>
+</section><section class="page lime "><span class="tab lime">10</span>
+ <div class="content"><div class="uhead lime"><div class="utitle"><small>UNIT 10 · STAYING SAFE</small><h1>Safe Streets</h1></div><span class="uemo"><span class="em">🦺</span></span></div>
+ <div class="sec c-green"><div class="sechead"><span class="secno">1</span><h2>Before You Read</h2><span class="secemo"><span class="em">👀</span></span></div>
+  <p class="secuz">Rasmlarga qarang va so‘zlarni o‘qing. Matn nima haqida deb o‘ylaysiz?</p></div>
+ <ul class="wcards six"><li><span class="wemo"><span class="em">🚗</span></span><b>seat belt</b><small>xavfsizlik kamari</small></li><li><span class="wemo"><span class="em">⛑️</span></span><b>helmet</b><small>dubulg‘a</small></li><li><span class="wemo"><span class="em">🚸</span></span><b>crosswalk</b><small>piyodalar yo‘lagi</small></li><li><span class="wemo"><span class="em">📋</span></span><b>rules</b><small>qoidalar</small></li><li><span class="wemo"><span class="em">💥</span></span><b>accident</b><small>baxtsiz hodisa</small></li><li><span class="wemo"><span class="em">⚠️</span></span><b>careful</b><small>ehtiyotkor</small></li></ul>
+ <p class="predict"><span class="em">🤔</span> What safety rules do you follow every day?</p>
+ <div class="sec c-blue"><div class="sechead"><span class="secno">2</span><h2>Read</h2><span class="secemo"><span class="em">📖</span></span></div>
+  <p class="secuz">Matnni 2 marta o‘qing: avval jim, keyin ovoz chiqarib.</p></div>
+ <div class="twin t-essay"><div class="tbar"><span class="dots3"><i></i><i></i><i></i></span><span><span class="em">📝</span> Essay</span></div><div class="tbody"><div class="thead"><h3>Why Safety Rules Are Important</h3><span class="tpic"><span class="em">🚦</span><span class="em">🚲</span><span class="em">⛑️</span></span></div><div class="meta">An essay by Shohruh, Class 7B</div><div class="ttext"><p>Some people think safety <mark>rules</mark> are boring. I don&#x27;t agree. I learned that rules are important when I had an <mark>accident</mark> last year.</p><p>It was a sunny afternoon. I was riding my bike home from school. I was going fast, and I was listening to music. I wasn&#x27;t wearing a <mark>helmet</mark>. Suddenly a car came out of a garage. I fell off my bike and hit my head. Luckily, it wasn&#x27;t serious.</p><p>While I was sitting on the ground, a police officer came. “Were you looking at the street?” she asked. “No, I wasn&#x27;t,” I said. I felt really stupid.</p><p>Now I always wear a helmet. In the car, I wear my <mark>seat belt</mark>. When I cross the street, I use the <mark>crosswalk</mark> and look both ways. At the lake, I wear a life vest.</p><p>Accidents happen very fast. Please be <mark>careful</mark> and follow the rules. They can save your life!</p></div></div></div></div>
+ <footer><span>Read Time! 3 · Teen2Teen 3</span><span class="pno">39</span></footer>
+</section><section class="page lime "><span class="tab lime">10</span>
+ <div class="content"><div class="sec c-orange"><div class="sechead"><span class="secno">3</span><h2>True or False?</h2><span class="secemo"><span class="em">✅</span></span></div>
+  <p class="secuz">To‘g‘ri bo‘lsa T, noto‘g‘ri bo‘lsa F ni belgilang.</p></div>
+ <ul class="tflist"><li><span class="qn">1</span><span class="q">Shohruh thinks safety rules are boring.</span><span class="tfb"><i>T</i><i>F</i></span></li><li><span class="qn">2</span><span class="q">The accident happened on a rainy morning.</span><span class="tfb"><i>T</i><i>F</i></span></li><li><span class="qn">3</span><span class="q">Shohruh was listening to music.</span><span class="tfb"><i>T</i><i>F</i></span></li><li><span class="qn">4</span><span class="q">He was wearing a helmet.</span><span class="tfb"><i>T</i><i>F</i></span></li><li><span class="qn">5</span><span class="q">Now he wears a life vest at the lake.</span><span class="tfb"><i>T</i><i>F</i></span></li></ul>
+ <div class="sec c-pink"><div class="sechead"><span class="secno">4</span><h2>Choose the Answer</h2><span class="secemo"><span class="em">🔘</span></span></div>
+  <p class="secuz">To‘g‘ri javobni aylana ichiga oling.</p></div>
+ <ol class="mcq"><li><p><span class="qn">1</span>Where was Shohruh going?</p><div class="opts"><span><b>a</b>to school</span><span><b>b</b>home from school</span><span><b>c</b>to the lake</span></div></li><li><p><span class="qn">2</span>Where did the car come from?</p><div class="opts"><span><b>a</b>a garage</span><span><b>b</b>a school</span><span><b>c</b>a park</span></div></li><li><p><span class="qn">3</span>Who came while he was sitting on the ground?</p><div class="opts"><span><b>a</b>his dad</span><span><b>b</b>a teacher</span><span><b>c</b>a police officer</span></div></li><li><p><span class="qn">4</span>What does Shohruh do when he crosses the street?</p><div class="opts"><span><b>a</b>runs fast</span><span><b>b</b>uses the crosswalk</span><span><b>c</b>listens to music</span></div></li></ol>
+ <div class="sec c-purple"><div class="sechead"><span class="secno">5</span><h2>Match</h2><span class="secemo"><span class="em">🔗</span></span></div>
+  <p class="secuz">So‘zni rasm bilan chiziq orqali bog‘lang.</p></div>
+ <div class="matchbox"><ul><li><span class="mn">1</span>bike<i class="dot"></i></li><li><span class="mn">2</span>car<i class="dot"></i></li><li><span class="mn">3</span>music<i class="dot"></i></li><li><span class="mn">4</span>police officer<i class="dot"></i></li><li><span class="mn">5</span>traffic light<i class="dot"></i></li></ul><ul class="r"><li><i class="dot"></i><span class="mp"><span class="em">🚦</span></span><span class="ml">a</span></li><li><i class="dot"></i><span class="mp"><span class="em">🚗</span></span><span class="ml">b</span></li><li><i class="dot"></i><span class="mp"><span class="em">👮‍♀️</span></span><span class="ml">c</span></li><li><i class="dot"></i><span class="mp"><span class="em">🎧</span></span><span class="ml">d</span></li><li><i class="dot"></i><span class="mp"><span class="em">🚲</span></span><span class="ml">e</span></li></ul></div></div>
+ <footer><span>Read Time! 3 · Teen2Teen 3</span><span class="pno">40</span></footer>
+</section><section class="page lime "><span class="tab lime">10</span>
+ <div class="content"><div class="sec c-teal"><div class="sechead"><span class="secno">6</span><h2>Fill the Gaps</h2><span class="secemo"><span class="em">✏️</span></span></div>
+  <p class="secuz">So‘zlar qutisidan foydalanib bo‘sh joylarni to‘ldiring.</p></div>
+ <div class="bank"><span>life</span><span>head</span><span>ways</span><span>serious</span><span>bike</span></div>
+ <ol class="gaps"><li>I was riding my <span class=gapline></span> home from school.</li><li>I fell off my bike and hit my <span class=gapline></span>.</li><li>Luckily, it wasn&#x27;t <span class=gapline></span>.</li><li>When I cross the street, I look both <span class=gapline></span>.</li><li>Rules can save your <span class=gapline></span>!</li></ol>
+ <div class="sec c-yellow"><div class="sechead"><span class="secno">7</span><h2>Word Search</h2><span class="secemo"><span class="em">🔍</span></span></div>
+  <p class="secuz">Matndagi 8 ta so‘zni toping va belgilang.</p></div>
+ <div class="wsearch"><table><tr><td>P</td><td>F</td><td>K</td><td>C</td><td>M</td><td>E</td><td>P</td><td>H</td><td>P</td><td>W</td></tr><tr><td>N</td><td>B</td><td>U</td><td>A</td><td>A</td><td>H</td><td>E</td><td>G</td><td>K</td><td>T</td></tr><tr><td>S</td><td>M</td><td>H</td><td>B</td><td>L</td><td>R</td><td>T</td><td>P</td><td>O</td><td>R</td></tr><tr><td>C</td><td>A</td><td>Y</td><td>U</td><td>I</td><td>L</td><td>E</td><td>S</td><td>F</td><td>H</td></tr><tr><td>H</td><td>O</td><td>F</td><td>H</td><td>C</td><td>K</td><td>B</td><td>F</td><td>B</td><td>R</td></tr><tr><td>E</td><td>K</td><td>R</td><td>E</td><td>A</td><td>W</td><td>E</td><td>C</td><td>U</td><td>T</td></tr><tr><td>L</td><td>C</td><td>U</td><td>E</td><td>R</td><td>N</td><td>U</td><td>M</td><td>W</td><td>L</td></tr><tr><td>M</td><td>E</td><td>L</td><td>S</td><td>T</td><td>R</td><td>E</td><td>E</td><td>T</td><td>D</td></tr><tr><td>E</td><td>D</td><td>E</td><td>B</td><td>E</td><td>L</td><td>T</td><td>P</td><td>F</td><td>G</td></tr><tr><td>T</td><td>M</td><td>S</td><td>O</td><td>O</td><td>P</td><td>H</td><td>I</td><td>E</td><td>W</td></tr></table><ul><li><i class="box"></i>helmet</li><li><i class="box"></i>belt</li><li><i class="box"></i>rules</li><li><i class="box"></i>safe</li><li><i class="box"></i>bike</li><li><i class="box"></i>car</li><li><i class="box"></i>street</li><li><i class="box"></i>careful</li></ul></div>
+ <div class="funfact"><span><span class="em">💡</span></span><p><b>Fun fact!</b> A bike helmet can make a serious head injury about 70% less likely!</p></div></div>
+ <footer><span>Read Time! 3 · Teen2Teen 3</span><span class="pno">41</span></footer>
+</section><section class="page lime "><span class="tab lime">10</span>
+ <div class="content"><div class="sec c-blue"><div class="sechead"><span class="secno">8</span><h2>About You</h2><span class="secemo"><span class="em">🙋</span></span></div>
+  <p class="secuz">O‘zingiz haqingizda bitta gap yozing.</p></div>
+ <ul class="you"><li><p>1. What do you wear when you ride a bike?</p><i class="wline"></i></li><li><p>2. What were you doing at 5 o&#x27;clock yesterday?</p><i class="wline"></i></li><li><p>3. What safety rule is the most important for you?</p><i class="wline"></i></li></ul>
+ <div class="sec c-pink"><div class="sechead"><span class="secno">9</span><h2>Draw & Write</h2><span class="secemo"><span class="em">🎨</span></span></div>
+  <p class="secuz">Rasm chizing va 2 ta gap yozing.</p></div>
+ <div class="drawbox"><p>Draw a picture of a safe street. Write two safety rules.</p><div class="canvas"></div><i class="wline"></i><i class="wline"></i></div>
+ <div class="rstars"><b>How did I do?</b><span><span class="em">😀</span> Great!</span><span><span class="em">🙂</span> Good</span><span><span class="em">🤔</span> I need practice</span></div></div>
+ <footer><span>Read Time! 3 · Teen2Teen 3</span><span class="pno">42</span></footer>
+</section><section class="page sky "><span class="tab sky">11</span>
+ <div class="content"><div class="uhead sky"><div class="utitle"><small>UNIT 11 · MUSIC TASTES</small><h1>Live on Music TV!</h1></div><span class="uemo"><span class="em">🎧</span></span></div>
+ <div class="sec c-green"><div class="sechead"><span class="secno">1</span><h2>Before You Read</h2><span class="secemo"><span class="em">👀</span></span></div>
+  <p class="secuz">Rasmlarga qarang va so‘zlarni o‘qing. Matn nima haqida deb o‘ylaysiz?</p></div>
+ <ul class="wcards six"><li><span class="wemo"><span class="em">🎸</span></span><b>band</b><small>guruh (musiqa)</small></li><li><span class="wemo"><span class="em">🎤</span></span><b>concert</b><small>konsert</small></li><li><span class="wemo"><span class="em">⭐</span></span><b>fan</b><small>muxlis</small></li><li><span class="wemo"><span class="em">🎻</span></span><b>classical</b><small>mumtoz</small></li><li><span class="wemo"><span class="em">🪘</span></span><b>traditional</b><small>an’anaviy</small></li><li><span class="wemo"><span class="em">🎭</span></span><b>stage</b><small>sahna</small></li></ul>
+ <p class="predict"><span class="em">🤔</span> Who do you think the TV show is talking to?</p>
+ <div class="sec c-blue"><div class="sechead"><span class="secno">2</span><h2>Read</h2><span class="secemo"><span class="em">📖</span></span></div>
+  <p class="secuz">Matnni 2 marta o‘qing: avval jim, keyin ovoz chiqarib.</p></div>
+ <div class="twin t-interview"><div class="tbar"><span class="dots3"><i></i><i></i><i></i></span><span><span class="em">🎤</span> Interview</span></div><div class="tbody"><div class="thead"><h3>Teen Music Live — Tonight&#x27;s Guests</h3><span class="tpic"><span class="em">📺</span><span class="em">🎸</span><span class="em">🎻</span></span></div><div class="meta">A live TV interview · Channel 5</div><div class="ttext"><p><b>Host:</b> Good evening! Tonight&#x27;s guests are the twins Kamron and Shirin. They play in a young <mark>band</mark> called Silk Road Sound. Welcome!</p><p><b>Shirin:</b> Thanks! We&#x27;re very happy to be here.</p><p><b>Host:</b> You two are very different, right?</p><p><b>Kamron:</b> Yes! I&#x27;m really into rock music. I play the electric guitar. Shirin is crazy about <mark>classical</mark> music.</p><p><b>Shirin:</b> That&#x27;s right. I play the violin. But we both love <mark>traditional</mark> Uzbek music, so our band mixes all three!</p><p><b>Host:</b> Where were you going when you had the idea for the band?</p><p><b>Kamron:</b> We were driving to our grandma&#x27;s village. Grandpa was playing the doira, and Shirin was playing her violin in the car!</p><p><b>Host:</b> Weren&#x27;t you scared at your first <mark>concert</mark>?</p><p><b>Shirin:</b> Yes! My hands were shaking on the <mark>stage</mark>. But the audience was great.</p><p><b>Host:</b> Is there any music you can&#x27;t stand?</p><p><b>Kamron:</b> I&#x27;m not a real jazz <mark>fan</mark>. Sorry, jazz lovers!</p></div></div></div></div>
+ <footer><span>Read Time! 3 · Teen2Teen 3</span><span class="pno">43</span></footer>
+</section><section class="page sky "><span class="tab sky">11</span>
+ <div class="content"><div class="sec c-orange"><div class="sechead"><span class="secno">3</span><h2>True or False?</h2><span class="secemo"><span class="em">✅</span></span></div>
+  <p class="secuz">To‘g‘ri bo‘lsa T, noto‘g‘ri bo‘lsa F ni belgilang.</p></div>
+ <ul class="tflist"><li><span class="qn">1</span><span class="q">Kamron and Shirin are twins.</span><span class="tfb"><i>T</i><i>F</i></span></li><li><span class="qn">2</span><span class="q">Kamron plays the violin.</span><span class="tfb"><i>T</i><i>F</i></span></li><li><span class="qn">3</span><span class="q">Their band mixes rock, classical and traditional music.</span><span class="tfb"><i>T</i><i>F</i></span></li><li><span class="qn">4</span><span class="q">They had the idea at school.</span><span class="tfb"><i>T</i><i>F</i></span></li><li><span class="qn">5</span><span class="q">Kamron is a big jazz fan.</span><span class="tfb"><i>T</i><i>F</i></span></li></ul>
+ <div class="sec c-pink"><div class="sechead"><span class="secno">4</span><h2>Choose the Answer</h2><span class="secemo"><span class="em">🔘</span></span></div>
+  <p class="secuz">To‘g‘ri javobni aylana ichiga oling.</p></div>
+ <ol class="mcq"><li><p><span class="qn">1</span>What is the name of their band?</p><div class="opts"><span><b>a</b>Silk Road Sound</span><span><b>b</b>Rock Twins</span><span><b>c</b>Grandma&#x27;s Band</span></div></li><li><p><span class="qn">2</span>Where were they going when they had the idea?</p><div class="opts"><span><b>a</b>to a concert</span><span><b>b</b>to their grandma&#x27;s village</span><span><b>c</b>to school</span></div></li><li><p><span class="qn">3</span>What was Grandpa playing?</p><div class="opts"><span><b>a</b>the guitar</span><span><b>b</b>the piano</span><span><b>c</b>the doira</span></div></li><li><p><span class="qn">4</span>How did Shirin feel at the first concert?</p><div class="opts"><span><b>a</b>bored</span><span><b>b</b>scared</span><span><b>c</b>angry</span></div></li></ol>
+ <div class="sec c-purple"><div class="sechead"><span class="secno">5</span><h2>Match</h2><span class="secemo"><span class="em">🔗</span></span></div>
+  <p class="secuz">So‘zni rasm bilan chiziq orqali bog‘lang.</p></div>
+ <div class="matchbox"><ul><li><span class="mn">1</span>guitar<i class="dot"></i></li><li><span class="mn">2</span>violin<i class="dot"></i></li><li><span class="mn">3</span>car<i class="dot"></i></li><li><span class="mn">4</span>TV<i class="dot"></i></li><li><span class="mn">5</span>drum<i class="dot"></i></li></ul><ul class="r"><li><i class="dot"></i><span class="mp"><span class="em">🎻</span></span><span class="ml">a</span></li><li><i class="dot"></i><span class="mp"><span class="em">📺</span></span><span class="ml">b</span></li><li><i class="dot"></i><span class="mp"><span class="em">🎸</span></span><span class="ml">c</span></li><li><i class="dot"></i><span class="mp"><span class="em">🥁</span></span><span class="ml">d</span></li><li><i class="dot"></i><span class="mp"><span class="em">🚗</span></span><span class="ml">e</span></li></ul></div></div>
+ <footer><span>Read Time! 3 · Teen2Teen 3</span><span class="pno">44</span></footer>
+</section><section class="page sky "><span class="tab sky">11</span>
+ <div class="content"><div class="sec c-teal"><div class="sechead"><span class="secno">6</span><h2>Fill the Gaps</h2><span class="secemo"><span class="em">✏️</span></span></div>
+  <p class="secuz">So‘zlar qutisidan foydalanib bo‘sh joylarni to‘ldiring.</p></div>
+ <div class="bank"><span>violin</span><span>shaking</span><span>guitar</span><span>audience</span><span>village</span></div>
+ <ol class="gaps"><li>Kamron plays the electric <span class=gapline></span>.</li><li>Shirin plays the <span class=gapline></span>.</li><li>They were driving to their grandma&#x27;s <span class=gapline></span>.</li><li>Shirin&#x27;s hands were <span class=gapline></span> on the stage.</li><li>The <span class=gapline></span> was great.</li></ol>
+ <div class="sec c-yellow"><div class="sechead"><span class="secno">7</span><h2>Word Search</h2><span class="secemo"><span class="em">🔍</span></span></div>
+  <p class="secuz">Matndagi 8 ta so‘zni toping va belgilang.</p></div>
+ <div class="wsearch"><table><tr><td>P</td><td>B</td><td>A</td><td>N</td><td>D</td><td>L</td><td>P</td><td>U</td><td>G</td><td>S</td></tr><tr><td>H</td><td>R</td><td>Y</td><td>M</td><td>U</td><td>S</td><td>I</td><td>C</td><td>K</td><td>R</td></tr><tr><td>A</td><td>O</td><td>C</td><td>P</td><td>S</td><td>T</td><td>A</td><td>G</td><td>E</td><td>Y</td></tr><tr><td>I</td><td>C</td><td>O</td><td>T</td><td>C</td><td>I</td><td>L</td><td>H</td><td>S</td><td>K</td></tr><tr><td>A</td><td>K</td><td>C</td><td>U</td><td>D</td><td>N</td><td>D</td><td>G</td><td>K</td><td>V</td></tr><tr><td>N</td><td>C</td><td>A</td><td>A</td><td>G</td><td>G</td><td>B</td><td>U</td><td>R</td><td>I</td></tr><tr><td>N</td><td>N</td><td>O</td><td>C</td><td>U</td><td>Y</td><td>G</td><td>I</td><td>I</td><td>O</td></tr><tr><td>L</td><td>C</td><td>K</td><td>L</td><td>A</td><td>O</td><td>D</td><td>T</td><td>E</td><td>L</td></tr><tr><td>J</td><td>A</td><td>Z</td><td>Z</td><td>H</td><td>D</td><td>A</td><td>A</td><td>B</td><td>I</td></tr><tr><td>F</td><td>A</td><td>N</td><td>P</td><td>R</td><td>F</td><td>T</td><td>R</td><td>G</td><td>N</td></tr></table><ul><li><i class="box"></i>rock</li><li><i class="box"></i>jazz</li><li><i class="box"></i>band</li><li><i class="box"></i>fan</li><li><i class="box"></i>guitar</li><li><i class="box"></i>violin</li><li><i class="box"></i>stage</li><li><i class="box"></i>music</li></ul></div>
+ <div class="funfact"><span><span class="em">💡</span></span><p><b>Fun fact!</b> The doira is a traditional Uzbek frame drum. It&#x27;s more than 1,000 years old!</p></div></div>
+ <footer><span>Read Time! 3 · Teen2Teen 3</span><span class="pno">45</span></footer>
+</section><section class="page sky "><span class="tab sky">11</span>
+ <div class="content"><div class="sec c-blue"><div class="sechead"><span class="secno">8</span><h2>About You</h2><span class="secemo"><span class="em">🙋</span></span></div>
+  <p class="secuz">O‘zingiz haqingizda bitta gap yozing.</p></div>
+ <ul class="you"><li><p>1. What kind of music are you into?</p><i class="wline"></i></li><li><p>2. Is there any music you can&#x27;t stand?</p><i class="wline"></i></li><li><p>3. What were you listening to yesterday?</p><i class="wline"></i></li></ul>
+ <div class="sec c-pink"><div class="sechead"><span class="secno">9</span><h2>Draw & Write</h2><span class="secemo"><span class="em">🎨</span></span></div>
+  <p class="secuz">Rasm chizing va 2 ta gap yozing.</p></div>
+ <div class="drawbox"><p>Draw a poster for a concert. Write the band name and the kind of music.</p><div class="canvas"></div><i class="wline"></i><i class="wline"></i></div>
+ <div class="rstars"><b>How did I do?</b><span><span class="em">😀</span> Great!</span><span><span class="em">🙂</span> Good</span><span><span class="em">🤔</span> I need practice</span></div></div>
+ <footer><span>Read Time! 3 · Teen2Teen 3</span><span class="pno">46</span></footer>
+</section><section class="page rose "><span class="tab rose">12</span>
+ <div class="content"><div class="uhead rose"><div class="utitle"><small>UNIT 12 · ART</small><h1>The Wall Artist</h1></div><span class="uemo"><span class="em">🎨</span></span></div>
+ <div class="sec c-green"><div class="sechead"><span class="secno">1</span><h2>Before You Read</h2><span class="secemo"><span class="em">👀</span></span></div>
+  <p class="secuz">Rasmlarga qarang va so‘zlarni o‘qing. Matn nima haqida deb o‘ylaysiz?</p></div>
+ <ul class="wcards six"><li><span class="wemo"><span class="em">🧑‍🎨</span></span><b>artist</b><small>rassom</small></li><li><span class="wemo"><span class="em">🖼️</span></span><b>painting</b><small>rangli rasm</small></li><li><span class="wemo"><span class="em">🧱</span></span><b>wall</b><small>devor</small></li><li><span class="wemo"><span class="em">📷</span></span><b>photo</b><small>fotosurat</small></li><li><span class="wemo"><span class="em">🏛️</span></span><b>museum</b><small>muzey</small></li><li><span class="wemo"><span class="em">🏅</span></span><b>talented</b><small>iste’dodli</small></li></ul>
+ <p class="predict"><span class="em">🤔</span> Can art be on a wall in the street? What do you think?</p>
+ <div class="sec c-blue"><div class="sechead"><span class="secno">2</span><h2>Read</h2><span class="secemo"><span class="em">📖</span></span></div>
+  <p class="secuz">Matnni 2 marta o‘qing: avval jim, keyin ovoz chiqarib.</p></div>
+ <div class="twin t-profile"><div class="tbar"><span class="dots3"><i></i><i></i><i></i></span><span><span class="em">🧑‍🎨</span> Artist profile</span></div><div class="tbody"><div class="thead"><h3>Meet Nilufar, the Street Painter</h3><span class="tpic"><span class="em">🎨</span><span class="em">🧱</span><span class="em">🌸</span></span></div><div class="meta">Young Artists · Profile no. 12</div><div class="ttext"><p>Nilufar is a 25-year-old <mark>artist</mark> from Namangan. Her <mark>paintings</mark> aren&#x27;t in a <mark>museum</mark>. They&#x27;re on the <mark>walls</mark> of schools, hospitals and parks!</p><p>When she was a child, Nilufar drew on everything. “My school books weren&#x27;t mine anymore — they were my art books!” she laughs. Her teacher saw her drawings and said, “You&#x27;re very <mark>talented</mark>!”</p><p>Now Nilufar paints big, colourful pictures of flowers, birds and happy children. Last year she painted a wall at a children&#x27;s hospital. “The children chose the colours,” she says. “So the painting is theirs, not mine.”</p><p>People often ask her, “Whose idea was it to paint the walls?” She says, “It was my grandmother&#x27;s. She said our city needed more colour.”</p><p>Nilufar also takes <mark>photos</mark> of every wall and shares them online. Her next project? A collage of 100 children&#x27;s drawings at the train station.</p></div></div></div></div>
+ <footer><span>Read Time! 3 · Teen2Teen 3</span><span class="pno">47</span></footer>
+</section><section class="page rose "><span class="tab rose">12</span>
+ <div class="content"><div class="sec c-orange"><div class="sechead"><span class="secno">3</span><h2>True or False?</h2><span class="secemo"><span class="em">✅</span></span></div>
+  <p class="secuz">To‘g‘ri bo‘lsa T, noto‘g‘ri bo‘lsa F ni belgilang.</p></div>
+ <ul class="tflist"><li><span class="qn">1</span><span class="q">Nilufar is from Namangan.</span><span class="tfb"><i>T</i><i>F</i></span></li><li><span class="qn">2</span><span class="q">Her paintings are in a museum.</span><span class="tfb"><i>T</i><i>F</i></span></li><li><span class="qn">3</span><span class="q">Her teacher said she was talented.</span><span class="tfb"><i>T</i><i>F</i></span></li><li><span class="qn">4</span><span class="q">Nilufar chose the colours for the hospital wall.</span><span class="tfb"><i>T</i><i>F</i></span></li><li><span class="qn">5</span><span class="q">Her next project is at the train station.</span><span class="tfb"><i>T</i><i>F</i></span></li></ul>
+ <div class="sec c-pink"><div class="sechead"><span class="secno">4</span><h2>Choose the Answer</h2><span class="secemo"><span class="em">🔘</span></span></div>
+  <p class="secuz">To‘g‘ri javobni aylana ichiga oling.</p></div>
+ <ol class="mcq"><li><p><span class="qn">1</span>What does Nilufar paint?</p><div class="opts"><span><b>a</b>cars and buildings</span><span><b>b</b>flowers, birds and happy children</span><span><b>c</b>old people</span></div></li><li><p><span class="qn">2</span>Whose idea was it to paint the walls?</p><div class="opts"><span><b>a</b>her teacher&#x27;s</span><span><b>b</b>her grandmother&#x27;s</span><span><b>c</b>the children&#x27;s</span></div></li><li><p><span class="qn">3</span>What does Nilufar do with her photos?</p><div class="opts"><span><b>a</b>shares them online</span><span><b>b</b>sells them</span><span><b>c</b>puts them in a museum</span></div></li><li><p><span class="qn">4</span>How many drawings will be in the collage?</p><div class="opts"><span><b>a</b>10</span><span><b>b</b>25</span><span><b>c</b>100</span></div></li></ol>
+ <div class="sec c-purple"><div class="sechead"><span class="secno">5</span><h2>Match</h2><span class="secemo"><span class="em">🔗</span></span></div>
+  <p class="secuz">So‘zni rasm bilan chiziq orqali bog‘lang.</p></div>
+ <div class="matchbox"><ul><li><span class="mn">1</span>flower<i class="dot"></i></li><li><span class="mn">2</span>bird<i class="dot"></i></li><li><span class="mn">3</span>hospital<i class="dot"></i></li><li><span class="mn">4</span>train<i class="dot"></i></li><li><span class="mn">5</span>camera<i class="dot"></i></li></ul><ul class="r"><li><i class="dot"></i><span class="mp"><span class="em">📷</span></span><span class="ml">a</span></li><li><i class="dot"></i><span class="mp"><span class="em">🚆</span></span><span class="ml">b</span></li><li><i class="dot"></i><span class="mp"><span class="em">🐦</span></span><span class="ml">c</span></li><li><i class="dot"></i><span class="mp"><span class="em">🌸</span></span><span class="ml">d</span></li><li><i class="dot"></i><span class="mp"><span class="em">🏥</span></span><span class="ml">e</span></li></ul></div></div>
+ <footer><span>Read Time! 3 · Teen2Teen 3</span><span class="pno">48</span></footer>
+</section><section class="page rose "><span class="tab rose">12</span>
+ <div class="content"><div class="sec c-teal"><div class="sechead"><span class="secno">6</span><h2>Fill the Gaps</h2><span class="secemo"><span class="em">✏️</span></span></div>
+  <p class="secuz">So‘zlar qutisidan foydalanib bo‘sh joylarni to‘ldiring.</p></div>
+ <div class="bank"><span>wall</span><span>colour</span><span>colours</span><span>everything</span><span>theirs</span></div>
+ <ol class="gaps"><li>As a child, Nilufar drew on <span class=gapline></span>.</li><li>The children chose the <span class=gapline></span>.</li><li>“The painting is <span class=gapline></span>, not mine.”</li><li>Her grandmother said the city needed more <span class=gapline></span>.</li><li>She takes photos of every <span class=gapline></span>.</li></ol>
+ <div class="sec c-yellow"><div class="sechead"><span class="secno">7</span><h2>Word Search</h2><span class="secemo"><span class="em">🔍</span></span></div>
+  <p class="secuz">Matndagi 8 ta so‘zni toping va belgilang.</p></div>
+ <div class="wsearch"><table><tr><td>M</td><td>I</td><td>N</td><td>E</td><td>O</td><td>T</td><td>P</td><td>D</td><td>O</td><td>E</td></tr><tr><td>T</td><td>L</td><td>W</td><td>T</td><td>F</td><td>H</td><td>B</td><td>T</td><td>F</td><td>S</td></tr><tr><td>C</td><td>A</td><td>N</td><td>W</td><td>O</td><td>E</td><td>W</td><td>P</td><td>C</td><td>R</td></tr><tr><td>R</td><td>A</td><td>R</td><td>W</td><td>N</td><td>I</td><td>T</td><td>A</td><td>O</td><td>A</td></tr><tr><td>Y</td><td>P</td><td>R</td><td>T</td><td>C</td><td>R</td><td>G</td><td>I</td><td>L</td><td>I</td></tr><tr><td>M</td><td>M</td><td>H</td><td>T</td><td>I</td><td>S</td><td>N</td><td>N</td><td>L</td><td>K</td></tr><tr><td>D</td><td>I</td><td>W</td><td>O</td><td>H</td><td>S</td><td>L</td><td>T</td><td>A</td><td>M</td></tr><tr><td>M</td><td>S</td><td>U</td><td>A</td><td>T</td><td>S</td><td>T</td><td>F</td><td>G</td><td>A</td></tr><tr><td>N</td><td>O</td><td>B</td><td>S</td><td>L</td><td>O</td><td>A</td><td>H</td><td>E</td><td>O</td></tr><tr><td>B</td><td>N</td><td>G</td><td>W</td><td>D</td><td>L</td><td>T</td><td>H</td><td>F</td><td>C</td></tr></table><ul><li><i class="box"></i>art</li><li><i class="box"></i>paint</li><li><i class="box"></i>wall</li><li><i class="box"></i>photo</li><li><i class="box"></i>artist</li><li><i class="box"></i>mine</li><li><i class="box"></i>theirs</li><li><i class="box"></i>collage</li></ul></div>
+ <div class="funfact"><span><span class="em">💡</span></span><p><b>Fun fact!</b> The world&#x27;s biggest painting is bigger than a soccer field!</p></div></div>
+ <footer><span>Read Time! 3 · Teen2Teen 3</span><span class="pno">49</span></footer>
+</section><section class="page rose "><span class="tab rose">12</span>
+ <div class="content"><div class="sec c-blue"><div class="sechead"><span class="secno">8</span><h2>About You</h2><span class="secemo"><span class="em">🙋</span></span></div>
+  <p class="secuz">O‘zingiz haqingizda bitta gap yozing.</p></div>
+ <ul class="you"><li><p>1. What kind of art do you like?</p><i class="wline"></i></li><li><p>2. Can you draw or paint well?</p><i class="wline"></i></li><li><p>3. Whose art do you like in your class?</p><i class="wline"></i></li></ul>
+ <div class="sec c-pink"><div class="sechead"><span class="secno">9</span><h2>Draw & Write</h2><span class="secemo"><span class="em">🎨</span></span></div>
+  <p class="secuz">Rasm chizing va 2 ta gap yozing.</p></div>
+ <div class="drawbox"><p>Draw a picture for a wall in your school. Write two sentences about it.</p><div class="canvas"></div><i class="wline"></i><i class="wline"></i></div>
+ <div class="rstars"><b>How did I do?</b><span><span class="em">😀</span> Great!</span><span><span class="em">🙂</span> Good</span><span><span class="em">🤔</span> I need practice</span></div></div>
+ <footer><span>Read Time! 3 · Teen2Teen 3</span><span class="pno">50</span></footer>
+</section><section class="page  keypage">
+ <div class="content"><div class="howhead"><h1>Answer key</h1><span><span class="em">🔑</span></span></div><div class="keygrid"><div class="kunit green"><h3><span>1</span>The Big Surprise</h3><p><b>True/False:</b> 1 T  2 F  3 F  4 T  5 T</p><p><b>Choose:</b> 1 c  2 a  3 b  4 b</p><p><b>Match:</b> 1 b  2 d  3 e  4 c  5 a</p><p><b>Gaps:</b> 1 retire  2 refreshments  3 balloons  4 auditorium  5 Surprise</p></div><div class="kunit orange"><h3><span>2</span>Welcome to Our School!</h3><p><b>True/False:</b> 1 F  2 T  3 T  4 F  5 F</p><p><b>Choose:</b> 1 a  2 b  3 c  4 a</p><p><b>Match:</b> 1 e  2 d  3 b  4 c  5 a</p><p><b>Gaps:</b> 1 left  2 number  3 4:00  4 quiet  5 teacher</p></div><div class="kunit blue"><h3><span>3</span>The Best Snack in the World</h3><p><b>True/False:</b> 1 F  2 T  3 F  4 T  5 F</p><p><b>Choose:</b> 1 b  2 c  3 a  4 c</p><p><b>Match:</b> 1 a  2 e  3 c  4 d  5 b</p><p><b>Gaps:</b> 1 crunchy  2 water  3 sweetest  4 easiest  5 shirt</p></div><div class="kunit pink"><h3><span>4</span>The Future Champion</h3><p><b>True/False:</b> 1 T  2 F  3 F  4 T  5 T</p><p><b>Choose:</b> 1 b  2 a  3 c  4 b</p><p><b>Match:</b> 1 e  2 d  3 c  4 a  5 b</p><p><b>Gaps:</b> 1 week  2 final  3 catches  4 year  5 hard</p></div><div class="kunit purple"><h3><span>5</span>The Helping Week</h3><p><b>True/False:</b> 1 F  2 T  3 T  4 F  5 T</p><p><b>Choose:</b> 1 a  2 b  3 b  4 c</p><p><b>Match:</b> 1 c  2 b  3 d  4 a  5 e</p><p><b>Gaps:</b> 1 cook  2 garbage  3 messy  4 laundry  5 ended</p></div><div class="kunit teal"><h3><span>6</span>Adventure Camp</h3><p><b>True/False:</b> 1 T  2 F  3 F  4 T  5 F</p><p><b>Choose:</b> 1 a  2 b  3 b  4 b</p><p><b>Match:</b> 1 e  2 b  3 c  4 a  5 d</p><p><b>Gaps:</b> 1 hurt  2 vest  3 fish  4 campfire  5 July</p></div><div class="kunit yellow"><h3><span>7</span>Movie Weekend</h3><p><b>True/False:</b> 1 T  2 F  3 F  4 T  5 F</p><p><b>Choose:</b> 1 b  2 a  3 c  4 c</p><p><b>Match:</b> 1 e  2 c  3 d  4 a  5 b</p><p><b>Gaps:</b> 1 awesome  2 scared  3 silly  4 TV  5 ago</p></div><div class="kunit red"><h3><span>8</span>Never Give Up!</h3><p><b>True/False:</b> 1 T  2 F  3 F  4 T  5 T</p><p><b>Choose:</b> 1 b  2 a  3 c  4 b</p><p><b>Match:</b> 1 d  2 c  3 b  4 a  5 e</p><p><b>Gaps:</b> 1 badly  2 arm  3 school  4 swam  5 end</p></div><div class="kunit indigo"><h3><span>9</span>Storm Alert!</h3><p><b>True/False:</b> 1 T  2 F  3 T  4 F  5 T</p><p><b>Choose:</b> 1 b  2 c  3 b  4 a</p><p><b>Match:</b> 1 a  2 c  3 b  4 e  5 d</p><p><b>Gaps:</b> 1 flood  2 trees  3 inside  4 tree  5 dangerous</p></div><div class="kunit lime"><h3><span>10</span>Safe Streets</h3><p><b>True/False:</b> 1 F  2 F  3 T  4 F  5 T</p><p><b>Choose:</b> 1 b  2 a  3 c  4 b</p><p><b>Match:</b> 1 e  2 b  3 d  4 c  5 a</p><p><b>Gaps:</b> 1 bike  2 head  3 serious  4 ways  5 life</p></div><div class="kunit sky"><h3><span>11</span>Live on Music TV!</h3><p><b>True/False:</b> 1 T  2 F  3 T  4 F  5 F</p><p><b>Choose:</b> 1 a  2 b  3 c  4 b</p><p><b>Match:</b> 1 c  2 a  3 e  4 b  5 d</p><p><b>Gaps:</b> 1 guitar  2 violin  3 village  4 shaking  5 audience</p></div><div class="kunit rose"><h3><span>12</span>The Wall Artist</h3><p><b>True/False:</b> 1 T  2 F  3 T  4 F  5 T</p><p><b>Choose:</b> 1 b  2 b  3 a  4 c</p><p><b>Match:</b> 1 d  2 c  3 e  4 b  5 a</p><p><b>Gaps:</b> 1 everything  2 colours  3 theirs  4 colour  5 wall</p></div></div></div>
+ <footer><span>Read Time! 3 · Teen2Teen 3</span><span class="pno">51</span></footer>
+</section></body></html>

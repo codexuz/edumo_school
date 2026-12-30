@@ -1,0 +1,211 @@
+{
+ "n": 5,
+ "title": "Helping hands",
+ "topic": "Ways to help at home",
+ "color": "purple",
+ "icon": "mdi:broom",
+ "words": [
+  [
+   "make my bed",
+   "o‘rnimni yig‘ishtirmoq",
+   "mdi:bed"
+  ],
+  [
+   "clean up my room",
+   "xonamni yig‘ishtirmoq",
+   "mdi:broom"
+  ],
+  [
+   "feed the cat",
+   "mushukka ovqat bermoq",
+   "mdi:cat"
+  ],
+  [
+   "walk the dog",
+   "itni sayr qildirmoq",
+   "mdi:dog-side"
+  ],
+  [
+   "set the table",
+   "dasturxon tuzamoq",
+   "mdi:silverware-variant"
+  ],
+  [
+   "wash the dishes",
+   "idish yuvmoq",
+   "mdi:dishwasher"
+  ],
+  [
+   "take out the garbage",
+   "chiqindini chiqarmoq",
+   "mdi:trash-can"
+  ],
+  [
+   "do the laundry",
+   "kir yuvmoq",
+   "mdi:washing-machine"
+  ]
+ ],
+ "match": [
+  [
+   "walk the dog",
+   "go outside with your pet"
+  ],
+  [
+   "do the laundry",
+   "wash your clothes"
+  ],
+  [
+   "set the table",
+   "put plates and forks on the table"
+  ],
+  [
+   "take out the garbage",
+   "put the trash bag outside"
+  ],
+  [
+   "make my bed",
+   "tidy your blanket and pillow"
+  ],
+  [
+   "wash the dishes",
+   "clean the plates and cups"
+  ]
+ ],
+ "spell": [
+  "dishes",
+  "laundry",
+  "garbage",
+  "table",
+  "bed",
+  "room"
+ ],
+ "odd": [
+  [
+   [
+    "make my bed",
+    "feed the cat",
+    "walk the dog",
+    "watch TV"
+   ],
+   3
+  ],
+  [
+   [
+    "dishes",
+    "plates",
+    "cups",
+    "shoes"
+   ],
+   3
+  ],
+  [
+   [
+    "cat",
+    "dog",
+    "bird",
+    "bed"
+   ],
+   3
+  ],
+  [
+   [
+    "wash",
+    "clean",
+    "feed",
+    "sleep"
+   ],
+   3
+  ]
+ ],
+ "gaps": [
+  [
+   "My cat is hungry. Can you ___ her?",
+   "feed"
+  ],
+  [
+   "Please ___ the table. Dinner is ready.",
+   "set"
+  ],
+  [
+   "The ___ is full. Take it out, please.",
+   "garbage"
+  ],
+  [
+   "I ___ my bed every morning.",
+   "make"
+  ],
+  [
+   "My clothes are dirty. I need to do the ___.",
+   "laundry"
+  ],
+  [
+   "After dinner, Dad washes the ___.",
+   "dishes"
+  ]
+ ],
+ "power": {
+  "title": "Object pronouns",
+  "uz": "Predlogdan keyin: me, you, him, her, it, us, them.",
+  "items": [
+   [
+    "I'll help ___. (she)",
+    "her"
+   ],
+   [
+    "Can you come with ___? (we)",
+    "us"
+   ],
+   [
+    "This present is for ___. (he)",
+    "him"
+   ],
+   [
+    "Don't go without ___! (I)",
+    "me"
+   ],
+   [
+    "Look at ___! (they)",
+    "them"
+   ],
+   [
+    "I'll do it with ___. (you)",
+    "you"
+   ]
+  ]
+ },
+ "phrases": [
+  [
+   "Can you do me a favor?",
+   "Menga yordam bera olasanmi?"
+  ],
+  [
+   "Sure. What do you need?",
+   "Albatta. Nima kerak?"
+  ],
+  [
+   "I'll walk the dog for you.",
+   "Sen uchun itni sayr qildiraman."
+  ]
+ ],
+ "search": [
+  "BED",
+  "ROOM",
+  "CAT",
+  "DOG",
+  "TABLE",
+  "DISHES",
+  "GARBAGE",
+  "LAUNDRY"
+ ],
+ "you": [
+  "How do you help at home?",
+  "Who washes the dishes in your house?",
+  "What chore don't you like?"
+ ],
+ "can": [
+  "I can name ways to help at home.",
+  "I can offer help with I'll …",
+  "I can use me, him, her, us, them."
+ ]
+}

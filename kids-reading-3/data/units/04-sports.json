@@ -1,0 +1,181 @@
+{
+ "n": 4,
+ "title": "The Future Champion",
+ "topic": "Sports and predictions",
+ "emoji": "⚽",
+ "color": "pink",
+ "text_type": "interview",
+ "before": {
+  "words": [
+   [
+    "kick",
+    "tepmoq",
+    "⚽"
+   ],
+   [
+    "score",
+    "gol urmoq",
+    "🥅"
+   ],
+   [
+    "team",
+    "jamoa",
+    "👥"
+   ],
+   [
+    "win",
+    "yutmoq",
+    "🏆"
+   ],
+   [
+    "lose",
+    "yutqazmoq",
+    "😞"
+   ],
+   [
+    "practise",
+    "mashq qilmoq",
+    "🔁"
+   ]
+  ],
+  "predict": "Read the title. What sport do you think this girl plays?"
+ },
+ "text": {
+  "title": "Meet Zarina, 13, Soccer Star",
+  "meta": "An interview for the school newspaper",
+  "picture": "⚽👧🏆",
+  "paragraphs": [
+   "Reporter: Zarina, you scored three goals last Saturday! How did you feel?",
+   "Zarina: I was so happy! I **kick** the ball with my left foot, and the other team wasn't ready for that.",
+   "Reporter: How often do you **practise**?",
+   "Zarina: Five days a week, after school. On Sundays I rest.",
+   "Reporter: Your **team** is going to play in the city final next month. Will you **win**?",
+   "Zarina: We'll probably win. Our players can pass the ball really well, and our goalkeeper catches everything! But the other team is strong too. Maybe it will be a difficult game.",
+   "Reporter: What will you do if you **lose**?",
+   "Zarina: We definitely won't cry! We'll practise more and try again next year.",
+   "Reporter: What about the future? Will you play for Uzbekistan one day?",
+   "Zarina: I hope so! I think I'll be a professional player. I'll definitely work hard."
+  ]
+ },
+ "tf": [
+  [
+   "Zarina scored three goals last Saturday.",
+   true
+  ],
+  [
+   "Zarina kicks the ball with her right foot.",
+   false
+  ],
+  [
+   "She practises seven days a week.",
+   false
+  ],
+  [
+   "The city final is next month.",
+   true
+  ],
+  [
+   "Zarina wants to be a professional player.",
+   true
+  ]
+ ],
+ "mcq": [
+  {
+   "q": "When does Zarina rest?",
+   "options": [
+    "on Saturdays",
+    "on Sundays",
+    "on Fridays"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "What can Zarina's team do really well?",
+   "options": [
+    "pass the ball",
+    "throw the ball",
+    "hit the ball"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "What will the team do if they lose?",
+   "options": [
+    "cry",
+    "stop playing",
+    "practise more"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "How sure is Zarina that her team will win?",
+   "options": [
+    "100% sure",
+    "pretty sure (probably)",
+    "not sure at all"
+   ],
+   "answer": 1
+  }
+ ],
+ "match": [
+  [
+   "goal",
+   "🥅"
+  ],
+  [
+   "ball",
+   "⚽"
+  ],
+  [
+   "foot",
+   "🦶"
+  ],
+  [
+   "trophy",
+   "🏆"
+  ],
+  [
+   "newspaper",
+   "📰"
+  ]
+ ],
+ "gaps": [
+  [
+   "Zarina practises five days a ___.",
+   "week"
+  ],
+  [
+   "The team is going to play in the city ___.",
+   "final"
+  ],
+  [
+   "Their goalkeeper ___ everything.",
+   "catches"
+  ],
+  [
+   "If they lose, they will try again next ___.",
+   "year"
+  ],
+  [
+   "Zarina will definitely work ___.",
+   "hard"
+  ]
+ ],
+ "wordsearch": [
+  "KICK",
+  "GOAL",
+  "TEAM",
+  "WIN",
+  "LOSE",
+  "PASS",
+  "CATCH",
+  "FINAL"
+ ],
+ "about_you": [
+  "What sport do you play or watch?",
+  "Who will win the next big game, do you think?",
+  "Will you be a famous athlete one day?"
+ ],
+ "draw": "Draw yourself playing your favourite sport. Write two predictions with will.",
+ "fun_fact": "A soccer ball has 32 panels: 12 pentagons and 20 hexagons!"
+}

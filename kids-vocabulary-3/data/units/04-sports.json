@@ -1,0 +1,221 @@
+{
+ "n": 4,
+ "title": "Game on!",
+ "topic": "Action verbs for sports",
+ "color": "pink",
+ "icon": "mdi:soccer",
+ "words": [
+  [
+   "catch the ball",
+   "to‘pni ushlamoq",
+   "mdi:baseball"
+  ],
+  [
+   "hit the ball",
+   "to‘pni urmoq",
+   "mdi:baseball-bat"
+  ],
+  [
+   "throw the ball",
+   "to‘pni otmoq",
+   "mdi:handball"
+  ],
+  [
+   "kick the ball",
+   "to‘pni tepmoq",
+   "mdi:soccer"
+  ],
+  [
+   "serve the ball",
+   "to‘pni o‘yinga kiritmoq",
+   "mdi:tennis"
+  ],
+  [
+   "pass the ball",
+   "to‘pni uzatmoq",
+   "mdi:basketball"
+  ],
+  [
+   "block the ball",
+   "to‘pni to‘smoq",
+   "mdi:hand-back-left"
+  ],
+  [
+   "score",
+   "ochko / gol urmoq",
+   "mdi:scoreboard"
+  ],
+  [
+   "win the game",
+   "o‘yinda g‘alaba qilmoq",
+   "mdi:trophy"
+  ],
+  [
+   "lose the game",
+   "o‘yinda yutqazmoq",
+   "mdi:emoticon-sad"
+  ]
+ ],
+ "match": [
+  [
+   "kick the ball",
+   "use your foot"
+  ],
+  [
+   "catch the ball",
+   "take it in your hands"
+  ],
+  [
+   "score",
+   "get a goal or a point"
+  ],
+  [
+   "win the game",
+   "finish first and get the cup"
+  ],
+  [
+   "block the ball",
+   "stop it with your hands or body"
+  ],
+  [
+   "serve the ball",
+   "start the game in tennis or volleyball"
+  ]
+ ],
+ "spell": [
+  "catch",
+  "throw",
+  "kick",
+  "score",
+  "pass",
+  "block"
+ ],
+ "odd": [
+  [
+   [
+    "kick",
+    "throw",
+    "catch",
+    "sleep"
+   ],
+   3
+  ],
+  [
+   [
+    "win",
+    "lose",
+    "score",
+    "cook"
+   ],
+   3
+  ],
+  [
+   [
+    "soccer",
+    "tennis",
+    "volleyball",
+    "pizza"
+   ],
+   3
+  ],
+  [
+   [
+    "ball",
+    "net",
+    "goal",
+    "pillow"
+   ],
+   3
+  ]
+ ],
+ "gaps": [
+  [
+   "In soccer, you ___ the ball with your foot.",
+   "kick"
+  ],
+  [
+   "Our team played well. We'll ___ the game!",
+   "win"
+  ],
+  [
+   "She can ___ the ball over the net.",
+   "serve"
+  ],
+  [
+   "The goalkeeper jumped to ___ the ball.",
+   "catch"
+  ],
+  [
+   "He ran fast and ___ a goal.",
+   "scored"
+  ],
+  [
+   "___ the ball to me — I'm free!",
+   "pass"
+  ]
+ ],
+ "power": {
+  "title": "will / won't",
+  "uz": "Kelajak: will + fe’l, inkor: won't + fe’l.",
+  "items": [
+   [
+    "Our team ___ win. We're really good! (+)",
+    "will"
+   ],
+   [
+    "It ___ rain tomorrow. (−)",
+    "won't"
+   ],
+   [
+    "Maybe she ___ score. (+)",
+    "will"
+   ],
+   [
+    "They / probably / win",
+    "They'll probably win."
+   ],
+   [
+    "We / definitely / not / lose",
+    "We definitely won't lose."
+   ],
+   [
+    "maybe / he / catch the ball",
+    "Maybe he'll catch the ball."
+   ]
+  ]
+ },
+ "phrases": [
+  [
+   "Can I leave a message for Anita?",
+   "Anita uchun xabar qoldirsam bo‘ladimi?"
+  ],
+  [
+   "Sure. What's the message?",
+   "Albatta. Qanday xabar?"
+  ],
+  [
+   "Tell her I'll call her later.",
+   "Unga keyinroq qo‘ng‘iroq qilishimni ayting."
+  ]
+ ],
+ "search": [
+  "CATCH",
+  "HIT",
+  "THROW",
+  "KICK",
+  "PASS",
+  "BLOCK",
+  "SCORE",
+  "WIN"
+ ],
+ "you": [
+  "What sports do you play?",
+  "Can you catch a ball well?",
+  "Who will win the next big game?"
+ ],
+ "can": [
+  "I can name sports actions.",
+  "I can make predictions with will.",
+  "I can use definitely, probably and maybe."
+ ]
+}

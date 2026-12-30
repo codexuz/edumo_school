@@ -1,0 +1,179 @@
+{
+ "n": 12,
+ "title": "Whose drawing is this?",
+ "emoji": "🎨",
+ "color": "rose",
+ "grammar": "Information questions with Whose · possessive pronouns",
+ "vocab_topic": "Art",
+ "words": [
+  [
+   "a painting",
+   "rangli rasm",
+   "🖼️"
+  ],
+  [
+   "a drawing",
+   "qalam rasm",
+   "✏️"
+  ],
+  [
+   "a sculpture",
+   "haykal",
+   "🗿"
+  ],
+  [
+   "a photograph",
+   "fotosurat",
+   "📷"
+  ],
+  [
+   "a collage",
+   "kollaj",
+   "🧩"
+  ],
+  [
+   "a digital image",
+   "raqamli tasvir",
+   "💻"
+  ],
+  [
+   "an artist",
+   "rassom",
+   "🧑‍🎨"
+  ],
+  [
+   "paint",
+   "bo‘yoq",
+   "🎨"
+  ],
+  [
+   "a brush",
+   "mo‘yqalam",
+   "🖌️"
+  ],
+  [
+   "a museum",
+   "muzey",
+   "🏛️"
+  ],
+  [
+   "beautiful",
+   "chiroyli",
+   "✨"
+  ],
+  [
+   "talented",
+   "iste’dodli",
+   "🏅"
+  ]
+ ],
+ "pair_game": "Point to something in the classroom. Ask: “Whose … is this?” Your partner answers: “It’s mine / hers / Ali’s.” Then swap!",
+ "grammar_box": {
+  "title": "Whose …? Possessive pronouns",
+  "rows": [
+   [
+    "Whose",
+    "+ noun + is / are",
+    "**Whose** drawing **is** this?"
+   ],
+   [
+    "my → mine",
+    "your → yours",
+    "It’s **mine**. Is it **yours**?"
+   ],
+   [
+    "his → his",
+    "her → hers",
+    "This photo is **his**. That one is **hers**."
+   ],
+   [
+    "our → ours",
+    "their → theirs",
+    "The collage is **ours**. The sculpture is **theirs**."
+   ],
+   [
+    "Name + ’s",
+    "Ali’s, my sister’s",
+    "It’s **Ali’s**."
+   ]
+  ],
+  "tip": "Possessive pronouns stand alone: It’s mine (NOT It’s mine drawing)."
+ },
+ "questions": [
+  "What kind of art do you like?",
+  "Do you like drawing or painting? What do you draw?",
+  "Who is the best artist in your class?",
+  "Did you ever go to an art museum? What did you see?",
+  "Do you take a lot of photos? What do you take photos of?",
+  "Whose art do you have at home?",
+  "What is the most beautiful painting you know?",
+  "Can you make art on a computer?",
+  "What do you say when you like someone's art?",
+  "If you were an artist, what would you make?"
+ ],
+ "starters": [
+  "I like … because …",
+  "Yes, I do. I draw … / No, I don’t, but …",
+  "… is the best artist. His / Her … are …",
+  "Yes, I did. I saw … / No, never.",
+  "Yes, I take photos of … / Not really.",
+  "We have a painting by … . It’s my grandpa’s.",
+  "The most beautiful painting I know is …",
+  "Yes, I can. I use … / No, I can’t.",
+  "I say: “It’s beautiful! You’re really talented.”",
+  "I would make …"
+ ],
+ "samples": [
+  [
+   "Whose art do you have at home?",
+   "There’s a big painting in our living room. It’s my **grandpa’s** — he was an **artist**. The small drawings on the fridge are **mine**!"
+  ],
+  [
+   "Did you ever go to an art museum?",
+   "Yes. Last year I went to a **museum** in Tashkent. I saw old **paintings** and a huge stone **sculpture**. It was **beautiful**."
+  ],
+  [
+   "What do you say when you like someone's art?",
+   "I say “Wow! **Whose** painting is this? It’s **beautiful**!” If it’s my friend’s, I say “You’re really **talented**!”"
+  ]
+ ],
+ "survey": {
+  "title": "Class survey",
+  "question": "What kind of art do you like to make?",
+  "columns": [
+   "Name",
+   "Art"
+  ]
+ },
+ "game": {
+  "type": "bingo",
+  "title": "Art bingo",
+  "rules": "The teacher describes a piece of art or a thing. Cross out the word. Three in a row? Say “Bingo!”",
+  "items": [
+   "a painting",
+   "a drawing",
+   "a sculpture",
+   "a photo",
+   "a collage",
+   "a digital image",
+   "a brush",
+   "paint",
+   "a museum"
+  ]
+ },
+ "mini_talk": {
+  "title": "My art project",
+  "plan": [
+   "Say what kind of art you made",
+   "Say what it shows",
+   "Say the materials you used",
+   "Ask for an opinion"
+  ],
+  "model": "This is **my** collage. It shows my city at night. I used old magazines, **paint** and a little glitter. The tall buildings are from a newspaper. My friend made a drawing of a cat — that one is **hers**. Whose art do you like best? What do you think of **mine**?"
+ },
+ "cando": [
+  "name kinds of art",
+  "ask Whose …? and answer with mine, yours …",
+  "ask for an opinion and give a compliment"
+ ]
+}

@@ -1,0 +1,266 @@
+{
+ "n": 9,
+ "title": "Storm watch",
+ "topic": "Severe weather and storms",
+ "color": "indigo",
+ "icon": "mdi:weather-lightning-rainy",
+ "words": [
+  [
+   "rain",
+   "yomg‘ir",
+   "mdi:weather-pouring"
+  ],
+  [
+   "hail",
+   "do‘l",
+   "mdi:weather-hail"
+  ],
+  [
+   "snow",
+   "qor",
+   "mdi:weather-snowy"
+  ],
+  [
+   "wind",
+   "shamol",
+   "mdi:weather-windy"
+  ],
+  [
+   "lightning",
+   "chaqmoq",
+   "mdi:weather-lightning"
+  ],
+  [
+   "thunder",
+   "momaqaldiroq",
+   "mdi:volume-high"
+  ],
+  [
+   "a thunderstorm",
+   "momaqaldiroqli bo‘ron",
+   "mdi:weather-lightning-rainy"
+  ],
+  [
+   "a hurricane / a typhoon",
+   "dovul / tayfun",
+   "mdi:weather-hurricane"
+  ],
+  [
+   "a blizzard",
+   "qor bo‘roni",
+   "mdi:weather-snowy-heavy"
+  ],
+  [
+   "a tornado",
+   "quyun (tornado)",
+   "mdi:weather-tornado"
+  ],
+  [
+   "a drought",
+   "qurg‘oqchilik",
+   "mdi:weather-sunny-alert"
+  ],
+  [
+   "a flood",
+   "suv toshqini",
+   "mdi:home-flood"
+  ],
+  [
+   "a mudslide",
+   "sel, loy ko‘chkisi",
+   "mdi:landslide"
+  ],
+  [
+   "close the windows",
+   "derazalarni yopmoq",
+   "mdi:window-closed-variant"
+  ],
+  [
+   "stay inside",
+   "uyda qolmoq",
+   "mdi:home"
+  ],
+  [
+   "take shelter",
+   "panohga kirmoq",
+   "mdi:shield-home"
+  ],
+  [
+   "buy supplies",
+   "zarur narsalar olmoq",
+   "mdi:flashlight"
+  ],
+  [
+   "evacuate",
+   "boshqa joyga ko‘chmoq",
+   "mdi:exit-run"
+  ],
+  [
+   "watch the weather report",
+   "ob-havo xabarini ko‘rmoq",
+   "mdi:television"
+  ]
+ ],
+ "match": [
+  [
+   "a drought",
+   "no rain for a long time"
+  ],
+  [
+   "a flood",
+   "too much water everywhere"
+  ],
+  [
+   "a blizzard",
+   "a storm with a lot of snow and wind"
+  ],
+  [
+   "hail",
+   "little balls of ice from the sky"
+  ],
+  [
+   "evacuate",
+   "leave a dangerous place quickly"
+  ],
+  [
+   "take shelter",
+   "go to a safe place"
+  ]
+ ],
+ "spell": [
+  "storm",
+  "flood",
+  "drought",
+  "tornado",
+  "thunder",
+  "hail"
+ ],
+ "odd": [
+  [
+   [
+    "rain",
+    "snow",
+    "hail",
+    "sun"
+   ],
+   3
+  ],
+  [
+   [
+    "flood",
+    "drought",
+    "tornado",
+    "picnic"
+   ],
+   3
+  ],
+  [
+   [
+    "lightning",
+    "thunder",
+    "wind",
+    "window"
+   ],
+   3
+  ],
+  [
+   [
+    "evacuate",
+    "stay inside",
+    "take shelter",
+    "go swimming"
+   ],
+   3
+  ]
+ ],
+ "gaps": [
+  [
+   "There's a storm. Please ___ the windows.",
+   "close"
+  ],
+  [
+   "After the heavy rain there was a ___ in the town.",
+   "flood"
+  ],
+  [
+   "We saw lightning and heard ___.",
+   "thunder"
+  ],
+  [
+   "Buy ___ — water, food and a flashlight.",
+   "supplies"
+  ],
+  [
+   "There was no rain for months. It was a terrible ___.",
+   "drought"
+  ],
+  [
+   "The police told everyone to ___ the city.",
+   "evacuate"
+  ]
+ ],
+ "power": {
+  "title": "Did …?",
+  "uz": "O‘tgan zamonda savol: Did + ega + fe’l?",
+  "items": [
+   [
+    "They stayed inside.",
+    "Did they stay inside?"
+   ],
+   [
+    "She bought supplies.",
+    "Did she buy supplies?"
+   ],
+   [
+    "You watched the news.",
+    "Did you watch the news?"
+   ],
+   [
+    "Where ___ they go during the storm?",
+    "did"
+   ],
+   [
+    "___ the tornado do a lot of damage?",
+    "Did"
+   ],
+   [
+    "What ___ you do during the blizzard?",
+    "did"
+   ]
+  ]
+ },
+ "phrases": [
+  [
+   "Did you hear about the storm?",
+   "Bo‘ron haqida eshitdingmi?"
+  ],
+  [
+   "Yes! The wind was really strong.",
+   "Ha! Shamol juda kuchli edi."
+  ],
+  [
+   "Was anyone hurt?",
+   "Kimdir jarohat oldimi?"
+  ]
+ ],
+ "search": [
+  "RAIN",
+  "HAIL",
+  "SNOW",
+  "WIND",
+  "STORM",
+  "FLOOD",
+  "TORNADO",
+  "THUNDER"
+ ],
+ "you": [
+  "What weather do you like?",
+  "Was there ever a big storm in your town?",
+  "What did you do during the storm?"
+ ],
+ "can": [
+  "I can name kinds of severe weather.",
+  "I can say how to prepare for a storm.",
+  "I can ask questions with Did …?"
+ ]
+}

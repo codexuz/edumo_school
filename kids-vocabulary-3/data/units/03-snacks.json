@@ -1,0 +1,251 @@
+{
+ "n": 3,
+ "title": "Yummy snacks",
+ "topic": "Adjectives for snacks and food",
+ "color": "blue",
+ "icon": "mdi:food",
+ "words": [
+  [
+   "sweet",
+   "shirin",
+   "mdi:candy"
+  ],
+  [
+   "salty",
+   "sho‘r",
+   "mdi:shaker"
+  ],
+  [
+   "sour",
+   "nordon",
+   "mdi:fruit-citrus"
+  ],
+  [
+   "spicy",
+   "achchiq",
+   "mdi:chili-hot"
+  ],
+  [
+   "crunchy",
+   "qarsildoq",
+   "mdi:cookie"
+  ],
+  [
+   "juicy",
+   "sersuv",
+   "mdi:fruit-watermelon"
+  ],
+  [
+   "ice cream",
+   "muzqaymoq",
+   "mdi:ice-cream"
+  ],
+  [
+   "a cake",
+   "tort",
+   "mdi:cake"
+  ],
+  [
+   "cookies",
+   "pechenye",
+   "mdi:cookie"
+  ],
+  [
+   "chips",
+   "chips",
+   "mdi:french-fries"
+  ],
+  [
+   "a lemon",
+   "limon",
+   "mdi:fruit-citrus"
+  ],
+  [
+   "a hot pepper",
+   "achchiq qalampir",
+   "mdi:chili-mild"
+  ],
+  [
+   "pretzels",
+   "pretsellar (tuzli kulchalar)",
+   "mdi:pretzel"
+  ],
+  [
+   "nuts",
+   "yong‘oqlar",
+   "mdi:peanut"
+  ],
+  [
+   "crackers",
+   "krakerlar",
+   "mdi:cookie-outline"
+  ],
+  [
+   "a mango",
+   "mango",
+   "custom:mango"
+  ]
+ ],
+ "match": [
+  [
+   "sweet",
+   "like sugar"
+  ],
+  [
+   "salty",
+   "like chips"
+  ],
+  [
+   "sour",
+   "like a lemon"
+  ],
+  [
+   "spicy",
+   "like a hot pepper"
+  ],
+  [
+   "crunchy",
+   "it makes a noise when you eat it"
+  ],
+  [
+   "juicy",
+   "full of juice"
+  ]
+ ],
+ "spell": [
+  "sweet",
+  "salty",
+  "sour",
+  "spicy",
+  "crunchy",
+  "juicy"
+ ],
+ "odd": [
+  [
+   [
+    "sweet",
+    "sour",
+    "salty",
+    "tall"
+   ],
+   3
+  ],
+  [
+   [
+    "cookies",
+    "cake",
+    "ice cream",
+    "pepper"
+   ],
+   3
+  ],
+  [
+   [
+    "nuts",
+    "pretzels",
+    "crackers",
+    "juice"
+   ],
+   3
+  ],
+  [
+   [
+    "lemon",
+    "mango",
+    "orange",
+    "chips"
+   ],
+   3
+  ]
+ ],
+ "gaps": [
+  [
+   "Lemons are very ___.",
+   "sour"
+  ],
+  [
+   "Be careful! These peppers are ___.",
+   "spicy"
+  ],
+  [
+   "I love ___ cookies with chocolate.",
+   "sweet"
+  ],
+  [
+   "These chips are very ___. I need water!",
+   "salty"
+  ],
+  [
+   "The mango is ___ — there's juice on my shirt!",
+   "juicy"
+  ],
+  [
+   "Nuts and crackers are ___.",
+   "crunchy"
+  ]
+ ],
+ "power": {
+  "title": "the …-est / the most …",
+  "uz": "Eng … : the + -est yoki the most + sifat.",
+  "items": [
+   [
+    "sweet",
+    "the sweetest"
+   ],
+   [
+    "salty",
+    "the saltiest"
+   ],
+   [
+    "spicy",
+    "the spiciest"
+   ],
+   [
+    "hot",
+    "the hottest"
+   ],
+   [
+    "good",
+    "the best"
+   ],
+   [
+    "delicious",
+    "the most delicious"
+   ]
+  ]
+ },
+ "phrases": [
+  [
+   "What should we eat?",
+   "Nima yeymiz?"
+  ],
+  [
+   "How about some nuts? They're crunchy.",
+   "Yong‘oq-chi? Ular qarsildoq."
+  ],
+  [
+   "There are only a few cookies left.",
+   "Faqat bir nechta pechenye qoldi."
+  ]
+ ],
+ "search": [
+  "SWEET",
+  "SALTY",
+  "SOUR",
+  "SPICY",
+  "JUICY",
+  "NUTS",
+  "CHIPS",
+  "LEMON"
+ ],
+ "you": [
+  "What is your favourite sweet snack?",
+  "Do you like spicy food?",
+  "What is the most delicious food in Uzbekistan?"
+ ],
+ "can": [
+  "I can describe food: sweet, salty, sour …",
+  "I can use a lot of, a few, a little.",
+  "I can make superlatives: the sweetest."
+ ]
+}

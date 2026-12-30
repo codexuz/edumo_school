@@ -1,0 +1,176 @@
+{
+ "n": 12,
+ "title": "The Wall Artist",
+ "topic": "Art",
+ "emoji": "🎨",
+ "color": "rose",
+ "text_type": "profile",
+ "before": {
+  "words": [
+   [
+    "artist",
+    "rassom",
+    "🧑‍🎨"
+   ],
+   [
+    "painting",
+    "rangli rasm",
+    "🖼️"
+   ],
+   [
+    "wall",
+    "devor",
+    "🧱"
+   ],
+   [
+    "photo",
+    "fotosurat",
+    "📷"
+   ],
+   [
+    "museum",
+    "muzey",
+    "🏛️"
+   ],
+   [
+    "talented",
+    "iste’dodli",
+    "🏅"
+   ]
+  ],
+  "predict": "Can art be on a wall in the street? What do you think?"
+ },
+ "text": {
+  "title": "Meet Nilufar, the Street Painter",
+  "meta": "Young Artists · Profile no. 12",
+  "picture": "🎨🧱🌸",
+  "paragraphs": [
+   "Nilufar is a 25-year-old **artist** from Namangan. Her **paintings** aren't in a **museum**. They're on the **walls** of schools, hospitals and parks!",
+   "When she was a child, Nilufar drew on everything. “My school books weren't mine anymore — they were my art books!” she laughs. Her teacher saw her drawings and said, “You're very **talented**!”",
+   "Now Nilufar paints big, colourful pictures of flowers, birds and happy children. Last year she painted a wall at a children's hospital. “The children chose the colours,” she says. “So the painting is theirs, not mine.”",
+   "People often ask her, “Whose idea was it to paint the walls?” She says, “It was my grandmother's. She said our city needed more colour.”",
+   "Nilufar also takes **photos** of every wall and shares them online. Her next project? A collage of 100 children's drawings at the train station."
+  ]
+ },
+ "tf": [
+  [
+   "Nilufar is from Namangan.",
+   true
+  ],
+  [
+   "Her paintings are in a museum.",
+   false
+  ],
+  [
+   "Her teacher said she was talented.",
+   true
+  ],
+  [
+   "Nilufar chose the colours for the hospital wall.",
+   false
+  ],
+  [
+   "Her next project is at the train station.",
+   true
+  ]
+ ],
+ "mcq": [
+  {
+   "q": "What does Nilufar paint?",
+   "options": [
+    "cars and buildings",
+    "flowers, birds and happy children",
+    "old people"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Whose idea was it to paint the walls?",
+   "options": [
+    "her teacher's",
+    "her grandmother's",
+    "the children's"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "What does Nilufar do with her photos?",
+   "options": [
+    "shares them online",
+    "sells them",
+    "puts them in a museum"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "How many drawings will be in the collage?",
+   "options": [
+    "10",
+    "25",
+    "100"
+   ],
+   "answer": 2
+  }
+ ],
+ "match": [
+  [
+   "flower",
+   "🌸"
+  ],
+  [
+   "bird",
+   "🐦"
+  ],
+  [
+   "hospital",
+   "🏥"
+  ],
+  [
+   "train",
+   "🚆"
+  ],
+  [
+   "camera",
+   "📷"
+  ]
+ ],
+ "gaps": [
+  [
+   "As a child, Nilufar drew on ___.",
+   "everything"
+  ],
+  [
+   "The children chose the ___.",
+   "colours"
+  ],
+  [
+   "“The painting is ___, not mine.”",
+   "theirs"
+  ],
+  [
+   "Her grandmother said the city needed more ___.",
+   "colour"
+  ],
+  [
+   "She takes photos of every ___.",
+   "wall"
+  ]
+ ],
+ "wordsearch": [
+  "ART",
+  "PAINT",
+  "WALL",
+  "PHOTO",
+  "ARTIST",
+  "MINE",
+  "THEIRS",
+  "COLLAGE"
+ ],
+ "about_you": [
+  "What kind of art do you like?",
+  "Can you draw or paint well?",
+  "Whose art do you like in your class?"
+ ],
+ "draw": "Draw a picture for a wall in your school. Write two sentences about it.",
+ "fun_fact": "The world's biggest painting is bigger than a soccer field!"
+}

@@ -1,0 +1,176 @@
+{
+ "n": 7,
+ "title": "Movie Weekend",
+ "topic": "Movies and media",
+ "emoji": "🎬",
+ "color": "yellow",
+ "text_type": "article",
+ "before": {
+  "words": [
+   [
+    "comedy",
+    "komediya",
+    "😂"
+   ],
+   [
+    "horror",
+    "qo‘rqinchli",
+    "👻"
+   ],
+   [
+    "exciting",
+    "hayajonli",
+    "🤩"
+   ],
+   [
+    "boring",
+    "zerikarli",
+    "🥱"
+   ],
+   [
+    "scary",
+    "qo‘rqinchli",
+    "😱"
+   ],
+   [
+    "actor",
+    "aktyor",
+    "🎭"
+   ]
+  ],
+  "predict": "What kind of movies do teenagers like? Guess!"
+ },
+ "text": {
+  "title": "What Was the Best Movie This Month?",
+  "meta": "Teen Screen magazine · Readers' reviews",
+  "picture": "🎬🍿⭐",
+  "paragraphs": [
+   "Last month we asked our readers, “Where were you last weekend, and what did you watch?” Here are three answers.",
+   "Dilnoza, 13: “I was at the cinema with my best friend on Saturday. We saw a sci-fi movie about a girl on Mars. It was really **exciting**! The special effects were awesome. Five stars!”",
+   "Rustam, 14: “My cousins and I were at home on Friday night. We watched a **horror** movie. My little cousin was very **scared** and hid under a blanket! The story was a bit silly, but the music was **scary**.”",
+   "Lola, 12: “I was at my grandparents' house. We watched an old **comedy** on TV. My grandpa laughed a lot because the **actors** were so funny. But the movie was very long, and some parts were **boring**.”",
+   "So, the winner of the month was the sci-fi movie. Three days ago it was also the number one movie in the country!"
+  ]
+ },
+ "tf": [
+  [
+   "Dilnoza was at the cinema on Saturday.",
+   true
+  ],
+  [
+   "The sci-fi movie was about a boy on the Moon.",
+   false
+  ],
+  [
+   "Rustam watched the horror movie at the cinema.",
+   false
+  ],
+  [
+   "Lola's grandpa laughed a lot.",
+   true
+  ],
+  [
+   "The comedy was short.",
+   false
+  ]
+ ],
+ "mcq": [
+  {
+   "q": "Who was Dilnoza with?",
+   "options": [
+    "her cousins",
+    "her best friend",
+    "her grandparents"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "What did Rustam's little cousin do?",
+   "options": [
+    "hid under a blanket",
+    "fell asleep",
+    "laughed a lot"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Where did Lola watch the comedy?",
+   "options": [
+    "at the cinema",
+    "at school",
+    "at her grandparents' house"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "What was the winner of the month?",
+   "options": [
+    "the comedy",
+    "the horror movie",
+    "the sci-fi movie"
+   ],
+   "answer": 2
+  }
+ ],
+ "match": [
+  [
+   "cinema",
+   "🎦"
+  ],
+  [
+   "Mars",
+   "🔴"
+  ],
+  [
+   "blanket",
+   "🛌"
+  ],
+  [
+   "TV",
+   "📺"
+  ],
+  [
+   "star",
+   "⭐"
+  ]
+ ],
+ "gaps": [
+  [
+   "The special effects were ___.",
+   "awesome"
+  ],
+  [
+   "Rustam's little cousin was very ___.",
+   "scared"
+  ],
+  [
+   "The story was a bit ___, but the music was scary.",
+   "silly"
+  ],
+  [
+   "Lola watched an old comedy on ___.",
+   "TV"
+  ],
+  [
+   "Three days ___ it was the number one movie.",
+   "ago"
+  ]
+ ],
+ "wordsearch": [
+  "COMEDY",
+  "HORROR",
+  "SCARY",
+  "FUNNY",
+  "BORING",
+  "MOVIE",
+  "ACTOR",
+  "CINEMA"
+ ],
+ "about_you": [
+  "Where were you last weekend?",
+  "What was the last movie you watched?",
+  "Was it funny, scary or boring?"
+ ],
+ "draw": "Draw a poster for your favourite movie. Write two adjectives about it.",
+ "fun_fact": "The first animated movie with sound and colour was made in 1937!"
+}

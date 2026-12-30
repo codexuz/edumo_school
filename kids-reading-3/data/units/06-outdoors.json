@@ -1,0 +1,177 @@
+{
+ "n": 6,
+ "title": "Adventure Camp",
+ "topic": "Outdoor sports",
+ "emoji": "🏕️",
+ "color": "teal",
+ "text_type": "blog",
+ "before": {
+  "words": [
+   [
+    "tent",
+    "chodir",
+    "⛺"
+   ],
+   [
+    "kayak",
+    "kayak",
+    "🛶"
+   ],
+   [
+    "hiking",
+    "piyoda sayohat",
+    "🥾"
+   ],
+   [
+    "fishing",
+    "baliq ovlash",
+    "🎣"
+   ],
+   [
+    "lake",
+    "ko‘l",
+    "🏞️"
+   ],
+   [
+    "snorkel",
+    "suv trubkasi",
+    "🤿"
+   ]
+  ],
+  "predict": "What can you do at an adventure camp?"
+ },
+ "text": {
+  "title": "Come to Chorvoq Camp!",
+  "meta": "Camp blog by Bekzod, camp leader",
+  "picture": "🏕️🛶🌲",
+  "paragraphs": [
+   "Hello, future campers! I'm Bekzod, and I'm a leader at Chorvoq Adventure Camp. Our camp is next to a beautiful blue **lake** in the mountains. If you visit, you'll have the best summer ever!",
+   "In the morning, we go **hiking**. If you bring good hiking boots, your feet won't hurt. In the afternoon, we go kayaking on the lake. Don't worry — if you can't swim, we'll give you a life vest.",
+   "Do you like fish? If you get up at six o'clock, you can go **fishing** with me. Last week a girl caught a really big fish!",
+   "The water is very clear, so we also go snorkeling. If you look carefully, you'll see a lot of small fish.",
+   "At night, we sleep in **tents** and tell stories near the campfire. If it rains, we'll play games in the big wooden house.",
+   "Camp starts on July 1st. If you write to us before June 15th, you'll get a free camp T-shirt!"
+  ]
+ },
+ "tf": [
+  [
+   "The camp is next to a lake.",
+   true
+  ],
+  [
+   "Campers go kayaking in the morning.",
+   false
+  ],
+  [
+   "You need to swim well to go kayaking.",
+   false
+  ],
+  [
+   "Campers sleep in tents.",
+   true
+  ],
+  [
+   "Camp starts on June 15th.",
+   false
+  ]
+ ],
+ "mcq": [
+  {
+   "q": "What time do they go fishing?",
+   "options": [
+    "at six o'clock",
+    "at noon",
+    "at night"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "What will they do if it rains?",
+   "options": [
+    "go hiking",
+    "play games in the wooden house",
+    "go home"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Why can campers go snorkeling?",
+   "options": [
+    "The water is warm.",
+    "The water is very clear.",
+    "There are no fish."
+   ],
+   "answer": 1
+  },
+  {
+   "q": "What do you get if you write before June 15th?",
+   "options": [
+    "a free tent",
+    "a free T-shirt",
+    "a free fishing rod"
+   ],
+   "answer": 1
+  }
+ ],
+ "match": [
+  [
+   "tent",
+   "⛺"
+  ],
+  [
+   "fish",
+   "🐟"
+  ],
+  [
+   "mountains",
+   "⛰️"
+  ],
+  [
+   "campfire",
+   "🔥"
+  ],
+  [
+   "T-shirt",
+   "👕"
+  ]
+ ],
+ "gaps": [
+  [
+   "If you bring good hiking boots, your feet won't ___.",
+   "hurt"
+  ],
+  [
+   "If you can't swim, they'll give you a life ___.",
+   "vest"
+  ],
+  [
+   "Last week a girl caught a really big ___.",
+   "fish"
+  ],
+  [
+   "At night they tell stories near the ___.",
+   "campfire"
+  ],
+  [
+   "Camp starts on ___ 1st.",
+   "July"
+  ]
+ ],
+ "wordsearch": [
+  "TENT",
+  "KAYAK",
+  "LAKE",
+  "FISH",
+  "HIKING",
+  "CAMP",
+  "BOOTS",
+  "SNORKEL"
+ ],
+ "about_you": [
+  "What outdoor activity do you like?",
+  "Did you ever sleep in a tent?",
+  "If it's sunny this weekend, what will you do?"
+ ],
+ "draw": "Draw a camp poster. Write one sentence with If you …, you'll …",
+ "fun_fact": "Chorvoq is a big lake in the mountains near Tashkent!"
+}

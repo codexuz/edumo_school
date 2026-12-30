@@ -1,0 +1,246 @@
+{
+ "n": 8,
+ "title": "Ouch!",
+ "topic": "Parts of the body · Injuries",
+ "color": "red",
+ "icon": "mdi:bandage",
+ "words": [
+  [
+   "back",
+   "bel, orqa",
+   "mdi:human-handsdown"
+  ],
+  [
+   "leg",
+   "oyoq",
+   "mdi:shoe-sneaker"
+  ],
+  [
+   "neck",
+   "bo‘yin",
+   "mdi:account"
+  ],
+  [
+   "shoulder",
+   "yelka",
+   "mdi:human-male"
+  ],
+  [
+   "arm",
+   "qo‘l",
+   "mdi:arm-flex"
+  ],
+  [
+   "wrist",
+   "bilak",
+   "mdi:watch"
+  ],
+  [
+   "hand",
+   "kaft, qo‘l",
+   "mdi:hand-back-right"
+  ],
+  [
+   "finger",
+   "barmoq",
+   "mdi:hand-pointing-up"
+  ],
+  [
+   "knee",
+   "tizza",
+   "mdi:human-handsdown"
+  ],
+  [
+   "ankle",
+   "to‘piq",
+   "mdi:shoe-sneaker"
+  ],
+  [
+   "foot / two feet",
+   "oyoq panjasi",
+   "mdi:foot-print"
+  ],
+  [
+   "break my arm",
+   "qo‘limni sindirmoq",
+   "mdi:bone"
+  ],
+  [
+   "burn my hand",
+   "qo‘limni kuydirmoq",
+   "mdi:fire"
+  ],
+  [
+   "cut my finger",
+   "barmog‘imni kesmoq",
+   "mdi:content-cut"
+  ],
+  [
+   "hurt my ankle",
+   "to‘pig‘imni lat yedirmoq",
+   "mdi:bandage"
+  ]
+ ],
+ "match": [
+  [
+   "wrist",
+   "between your hand and your arm"
+  ],
+  [
+   "knee",
+   "in the middle of your leg"
+  ],
+  [
+   "neck",
+   "between your head and your shoulders"
+  ],
+  [
+   "finger",
+   "you have ten of them"
+  ],
+  [
+   "ankle",
+   "between your leg and your foot"
+  ],
+  [
+   "back",
+   "the opposite of your front"
+  ]
+ ],
+ "spell": [
+  "shoulder",
+  "finger",
+  "knee",
+  "wrist",
+  "ankle",
+  "neck"
+ ],
+ "odd": [
+  [
+   [
+    "arm",
+    "leg",
+    "knee",
+    "pen"
+   ],
+   3
+  ],
+  [
+   [
+    "broke",
+    "cut",
+    "burned",
+    "happy"
+   ],
+   3
+  ],
+  [
+   [
+    "hand",
+    "finger",
+    "wrist",
+    "nose"
+   ],
+   3
+  ],
+  [
+   [
+    "foot",
+    "feet",
+    "ankle",
+    "ear"
+   ],
+   3
+  ]
+ ],
+ "gaps": [
+  [
+   "I fell off my bike and broke my ___.",
+   "arm"
+  ],
+  [
+   "Be careful! The pan is hot. Don't burn your ___.",
+   "hand"
+  ],
+  [
+   "You have five toes on each ___.",
+   "foot"
+  ],
+  [
+   "She cut her ___ with a knife.",
+   "finger"
+  ],
+  [
+   "I wear my watch on my ___.",
+   "wrist"
+  ],
+  [
+   "He fell and hurt his ___. Now he can't walk.",
+   "ankle"
+  ]
+ ],
+ "power": {
+  "title": "Past forms",
+  "uz": "O‘tgan zamon shaklini yozing.",
+  "items": [
+   [
+    "break",
+    "broke"
+   ],
+   [
+    "cut",
+    "cut"
+   ],
+   [
+    "hurt",
+    "hurt"
+   ],
+   [
+    "burn",
+    "burned"
+   ],
+   [
+    "fall",
+    "fell"
+   ],
+   [
+    "win",
+    "won"
+   ]
+  ]
+ },
+ "phrases": [
+  [
+   "What happened to your arm?",
+   "Qo‘lingga nima bo‘ldi?"
+  ],
+  [
+   "I broke it playing soccer.",
+   "Futbol o‘ynab sindirib oldim."
+  ],
+  [
+   "Oh no! I'm sorry to hear that.",
+   "Voy! Eshitib xafa bo‘ldim."
+  ]
+ ],
+ "search": [
+  "BACK",
+  "LEG",
+  "NECK",
+  "ARM",
+  "HAND",
+  "KNEE",
+  "WRIST",
+  "ANKLE"
+ ],
+ "you": [
+  "Did you ever hurt your arm or leg?",
+  "What happened?",
+  "What sport can hurt your knee?"
+ ],
+ "can": [
+  "I can name parts of the body.",
+  "I can talk about injuries in the past.",
+  "I can express concern: I'm sorry to hear that."
+ ]
+}

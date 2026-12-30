@@ -1,0 +1,174 @@
+{
+ "n": 8,
+ "title": "Never Give Up!",
+ "topic": "The body and injuries",
+ "emoji": "🩹",
+ "color": "red",
+ "text_type": "bio",
+ "before": {
+  "words": [
+   [
+    "injury",
+    "jarohat",
+    "🩹"
+   ],
+   [
+    "knee",
+    "tizza",
+    "🦵"
+   ],
+   [
+    "shoulder",
+    "yelka",
+    "🤷"
+   ],
+   [
+    "break",
+    "sindirmoq",
+    "🦴"
+   ],
+   [
+    "hospital",
+    "shifoxona",
+    "🏥"
+   ],
+   [
+    "champion",
+    "chempion",
+    "🏆"
+   ]
+  ],
+  "predict": "Read the title. What do you think happened to these athletes?"
+ },
+ "text": {
+  "title": "Two Brave Athletes",
+  "meta": "Sports heroes · Two short life stories",
+  "picture": "🏅🩹💪",
+  "paragraphs": [
+   "Aisha Rahimova (a gymnast): Aisha started gymnastics when she was five. At fourteen, she was one of the best young gymnasts in the country. Then, one day in training, she fell and hurt her **shoulder** very badly. She stayed in the **hospital** for a week, and she didn't train for six months. Every day she did small exercises with her arm. A year later, she won a gold medal!",
+   "Diyor Saidov (a runner): Diyor loved running. He ran ten kilometres every morning before school. When he was sixteen, he **broke** his leg and hurt his **knee** in a bike accident. The doctors said, “Maybe you won't run again.” But Diyor didn't stop. First he walked, then he swam, and then he started to run slowly. Two years later, he became the city **champion**.",
+   "Both athletes say the same thing: “An **injury** is not the end. Never give up!”"
+  ]
+ },
+ "tf": [
+  [
+   "Aisha started gymnastics when she was five.",
+   true
+  ],
+  [
+   "Aisha hurt her knee.",
+   false
+  ],
+  [
+   "Aisha stayed in the hospital for a month.",
+   false
+  ],
+  [
+   "Diyor broke his leg in a bike accident.",
+   true
+  ],
+  [
+   "Diyor became the city champion two years later.",
+   true
+  ]
+ ],
+ "mcq": [
+  {
+   "q": "How long didn't Aisha train?",
+   "options": [
+    "one week",
+    "six months",
+    "two years"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "What did Aisha win a year later?",
+   "options": [
+    "a gold medal",
+    "a bike",
+    "a silver cup"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "How far did Diyor run every morning?",
+   "options": [
+    "two kilometres",
+    "five kilometres",
+    "ten kilometres"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "What did Diyor do first after the accident?",
+   "options": [
+    "he swam",
+    "he walked",
+    "he ran"
+   ],
+   "answer": 1
+  }
+ ],
+ "match": [
+  [
+   "medal",
+   "🥇"
+  ],
+  [
+   "bike",
+   "🚲"
+  ],
+  [
+   "leg",
+   "🦵"
+  ],
+  [
+   "arm",
+   "💪"
+  ],
+  [
+   "doctor",
+   "🧑‍⚕️"
+  ]
+ ],
+ "gaps": [
+  [
+   "Aisha fell and hurt her shoulder very ___.",
+   "badly"
+  ],
+  [
+   "Every day she did small exercises with her ___.",
+   "arm"
+  ],
+  [
+   "Diyor ran every morning before ___.",
+   "school"
+  ],
+  [
+   "First he walked, then he ___.",
+   "swam"
+  ],
+  [
+   "“An injury is not the ___.”",
+   "end"
+  ]
+ ],
+ "wordsearch": [
+  "KNEE",
+  "LEG",
+  "ARM",
+  "BACK",
+  "BROKE",
+  "FELL",
+  "MEDAL",
+  "HURT"
+ ],
+ "about_you": [
+  "Did you ever hurt yourself? What happened?",
+  "What sport do you like best?",
+  "Who is your favourite athlete?"
+ ],
+ "draw": "Draw a hero athlete. Write two sentences about his or her life in the past.",
+ "fun_fact": "Your body has 206 bones. More than half of them are in your hands and feet!"
+}

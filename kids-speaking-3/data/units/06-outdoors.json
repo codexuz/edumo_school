@@ -1,0 +1,174 @@
+{
+ "n": 6,
+ "title": "If you visit, you'll have fun!",
+ "emoji": "🏕️",
+ "color": "teal",
+ "grammar": "The real conditional",
+ "vocab_topic": "Outdoor sports and equipment",
+ "words": [
+  [
+   "go surfing",
+   "serfing qilmoq",
+   "🏄"
+  ],
+  [
+   "go kayaking",
+   "kayakda suzmoq",
+   "🛶"
+  ],
+  [
+   "go fishing",
+   "baliq ovlamoq",
+   "🎣"
+  ],
+  [
+   "go snorkeling",
+   "niqobda suv ostida suzmoq",
+   "🤿"
+  ],
+  [
+   "go mountain biking",
+   "tog‘ velosipedida uchmoq",
+   "🚵"
+  ],
+  [
+   "go camping",
+   "chodirda dam olmoq",
+   "🏕️"
+  ],
+  [
+   "go hiking",
+   "piyoda sayohat qilmoq",
+   "🥾"
+  ],
+  [
+   "go skiing",
+   "chang‘i uchmoq",
+   "⛷️"
+  ],
+  [
+   "go ice skating",
+   "konkida uchmoq",
+   "⛸️"
+  ],
+  [
+   "a tent",
+   "chodir",
+   "⛺"
+  ],
+  [
+   "a fishing rod",
+   "qarmoq",
+   "🪝"
+  ],
+  [
+   "a mountain bike",
+   "tog‘ velosipedi",
+   "🚲"
+  ]
+ ],
+ "pair_game": "Say a piece of equipment. Your partner says the sport: “A tent — go camping!” Then swap!",
+ "grammar_box": {
+  "title": "If …, … will …",
+  "rows": [
+   [
+    "If + present",
+    "result: will + verb",
+    "**If** it **snows**, we**’ll go** skiing."
+   ],
+   [
+    "If + present",
+    "result: won’t + verb",
+    "**If** it **rains**, we **won’t go** hiking."
+   ],
+   [
+    "Result first",
+    "no comma",
+    "You**’ll have** fun **if** you **come**."
+   ],
+   [
+    "Question",
+    "What will you do if …?",
+    "**What will** you **do if** it’s sunny?"
+   ]
+  ],
+  "tip": "After If use the present, not will: If it rains (NOT If it will rain)."
+ },
+ "questions": [
+  "What outdoor activities do you like?",
+  "Did you ever go camping? Where?",
+  "If it snows this weekend, what will you do?",
+  "If it's sunny on Sunday, where will you go?",
+  "What equipment do you need to go fishing?",
+  "Which country has the best outdoor sports? Why?",
+  "Can you ride a bike or ski?",
+  "If you visit the mountains, what will you do?",
+  "What outdoor sport do you want to try? Why?",
+  "Where can you go hiking in Uzbekistan?"
+ ],
+ "starters": [
+  "I like to go …",
+  "Yes, I did. I went camping in … / No, I didn’t.",
+  "If it snows, I’ll …",
+  "If it’s sunny, I’ll go to …",
+  "You need a … and …",
+  "I think … has the best outdoor sports because …",
+  "Yes, I can … / No, I can’t …",
+  "If I visit the mountains, I’ll …",
+  "I want to try … because …",
+  "You can go hiking in …"
+ ],
+ "samples": [
+  [
+   "If it snows this weekend, what will you do?",
+   "**If it snows**, I**’ll go** ice skating with my friends. We**’ll** also **make** a snowman!"
+  ],
+  [
+   "Where can you go hiking in Uzbekistan?",
+   "You can **go hiking** in Chimgan. **If you visit**, you**’ll see** beautiful mountains. Wear good **hiking boots**!"
+  ],
+  [
+   "What equipment do you need to go fishing?",
+   "You need **a fishing rod** and a bucket. **If you go** early in the morning, you**’ll catch** a lot of fish."
+  ]
+ ],
+ "survey": {
+  "title": "Class survey",
+  "question": "What outdoor activity do you like best?",
+  "columns": [
+   "Name",
+   "Activity"
+  ]
+ },
+ "game": {
+  "type": "bingo",
+  "title": "Outdoor bingo",
+  "rules": "The teacher says an If-sentence start. Find the activity that fits and cross it out. Three in a row? Say “Bingo!”",
+  "items": [
+   "go skiing",
+   "go camping",
+   "go fishing",
+   "go hiking",
+   "go surfing",
+   "go kayaking",
+   "go ice skating",
+   "go snorkeling",
+   "go mountain biking"
+  ]
+ },
+ "mini_talk": {
+  "title": "Come and visit!",
+  "plan": [
+   "Name a place",
+   "Say 3 outdoor activities there",
+   "Use If you …, you’ll …",
+   "Invite your partner"
+  ],
+  "model": "Come and visit Chimgan! **If you come** in winter, you**’ll go** skiing and ice skating. **If you visit** in summer, you**’ll go** hiking and camping. You can **go mountain biking**, too. **If you bring** a tent, we**’ll sleep** near the river. **You’ll have** fun!"
+ },
+ "cando": [
+  "name outdoor sports and equipment",
+  "use If …, … will …",
+  "make and accept an invitation"
+ ]
+}

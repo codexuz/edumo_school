@@ -1,0 +1,177 @@
+{
+ "n": 3,
+ "title": "The Best Snack in the World",
+ "topic": "Snacks and food",
+ "emoji": "🥨",
+ "color": "blue",
+ "text_type": "blog",
+ "before": {
+  "words": [
+   [
+    "sweet",
+    "shirin",
+    "🍬"
+   ],
+   [
+    "salty",
+    "sho‘r",
+    "🧂"
+   ],
+   [
+    "sour",
+    "nordon",
+    "🍋"
+   ],
+   [
+    "spicy",
+    "achchiq",
+    "🌶️"
+   ],
+   [
+    "crunchy",
+    "qarsildoq",
+    "🥨"
+   ],
+   [
+    "juicy",
+    "sersuv",
+    "🍉"
+   ]
+  ],
+  "predict": "What do you think is the best snack in the world?"
+ },
+ "text": {
+  "title": "Snack Test Saturday!",
+  "meta": "Malika's food blog · 14 comments",
+  "picture": "🍿🥭🥨",
+  "paragraphs": [
+   "Hi, snack fans! Every Saturday, my brother Sardor and I have a snack test. We try different snacks and give them stars. This week we tested five snacks.",
+   "First, we tried pretzels. They were **salty** and **crunchy**, but there were only a few in the bag. Then we tried green mangoes with chili. Wow! They were **sour** and very **spicy**! Sardor drank a lot of water.",
+   "Next, we tried my grandma's apricot cookies. They were the **sweetest** snack of the day. We ate many of them!",
+   "Number four was popcorn. Popcorn is the easiest snack to make, and it is very cheap. We put a little salt on it.",
+   "The last snack was watermelon. It was the **juiciest** fruit in the world! There was juice on my shirt and on the table.",
+   "So, what was the winner? Sardor chose the mango with chili, but I chose Grandma's cookies. What is the best snack for you? Write a comment!"
+  ]
+ },
+ "tf": [
+  [
+   "Malika and Sardor have a snack test every Sunday.",
+   false
+  ],
+  [
+   "There were only a few pretzels in the bag.",
+   true
+  ],
+  [
+   "The mangoes with chili were sweet.",
+   false
+  ],
+  [
+   "Popcorn is cheap.",
+   true
+  ],
+  [
+   "Malika and Sardor chose the same winner.",
+   false
+  ]
+ ],
+ "mcq": [
+  {
+   "q": "How many snacks did they test this week?",
+   "options": [
+    "three",
+    "five",
+    "seven"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Who made the apricot cookies?",
+   "options": [
+    "Malika",
+    "Sardor",
+    "Grandma"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "What did they put on the popcorn?",
+   "options": [
+    "a little salt",
+    "a lot of sugar",
+    "chili"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Which snack did Sardor choose?",
+   "options": [
+    "the cookies",
+    "the watermelon",
+    "the mango with chili"
+   ],
+   "answer": 2
+  }
+ ],
+ "match": [
+  [
+   "mango",
+   "🥭"
+  ],
+  [
+   "popcorn",
+   "🍿"
+  ],
+  [
+   "watermelon",
+   "🍉"
+  ],
+  [
+   "pretzel",
+   "🥨"
+  ],
+  [
+   "water",
+   "💧"
+  ]
+ ],
+ "gaps": [
+  [
+   "The pretzels were salty and ___.",
+   "crunchy"
+  ],
+  [
+   "Sardor drank a lot of ___.",
+   "water"
+  ],
+  [
+   "The cookies were the ___ snack of the day.",
+   "sweetest"
+  ],
+  [
+   "Popcorn is the ___ snack to make.",
+   "easiest"
+  ],
+  [
+   "There was juice on Malika's ___.",
+   "shirt"
+  ]
+ ],
+ "wordsearch": [
+  "SWEET",
+  "SALTY",
+  "SOUR",
+  "SPICY",
+  "JUICY",
+  "MANGO",
+  "COOKIES",
+  "POPCORN"
+ ],
+ "about_you": [
+  "What is your favourite snack?",
+  "What is the sweetest food you know?",
+  "Do you like spicy food?"
+ ],
+ "draw": "Draw your favourite snack. Write two adjectives about it.",
+ "fun_fact": "People in the USA eat about 17 billion litres of popcorn every year!"
+}

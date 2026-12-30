@@ -1,0 +1,178 @@
+{
+ "n": 4,
+ "title": "They'll probably win the game!",
+ "emoji": "⚽",
+ "color": "pink",
+ "grammar": "The future with will · will for prediction · degrees of certainty",
+ "vocab_topic": "Action verbs for sports",
+ "words": [
+  [
+   "catch the ball",
+   "to‘pni ushlamoq",
+   "🧤"
+  ],
+  [
+   "hit the ball",
+   "to‘pni urmoq",
+   "🏏"
+  ],
+  [
+   "throw the ball",
+   "to‘pni otmoq",
+   "🤾"
+  ],
+  [
+   "kick the ball",
+   "to‘pni tepmoq",
+   "⚽"
+  ],
+  [
+   "serve the ball",
+   "to‘pni o‘yinga kiritmoq",
+   "🎾"
+  ],
+  [
+   "pass the ball",
+   "to‘pni uzatmoq",
+   "🏀"
+  ],
+  [
+   "block the ball",
+   "to‘pni to‘smoq",
+   "✋"
+  ],
+  [
+   "score",
+   "ochko / gol urmoq",
+   "🥅"
+  ],
+  [
+   "win the game",
+   "g‘alaba qilmoq",
+   "🏆"
+  ],
+  [
+   "lose the game",
+   "yutqazmoq",
+   "😞"
+  ],
+  [
+   "a team",
+   "jamoa",
+   "👥"
+  ],
+  [
+   "a match",
+   "musobaqa, o‘yin",
+   "🏟️"
+  ]
+ ],
+ "pair_game": "Act out a sports action. Your partner says it: “You’re kicking the ball!” Then swap!",
+ "grammar_box": {
+  "title": "will for predictions",
+  "rows": [
+   [
+    "will + verb",
+    "+",
+    "Our team **will win**."
+   ],
+   [
+    "won’t + verb",
+    "−",
+    "It **won’t rain** tomorrow."
+   ],
+   [
+    "definitely",
+    "100%",
+    "They’ll **definitely** score."
+   ],
+   [
+    "probably",
+    "pretty sure",
+    "She’ll **probably** win."
+   ],
+   [
+    "maybe",
+    "not sure",
+    "**Maybe** we’ll lose."
+   ]
+  ],
+  "tip": "Place: will definitely / probably + verb, but Maybe + person + will."
+ },
+ "questions": [
+  "What sports do you like to play or watch?",
+  "Who will win the next big soccer game? Why?",
+  "Can you catch and throw a ball well?",
+  "What will you do after school today?",
+  "Will it rain tomorrow, do you think?",
+  "Which sport is the hardest? Why?",
+  "Do you play on a team? What team?",
+  "What will you probably do this weekend?",
+  "Who is the best player in your class?",
+  "Will you be a famous athlete one day?"
+ ],
+ "starters": [
+  "I like to play … and watch …",
+  "I think … will win because …",
+  "Yes, I can. / I can catch, but I can’t …",
+  "After school I’ll probably …",
+  "Maybe it will … / It definitely won’t …",
+  "I think … is the hardest because …",
+  "Yes, I play on … / No, I don’t.",
+  "I’ll probably …",
+  "… is the best. He / She can …",
+  "Maybe! I’ll … / No, I definitely won’t."
+ ],
+ "samples": [
+  [
+   "Who will win the next big soccer game?",
+   "I think Pakhtakor **will probably win**. They have very good players. The other team **definitely won’t score** a lot!"
+  ],
+  [
+   "What will you do after school today?",
+   "I’**ll probably** do my homework first. **Maybe** I’**ll play** basketball with my friends."
+  ],
+  [
+   "Will you be a famous athlete one day?",
+   "**Maybe!** I can **kick the ball** very hard. But I’**ll definitely** play soccer every weekend."
+  ]
+ ],
+ "survey": {
+  "title": "Class survey",
+  "question": "Who will win the next big game?",
+  "columns": [
+   "Name",
+   "Prediction"
+  ]
+ },
+ "game": {
+  "type": "spinner",
+  "title": "Spin and predict",
+  "rules": "Spin. Make a prediction with will and definitely, probably or maybe.",
+  "items": [
+   "tomorrow’s weather",
+   "your weekend",
+   "the next soccer game",
+   "your English test",
+   "dinner tonight",
+   "your best friend",
+   "next summer",
+   "you in 10 years"
+  ]
+ },
+ "mini_talk": {
+  "title": "My sports prediction",
+  "plan": [
+   "Name a game or sport",
+   "Say the two teams or players",
+   "Make 3 predictions",
+   "Say who you’ll watch it with"
+  ],
+  "model": "On Sunday there’s a big basketball game. I think our school team **will probably win**. Our players can **pass the ball** very fast. Bobur **will definitely score** a lot. **Maybe** the other team **will block** a few shots. I’**ll watch** the game with my dad."
+ },
+ "cando": [
+  "name sports actions",
+  "make predictions with will",
+  "use definitely, probably, maybe"
+ ]
+}

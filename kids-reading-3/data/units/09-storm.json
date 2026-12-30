@@ -1,0 +1,180 @@
+{
+ "n": 9,
+ "title": "Storm Alert!",
+ "topic": "Severe weather",
+ "emoji": "⛈️",
+ "color": "indigo",
+ "text_type": "website",
+ "before": {
+  "words": [
+   [
+    "storm",
+    "bo‘ron",
+    "⛈️"
+   ],
+   [
+    "lightning",
+    "chaqmoq",
+    "⚡"
+   ],
+   [
+    "flood",
+    "suv toshqini",
+    "🌊"
+   ],
+   [
+    "supplies",
+    "zarur narsalar",
+    "🔦"
+   ],
+   [
+    "shelter",
+    "panoh",
+    "🏠"
+   ],
+   [
+    "flashlight",
+    "fonar",
+    "🔦"
+   ]
+  ],
+  "predict": "What should you do before a big storm?"
+ },
+ "text": {
+  "title": "Be Ready for Severe Weather",
+  "meta": "www.weather-safe-kids.org · Questions and answers",
+  "picture": "🌪️⚡🔦",
+  "paragraphs": [
+   "Question: Did you hear about the big **storm** in our city last week?",
+   "Answer: Yes! There were strong winds, heavy rain and a lot of **lightning**. In some streets there was a **flood**. Some trees fell, and many homes didn't have electricity for a day.",
+   "Question: What did people do?",
+   "Answer: Smart families watched the weather report and were ready. They bought **supplies**: water, food, batteries and a **flashlight**. They closed the windows and stayed inside.",
+   "Question: What should you do in a thunderstorm?",
+   "Answer: Stay inside and take **shelter**. Don't stand under a tree. Don't swim. Don't use the computer if it is plugged in.",
+   "Question: What about a flood?",
+   "Answer: Go to a high place. Never walk or ride a bike in flood water — it is very dangerous. If the police tell you to evacuate, leave quickly with your family.",
+   "Remember: the best way to stay safe is to be ready!"
+  ]
+ },
+ "tf": [
+  [
+   "The storm was last week.",
+   true
+  ],
+  [
+   "There was a lot of snow.",
+   false
+  ],
+  [
+   "Some homes didn't have electricity for a day.",
+   true
+  ],
+  [
+   "It's OK to stand under a tree in a thunderstorm.",
+   false
+  ],
+  [
+   "You should go to a high place in a flood.",
+   true
+  ]
+ ],
+ "mcq": [
+  {
+   "q": "What did smart families do?",
+   "options": [
+    "went swimming",
+    "watched the weather report",
+    "opened the windows"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Which is NOT on the supplies list?",
+   "options": [
+    "batteries",
+    "a flashlight",
+    "a kite"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "What should you do if the police tell you to evacuate?",
+   "options": [
+    "stay inside",
+    "leave quickly",
+    "call a friend"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "What is the best way to stay safe?",
+   "options": [
+    "to be ready",
+    "to go outside",
+    "to sleep"
+   ],
+   "answer": 0
+  }
+ ],
+ "match": [
+  [
+   "rain",
+   "🌧️"
+  ],
+  [
+   "tree",
+   "🌳"
+  ],
+  [
+   "battery",
+   "🔋"
+  ],
+  [
+   "police",
+   "👮"
+  ],
+  [
+   "water",
+   "💧"
+  ]
+ ],
+ "gaps": [
+  [
+   "In some streets there was a ___.",
+   "flood"
+  ],
+  [
+   "Some ___ fell.",
+   "trees"
+  ],
+  [
+   "They closed the windows and stayed ___.",
+   "inside"
+  ],
+  [
+   "Don't stand under a ___.",
+   "tree"
+  ],
+  [
+   "Flood water is very ___.",
+   "dangerous"
+  ]
+ ],
+ "wordsearch": [
+  "STORM",
+  "RAIN",
+  "WIND",
+  "FLOOD",
+  "TREE",
+  "SAFE",
+  "WATER",
+  "POLICE"
+ ],
+ "about_you": [
+  "Was there ever a big storm in your town?",
+  "What did you do during the storm?",
+  "What supplies does your family have at home?"
+ ],
+ "draw": "Draw a safety poster for a storm. Write three rules.",
+ "fun_fact": "Lightning is hotter than the surface of the Sun!"
+}

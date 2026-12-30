@@ -1,0 +1,182 @@
+{
+ "n": 3,
+ "title": "There are a few pretzels",
+ "emoji": "🥨",
+ "color": "blue",
+ "grammar": "Quantifiers: a lot of, many, much, a few, a little · Superlative adjectives",
+ "vocab_topic": "Adjectives to describe snacks and other foods",
+ "words": [
+  [
+   "sweet",
+   "shirin",
+   "🍬"
+  ],
+  [
+   "salty",
+   "sho‘r",
+   "🧂"
+  ],
+  [
+   "sour",
+   "nordon",
+   "🍋"
+  ],
+  [
+   "spicy",
+   "achchiq",
+   "🌶️"
+  ],
+  [
+   "crunchy",
+   "qarsildoq",
+   "🥨"
+  ],
+  [
+   "juicy",
+   "sersuv",
+   "🍉"
+  ],
+  [
+   "ice cream",
+   "muzqaymoq",
+   "🍦"
+  ],
+  [
+   "cookies",
+   "pechenye",
+   "🍪"
+  ],
+  [
+   "chips",
+   "chips",
+   "🍟"
+  ],
+  [
+   "nuts",
+   "yong‘oqlar",
+   "🥜"
+  ],
+  [
+   "crackers",
+   "krakerlar",
+   "🍘"
+  ],
+  [
+   "a mango",
+   "mango",
+   "🥭"
+  ]
+ ],
+ "pair_game": "Say a food. Your partner says an adjective: “Lemons — sour!” Then swap!",
+ "grammar_box": {
+  "title": "Quantifiers and superlatives",
+  "rows": [
+   [
+    "a lot of",
+    "all nouns",
+    "We have **a lot of** chips."
+   ],
+   [
+    "many",
+    "count nouns (?/−)",
+    "Are there **many** cookies?"
+   ],
+   [
+    "much",
+    "non-count nouns (?/−)",
+    "There isn’t **much** juice."
+   ],
+   [
+    "a few / a little",
+    "count / non-count",
+    "**a few** nuts, **a little** sugar"
+   ],
+   [
+    "the …-est / the most …",
+    "3 or more",
+    "Mangoes are **the juiciest** fruit."
+   ]
+  ],
+  "tip": "Don’t use much in + sentences: There’s a lot of milk (NOT much milk)."
+ },
+ "questions": [
+  "What is your favourite snack? Is it sweet or salty?",
+  "Do you like spicy food? What spicy food do you eat?",
+  "What is the sweetest food you know?",
+  "What snacks do you eat at school?",
+  "Are there a lot of fruit trees in your town? What fruit?",
+  "What is the most delicious dish in Uzbekistan?",
+  "How much water do you drink every day?",
+  "What food don't you like? Why?",
+  "What crunchy snacks do you like?",
+  "What snacks are there in your kitchen now?"
+ ],
+ "starters": [
+  "My favourite snack is … . It’s …",
+  "Yes, I do. I eat … / No, I don’t. It’s too …",
+  "The sweetest food I know is …",
+  "At school I eat …",
+  "Yes, there are a lot of … trees.",
+  "I think the most delicious dish is …",
+  "I drink … glasses of water.",
+  "I don’t like … because it’s too …",
+  "I like … . They’re crunchy.",
+  "There are a few … and a little …"
+ ],
+ "samples": [
+  [
+   "What is the most delicious dish in Uzbekistan?",
+   "I think plov is **the most delicious** dish. My dad makes **the best** plov in our family!"
+  ],
+  [
+   "What snacks are there in your kitchen now?",
+   "There are **a lot of** apples, **a few** cookies and **a little** cheese. There isn’t **much** juice."
+  ],
+  [
+   "Do you like spicy food?",
+   "Yes, I do. I put **a lot of** hot pepper on my food. My sister doesn’t like it — it’s too **spicy** for her."
+  ]
+ ],
+ "survey": {
+  "title": "Class survey",
+  "question": "What is your favourite snack? Is it sweet, salty or crunchy?",
+  "columns": [
+   "Name",
+   "Snack"
+  ]
+ },
+ "game": {
+  "type": "board",
+  "title": "Snack race",
+  "rules": "Roll the dice and move. Answer the question on the square. Wrong answer? Go back one square!",
+  "items": [
+   "Name 3 sweet foods.",
+   "Name 2 sour fruits.",
+   "Say: big → the …",
+   "Is a lemon sweet or sour?",
+   "Name a crunchy snack.",
+   "a few or a little? … water",
+   "Say: hot → the …",
+   "much or many? … cookies",
+   "Name a juicy fruit.",
+   "Say: good → the …",
+   "Name something salty.",
+   "What’s the most delicious food for you?"
+  ]
+ },
+ "mini_talk": {
+  "title": "My favourite snacks",
+  "plan": [
+   "Say your favourite snack",
+   "Describe it with 2 adjectives",
+   "Say when you eat it",
+   "Say the best snack in your family"
+  ],
+  "model": "My favourite snack is popcorn. It’s **salty** and **crunchy**. I eat **a lot of** popcorn when I watch movies. I also like mangoes because they’re **sweet** and **juicy**. My mom thinks fruit is **the healthiest** snack, but I think popcorn is **the best**!"
+ },
+ "cando": [
+  "describe food: sweet, salty, sour …",
+  "use a lot of, many, much, a few, a little",
+  "compare with the …-est"
+ ]
+}

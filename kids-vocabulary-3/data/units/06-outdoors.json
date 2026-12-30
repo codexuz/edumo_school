@@ -1,0 +1,261 @@
+{
+ "n": 6,
+ "title": "Into the wild",
+ "topic": "Outdoor sports and equipment",
+ "color": "teal",
+ "icon": "mdi:pine-tree",
+ "words": [
+  [
+   "go surfing",
+   "serfing qilmoq",
+   "mdi:surfing"
+  ],
+  [
+   "go kayaking",
+   "kayakda suzmoq",
+   "mdi:kayaking"
+  ],
+  [
+   "go fishing",
+   "baliq ovlamoq",
+   "mdi:fish"
+  ],
+  [
+   "go snorkeling",
+   "niqobda suv ostida suzmoq",
+   "mdi:diving-snorkel"
+  ],
+  [
+   "go mountain biking",
+   "tog‘ velosipedida uchmoq",
+   "mdi:bike"
+  ],
+  [
+   "go camping",
+   "chodirda dam olmoq",
+   "mdi:campfire"
+  ],
+  [
+   "go hiking",
+   "piyoda sayohat qilmoq",
+   "mdi:hiking"
+  ],
+  [
+   "go skiing",
+   "chang‘i uchmoq",
+   "mdi:ski"
+  ],
+  [
+   "go ice skating",
+   "konkida uchmoq",
+   "mdi:skate"
+  ],
+  [
+   "a snorkel",
+   "suvda nafas olish trubkasi",
+   "mdi:diving-snorkel"
+  ],
+  [
+   "a mountain bike",
+   "tog‘ velosipedi",
+   "mdi:bicycle"
+  ],
+  [
+   "a kayak",
+   "kayak qayig‘i",
+   "mdi:kayaking"
+  ],
+  [
+   "skis",
+   "chang‘ilar",
+   "mdi:ski-cross-country"
+  ],
+  [
+   "a fishing rod",
+   "qarmoq",
+   "mdi:hook"
+  ],
+  [
+   "a tent",
+   "chodir",
+   "mdi:tent"
+  ],
+  [
+   "hiking boots",
+   "sayohat botinkalari",
+   "mdi:shoe-formal"
+  ],
+  [
+   "a surfboard",
+   "serf taxtasi",
+   "mdi:surfing"
+  ],
+  [
+   "ice skates",
+   "konki",
+   "mdi:skate"
+  ]
+ ],
+ "match": [
+  [
+   "a tent",
+   "you sleep in it when you go camping"
+  ],
+  [
+   "a fishing rod",
+   "you need it to go fishing"
+  ],
+  [
+   "skis",
+   "you wear them on snow"
+  ],
+  [
+   "a snorkel",
+   "you breathe with it under water"
+  ],
+  [
+   "hiking boots",
+   "strong shoes for walking in the mountains"
+  ],
+  [
+   "a surfboard",
+   "you stand on it on big waves"
+  ]
+ ],
+ "spell": [
+  "tent",
+  "kayak",
+  "skis",
+  "surfboard",
+  "fishing",
+  "camping"
+ ],
+ "odd": [
+  [
+   [
+    "skiing",
+    "surfing",
+    "hiking",
+    "sleeping"
+   ],
+   3
+  ],
+  [
+   [
+    "tent",
+    "skis",
+    "snorkel",
+    "sofa"
+   ],
+   3
+  ],
+  [
+   [
+    "kayak",
+    "boat",
+    "surfboard",
+    "bike"
+   ],
+   3
+  ],
+  [
+   [
+    "snow",
+    "ice",
+    "skis",
+    "sand"
+   ],
+   3
+  ]
+ ],
+ "gaps": [
+  [
+   "Take your ___ — we're going fishing!",
+   "fishing rod"
+  ],
+  [
+   "We'll sleep in a ___ by the lake.",
+   "tent"
+  ],
+  [
+   "You need ___ to go skiing.",
+   "skis"
+  ],
+  [
+   "Wear strong hiking ___ in the mountains.",
+   "boots"
+  ],
+  [
+   "In winter we go ice ___ in the park.",
+   "skating"
+  ],
+  [
+   "Put on a ___ and look at the fish under the water.",
+   "snorkel"
+  ]
+ ],
+ "power": {
+  "title": "If …, … will …",
+  "uz": "Real shart gap: If + hozirgi zamon, will + fe’l.",
+  "items": [
+   [
+    "If it snows, we ___ go skiing.",
+    "will"
+   ],
+   [
+    "If you ___ to Australia, you'll see kangaroos.",
+    "go"
+   ],
+   [
+    "If it's sunny, they ___ go hiking.",
+    "will"
+   ],
+   [
+    "If it rains, I ___ stay home.",
+    "will"
+   ],
+   [
+    "If you come with us, you ___ have fun!",
+    "will"
+   ],
+   [
+    "If she ___ a tent, we'll go camping.",
+    "has"
+   ]
+  ]
+ },
+ "phrases": [
+  [
+   "Do you want to go camping with us?",
+   "Biz bilan chodirda dam olishga borasanmi?"
+  ],
+  [
+   "Sure! I'd love to.",
+   "Albatta! Juda xohlayman."
+  ],
+  [
+   "If it's sunny, we'll go on Saturday.",
+   "Havo ochiq bo‘lsa, shanba kuni boramiz."
+  ]
+ ],
+ "search": [
+  "TENT",
+  "KAYAK",
+  "SKIS",
+  "FISHING",
+  "HIKING",
+  "CAMPING",
+  "SURFING",
+  "BOOTS"
+ ],
+ "you": [
+  "What outdoor sport do you like?",
+  "Did you ever go camping?",
+  "If it snows this weekend, what will you do?"
+ ],
+ "can": [
+  "I can name outdoor sports and equipment.",
+  "I can use If …, … will …",
+  "I can make and accept an invitation."
+ ]
+}

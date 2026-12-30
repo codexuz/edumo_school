@@ -1,0 +1,231 @@
+{
+ "n": 11,
+ "title": "Music mix",
+ "topic": "Expressing musical tastes",
+ "color": "sky",
+ "icon": "mdi:music",
+ "words": [
+  [
+   "rock music",
+   "rok musiqa",
+   "mdi:guitar-electric"
+  ],
+  [
+   "hip-hop music",
+   "xip-xop musiqa",
+   "mdi:microphone-variant"
+  ],
+  [
+   "Latin music",
+   "lotin musiqasi",
+   "mdi:music-circle"
+  ],
+  [
+   "classical music",
+   "mumtoz musiqa",
+   "mdi:violin"
+  ],
+  [
+   "traditional music",
+   "an’anaviy musiqa",
+   "game-icons:drum"
+  ],
+  [
+   "jazz",
+   "jaz",
+   "mdi:saxophone"
+  ],
+  [
+   "pop music",
+   "pop musiqa",
+   "mdi:microphone"
+  ],
+  [
+   "I'm really into …",
+   "… ga juda qiziqaman",
+   "mdi:thumb-up"
+  ],
+  [
+   "I'm a real … fan",
+   "men … ning haqiqiy muxlisiman",
+   "mdi:star"
+  ],
+  [
+   "I'm crazy about …",
+   "… ni juda yaxshi ko‘raman",
+   "mdi:heart-multiple"
+  ],
+  [
+   "I'm not into …",
+   "… ga qiziqmayman",
+   "mdi:thumb-down"
+  ],
+  [
+   "I can't stand …",
+   "… ni umuman yoqtirmayman",
+   "mdi:emoticon-angry"
+  ]
+ ],
+ "match": [
+  [
+   "classical music",
+   "music with violins and a piano"
+  ],
+  [
+   "jazz",
+   "music with a saxophone and trumpet"
+  ],
+  [
+   "rock music",
+   "music with loud electric guitars"
+  ],
+  [
+   "I'm crazy about …",
+   "I love it!"
+  ],
+  [
+   "I can't stand …",
+   "I really don't like it."
+  ],
+  [
+   "traditional music",
+   "old music from your country"
+  ]
+ ],
+ "spell": [
+  "rock",
+  "jazz",
+  "classical",
+  "music",
+  "fan",
+  "crazy"
+ ],
+ "odd": [
+  [
+   [
+    "rock",
+    "jazz",
+    "pop",
+    "rice"
+   ],
+   3
+  ],
+  [
+   [
+    "guitar",
+    "violin",
+    "piano",
+    "pillow"
+   ],
+   3
+  ],
+  [
+   [
+    "into",
+    "fan",
+    "crazy about",
+    "lunch"
+   ],
+   3
+  ],
+  [
+   [
+    "sing",
+    "dance",
+    "listen",
+    "sleep"
+   ],
+   3
+  ]
+ ],
+ "gaps": [
+  [
+   "I love loud guitars. I'm really into ___ music.",
+   "rock"
+  ],
+  [
+   "My grandma listens to ___ music with violins.",
+   "classical"
+  ],
+  [
+   "I'm a real Taylor Swift ___!",
+   "fan"
+  ],
+  [
+   "I'm crazy ___ hip-hop.",
+   "about"
+  ],
+  [
+   "I can't ___ jazz. It's too slow for me.",
+   "stand"
+  ],
+  [
+   "At weddings we play ___ Uzbek music.",
+   "traditional"
+  ]
+ ],
+ "power": {
+  "title": "What were you doing?",
+  "uz": "Savol tuzing: Wh- + was / were + ega + fe’l-ing?",
+  "items": [
+   [
+    "what / you / do?",
+    "What were you doing?"
+   ],
+   [
+    "where / she / go?",
+    "Where was she going?"
+   ],
+   [
+    "who / he / talk to?",
+    "Who was he talking to?"
+   ],
+   [
+    "what / they / listen to?",
+    "What were they listening to?"
+   ],
+   [
+    "___ you watching the show? (−)",
+    "Weren't"
+   ],
+   [
+    "___ she singing last night? (−)",
+    "Wasn't"
+   ]
+  ]
+ },
+ "phrases": [
+  [
+   "What kind of music are you into?",
+   "Qanday musiqaga qiziqasan?"
+  ],
+  [
+   "I'm crazy about pop. What about you?",
+   "Popni juda yaxshi ko‘raman. Sen-chi?"
+  ],
+  [
+   "I'm not into pop. I'm more into rock.",
+   "Popga qiziqmayman. Rokni ko‘proq yoqtiraman."
+  ]
+ ],
+ "search": [
+  "ROCK",
+  "JAZZ",
+  "POP",
+  "LATIN",
+  "MUSIC",
+  "FAN",
+  "CRAZY",
+  "SONG"
+ ],
+ "you": [
+  "What kind of music are you into?",
+  "Is there any music you can't stand?",
+  "Who is your favourite singer?"
+ ],
+ "can": [
+  "I can name kinds of music.",
+  "I can say what music I like and don't like.",
+  "I can ask: What were you doing?"
+ ]
+}

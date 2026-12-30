@@ -1,0 +1,276 @@
+{
+ "n": 2,
+ "title": "Find your way",
+ "topic": "Places at school · Directions",
+ "color": "orange",
+ "icon": "mdi:school",
+ "words": [
+  [
+   "the main office",
+   "ma’muriyat xonasi",
+   "mdi:briefcase"
+  ],
+  [
+   "the cafeteria",
+   "maktab oshxonasi",
+   "mdi:silverware-fork-knife"
+  ],
+  [
+   "the auditorium",
+   "majlislar zali",
+   "mdi:theater"
+  ],
+  [
+   "the gym",
+   "sport zali",
+   "mdi:basketball"
+  ],
+  [
+   "the computer lab",
+   "kompyuter xonasi",
+   "mdi:desktop-classic"
+  ],
+  [
+   "the science lab",
+   "laboratoriya",
+   "mdi:flask"
+  ],
+  [
+   "the library",
+   "kutubxona",
+   "mdi:bookshelf"
+  ],
+  [
+   "the hall",
+   "yo‘lak",
+   "mdi:door-open"
+  ],
+  [
+   "lockers",
+   "shkafchalar",
+   "mdi:locker-multiple"
+  ],
+  [
+   "upstairs",
+   "yuqori qavatda",
+   "mdi:stairs-up"
+  ],
+  [
+   "downstairs",
+   "pastki qavatda",
+   "mdi:stairs-down"
+  ],
+  [
+   "on the left",
+   "chap tomonda",
+   "mdi:arrow-left-bold"
+  ],
+  [
+   "on the right",
+   "o‘ng tomonda",
+   "mdi:arrow-right-bold"
+  ],
+  [
+   "turn left",
+   "chapga buriling",
+   "mdi:arrow-left-top-bold"
+  ],
+  [
+   "turn right",
+   "o‘ngga buriling",
+   "mdi:arrow-right-top-bold"
+  ],
+  [
+   "take the stairs",
+   "zinadan chiqing",
+   "mdi:stairs"
+  ],
+  [
+   "go down the hall",
+   "yo‘lak bo‘ylab yuring",
+   "mdi:walk"
+  ],
+  [
+   "next to",
+   "yonida",
+   "mdi:arrow-expand-horizontal"
+  ],
+  [
+   "across from",
+   "qarshisida",
+   "mdi:swap-horizontal-bold"
+  ],
+  [
+   "in front of",
+   "oldida",
+   "mdi:arrow-up-bold"
+  ],
+  [
+   "on the first floor",
+   "birinchi qavatda",
+   "mdi:numeric-1-box"
+  ]
+ ],
+ "match": [
+  [
+   "the library",
+   "you borrow books here"
+  ],
+  [
+   "the cafeteria",
+   "you eat lunch here"
+  ],
+  [
+   "the gym",
+   "you play basketball here"
+  ],
+  [
+   "the science lab",
+   "you do experiments here"
+  ],
+  [
+   "lockers",
+   "you keep your bag and jacket here"
+  ],
+  [
+   "the main office",
+   "the school director works here"
+  ]
+ ],
+ "spell": [
+  "library",
+  "cafeteria",
+  "lockers",
+  "upstairs",
+  "gym",
+  "office"
+ ],
+ "odd": [
+  [
+   [
+    "gym",
+    "library",
+    "cafeteria",
+    "pencil"
+   ],
+   3
+  ],
+  [
+   [
+    "upstairs",
+    "downstairs",
+    "lunch",
+    "on the left"
+   ],
+   2
+  ],
+  [
+   [
+    "turn left",
+    "turn right",
+    "take the stairs",
+    "eat lunch"
+   ],
+   3
+  ],
+  [
+   [
+    "next to",
+    "across from",
+    "in front of",
+    "delicious"
+   ],
+   3
+  ]
+ ],
+ "gaps": [
+  [
+   "I put my jacket in my ___.",
+   "locker"
+  ],
+  [
+   "The computer lab is ___ — take the stairs.",
+   "upstairs"
+  ],
+  [
+   "We watch the school play in the ___.",
+   "auditorium"
+  ],
+  [
+   "Go down the hall and turn ___.",
+   "left"
+  ],
+  [
+   "The library is next ___ the main office.",
+   "to"
+  ],
+  [
+   "New students should visit the main ___ first.",
+   "office"
+  ]
+ ],
+ "power": {
+  "title": "be going to: questions",
+  "uz": "Savol tuzing: Wh- so‘z + am / is / are + going to …?",
+  "items": [
+   [
+    "Where ___ you going to eat lunch?",
+    "are"
+   ],
+   [
+    "When ___ she going to visit the library?",
+    "is"
+   ],
+   [
+    "What ___ they going to do in the gym?",
+    "are"
+   ],
+   [
+    "where / we / meet?",
+    "Where are we going to meet?"
+   ],
+   [
+    "how long / you / stay?",
+    "How long are you going to stay?"
+   ],
+   [
+    "who / Ali / call?",
+    "Who is Ali going to call?"
+   ]
+  ]
+ },
+ "phrases": [
+  [
+   "Excuse me, how do I get to the gym?",
+   "Kechirasiz, sport zaliga qanday borsam bo‘ladi?"
+  ],
+  [
+   "Go down the hall and turn right.",
+   "Yo‘lak bo‘ylab yuring va o‘ngga buriling."
+  ],
+  [
+   "It's across from the library.",
+   "U kutubxonaning qarshisida."
+  ]
+ ],
+ "search": [
+  "GYM",
+  "LIBRARY",
+  "HALL",
+  "OFFICE",
+  "LOCKERS",
+  "LEFT",
+  "RIGHT",
+  "STAIRS"
+ ],
+ "you": [
+  "Where is the library in your school?",
+  "What's next to your classroom?",
+  "How do you get from your classroom to the gym?"
+ ],
+ "can": [
+  "I can name places at school.",
+  "I can ask and give directions.",
+  "I can ask questions with be going to."
+ ]
+}

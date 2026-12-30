@@ -1,0 +1,176 @@
+{
+ "n": 5,
+ "title": "The Helping Week",
+ "topic": "Helping at home",
+ "emoji": "🧹",
+ "color": "purple",
+ "text_type": "article",
+ "before": {
+  "words": [
+   [
+    "dishes",
+    "idishlar",
+    "🍽️"
+   ],
+   [
+    "garbage",
+    "chiqindi",
+    "🗑️"
+   ],
+   [
+    "laundry",
+    "kir",
+    "🧺"
+   ],
+   [
+    "feed",
+    "ovqat bermoq",
+    "🐱"
+   ],
+   [
+    "favor",
+    "yaxshilik, iltimos",
+    "🙏"
+   ],
+   [
+    "messy",
+    "tartibsiz",
+    "🌪️"
+   ]
+  ],
+  "predict": "How do you think children can help at home?"
+ },
+ "text": {
+  "title": "Can Kids Help More at Home?",
+  "meta": "Family Life magazine · Real stories",
+  "picture": "🧹🧽🐕",
+  "paragraphs": [
+   "Last month, Kamola's mom broke her arm. “I couldn't wash the **dishes** or cook,” she says. “I was worried.” But her three children had an idea. “Don't worry, Mom. We'll help you!” they said.",
+   "They made a plan called “The Helping Week”. Kamola, 12, said, “I'll cook breakfast and wash the dishes.” Her brother Akmal, 10, said, “I'll take out the **garbage** and **feed** the cat.” Little Nigora, 7, said, “I'll make my bed every day!”",
+   "It wasn't easy. On Tuesday, Akmal forgot the cat, and on Wednesday the kitchen was very **messy**. But they didn't stop. On Saturday they did the **laundry** together.",
+   "When Grandpa called, he asked, “Can you do me a **favor**? Will you walk my dog this week?” “Sure!” said Akmal. “I'll do it with Nigora.”",
+   "Now Mom's arm is better, but the children still help. “The Helping Week never ended!” she laughs."
+  ]
+ },
+ "tf": [
+  [
+   "Kamola's mom broke her leg.",
+   false
+  ],
+  [
+   "Kamola is the oldest child.",
+   true
+  ],
+  [
+   "Akmal forgot the cat on Tuesday.",
+   true
+  ],
+  [
+   "The children did the laundry on Monday.",
+   false
+  ],
+  [
+   "The children still help at home.",
+   true
+  ]
+ ],
+ "mcq": [
+  {
+   "q": "Who said, “I'll cook breakfast”?",
+   "options": [
+    "Kamola",
+    "Akmal",
+    "Nigora"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "What did Nigora do every day?",
+   "options": [
+    "fed the cat",
+    "made her bed",
+    "took out the garbage"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "What favor did Grandpa ask?",
+   "options": [
+    "to wash his car",
+    "to walk his dog",
+    "to cook dinner"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Who will walk the dog with Akmal?",
+   "options": [
+    "Kamola",
+    "Mom",
+    "Nigora"
+   ],
+   "answer": 2
+  }
+ ],
+ "match": [
+  [
+   "cat",
+   "🐱"
+  ],
+  [
+   "dog",
+   "🐕"
+  ],
+  [
+   "bed",
+   "🛏️"
+  ],
+  [
+   "kitchen",
+   "🍳"
+  ],
+  [
+   "arm",
+   "💪"
+  ]
+ ],
+ "gaps": [
+  [
+   "Kamola's mom couldn't wash the dishes or ___.",
+   "cook"
+  ],
+  [
+   "Akmal said, “I'll take out the ___.”",
+   "garbage"
+  ],
+  [
+   "On Wednesday the kitchen was very ___.",
+   "messy"
+  ],
+  [
+   "On Saturday they did the ___ together.",
+   "laundry"
+  ],
+  [
+   "“The Helping Week never ___!”",
+   "ended"
+  ]
+ ],
+ "wordsearch": [
+  "DISHES",
+  "CAT",
+  "DOG",
+  "BED",
+  "COOK",
+  "MESSY",
+  "HELP",
+  "FEED"
+ ],
+ "about_you": [
+  "How do you help at home?",
+  "What chore don't you like?",
+  "What will you do for your family this weekend?"
+ ],
+ "draw": "Draw yourself doing a chore. Write: I'll … for my family.",
+ "fun_fact": "Studies say children who do chores often do better at school!"
+}
