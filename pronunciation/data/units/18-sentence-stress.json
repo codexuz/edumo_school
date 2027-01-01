@@ -1,0 +1,269 @@
+{
+ "n": 18,
+ "part": "B",
+ "title": "Sentence stress and weak forms",
+ "uz": "Gap urg‘usi va kuchsiz shakllar",
+ "intro": "Gapda hamma so‘zlar bir xil kuch bilan aytilmaydi. **Mazmunli so‘zlar** (ot, fe’l, sifat, ravish, inkor) — kuchli va aniq. **Yordamchi so‘zlar** (a, the, of, to, and, can, was, for…) — kuchsiz, tez va ko‘pincha shva /ə/ bilan. Ingliz nutqi shu kuchli–kuchsiz ritmda yuradi.",
+ "rules": [
+  {
+   "h": "Mazmunli so‘zlar — urg‘uli",
+   "sym": "●",
+   "text": "Ot, asosiy fe’l, sifat, ravish, so‘roq so‘zlari, inkor (not, can’t) — urg‘u oladi. Urg‘uli so‘zlar orasidagi vaqt taxminan teng — bu ingliz nutqining ritmi.",
+   "ex": [
+    [
+     "I {WANT} a {CUP} of {TEA}.",
+     "●○●○○●"
+    ],
+    [
+     "{WHERE} did you {GO}?",
+     "●○○●"
+    ]
+   ],
+   "wide": true
+  },
+  {
+   "h": "Kuchsiz shakllar (1)",
+   "sym": "/ə/",
+   "text": "Bu so‘zlar gap ichida deyarli doim kuchsiz aytiladi:",
+   "ex": [
+    [
+     "a",
+     "/ə/"
+    ],
+    [
+     "the",
+     "/ðə/"
+    ],
+    [
+     "of",
+     "/əv/"
+    ],
+    [
+     "to",
+     "/tə/"
+    ],
+    [
+     "and",
+     "/ən/"
+    ],
+    [
+     "for",
+     "/fə/"
+    ]
+   ]
+  },
+  {
+   "h": "Kuchsiz shakllar (2)",
+   "sym": "/ə/",
+   "text": "Yordamchi fe’llar ham kuchsiz — lekin **gap oxirida** va **qisqa javobda** kuchli!",
+   "ex": [
+    [
+     "can",
+     "/kən/"
+    ],
+    [
+     "was",
+     "/wəz/"
+    ],
+    [
+     "are",
+     "/ə/"
+    ],
+    [
+     "at",
+     "/ət/"
+    ],
+    [
+     "Yes, I {CAN}.",
+     "/kæn/"
+    ],
+    [
+     "Who {WAS} it?",
+     "/wɒz/"
+    ]
+   ]
+  },
+  {
+   "h": "can va can’t",
+   "sym": "!",
+   "wide": true,
+   "text": "<i>can</i> gap ichida kuchsiz /kən/ va asosiy fe’l urg‘uli; <i>can’t</i> doim kuchli /kɑːnt/ va u ham urg‘uli. Shuning uchun farq unlidagi tovush va urg‘uda eshitiladi:",
+   "ex": [
+    [
+     "I can {SWIM}.",
+     "/aɪ kən ˈswɪm/"
+    ],
+    [
+     "I {CAN’T} {SWIM}.",
+     "/aɪ ˈkɑːnt ˈswɪm/"
+    ],
+    [
+     "She can {DRIVE}.",
+     "/ʃi kən ˈdraɪv/"
+    ],
+    [
+     "She {CAN’T} {DRIVE}.",
+     "/ʃi ˈkɑːnt ˈdraɪv/"
+    ]
+   ]
+  }
+ ],
+ "warn": "O‘zbeklar ko‘pincha har bir so‘zni bir xil kuch bilan, “robot”ga o‘xshab aytadi: “AND THE CAT WAS AT THE DOOR”. Bu gapni tushunishni qiyinlashtiradi. Yordamchi so‘zlarni kuchsizlantiring: /ən ðə ˈkæt wəz ət ðə ˈdɔː/. Diqqat: <i>can</i> ni kuchli aytsangiz, u <i>can’t</i> ga o‘xshab eshitilishi mumkin!",
+ "say": [
+  "I {want} a {cup} of {tea}.",
+  "{Where} are you {go}ing?",
+  "She was at {school} for an {hour}.",
+  "{Fish} and {chips} for {two}, please."
+ ],
+ "twister": "A cup of tea and a piece of cake for Kate and Jake.",
+ "ex": [
+  {
+   "type": "mark",
+   "t": "Mazmunli (urg‘uli) so‘zlarning tagiga chizing. So‘ng tinglab tekshiring.",
+   "audio": true,
+   "items": [
+    "I {need} a {new} {bag} for {school}.",
+    "{Where} did you {put} the {keys}?",
+    "She {doesn’t} {like} {cold} {weather}.",
+    "We {went} to the {park} on {Sunday}.",
+    "{Tom} is {cooking} {dinner} for his {friends}."
+   ]
+  },
+  {
+   "type": "tick",
+   "t": "Tinglang: can yoki can’t? Belgilang.",
+   "items": [
+    [
+     "can",
+     "can’t",
+     0
+    ],
+    [
+     "can",
+     "can’t",
+     1
+    ],
+    [
+     "can",
+     "can’t",
+     1
+    ],
+    [
+     "can",
+     "can’t",
+     0
+    ],
+    [
+     "can",
+     "can’t",
+     0
+    ],
+    [
+     "can",
+     "can’t",
+     1
+    ]
+   ],
+   "texts": [
+    "I can swim.",
+    "He can’t cook.",
+    "We can’t come.",
+    "She can drive.",
+    "They can dance.",
+    "I can’t hear you."
+   ]
+  },
+  {
+   "type": "choose",
+   "t": "Qalin so‘z kuchli yoki kuchsiz aytiladi?",
+   "items": [
+    [
+     "I’m going <b>to</b> work.",
+     [
+      "kuchli",
+      "kuchsiz"
+     ],
+     1
+    ],
+    [
+     "Who is it <b>for</b>?",
+     [
+      "kuchli",
+      "kuchsiz"
+     ],
+     0
+    ],
+    [
+     "A cup <b>of</b> coffee.",
+     [
+      "kuchli",
+      "kuchsiz"
+     ],
+     1
+    ],
+    [
+     "Yes, she <b>was</b>.",
+     [
+      "kuchli",
+      "kuchsiz"
+     ],
+     0
+    ],
+    [
+     "Where <b>are</b> you from?",
+     [
+      "kuchli",
+      "kuchsiz"
+     ],
+     1
+    ],
+    [
+     "What are you looking <b>at</b>?",
+     [
+      "kuchli",
+      "kuchsiz"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "type": "gap",
+   "t": "Kuchsiz shaklni IPA’da yozing: /ə/, /ðə/, /əv/, /tə/, /ən/, /kən/.",
+   "items": [
+    [
+     "bread ___ butter (and)",
+     "/ən/"
+    ],
+    [
+     "a glass ___ milk (of)",
+     "/əv/"
+    ],
+    [
+     "go ___ bed (to)",
+     "/tə/"
+    ],
+    [
+     "I ___ see it (can)",
+     "/kən/"
+    ],
+    [
+     "at ___ station (the)",
+     "/ðə/"
+    ],
+    [
+     "___ big dog (a)",
+     "/ə/"
+    ]
+   ]
+  },
+  {
+   "type": "read",
+   "genre": "recipe",
+   "t": "Retseptni o‘qing. Qalin so‘zlar urg‘uli, qolganlarini tez va kuchsiz ayting.",
+   "audio": true,
+   "title": "A Perfect Cup of Tea",
+   "text": "**Boil** some **fresh water** in a **kettle**. **Put** a **tea bag** in a **big cup** and **pour** the **water** on **top**. **Wait** for **three** or **four minutes**. **Take out** the **bag** and **add** a **bit** of **milk** and **sugar** if you **like**. **Sit down**, **relax** and **enjoy** your **tea**!"
+  }
+ ]
+}

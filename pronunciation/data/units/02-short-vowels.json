@@ -1,0 +1,341 @@
+{
+ "n": 2,
+ "part": "A",
+ "title": "Short vowels",
+ "uz": "Qisqa unlilar: yopiq bo‘g‘in",
+ "intro": "Unli harfdan keyin undosh kelsa (**yopiq bo‘g‘in**: undosh + unli + undosh), unli **qisqa** o‘qiladi. Bu eng ko‘p uchraydigan qoida: <i>cat, pen, sit, hot, cup</i>. Qisqa unlilar tez va bo‘sh aytiladi, ularni cho‘zmang.",
+ "rules": [
+  {
+   "h": "a = /æ/",
+   "sym": "/æ/",
+   "text": "“a” va “e” oralig‘idagi tovush. Og‘iz keng ochiladi, til pastda.",
+   "mouth": "Og‘izni keng oching, lablar biroz cho‘ziladi.",
+   "ex": [
+    [
+     "c[a]t",
+     "/kæt/"
+    ],
+    [
+     "m[a]p",
+     "/mæp/"
+    ],
+    [
+     "b[a]g",
+     "/bæɡ/"
+    ],
+    [
+     "h[a]nd",
+     "/hænd/"
+    ]
+   ]
+  },
+  {
+   "h": "e = /e/",
+   "sym": "/e/",
+   "text": "O‘zbekcha “e”ga juda yaqin: <i>ertak</i>.",
+   "mouth": "Og‘iz /æ/ dan kamroq ochiladi.",
+   "ex": [
+    [
+     "p[e]n",
+     "/pen/"
+    ],
+    [
+     "b[e]d",
+     "/bed/"
+    ],
+    [
+     "r[e]d",
+     "/red/"
+    ],
+    [
+     "t[e]n",
+     "/ten/"
+    ]
+   ]
+  },
+  {
+   "h": "i = /ɪ/",
+   "sym": "/ɪ/",
+   "text": "Qisqa, bo‘shashgan “i”. O‘zbekcha “i”dan ochiqroq, “e”ga yaqinroq.",
+   "mouth": "Lablar bo‘sh, tabassum qilmang.",
+   "ex": [
+    [
+     "s[i]t",
+     "/sɪt/"
+    ],
+    [
+     "b[i]g",
+     "/bɪɡ/"
+    ],
+    [
+     "f[i]sh",
+     "/fɪʃ/"
+    ],
+    [
+     "m[i]lk",
+     "/mɪlk/"
+    ]
+   ]
+  },
+  {
+   "h": "o = /ɒ/",
+   "sym": "/ɒ/",
+   "text": "Qisqa “o”, lablar yumaloq. (Amerikada /ɑː/ ga yaqin: “hat” emas, “hot”.)",
+   "mouth": "Og‘iz ochiq, lablar biroz yumaloq.",
+   "ex": [
+    [
+     "h[o]t",
+     "/hɒt/"
+    ],
+    [
+     "d[o]g",
+     "/dɒɡ/"
+    ],
+    [
+     "b[o]x",
+     "/bɒks/"
+    ],
+    [
+     "st[o]p",
+     "/stɒp/"
+    ]
+   ]
+  },
+  {
+   "h": "u = /ʌ/",
+   "sym": "/ʌ/",
+   "text": "Qisqa “a”ga o‘xshaydi, lekin “u” emas! <i>cup</i> ≈ “kap”, <i>bus</i> ≈ “bas”.",
+   "mouth": "Og‘iz o‘rtacha ochiq, lablar bo‘sh.",
+   "ex": [
+    [
+     "c[u]p",
+     "/kʌp/"
+    ],
+    [
+     "b[u]s",
+     "/bʌs/"
+    ],
+    [
+     "s[u]n",
+     "/sʌn/"
+    ],
+    [
+     "m[o]ther",
+     "/ˈmʌðə/"
+    ]
+   ]
+  },
+  {
+   "h": "u = /ʊ/ (kam)",
+   "sym": "/ʊ/",
+   "text": "Ba’zi so‘zlarda **u** va **oo** qisqa “u” bo‘ladi.",
+   "mouth": "Lablar biroz yumaloq, lekin oldinga chiqmaydi.",
+   "ex": [
+    [
+     "p[u]t",
+     "/pʊt/"
+    ],
+    [
+     "f[u]ll",
+     "/fʊl/"
+    ],
+    [
+     "b[oo]k",
+     "/bʊk/"
+    ],
+    [
+     "g[oo]d",
+     "/ɡʊd/"
+    ]
+   ]
+  }
+ ],
+ "warn": "O‘zbeklar ko‘pincha <i>bus</i>ni “bus”, <i>sun</i>ni “sun”, <i>cup</i>ni “kup” deb o‘qiydi. **u** harfi yopiq bo‘g‘inda asosan /ʌ/ — “a”ga o‘xshaydi! Yana: <i>cat</i> /æ/ va <i>cut</i> /ʌ/, <i>bad</i> /æ/ va <i>bed</i> /e/ farqiga e’tibor bering — bu farq ma’noni o‘zgartiradi.",
+ "say": [
+  "The cat is on the mat.",
+  "Ten red pens in a bag.",
+  "Sit in the big ship.",
+  "The dog is in the box.",
+  "I love my mum and my cup of tea.",
+  "Put the good book on the desk."
+ ],
+ "twister": "A fat cat sat on a flat hat.",
+ "ex": [
+  {
+   "type": "sort",
+   "t": "So‘zlarni unli tovushiga qarab saralang.",
+   "cols": [
+    "/æ/",
+    "/e/",
+    "/ɪ/",
+    "/ɒ/",
+    "/ʌ/"
+   ],
+   "words": [
+    "hat",
+    "bed",
+    "pig",
+    "fox",
+    "run",
+    "jam",
+    "leg",
+    "sit",
+    "shop",
+    "fun"
+   ],
+   "ans": [
+    [
+     "hat",
+     "jam"
+    ],
+    [
+     "bed",
+     "leg"
+    ],
+    [
+     "pig",
+     "sit"
+    ],
+    [
+     "fox",
+     "shop"
+    ],
+    [
+     "run",
+     "fun"
+    ]
+   ]
+  },
+  {
+   "type": "tick",
+   "t": "Tinglang va eshitgan so‘zingizni belgilang.",
+   "items": [
+    [
+     "cat",
+     "cut",
+     1
+    ],
+    [
+     "bad",
+     "bed",
+     0
+    ],
+    [
+     "hat",
+     "hot",
+     1
+    ],
+    [
+     "pen",
+     "pan",
+     0
+    ],
+    [
+     "cup",
+     "cap",
+     0
+    ],
+    [
+     "ship",
+     "shop",
+     1
+    ],
+    [
+     "luck",
+     "lock",
+     0
+    ],
+    [
+     "sit",
+     "set",
+     1
+    ],
+    [
+     "bug",
+     "bag",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "odd",
+   "t": "Unli tovushi boshqacha bo‘lgan so‘zni aylantiring.",
+   "items": [
+    [
+     [
+      "sun",
+      "bus",
+      "put",
+      "cup"
+     ],
+     2
+    ],
+    [
+     [
+      "hot",
+      "dog",
+      "son",
+      "box"
+     ],
+     2
+    ],
+    [
+     [
+      "bed",
+      "red",
+      "men",
+      "bad"
+     ],
+     3
+    ],
+    [
+     [
+      "fish",
+      "big",
+      "milk",
+      "bike"
+     ],
+     3
+    ]
+   ]
+  },
+  {
+   "type": "gap",
+   "t": "Tushib qolgan unli harfni yozing (a, e, i, o, u).",
+   "items": [
+    [
+     "b___s (avtobus) /bʌs/",
+     "u"
+    ],
+    [
+     "h___t (issiq) /hɒt/",
+     "o"
+    ],
+    [
+     "m___p (xarita) /mæp/",
+     "a"
+    ],
+    [
+     "l___g (oyoq) /leɡ/",
+     "e"
+    ],
+    [
+     "m___lk (sut) /mɪlk/",
+     "i"
+    ],
+    [
+     "s___n (quyosh) /sʌn/",
+     "u"
+    ]
+   ]
+  },
+  {
+   "type": "read",
+   "genre": "ad",
+   "t": "E’lonni ovoz chiqarib o‘qing. Qalin so‘zlardagi qisqa unlilarni cho‘zmang.",
+   "audio": true,
+   "title": "Big Summer Sale!",
+   "text": "**Hats**, **bags** and **socks** — **fifty** per cent **off**!\n**Red** **dresses**, **black** **jackets**, **pink** **tops** and **hot** **sandals**.\nFor **just** one week. **Stop**, **shop** and have **fun** at **Pam’s Shop**, **Hill** Street."
+  }
+ ]
+}

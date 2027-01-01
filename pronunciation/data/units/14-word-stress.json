@@ -1,0 +1,309 @@
+{
+ "n": 14,
+ "part": "B",
+ "title": "Syllables and word stress",
+ "uz": "Bo‘g‘inlar va so‘z urg‘usi",
+ "intro": "Har bir ingliz so‘zida **bitta kuchli bo‘g‘in** bor: u **balandroq, uzunroq va aniqroq** aytiladi. Lug‘atda urg‘u /ˈ/ belgisi bilan ko‘rsatiladi: <i>photograph</i> /ˈfəʊtəɡrɑːf/. Urg‘u noto‘g‘ri bo‘lsa, so‘zni tanimay qolishlari mumkin.",
+ "rules": [
+  {
+   "h": "Bo‘g‘in nima?",
+   "sym": "1·2·3",
+   "text": "Bo‘g‘in — bitta unli tovush atrofidagi qism. Harflarni emas, **unli tovushlarni** sanang: <i>name</i> — 1 bo‘g‘in (e o‘qilmaydi).",
+   "ex": [
+    [
+     "cat",
+     "●"
+    ],
+    [
+     "{ta}·ble",
+     "●○"
+    ],
+    [
+     "{ba}·na·na",
+     "○●○"
+    ]
+   ]
+  },
+  {
+   "h": "Urg‘uli bo‘g‘in qanday aytiladi?",
+   "sym": "●",
+   "text": "Urg‘uli bo‘g‘inda: ovoz **balandroq**, unli **uzunroq**, tovush **aniqroq**. Urg‘usiz bo‘g‘inlar qisqa, ko‘pincha shva /ə/.",
+   "mouth": "Urg‘uli bo‘g‘inda qo‘lingiz bilan stolga yengil urib qo‘ying."
+  },
+  {
+   "h": "Ko‘p ikki bo‘g‘inli so‘zlar: birinchi bo‘g‘in",
+   "sym": "●○",
+   "text": "Ikki bo‘g‘inli otlar va sifatlarning ko‘pchiligida urg‘u birinchi bo‘g‘inda.",
+   "ex": [
+    [
+     "{MO}·ther",
+     "/ˈmʌðə/"
+    ],
+    [
+     "{HAP}·py",
+     "/ˈhæpi/"
+    ],
+    [
+     "{WIN}·dow",
+     "/ˈwɪndəʊ/"
+    ],
+    [
+     "{TEA}·cher",
+     "/ˈtiːtʃə/"
+    ]
+   ]
+  },
+  {
+   "h": "Urg‘u ikkinchi bo‘g‘inda",
+   "sym": "○●",
+   "text": "a-, be-, re-, de- kabi old qo‘shimchali so‘zlarda ko‘pincha ikkinchi bo‘g‘in urg‘uli.",
+   "ex": [
+    [
+     "a·{GAIN}",
+     "/əˈɡen/"
+    ],
+    [
+     "be·{GIN}",
+     "/bɪˈɡɪn/"
+    ],
+    [
+     "re·{TURN}",
+     "/rɪˈtɜːn/"
+    ],
+    [
+     "ho·{TEL}",
+     "/həʊˈtel/"
+    ]
+   ]
+  },
+  {
+   "h": "Uch bo‘g‘inli so‘zlar",
+   "sym": "●○○",
+   "wide": true,
+   "text": "Uch bo‘g‘inli so‘zlarda urg‘u uch xil joyda bo‘lishi mumkin. Har yangi so‘zni urg‘usi bilan birga yodlang!",
+   "ex": [
+    [
+     "{CA}·me·ra",
+     "●○○"
+    ],
+    [
+     "{E}·ner·gy",
+     "●○○"
+    ],
+    [
+     "ba·{NA}·na",
+     "○●○"
+    ],
+    [
+     "com·{PU}·ter",
+     "○●○"
+    ],
+    [
+     "en·gi·{NEER}",
+     "○○●"
+    ],
+    [
+     "Ja·pa·{NESE}",
+     "○○●"
+    ]
+   ]
+  }
+ ],
+ "warn": "O‘zbek tilida urg‘u odatda **so‘z oxirida**: <i>kitob</i>, <i>maktab</i>, <i>o‘qituvchi</i>. Shuning uchun biz inglizcha so‘zlarni ham oxiridan urg‘u bilan aytamiz: <i>doctor</i> “dokTOR” ❌, <i>yellow</i> “yelLOU” ❌. Inglizchada ikki bo‘g‘inli otlar ko‘pincha **boshidan** urg‘u oladi: /ˈdɒktə/, /ˈjeləʊ/.",
+ "say": [
+  "My {mo}ther is a {tea}cher.",
+  "The {ho}tel is {o}pen a{gain}.",
+  "Be{gin} the {les}son at {se}ven.",
+  "Take the ca{me}ra to {Ja}pan? — {CA}mera!"
+ ],
+ "twister": "Peter Piper picked a peck of pickled peppers.",
+ "ex": [
+  {
+   "type": "choose",
+   "t": "So‘zda nechta bo‘g‘in bor? Unli tovushlarni sanang.",
+   "items": [
+    [
+     "name",
+     [
+      "1",
+      "2",
+      "3"
+     ],
+     0
+    ],
+    [
+     "listen",
+     [
+      "1",
+      "2",
+      "3"
+     ],
+     1
+    ],
+    [
+     "family",
+     [
+      "1",
+      "2",
+      "3"
+     ],
+     2
+    ],
+    [
+     "cooked",
+     [
+      "1",
+      "2",
+      "3"
+     ],
+     0
+    ],
+    [
+     "idea",
+     [
+      "1",
+      "2",
+      "3"
+     ],
+     2
+    ],
+    [
+     "orange",
+     [
+      "1",
+      "2",
+      "3"
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "type": "stress",
+   "t": "Tinglang va urg‘uli bo‘g‘in ustidagi doirani bo‘yang.",
+   "audio": true,
+   "items": [
+    [
+     "pen·cil",
+     0
+    ],
+    [
+     "a·way",
+     1
+    ],
+    [
+     "sis·ter",
+     0
+    ],
+    [
+     "po·lice",
+     1
+    ],
+    [
+     "yel·low",
+     0
+    ],
+    [
+     "gui·tar",
+     1
+    ],
+    [
+     "doc·tor",
+     0
+    ],
+    [
+     "ho·tel",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "sort",
+   "t": "So‘zlarni urg‘u naqshiga qarab saralang.",
+   "cols": [
+    "●○ [TA]ble",
+    "○● a[GAIN]",
+    "●○○ [CA]mera",
+    "○●○ ba[NA]na"
+   ],
+   "words": [
+    "garden",
+    "begin",
+    "holiday",
+    "potato",
+    "money",
+    "arrive",
+    "animal",
+    "tomorrow"
+   ],
+   "ans": [
+    [
+     "garden",
+     "money"
+    ],
+    [
+     "begin",
+     "arrive"
+    ],
+    [
+     "holiday",
+     "animal"
+    ],
+    [
+     "potato",
+     "tomorrow"
+    ]
+   ]
+  },
+  {
+   "type": "odd",
+   "t": "Urg‘u naqshi boshqacha bo‘lgan so‘zni aylantiring.",
+   "items": [
+    [
+     [
+      "apple",
+      "water",
+      "hotel",
+      "baby"
+     ],
+     2
+    ],
+    [
+     [
+      "about",
+      "before",
+      "return",
+      "coffee"
+     ],
+     3
+    ],
+    [
+     [
+      "chocolate",
+      "beautiful",
+      "September",
+      "family"
+     ],
+     2
+    ],
+    [
+     [
+      "eleven",
+      "banana",
+      "tomato",
+      "hamburger"
+     ],
+     3
+    ]
+   ]
+  },
+  {
+   "type": "read",
+   "genre": "message",
+   "t": "Xabarni o‘qing. Qavsdagi katta harfli bo‘g‘inlar urg‘uli.",
+   "audio": true,
+   "title": "Voice note from Sara",
+   "text": "Hi {Ro}bert! I’m at the ho{tel} a{gain}. My com{pu}ter is {bro}ken, so I can’t {o}pen my e{mail}. Can you {help} me to{mor}row {af}ternoon? Bring your ca{me}ra — no, your {CA}mera! — and some ba{na}nas. {Thank} you!"
+  }
+ ]
+}

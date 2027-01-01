@@ -1,0 +1,266 @@
+{
+ "n": 19,
+ "part": "B",
+ "title": "Connected speech",
+ "uz": "Bog‘langan nutq: so‘zlar qanday qo‘shiladi",
+ "intro": "Tabiiy nutqda so‘zlar bir-biridan ajralib aytilmaydi — ular **zanjirdek bog‘lanadi**: <i>an apple</i> → “a-napple”. Ba’zi tovushlar **tushib qoladi**, ba’zilari **o‘zgaradi**. Bu qoidalarni bilsangiz, tez nutqni ham tushunasiz.",
+ "rules": [
+  {
+   "h": "Undosh + unli: bog‘lash",
+   "sym": "‿",
+   "text": "So‘z undosh bilan tugasa va keyingi so‘z unli bilan boshlansa — ular qo‘shiladi.",
+   "ex": [
+    [
+     "an‿apple",
+     "/ə ˈnæpl/"
+    ],
+    [
+     "turn‿off",
+     "/tɜː ˈnɒf/"
+    ],
+    [
+     "get‿up",
+     "/ɡe ˈtʌp/"
+    ],
+    [
+     "look‿at‿it",
+     "/lʊ kə ˈtɪt/"
+    ]
+   ]
+  },
+  {
+   "h": "Unli + unli: /w/, /j/, /r/",
+   "sym": "/w j r/",
+   "text": "Ikki unli orasida kichik /w/, /j/ yoki /r/ tovushi paydo bo‘ladi.",
+   "ex": [
+    [
+     "go‿(w)out",
+     "/ɡəʊ waʊt/"
+    ],
+    [
+     "do‿(w)it",
+     "/duː wɪt/"
+    ],
+    [
+     "I‿(j)am",
+     "/aɪ jæm/"
+    ],
+    [
+     "see‿(j)it",
+     "/siː jɪt/"
+    ],
+    [
+     "far‿(r)away",
+     "/fɑː rəˈweɪ/"
+    ]
+   ]
+  },
+  {
+   "h": "Tushib qolish: /t/ va /d/",
+   "sym": "(t)",
+   "text": "Ikki undosh orasidagi /t/ va /d/ ko‘pincha aytilmaydi.",
+   "ex": [
+    [
+     "nex(t) week",
+     "/neks wiːk/"
+    ],
+    [
+     "las(t) night",
+     "/lɑːs naɪt/"
+    ],
+    [
+     "an(d) then",
+     "/ən ðen/"
+    ],
+    [
+     "I don’(t) know",
+     "/aɪ dəʊn nəʊ/"
+    ]
+   ]
+  },
+  {
+   "h": "O‘zgarish: /t/+/j/, /d/+/j/",
+   "sym": "/tʃ dʒ/",
+   "text": "<i>you</i> oldida /t/ → /tʃ/, /d/ → /dʒ/ bo‘ladi.",
+   "ex": [
+    [
+     "meet you",
+     "/ˈmiːtʃu/"
+    ],
+    [
+     "don’t you",
+     "/ˈdəʊntʃu/"
+    ],
+    [
+     "did you",
+     "/ˈdɪdʒu/"
+    ],
+    [
+     "would you",
+     "/ˈwʊdʒu/"
+    ]
+   ]
+  },
+  {
+   "h": "Norasmiy shakllar",
+   "sym": "gonna",
+   "wide": true,
+   "text": "Og‘zaki nutqda (filmlar, qo‘shiqlar) bu shakllarni ko‘p eshitasiz. Ularni tushunish muhim, lekin rasmiy yozuvda ishlatmang.",
+   "ex": [
+    [
+     "going to → gonna",
+     "/ˈɡənə/"
+    ],
+    [
+     "want to → wanna",
+     "/ˈwɒnə/"
+    ],
+    [
+     "got to → gotta",
+     "/ˈɡɒtə/"
+    ],
+    [
+     "kind of → kinda",
+     "/ˈkaɪndə/"
+    ],
+    [
+     "let me → lemme",
+     "/ˈlemi/"
+    ],
+    [
+     "give me → gimme",
+     "/ˈɡɪmi/"
+    ]
+   ]
+  }
+ ],
+ "warn": "O‘zbeklar har bir so‘zni alohida, oralarida pauza bilan aytishga odatlangan: “I — am — an — English — teacher”. Natijada nutq sekin va uzuq eshitiladi. Bog‘lang: /aɪ jæ mə ˈnɪŋɡlɪʃ ˈtiːtʃə/. Tinglashda ham shu qoidalarni bilmasangiz, <i>gonna</i>, <i>didja</i> kabi shakllarni tushunmaysiz.",
+ "say": [
+  "Turn‿it‿off, please.",
+  "I‿(j)am‿an‿English teacher.",
+  "Nex(t) week I’m gonna visit‿Ann.",
+  "Nice to meet you! Did you like‿it?",
+  "Pick‿it‿up‿and put‿it‿on.",
+  "I don’(t) know. Do you wanna go‿(w)out?"
+ ],
+ "twister": "An‿orange‿and‿an‿apple‿in‿an‿old‿English box.",
+ "ex": [
+  {
+   "type": "link",
+   "t": "Undosh + unli bog‘lanadigan joylarni ‿ bilan belgilang.",
+   "items": [
+    "Is‿it‿an‿old‿umbrella?",
+    "Come‿in‿and sit down.",
+    "She lives‿in‿an‿apartment.",
+    "Put‿on your coat‿and hat.",
+    "Fill‿it‿up‿with‿oil."
+   ]
+  },
+  {
+   "type": "choose",
+   "t": "Ikki unli orasida qaysi tovush paydo bo‘ladi?",
+   "items": [
+    [
+     "go out",
+     [
+      "/w/",
+      "/j/",
+      "/r/"
+     ],
+     0
+    ],
+    [
+     "she is",
+     [
+      "/w/",
+      "/j/",
+      "/r/"
+     ],
+     1
+    ],
+    [
+     "far away",
+     [
+      "/w/",
+      "/j/",
+      "/r/"
+     ],
+     2
+    ],
+    [
+     "two eggs",
+     [
+      "/w/",
+      "/j/",
+      "/r/"
+     ],
+     0
+    ],
+    [
+     "my uncle",
+     [
+      "/w/",
+      "/j/",
+      "/r/"
+     ],
+     1
+    ],
+    [
+     "China and Japan",
+     [
+      "/w/",
+      "/j/",
+      "/r/"
+     ],
+     2
+    ]
+   ]
+  },
+  {
+   "type": "gap",
+   "t": "Tez nutqdagi shaklni to‘liq yozing.",
+   "audio": true,
+   "items": [
+    [
+     "I’m gonna call him. → I’m ___ call him.",
+     "going to"
+    ],
+    [
+     "Didja see it? → ___ see it?",
+     "Did you"
+    ],
+    [
+     "I wanna sleep. → I ___ sleep.",
+     "want to"
+    ],
+    [
+     "Lemme try. → ___ try.",
+     "Let me"
+    ],
+    [
+     "We gotta go. → We’ve ___ go.",
+     "got to"
+    ],
+    [
+     "Whatcha doing? → ___ doing?",
+     "What are you"
+    ]
+   ]
+  },
+  {
+   "type": "read",
+   "genre": "dialogue",
+   "t": "Dialogni o‘qing. ‿ belgili joylarni bog‘lab ayting.",
+   "audio": true,
+   "title": "Weekend plans",
+   "text": [
+    "Ann: Hi, Ben! What‿are you gonna do‿(w)on Saturday?",
+    "Ben: I don’(t) know. I wanna go‿(w)out. Any‿ideas?",
+    "Ann: Let’s go to‿(w)an‿open-air concert‿in the park.",
+    "Ben: Great‿idea! Did you buy tickets?",
+    "Ann: Not yet. I’ll get‿them nex(t) week.",
+    "Ben: Cool. Call me‿(j)at‿eight‿and pick me‿(j)up!"
+   ]
+  }
+ ]
+}

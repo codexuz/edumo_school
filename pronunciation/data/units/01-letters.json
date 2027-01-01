@@ -1,0 +1,364 @@
+{
+ "n": 1,
+ "part": "A",
+ "title": "Letters and sounds",
+ "uz": "Harflar va tovushlar: IPA bilan tanishuv",
+ "intro": "O‘zbek tilida har bir harf deyarli doim bitta tovushni beradi. Ingliz tilida esa **26 ta harf** bor, lekin **44 ta tovush** bor. Shuning uchun lug‘atlarda so‘z yonida **IPA transkripsiya** beriladi: /ʃiːp/. Transkripsiya — so‘z qanday aytilishining “xaritasi”. Bu kitobdagi barcha misollar transkripsiya bilan berilgan.",
+ "rules": [
+  {
+   "h": "Bitta harf — bir necha tovush",
+   "sym": "a",
+   "text": "Bir harf turli so‘zlarda turlicha o‘qiladi. Masalan, **a** harfi kamida 5 xil aytiladi:",
+   "ex": [
+    [
+     "c[a]t",
+     "/kæt/"
+    ],
+    [
+     "c[a]ke",
+     "/keɪk/"
+    ],
+    [
+     "c[a]r",
+     "/kɑː/"
+    ],
+    [
+     "w[a]nt",
+     "/wɒnt/"
+    ],
+    [
+     "[a]bout",
+     "/əˈbaʊt/"
+    ]
+   ]
+  },
+  {
+   "h": "Bitta tovush — bir necha yozilish",
+   "sym": "/iː/",
+   "text": "Aksincha, bitta tovush turli harflar bilan yoziladi. /iː/ tovushining yozilishlari:",
+   "ex": [
+    [
+     "s[ee]",
+     "/siː/"
+    ],
+    [
+     "s[ea]",
+     "/siː/"
+    ],
+    [
+     "m[e]",
+     "/miː/"
+    ],
+    [
+     "k[ey]",
+     "/kiː/"
+    ],
+    [
+     "p[ie]ce",
+     "/piːs/"
+    ]
+   ]
+  },
+  {
+   "h": "Unli va undosh harflar",
+   "text": "Unli harflar faqat 5 ta: **a, e, i, o, u** (ba’zan **y** ham). Ammo unli tovushlar 20 ta: 12 ta oddiy unli va 8 ta diftong. Shuning uchun unlilarni o‘qish eng qiyin qism.",
+   "ex": [
+    [
+     "[y]es",
+     "/jes/",
+     "undosh"
+    ],
+    [
+     "m[y]",
+     "/maɪ/",
+     "unli"
+    ],
+    [
+     "bab[y]",
+     "/ˈbeɪbi/",
+     "unli"
+    ]
+   ]
+  },
+  {
+   "h": "Yopiq va ochiq bo‘g‘in",
+   "text": "Eng muhim qoida! **Yopiq bo‘g‘in** (unlidan keyin undosh bor) — unli **qisqa** o‘qiladi. **Ochiq bo‘g‘in** (bo‘g‘in unli bilan tugaydi) — unli o‘z **alifbodagi nomi** bilan o‘qiladi.",
+   "ex": [
+    [
+     "h[i]t",
+     "/hɪt/",
+     "yopiq"
+    ],
+    [
+     "h[i]",
+     "/haɪ/",
+     "ochiq"
+    ],
+    [
+     "n[o]t",
+     "/nɒt/",
+     "yopiq"
+    ],
+    [
+     "n[o]",
+     "/nəʊ/",
+     "ochiq"
+    ],
+    [
+     "w[e]t",
+     "/wet/",
+     "yopiq"
+    ],
+    [
+     "w[e]",
+     "/wiː/",
+     "ochiq"
+    ]
+   ]
+  },
+  {
+   "h": "Harflarning nomlari",
+   "wide": true,
+   "text": "Ismingizni yoki manzilni harflab aytganda harf **nomlari** kerak bo‘ladi. Eng ko‘p adashtiriladiganlari:",
+   "ex": [
+    [
+     "A",
+     "/eɪ/"
+    ],
+    [
+     "E",
+     "/iː/"
+    ],
+    [
+     "I",
+     "/aɪ/"
+    ],
+    [
+     "G",
+     "/dʒiː/"
+    ],
+    [
+     "J",
+     "/dʒeɪ/"
+    ],
+    [
+     "H",
+     "/eɪtʃ/"
+    ],
+    [
+     "R",
+     "/ɑː/"
+    ],
+    [
+     "Y",
+     "/waɪ/"
+    ],
+    [
+     "W",
+     "/ˈdʌbljuː/"
+    ],
+    [
+     "Z",
+     "/zed/"
+    ]
+   ]
+  }
+ ],
+ "warn": "Biz so‘zni yozilishiga qarab o‘qishga o‘rganganmiz. Shuning uchun <i>name</i> so‘zini “name”, <i>cake</i>ni “kake” deb o‘qish xavfi bor. To‘g‘risi: /neɪm/, /keɪk/. Yangi so‘zni o‘rganganda doim **transkripsiyasini** ham yozib oling. Yana bir xato: **G** /dʒiː/ va **J** /dʒeɪ/ harflarining nomlarini almashtirib yuborish.",
+ "say": [
+  "My name is Anna: A, double N, A.",
+  "How do you spell “John”? J, O, H, N.",
+  "Is it G or J? It’s G, /dʒiː/.",
+  "Hi! I’m not late. We can go!",
+  "She can see the sea.",
+  "My baby likes yellow."
+ ],
+ "twister": "A big black bug bit a big black bear.",
+ "ex": [
+  {
+   "type": "sort",
+   "t": "A harfi qanday o‘qiladi? So‘zlarni ustunlarga yozing.",
+   "cols": [
+    "/æ/ c[a]t",
+    "/eɪ/ c[a]ke",
+    "/ɑː/ c[a]r"
+   ],
+   "words": [
+    "hat",
+    "name",
+    "park",
+    "map",
+    "late",
+    "farm",
+    "bag",
+    "day"
+   ],
+   "ans": [
+    [
+     "hat",
+     "map",
+     "bag"
+    ],
+    [
+     "name",
+     "late",
+     "day"
+    ],
+    [
+     "park",
+     "farm"
+    ]
+   ]
+  },
+  {
+   "type": "match",
+   "t": "Harfni uning nomi bilan bog‘lang.",
+   "items": [
+    [
+     "G",
+     "/dʒiː/"
+    ],
+    [
+     "J",
+     "/dʒeɪ/"
+    ],
+    [
+     "H",
+     "/eɪtʃ/"
+    ],
+    [
+     "R",
+     "/ɑː/"
+    ],
+    [
+     "Y",
+     "/waɪ/"
+    ]
+   ]
+  },
+  {
+   "type": "choose",
+   "t": "Bo‘g‘in ochiqmi yoki yopiq? Unli qanday o‘qiladi?",
+   "items": [
+    [
+     "go",
+     [
+      "ochiq — /əʊ/",
+      "yopiq — /ɒ/"
+     ],
+     0
+    ],
+    [
+     "got",
+     [
+      "ochiq — /əʊ/",
+      "yopiq — /ɒ/"
+     ],
+     1
+    ],
+    [
+     "me",
+     [
+      "ochiq — /iː/",
+      "yopiq — /e/"
+     ],
+     0
+    ],
+    [
+     "men",
+     [
+      "ochiq — /iː/",
+      "yopiq — /e/"
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "type": "odd",
+   "t": "Unli tovushi boshqacha bo‘lgan so‘zni aylantiring.",
+   "items": [
+    [
+     [
+      "see",
+      "sea",
+      "key",
+      "bed"
+     ],
+     3
+    ],
+    [
+     [
+      "my",
+      "fly",
+      "yes",
+      "by"
+     ],
+     2
+    ],
+    [
+     [
+      "hot",
+      "not",
+      "no",
+      "dog"
+     ],
+     2
+    ],
+    [
+     [
+      "cat",
+      "bag",
+      "cake",
+      "map"
+     ],
+     2
+    ]
+   ]
+  },
+  {
+   "type": "tick",
+   "t": "Tinglang. Qaysi harfni eshitdingiz? Belgilang.",
+   "items": [
+    [
+     "G",
+     "J",
+     0
+    ],
+    [
+     "E",
+     "I",
+     1
+    ],
+    [
+     "A",
+     "R",
+     1
+    ],
+    [
+     "Y",
+     "W",
+     0
+    ],
+    [
+     "J",
+     "G",
+     0
+    ],
+    [
+     "I",
+     "E",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "read",
+   "genre": "message",
+   "t": "Xabarni ovoz chiqarib o‘qing. Harflab aytilgan so‘zlarga e’tibor bering.",
+   "audio": true,
+   "title": "Voice message from Jay",
+   "text": "Hi, it’s **Jay**. My new **email** is **J-A-Y** dot **K**, at **mail** dot **com**. That’s **J** for **jam**, **A** for **apple**, **Y** for **yellow**. Please **write** to me **today**, OK? **Bye**!"
+  }
+ ]
+}

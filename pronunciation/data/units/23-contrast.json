@@ -1,0 +1,182 @@
+{
+ "n": 23,
+ "part": "C",
+ "title": "Contrastive stress and fall-rise",
+ "uz": "Ma’noni ajratish: kontrast urg‘u va tushib-ko‘tariluvchi ohang",
+ "intro": "Bir gapdagi urg‘uni **boshqa so‘zga ko‘chirsangiz**, ma’no o‘zgaradi. Bu **kontrast urg‘u** — biror narsani to‘g‘rilash yoki ajratib ko‘rsatish uchun. **Tushib-ko‘tariluvchi ohang ↘↗** esa “lekin…”, “ammo…” degan yashirin ma’noni beradi.",
+ "rules": [
+  {
+   "h": "Urg‘u ma’noni o‘zgartiradi",
+   "wide": true,
+   "text": "Bitta gap, besh xil ma’no. Urg‘uli so‘z javob beradigan savolga qarang:",
+   "ex": [
+    [
+     "{I} didn’t take your pen.",
+     "boshqa kishi oldi"
+    ],
+    [
+     "I {DIDN’T} take your pen.",
+     "olmadim!"
+    ],
+    [
+     "I didn’t {TAKE} your pen.",
+     "qarzga oldim"
+    ],
+    [
+     "I didn’t take {YOUR} pen.",
+     "boshqasinikini"
+    ],
+    [
+     "I didn’t take your {PEN}.",
+     "qalamini emas"
+    ]
+   ]
+  },
+  {
+   "h": "To‘g‘rilash",
+   "curve": "fall",
+   "text": "Xatoni to‘g‘rilaganda yangi ma’lumot kuchli urg‘u oladi.",
+   "ex": [
+    [
+     "A: Is it {BLUE}?",
+     "B: No, it’s {GREEN}.↘"
+    ],
+    [
+     "A: Ten o’clock?",
+     "B: No, {SE}ven.↘"
+    ]
+   ]
+  },
+  {
+   "h": "Taqqoslash",
+   "curve": "fall",
+   "text": "Qarama-qarshi ikki so‘z ham urg‘uli.",
+   "ex": [
+    [
+     "I like {TEA}, not {COF}fee.",
+     ""
+    ],
+    [
+     "{HE}’s tall, but {SHE}’s short.",
+     ""
+    ]
+   ]
+  },
+  {
+   "h": "Tushib-ko‘tariluvchi ohang ↘↗",
+   "curve": "fallrise",
+   "wide": true,
+   "text": "Ovoz tushib, keyin biroz ko‘tariladi. Ma’no: “qisman”, “lekin…”, “ishonchim komil emas”, muloyim rad etish.",
+   "ex": [
+    [
+     "The food was {OK}…↘↗",
+     "lekin ajoyib emas"
+    ],
+    [
+     "I {LIKE} it…↘↗",
+     "lekin sotib olmayman"
+    ],
+    [
+     "{SOME} of them…↘↗",
+     "hammasi emas"
+    ],
+    [
+     "{MAY}be…↘↗",
+     "ishonchim komil emas"
+    ]
+   ]
+  }
+ ],
+ "warn": "O‘zbek tilida ajratib ko‘rsatish ko‘pincha **so‘z tartibi** yoki “-ku”, “aynan” so‘zlari bilan qilinadi. Inglizchada so‘z tartibi o‘zgarmaydi — **faqat urg‘u** ko‘chadi. Shuning uchun <i>I didn’t say that</i> gapini bir xil kuch bilan aytsangiz, nimani nazarda tutayotganingiz tushunilmaydi.",
+ "say": [
+  "No, I said {SIX}, not six{TEEN}.",
+  "It’s not {MY} bag, it’s {HER} bag.",
+  "The hotel was nice…↘↗ (but expensive).",
+  "I can come on {MON}day…↘↗"
+ ],
+ "twister": "I said a black bag, not a back bag, Bob!",
+ "ex": [
+  {
+   "type": "match",
+   "t": "Urg‘uli so‘zga qarab davomini toping.",
+   "items": [
+    [
+     "{MY} brother lives in Paris.",
+     "…not your brother."
+    ],
+    [
+     "My {BRO}ther lives in Paris.",
+     "…not my sister."
+    ],
+    [
+     "My brother {LIVES} in Paris.",
+     "…he doesn’t just work there."
+    ],
+    [
+     "My brother lives in {PA}ris.",
+     "…not in London."
+    ]
+   ]
+  },
+  {
+   "type": "mark",
+   "t": "B ning javobida eng kuchli urg‘uli so‘zning tagiga chizing.",
+   "audio": true,
+   "items": [
+    "A: Is it Tuesday? B: No, it’s {Wednesday}.",
+    "A: Do you like red? B: I like {green}.",
+    "A: Is he your uncle? B: No, he’s my {father}.",
+    "A: Did Ali call? B: No, {Aziz} called."
+   ]
+  },
+  {
+   "type": "arrow",
+   "t": "Tinglang: to‘liq rozilik (↘) yoki “lekin…” (↘↗)?",
+   "opts": [
+    "↘",
+    "↘↗"
+   ],
+   "items": [
+    [
+     "The film was good.",
+     "↘↗"
+    ],
+    [
+     "Yes, that’s right.",
+     "↘"
+    ],
+    [
+     "I suppose so.",
+     "↘↗"
+    ],
+    [
+     "It’s fine.",
+     "↘↗"
+    ],
+    [
+     "Thank you very much.",
+     "↘"
+    ],
+    [
+     "Some of it was true.",
+     "↘↗"
+    ]
+   ]
+  },
+  {
+   "type": "read",
+   "genre": "dialogue",
+   "t": "Dialogni o‘qing. Katta harfli bo‘g‘inlarni kuchli ayting.",
+   "audio": true,
+   "title": "The wrong order",
+   "text": [
+    "Waiter: Here’s your {CHICK}en soup.↘",
+    "Kamol: Sorry,↘ I ordered {TO}mato soup.↘",
+    "Waiter: Oh!↘ And a {LARGE} cola?↗",
+    "Kamol: No, a {SMALL} cola.↘ And a {GREEN} salad, not a {FRUIT} salad.↘",
+    "Waiter: I’m so sorry!↘",
+    "Kamol: That’s OK…↘↗"
+   ]
+  }
+ ]
+}

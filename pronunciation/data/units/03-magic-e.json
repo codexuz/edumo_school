@@ -1,0 +1,340 @@
+{
+ "n": 3,
+ "part": "A",
+ "title": "Long vowels and magic E",
+ "uz": "Uzun unlilar va “sehrli E”",
+ "intro": "So‘z oxirida **o‘qilmaydigan e** bo‘lsa (unli + undosh + **e**), oldingi unli o‘zining **alifbodagi nomi** bilan o‘qiladi. Bu e “sehrli E” deyiladi: u o‘zi jim turadi, lekin oldingi unlini “uyg‘otadi”. Solishtiring: <i>hat</i> /hæt/ → <i>hate</i> /heɪt/.",
+ "rules": [
+  {
+   "h": "a_e = /eɪ/",
+   "sym": "/eɪ/",
+   "text": "A harfi o‘z nomi bilan: “ey”.",
+   "ex": [
+    [
+     "m[a]d[e]",
+     "/meɪd/"
+    ],
+    [
+     "c[a]k[e]",
+     "/keɪk/"
+    ],
+    [
+     "n[a]m[e]",
+     "/neɪm/"
+    ],
+    [
+     "l[a]t[e]",
+     "/leɪt/"
+    ]
+   ]
+  },
+  {
+   "h": "i_e = /aɪ/",
+   "sym": "/aɪ/",
+   "text": "I harfi o‘z nomi bilan: “ay”.",
+   "ex": [
+    [
+     "b[i]k[e]",
+     "/baɪk/"
+    ],
+    [
+     "t[i]m[e]",
+     "/taɪm/"
+    ],
+    [
+     "f[i]v[e]",
+     "/faɪv/"
+    ],
+    [
+     "k[i]t[e]",
+     "/kaɪt/"
+    ]
+   ]
+  },
+  {
+   "h": "o_e = /əʊ/",
+   "sym": "/əʊ/",
+   "text": "O harfi o‘z nomi bilan: “əu” (toza “o” emas!).",
+   "ex": [
+    [
+     "h[o]m[e]",
+     "/həʊm/"
+    ],
+    [
+     "n[o]t[e]",
+     "/nəʊt/"
+    ],
+    [
+     "b[o]n[e]",
+     "/bəʊn/"
+    ],
+    [
+     "r[o]s[e]",
+     "/rəʊz/"
+    ]
+   ]
+  },
+  {
+   "h": "u_e = /juː/ yoki /uː/",
+   "sym": "/juː/",
+   "text": "U harfi o‘z nomi bilan: “yu:”. r, l, j dan keyin ko‘pincha faqat /uː/.",
+   "ex": [
+    [
+     "c[u]t[e]",
+     "/kjuːt/"
+    ],
+    [
+     "t[u]b[e]",
+     "/tjuːb/"
+    ],
+    [
+     "r[u]l[e]",
+     "/ruːl/"
+    ],
+    [
+     "J[u]n[e]",
+     "/dʒuːn/"
+    ]
+   ]
+  },
+  {
+   "h": "e_e = /iː/",
+   "sym": "/iː/",
+   "text": "E harfi o‘z nomi bilan: “i:”. Kam uchraydi.",
+   "ex": [
+    [
+     "th[e]s[e]",
+     "/ðiːz/"
+    ],
+    [
+     "P[e]t[e]",
+     "/piːt/"
+    ],
+    [
+     "compl[e]t[e]",
+     "/kəmˈpliːt/"
+    ]
+   ]
+  },
+  {
+   "h": "Istisnolar",
+   "text": "Ba’zi keng tarqalgan so‘zlar qoidaga bo‘ysunmaydi. Ularni yodlab oling!",
+   "ex": [
+    [
+     "h[a]ve",
+     "/hæv/"
+    ],
+    [
+     "g[i]ve",
+     "/ɡɪv/"
+    ],
+    [
+     "l[i]ve",
+     "/lɪv/"
+    ],
+    [
+     "c[o]me",
+     "/kʌm/"
+    ],
+    [
+     "s[o]me",
+     "/sʌm/"
+    ],
+    [
+     "d[o]ne",
+     "/dʌn/"
+    ],
+    [
+     "l[o]ve",
+     "/lʌv/"
+    ]
+   ]
+  }
+ ],
+ "warn": "O‘zbek tilida yozilgan har bir harf o‘qiladi, shuning uchun oxirgi **e**ni o‘qish xavfi katta: <i>name</i> → “name” ❌, /neɪm/ ✅; <i>home</i> → “xome” ❌, /həʊm/ ✅. Yodda tuting: so‘z oxiridagi e deyarli hech qachon o‘qilmaydi (<i>me, he, she, we</i> kabi bitta bo‘g‘inli so‘zlardan tashqari).",
+ "say": [
+  "I like my new bike.",
+  "It’s late. Let’s go home.",
+  "Five white kites in the sky.",
+  "What’s your name? My name is Kate.",
+  "The cute cat plays with a tube.",
+  "Close the door and take a note."
+ ],
+ "twister": "Kate ate eight cakes at a late date.",
+ "ex": [
+  {
+   "type": "gap",
+   "t": "“Sehrli E” qo‘shing va yangi so‘zni transkripsiya bilan ayting.",
+   "en": "Add magic E.",
+   "items": [
+    [
+     "hat → ___",
+     "hate /heɪt/"
+    ],
+    [
+     "kit → ___",
+     "kite /kaɪt/"
+    ],
+    [
+     "not → ___",
+     "note /nəʊt/"
+    ],
+    [
+     "cut → ___",
+     "cute /kjuːt/"
+    ],
+    [
+     "pin → ___",
+     "pine /paɪn/"
+    ],
+    [
+     "tap → ___",
+     "tape /teɪp/"
+    ]
+   ]
+  },
+  {
+   "type": "tick",
+   "t": "Tinglang. Qisqa yoki uzun unlini eshitdingizmi?",
+   "items": [
+    [
+     "hat",
+     "hate",
+     1
+    ],
+    [
+     "kit",
+     "kite",
+     0
+    ],
+    [
+     "not",
+     "note",
+     1
+    ],
+    [
+     "cut",
+     "cute",
+     1
+    ],
+    [
+     "man",
+     "mane",
+     0
+    ],
+    [
+     "rob",
+     "robe",
+     1
+    ],
+    [
+     "fin",
+     "fine",
+     1
+    ],
+    [
+     "tub",
+     "tube",
+     0
+    ],
+    [
+     "cap",
+     "cape",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "sort",
+   "t": "Unli tovushiga qarab saralang.",
+   "cols": [
+    "/eɪ/",
+    "/aɪ/",
+    "/əʊ/",
+    "/juː/ /uː/"
+   ],
+   "words": [
+    "game",
+    "smile",
+    "bone",
+    "June",
+    "plate",
+    "ride",
+    "hope",
+    "huge",
+    "wine",
+    "joke"
+   ],
+   "ans": [
+    [
+     "game",
+     "plate"
+    ],
+    [
+     "smile",
+     "ride",
+     "wine"
+    ],
+    [
+     "bone",
+     "hope",
+     "joke"
+    ],
+    [
+     "June",
+     "huge"
+    ]
+   ]
+  },
+  {
+   "type": "odd",
+   "t": "Qoidaga bo‘ysunmaydigan so‘zni aylantiring.",
+   "items": [
+    [
+     [
+      "home",
+      "rose",
+      "come",
+      "note"
+     ],
+     2
+    ],
+    [
+     [
+      "five",
+      "give",
+      "time",
+      "like"
+     ],
+     1
+    ],
+    [
+     [
+      "make",
+      "have",
+      "take",
+      "late"
+     ],
+     1
+    ],
+    [
+     [
+      "love",
+      "hope",
+      "bone",
+      "nose"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "type": "read",
+   "genre": "postcard",
+   "t": "Otkritkani ovoz chiqarib o‘qing. Sehrli E ni o‘qimang!",
+   "audio": true,
+   "title": "Dear Grace,",
+   "text": "Greetings from the **lake**! We **arrived** at **nine** and it’s a **fine**, quiet **place**. We **ride** our **bikes**, fly a **kite** and **take** photos at **sunrise**. Tonight we **make** a **cake** at **home**. I **hope** you’re **fine**. Love, **Kate**"
+  }
+ ]
+}

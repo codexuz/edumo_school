@@ -1,0 +1,280 @@
+{
+ "n": 16,
+ "part": "B",
+ "title": "Suffixes and stress",
+ "uz": "Qo‘shimchalar va urg‘u",
+ "intro": "Uzun so‘zlarda urg‘uni topishning yaxshi usuli — **qo‘shimchaga qarash**. Ba’zi qo‘shimchalar urg‘uni o‘zidan **oldingi bo‘g‘inga** tortadi, ba’zilari urg‘uni **o‘ziga** oladi, boshqalari esa urg‘uni **o‘zgartirmaydi**.",
+ "rules": [
+  {
+   "h": "-tion, -sion, -ic, -ical, -ity",
+   "sym": "●-tion",
+   "text": "Urg‘u qo‘shimchadan **oldingi** bo‘g‘inda.",
+   "ex": [
+    [
+     "in·for·{MA}·tion",
+     "/ˌɪnfəˈmeɪʃn/"
+    ],
+    [
+     "de·{CI}·sion",
+     "/dɪˈsɪʒn/"
+    ],
+    [
+     "e·co·{NO}·mic",
+     "/ˌiːkəˈnɒmɪk/"
+    ],
+    [
+     "u·ni·{VER}·si·ty",
+     "/ˌjuːnɪˈvɜːsəti/"
+    ]
+   ]
+  },
+  {
+   "h": "-ee, -eer, -ese, -ique, -oon",
+   "sym": "-●",
+   "text": "Bu qo‘shimchalar urg‘uni **o‘ziga** oladi.",
+   "ex": [
+    [
+     "em·ploy·{EE}",
+     "/ɪmˌplɔɪˈiː/"
+    ],
+    [
+     "vol·un·{TEER}",
+     "/ˌvɒlənˈtɪə/"
+    ],
+    [
+     "Chi·{NESE}",
+     "/tʃaɪˈniːz/"
+    ],
+    [
+     "u·{NIQUE}",
+     "/juˈniːk/"
+    ],
+    [
+     "bal·{LOON}",
+     "/bəˈluːn/"
+    ]
+   ]
+  },
+  {
+   "h": "-ful, -less, -ness, -ment, -er, -ly",
+   "sym": "= ●",
+   "text": "Bu qo‘shimchalar urg‘uni **o‘zgartirmaydi**: asosiy so‘zdagi urg‘u qoladi.",
+   "ex": [
+    [
+     "{BEAU}·ti·ful",
+     "/ˈbjuːtɪfl/"
+    ],
+    [
+     "{HAP}·pi·ness",
+     "/ˈhæpinəs/"
+    ],
+    [
+     "em·{PLOY}·ment",
+     "/ɪmˈplɔɪmənt/"
+    ],
+    [
+     "{CARE}·less",
+     "/ˈkeələs/"
+    ]
+   ],
+   "wide": true
+  },
+  {
+   "h": "So‘z oilasida urg‘u ko‘chadi",
+   "wide": true,
+   "text": "Qo‘shimcha qo‘shilsa, urg‘u boshqa bo‘g‘inga o‘tishi va unlilar o‘zgarishi mumkin. Bir oiladagi so‘zlarni birga mashq qiling:",
+   "ex": [
+    [
+     "{PHO}·to·graph",
+     "●○○"
+    ],
+    [
+     "pho·{TO}·gra·pher",
+     "○●○○"
+    ],
+    [
+     "pho·to·{GRA}·phic",
+     "○○●○"
+    ],
+    [
+     "{E}·co·no·my → e·{CO}·no·my",
+     "○●○○"
+    ],
+    [
+     "e·co·{NO}·mic",
+     "○○●○"
+    ],
+    [
+     "{E}·du·cate → e·du·{CA}·tion",
+     "○○●○"
+    ]
+   ]
+  }
+ ],
+ "warn": "Xalqaro so‘zlarni o‘zbekcha (yoki ruscha) urg‘u bilan aytmang: <i>informatsiYA</i>, <i>universiTET</i>, <i>ekonoMIka</i> ❌. Inglizchada: <i>inforMAtion</i>, <i>uniVERsity</i>, <i>ecoNOmics</i> ✅. <i>photograph</i>, <i>photographer</i> va <i>photographic</i> — uch xil urg‘u!",
+ "say": [
+  "Give me more infor{ma}tion.",
+  "The uni{ver}sity has a {beau}tiful {gar}den.",
+  "My {bro}ther is a pho{to}grapher.",
+  "It was a dif{fi}cult de{ci}sion."
+ ],
+ "twister": "A photographer photographed a photographic photograph.",
+ "ex": [
+  {
+   "type": "stress",
+   "t": "Urg‘uli bo‘g‘in ustidagi doirani bo‘yang.",
+   "audio": true,
+   "items": [
+    [
+     "ed·u·ca·tion",
+     2
+    ],
+    [
+     "vol·un·teer",
+     2
+    ],
+    [
+     "bi·ol·o·gy",
+     1
+    ],
+    [
+     "e·lec·tric",
+     1
+    ],
+    [
+     "Por·tu·guese",
+     2
+    ],
+    [
+     "hope·less",
+     0
+    ],
+    [
+     "com·mu·ni·ty",
+     2
+    ],
+    [
+     "po·lit·i·cal",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "sort",
+   "t": "Qo‘shimcha urg‘uni qayerga qo‘yadi? Saralang.",
+   "cols": [
+    "oldingi bo‘g‘inga: -tion, -ic",
+    "o‘ziga: -ee, -eer, -ese",
+    "o‘zgartirmaydi: -ful, -ment"
+   ],
+   "words": [
+    "station",
+    "career",
+    "careful",
+    "music",
+    "refugee",
+    "payment",
+    "addition",
+    "Japanese",
+    "useful"
+   ],
+   "ans": [
+    [
+     "station",
+     "music",
+     "addition"
+    ],
+    [
+     "career",
+     "refugee",
+     "Japanese"
+    ],
+    [
+     "careful",
+     "payment",
+     "useful"
+    ]
+   ]
+  },
+  {
+   "type": "gap",
+   "t": "So‘z oilasini to‘ldiring va urg‘uni katta harf bilan yozing.",
+   "items": [
+    [
+     "PHOtograph → photo___ (odam)",
+     "phoTOgrapher"
+    ],
+    [
+     "eCONomy → econ___ (sifat)",
+     "ecoNOMic"
+    ],
+    [
+     "exPLAIN → expla___ (ot)",
+     "explaNAtion"
+    ],
+    [
+     "DEMocrat → democ___ (ot)",
+     "deMOcracy"
+    ],
+    [
+     "eLECtric → elec___ (ot)",
+     "elecTRIcity"
+    ],
+    [
+     "emPLOY → employ___ (ishchi)",
+     "employEE"
+    ]
+   ]
+  },
+  {
+   "type": "odd",
+   "t": "Urg‘u joyi boshqacha bo‘lgan so‘zni aylantiring.",
+   "items": [
+    [
+     [
+      "station",
+      "nation",
+      "kitchen",
+      "lotion"
+     ],
+     2
+    ],
+    [
+     [
+      "Chinese",
+      "teacher",
+      "career",
+      "unique"
+     ],
+     1
+    ],
+    [
+     [
+      "biology",
+      "geography",
+      "photography",
+      "history"
+     ],
+     3
+    ],
+    [
+     [
+      "comfortable",
+      "vegetable",
+      "personal",
+      "potato"
+     ],
+     3
+    ]
+   ]
+  },
+  {
+   "type": "read",
+   "genre": "speech",
+   "t": "Nutqni o‘qing. Qavsdagi bo‘g‘inlar urg‘uli.",
+   "audio": true,
+   "title": "Welcome to our university",
+   "text": "Good {mor}ning! Wel{come} to our uni{ver}sity. My {name} is Dr {Ka}rimova. I {teach} bi{o}logy and pho{to}graphy. This {year} we have {stu}dents from Ja{pan}, {Chi}na and {Por}tugal — our Ja{pa}nese, Chi{nese} and Portu{guese} friends. Ask the volun{teers} for infor{ma}tion. I {wish} you {suc}cess and {hap}piness!"
+  }
+ ]
+}

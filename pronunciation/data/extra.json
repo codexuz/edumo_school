@@ -1,0 +1,574 @@
+{
+ "vowels": [
+  [
+   "/iː/",
+   "sh[ee]p",
+   "/ʃiːp/",
+   "Uzun “i”. Lablar tabassumdagidek cho‘ziladi."
+  ],
+  [
+   "/ɪ/",
+   "sh[i]p",
+   "/ʃɪp/",
+   "Qisqa, bo‘shashgan “i” (“e”ga yaqin)."
+  ],
+  [
+   "/e/",
+   "b[e]d",
+   "/bed/",
+   "O‘zbekcha “e” kabi: <i>ertak</i>."
+  ],
+  [
+   "/æ/",
+   "c[a]t",
+   "/kæt/",
+   "“a” va “e” oralig‘i; og‘iz keng ochiladi."
+  ],
+  [
+   "/ɑː/",
+   "c[ar]",
+   "/kɑː/",
+   "Uzun, chuqur “a”: <i>ota</i>dagi “a”."
+  ],
+  [
+   "/ɒ/",
+   "h[o]t",
+   "/hɒt/",
+   "Qisqa “o”, lablar yumaloq: <i>olma</i>."
+  ],
+  [
+   "/ɔː/",
+   "d[oor]",
+   "/dɔː/",
+   "Uzun “o”, lablar yumaloq va oldinga."
+  ],
+  [
+   "/ʊ/",
+   "b[oo]k",
+   "/bʊk/",
+   "Qisqa “u”, lablar bo‘sh."
+  ],
+  [
+   "/uː/",
+   "bl[ue]",
+   "/bluː/",
+   "Uzun “u”, lablar oldinga cho‘chchayadi."
+  ],
+  [
+   "/ʌ/",
+   "c[u]p",
+   "/kʌp/",
+   "Qisqa “a” (og‘iz sal ochiq): <i>cup</i> ≈ “kap”."
+  ],
+  [
+   "/ɜː/",
+   "b[ir]d",
+   "/bɜːd/",
+   "O‘zbek tilida yo‘q: “yo‘”dagi “o‘”ga yaqin, cho‘ziq, lablar yumaloqlanmaydi."
+  ],
+  [
+   "/ə/",
+   "[a]bout",
+   "/əˈbaʊt/",
+   "Shva: juda qisqa, kuchsiz “ə”. Eng ko‘p uchraydigan tovush!"
+  ]
+ ],
+ "diphthongs": [
+  [
+   "/eɪ/",
+   "d[ay]",
+   "/deɪ/",
+   "“ey”: <i>day</i> ≈ “dey”."
+  ],
+  [
+   "/aɪ/",
+   "m[y]",
+   "/maɪ/",
+   "“ay”: <i>my</i> ≈ “may”."
+  ],
+  [
+   "/ɔɪ/",
+   "b[oy]",
+   "/bɔɪ/",
+   "“oy”: <i>boy</i> ≈ “boy”."
+  ],
+  [
+   "/əʊ/",
+   "g[o]",
+   "/ɡəʊ/",
+   "“əu”: “o” emas! <i>go</i> ≈ “gəu”."
+  ],
+  [
+   "/aʊ/",
+   "n[ow]",
+   "/naʊ/",
+   "“au”: <i>now</i> ≈ “nau”."
+  ],
+  [
+   "/ɪə/",
+   "h[ere]",
+   "/hɪə/",
+   "“iə”: <i>here</i> ≈ “hiə”."
+  ],
+  [
+   "/eə/",
+   "h[air]",
+   "/heə/",
+   "“eə”: <i>hair</i> ≈ “heə”."
+  ],
+  [
+   "/ʊə/",
+   "t[our]",
+   "/tʊə/",
+   "“uə”: ko‘pincha /ɔː/ deb ham aytiladi."
+  ]
+ ],
+ "consonants": [
+  [
+   "/p/",
+   "[p]en",
+   "/pen/",
+   "“p”, so‘z boshida havo bilan (pʰ)."
+  ],
+  [
+   "/b/",
+   "[b]ag",
+   "/bæɡ/",
+   "“b”; so‘z oxirida ham jarangli qoladi!"
+  ],
+  [
+   "/t/",
+   "[t]ea",
+   "/tiː/",
+   "“t”, til tish ortidagi do‘mboqchada."
+  ],
+  [
+   "/d/",
+   "[d]og",
+   "/dɒɡ/",
+   "“d”; <i>bed</i> ≠ <i>bet</i>."
+  ],
+  [
+   "/k/",
+   "[c]at",
+   "/kæt/",
+   "“k”, boshida havo bilan (kʰ)."
+  ],
+  [
+   "/ɡ/",
+   "[g]o",
+   "/ɡəʊ/",
+   "“g”; oxirda “k” bo‘lib qolmasin."
+  ],
+  [
+   "/f/",
+   "[f]ish",
+   "/fɪʃ/",
+   "“f”."
+  ],
+  [
+   "/v/",
+   "[v]an",
+   "/væn/",
+   "“v”: pastki lab yuqori tishlarga tegadi."
+  ],
+  [
+   "/θ/",
+   "[th]ink",
+   "/θɪŋk/",
+   "O‘zbekchada yo‘q: til uchi tishlar orasida, jarangsiz."
+  ],
+  [
+   "/ð/",
+   "[th]is",
+   "/ðɪs/",
+   "O‘zbekchada yo‘q: til tishlar orasida, jarangli."
+  ],
+  [
+   "/s/",
+   "[s]un",
+   "/sʌn/",
+   "“s”."
+  ],
+  [
+   "/z/",
+   "[z]oo",
+   "/zuː/",
+   "“z”; <i>dogs</i> /dɒɡz/."
+  ],
+  [
+   "/ʃ/",
+   "[sh]e",
+   "/ʃiː/",
+   "“sh”."
+  ],
+  [
+   "/ʒ/",
+   "vi[s]ion",
+   "/ˈvɪʒn/",
+   "“j” (<i>jurnal</i>dagi kabi yumshoq)."
+  ],
+  [
+   "/h/",
+   "[h]at",
+   "/hæt/",
+   "Yengil “h”, faqat havo; “x” emas!"
+  ],
+  [
+   "/tʃ/",
+   "[ch]air",
+   "/tʃeə/",
+   "“ch”."
+  ],
+  [
+   "/dʒ/",
+   "[j]am",
+   "/dʒæm/",
+   "“j” (<i>jo‘ja</i>dagi kabi)."
+  ],
+  [
+   "/m/",
+   "[m]an",
+   "/mæn/",
+   "“m”."
+  ],
+  [
+   "/n/",
+   "[n]o",
+   "/nəʊ/",
+   "“n”."
+  ],
+  [
+   "/ŋ/",
+   "si[ng]",
+   "/sɪŋ/",
+   "O‘zbekcha “ng” (<i>tong</i>); oxirida “g” aytilmaydi."
+  ],
+  [
+   "/l/",
+   "[l]eg",
+   "/leɡ/",
+   "“l”; so‘z oxirida “qalin” l: <i>ball</i>."
+  ],
+  [
+   "/r/",
+   "[r]ed",
+   "/red/",
+   "Titratilmaydi! Til hech narsaga tegmaydi."
+  ],
+  [
+   "/w/",
+   "[w]et",
+   "/wet/",
+   "Lablar “u” kabi yumaloq, “v” emas!"
+  ],
+  [
+   "/j/",
+   "[y]es",
+   "/jes/",
+   "“y”: <i>yes</i> ≈ “yes”."
+  ]
+ ],
+ "words": [
+  [
+   "comfortable",
+   "/ˈkʌmftəbl/",
+   "3 bo‘g‘in: “kamftəbl”"
+  ],
+  [
+   "vegetable",
+   "/ˈvedʒtəbl/",
+   "3 bo‘g‘in: “vejtəbl”"
+  ],
+  [
+   "Wednesday",
+   "/ˈwenzdeɪ/",
+   "d o‘qilmaydi"
+  ],
+  [
+   "island",
+   "/ˈaɪlənd/",
+   "s o‘qilmaydi"
+  ],
+  [
+   "women",
+   "/ˈwɪmɪn/",
+   "“vimen” emas: /w/ va /ɪ/"
+  ],
+  [
+   "recipe",
+   "/ˈresəpi/",
+   "oxirgi e o‘qiladi"
+  ],
+  [
+   "queue",
+   "/kjuː/",
+   "faqat “kyu:”"
+  ],
+  [
+   "receipt",
+   "/rɪˈsiːt/",
+   "p o‘qilmaydi"
+  ],
+  [
+   "debt",
+   "/det/",
+   "b o‘qilmaydi"
+  ],
+  [
+   "doubt",
+   "/daʊt/",
+   "b o‘qilmaydi"
+  ],
+  [
+   "knife",
+   "/naɪf/",
+   "k o‘qilmaydi"
+  ],
+  [
+   "listen",
+   "/ˈlɪsn/",
+   "t o‘qilmaydi"
+  ],
+  [
+   "walk",
+   "/wɔːk/",
+   "l o‘qilmaydi"
+  ],
+  [
+   "could",
+   "/kʊd/",
+   "l o‘qilmaydi"
+  ],
+  [
+   "answer",
+   "/ˈɑːnsə/",
+   "w o‘qilmaydi"
+  ],
+  [
+   "castle",
+   "/ˈkɑːsl/",
+   "t o‘qilmaydi"
+  ],
+  [
+   "climb",
+   "/klaɪm/",
+   "b o‘qilmaydi"
+  ],
+  [
+   "honest",
+   "/ˈɒnɪst/",
+   "h o‘qilmaydi"
+  ],
+  [
+   "hour",
+   "/ˈaʊə/",
+   "h o‘qilmaydi: <i>an hour</i>"
+  ],
+  [
+   "salmon",
+   "/ˈsæmən/",
+   "l o‘qilmaydi"
+  ],
+  [
+   "psychology",
+   "/saɪˈkɒlədʒi/",
+   "p o‘qilmaydi"
+  ],
+  [
+   "chocolate",
+   "/ˈtʃɒklət/",
+   "3 emas, 2–3 bo‘g‘in: “choklət”"
+  ],
+  [
+   "different",
+   "/ˈdɪfrənt/",
+   "“difrənt”, urg‘u boshida"
+  ],
+  [
+   "interesting",
+   "/ˈɪntrəstɪŋ/",
+   "urg‘u 1-bo‘g‘inda"
+  ],
+  [
+   "February",
+   "/ˈfebruəri/",
+   "urg‘u 1-bo‘g‘inda"
+  ],
+  [
+   "library",
+   "/ˈlaɪbrəri/",
+   "“laybrəri”"
+  ],
+  [
+   "biscuit",
+   "/ˈbɪskɪt/",
+   "u o‘qilmaydi"
+  ],
+  [
+   "busy",
+   "/ˈbɪzi/",
+   "“bizi”, “busi” emas"
+  ],
+  [
+   "business",
+   "/ˈbɪznəs/",
+   "2 bo‘g‘in: “biznəs”"
+  ],
+  [
+   "minute",
+   "/ˈmɪnɪt/",
+   "“minit”"
+  ],
+  [
+   "juice",
+   "/dʒuːs/",
+   "i o‘qilmaydi"
+  ],
+  [
+   "laugh",
+   "/lɑːf/",
+   "gh = /f/"
+  ],
+  [
+   "enough",
+   "/ɪˈnʌf/",
+   "gh = /f/"
+  ],
+  [
+   "through",
+   "/θruː/",
+   "gh o‘qilmaydi"
+  ],
+  [
+   "though",
+   "/ðəʊ/",
+   "gh o‘qilmaydi"
+  ],
+  [
+   "thought",
+   "/θɔːt/",
+   "ough = /ɔː/"
+  ],
+  [
+   "heart",
+   "/hɑːt/",
+   "ea = /ɑː/"
+  ],
+  [
+   "world",
+   "/wɜːld/",
+   "/ɜː/ — “vorld” emas"
+  ],
+  [
+   "work",
+   "/wɜːk/",
+   "<i>walk</i> /wɔːk/ bilan farqi bor"
+  ],
+  [
+   "clothes",
+   "/kləʊðz/",
+   "1 bo‘g‘in"
+  ],
+  [
+   "months",
+   "/mʌnθs/",
+   "/nθs/ — qiyin to‘da"
+  ],
+  [
+   "sixth",
+   "/sɪksθ/",
+   "/ksθ/ — qiyin to‘da"
+  ],
+  [
+   "music",
+   "/ˈmjuːzɪk/",
+   "urg‘u 1-bo‘g‘inda"
+  ],
+  [
+   "museum",
+   "/mjuˈziːəm/",
+   "urg‘u 2-bo‘g‘inda"
+  ],
+  [
+   "problem",
+   "/ˈprɒbləm/",
+   "urg‘u 1-bo‘g‘inda"
+  ],
+  [
+   "economy",
+   "/ɪˈkɒnəmi/",
+   "urg‘u 2-bo‘g‘inda"
+  ],
+  [
+   "photographer",
+   "/fəˈtɒɡrəfə/",
+   "urg‘u 2-bo‘g‘inda"
+  ],
+  [
+   "hotel",
+   "/həʊˈtel/",
+   "urg‘u oxirida"
+  ],
+  [
+   "director",
+   "/dəˈrektə/",
+   "urg‘u 2-bo‘g‘inda"
+  ],
+  [
+   "technology",
+   "/tekˈnɒlədʒi/",
+   "urg‘u 2-bo‘g‘inda"
+  ],
+  [
+   "university",
+   "/ˌjuːnɪˈvɜːsəti/",
+   "urg‘u 3-bo‘g‘inda"
+  ],
+  [
+   "Europe",
+   "/ˈjʊərəp/",
+   "“Yevropa” emas: “yuərəp”"
+  ],
+  [
+   "video",
+   "/ˈvɪdiəʊ/",
+   "“vidiəu”"
+  ],
+  [
+   "idea",
+   "/aɪˈdɪə/",
+   "“aydiə”"
+  ],
+  [
+   "area",
+   "/ˈeəriə/",
+   "“eəriə”"
+  ],
+  [
+   "pizza",
+   "/ˈpiːtsə/",
+   "zz = /ts/"
+  ],
+  [
+   "bear",
+   "/beə/",
+   "ear = /eə/"
+  ],
+  [
+   "law",
+   "/lɔː/",
+   "aw = /ɔː/"
+  ],
+  [
+   "Adidas",
+   "/əˈdiːdəs/",
+   "urg‘u 2-bo‘g‘inda"
+  ],
+  [
+   "Nike",
+   "/ˈnaɪki/",
+   "“nayki”"
+  ]
+ ]
+}

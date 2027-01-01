@@ -1,0 +1,347 @@
+{
+ "n": 12,
+ "part": "A",
+ "title": "Word endings: -s, -ed and voicing",
+ "uz": "So‘z oxiri: -s, -ed va jarangli undoshlar",
+ "intro": "So‘z oxiri ma’noni o‘zgartiradi: <i>bed</i> (karavot) — <i>bet</i> (garov), <i>walked</i> — <i>walk</i>. O‘zbek tilida so‘z oxiridagi jarangli undosh jarangsizlashadi (<i>kitob</i> → “kitop”). Ingliz tilida bunday qilish mumkin emas! Bu unitda so‘z oxiri va <i>-s</i>, <i>-ed</i> qo‘shimchalarining o‘qilishi bor.",
+ "rules": [
+  {
+   "h": "Oxirgi jarangli undosh jarangli qoladi",
+   "wide": true,
+   "text": "b, d, g, v, z so‘z oxirida **jarangli** aytiladi. Yordam: jarangli undoshdan oldingi unli biroz **uzunroq** aytiladi.",
+   "ex": [
+    [
+     "be[d]",
+     "/bed/"
+    ],
+    [
+     "be[t]",
+     "/bet/"
+    ],
+    [
+     "ba[g]",
+     "/bæɡ/"
+    ],
+    [
+     "ba[ck]",
+     "/bæk/"
+    ],
+    [
+     "ey[es]",
+     "/aɪz/"
+    ],
+    [
+     "i[ce]",
+     "/aɪs/"
+    ],
+    [
+     "lea[ve]",
+     "/liːv/"
+    ],
+    [
+     "lea[f]",
+     "/liːf/"
+    ]
+   ]
+  },
+  {
+   "h": "-s / -es = /s/",
+   "sym": "/s/",
+   "text": "Jarangsiz undoshlardan keyin: p, t, k, f, θ.",
+   "ex": [
+    [
+     "cup[s]",
+     "/kʌps/"
+    ],
+    [
+     "cat[s]",
+     "/kæts/"
+    ],
+    [
+     "book[s]",
+     "/bʊks/"
+    ],
+    [
+     "laugh[s]",
+     "/lɑːfs/"
+    ]
+   ]
+  },
+  {
+   "h": "-s / -es = /z/",
+   "sym": "/z/",
+   "text": "Unlilar va jarangli undoshlardan keyin.",
+   "ex": [
+    [
+     "dog[s]",
+     "/dɒɡz/"
+    ],
+    [
+     "bag[s]",
+     "/bæɡz/"
+    ],
+    [
+     "day[s]",
+     "/deɪz/"
+    ],
+    [
+     "play[s]",
+     "/pleɪz/"
+    ]
+   ]
+  },
+  {
+   "h": "-s / -es = /ɪz/",
+   "sym": "/ɪz/",
+   "text": "s, z, ʃ, tʃ, dʒ dan keyin: qo‘shimcha bo‘g‘in qo‘shiladi.",
+   "ex": [
+    [
+     "bus[es]",
+     "/ˈbʌsɪz/"
+    ],
+    [
+     "box[es]",
+     "/ˈbɒksɪz/"
+    ],
+    [
+     "watch[es]",
+     "/ˈwɒtʃɪz/"
+    ],
+    [
+     "page[s]",
+     "/ˈpeɪdʒɪz/"
+    ]
+   ]
+  },
+  {
+   "h": "-ed = /t/, /d/, /ɪd/",
+   "sym": "-ed",
+   "text": "/t/ — jarangsizdan keyin; /d/ — jarangli va unlidan keyin; /ɪd/ — faqat t va d dan keyin (yangi bo‘g‘in).",
+   "ex": [
+    [
+     "work[ed]",
+     "/wɜːkt/"
+    ],
+    [
+     "watch[ed]",
+     "/wɒtʃt/"
+    ],
+    [
+     "play[ed]",
+     "/pleɪd/"
+    ],
+    [
+     "liv[ed]",
+     "/lɪvd/"
+    ],
+    [
+     "want[ed]",
+     "/ˈwɒntɪd/"
+    ],
+    [
+     "need[ed]",
+     "/ˈniːdɪd/"
+    ]
+   ]
+  }
+ ],
+ "warn": "Ikki katta xato. 1) Oxirgi undoshni jarangsizlashtirish: <i>dog</i> “dok” ❌, <i>bed</i> “bet” ❌, <i>prize</i> “prays” ❌ (narx!). 2) <i>-ed</i> ni har doim “-ed” deb o‘qish: <i>worked</i> “vorked” ❌ → /wɜːkt/ ✅ — bitta bo‘g‘in! /ɪd/ faqat <i>t</i> va <i>d</i> dan keyin.",
+ "say": [
+  "Put the bag on the bed.",
+  "She watches two dogs and three cats.",
+  "He played football and watched TV.",
+  "We wanted to visit our friends.",
+  "Close your eyes and think of ice.",
+  "The buses stopped near the boxes."
+ ],
+ "twister": "She needed and wanted, then waited and waded.",
+ "ex": [
+  {
+   "type": "tick",
+   "t": "Tinglang: so‘z oxiri jarangsizmi yoki jarangli? Belgilang.",
+   "items": [
+    [
+     "bet",
+     "bed",
+     1
+    ],
+    [
+     "back",
+     "bag",
+     0
+    ],
+    [
+     "ice",
+     "eyes",
+     1
+    ],
+    [
+     "leaf",
+     "leave",
+     1
+    ],
+    [
+     "cap",
+     "cab",
+     0
+    ],
+    [
+     "price",
+     "prize",
+     1
+    ],
+    [
+     "rope",
+     "robe",
+     0
+    ],
+    [
+     "wrote",
+     "rode",
+     1
+    ],
+    [
+     "half",
+     "have",
+     0
+    ]
+   ]
+  },
+  {
+   "type": "sort",
+   "t": "-s / -es qanday o‘qiladi? Saralang.",
+   "cols": [
+    "/s/",
+    "/z/",
+    "/ɪz/"
+   ],
+   "words": [
+    "maps",
+    "pens",
+    "dishes",
+    "shops",
+    "trees",
+    "roses",
+    "hats",
+    "songs",
+    "classes"
+   ],
+   "ans": [
+    [
+     "maps",
+     "shops",
+     "hats"
+    ],
+    [
+     "pens",
+     "trees",
+     "songs"
+    ],
+    [
+     "dishes",
+     "roses",
+     "classes"
+    ]
+   ]
+  },
+  {
+   "type": "sort",
+   "t": "-ed qanday o‘qiladi? Saralang.",
+   "cols": [
+    "/t/",
+    "/d/",
+    "/ɪd/"
+   ],
+   "words": [
+    "stopped",
+    "opened",
+    "started",
+    "laughed",
+    "cleaned",
+    "decided",
+    "kissed",
+    "called",
+    "painted"
+   ],
+   "ans": [
+    [
+     "stopped",
+     "laughed",
+     "kissed"
+    ],
+    [
+     "opened",
+     "cleaned",
+     "called"
+    ],
+    [
+     "started",
+     "decided",
+     "painted"
+    ]
+   ]
+  },
+  {
+   "type": "choose",
+   "t": "So‘zda nechta bo‘g‘in bor?",
+   "items": [
+    [
+     "worked",
+     [
+      "1",
+      "2"
+     ],
+     0
+    ],
+    [
+     "wanted",
+     [
+      "1",
+      "2"
+     ],
+     1
+    ],
+    [
+     "watched",
+     [
+      "1",
+      "2"
+     ],
+     0
+    ],
+    [
+     "needed",
+     [
+      "1",
+      "2"
+     ],
+     1
+    ],
+    [
+     "played",
+     [
+      "1",
+      "2"
+     ],
+     0
+    ],
+    [
+     "ended",
+     [
+      "1",
+      "2"
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "type": "read",
+   "genre": "diary",
+   "t": "Kundalikni o‘qing. -ed va -s oxirlarini to‘g‘ri ayting.",
+   "audio": true,
+   "title": "A busy Saturday",
+   "text": "On Saturday I **cleaned** my room and **washed** the **dishes**. Then I **walked** to the park with my two **dogs**. We **played** with **balls** and **chased** the **birds**. My sister **painted** **pictures** of **trees** and **roses**. In the evening we **watched** a film and **laughed** a lot. I **needed** a long sleep!"
+  }
+ ]
+}

@@ -1,0 +1,184 @@
+{
+ "n": 22,
+ "part": "C",
+ "title": "Lists, choices and question tags",
+ "uz": "Ro‘yxatlar, tanlov savollari va tag savollar",
+ "intro": "Bir gapda bir necha ohang bo‘lishi mumkin. **Ro‘yxatlarda** har bir element ↗, oxirgisi ↘. **Tanlov savollarida** birinchi variant ↗, oxirgisi ↘. **Tag savollar** (<i>…, isn’t it?</i>) esa ikki xil ma’noda aytiladi.",
+ "rules": [
+  {
+   "h": "Ro‘yxatlar",
+   "curve": "rise",
+   "text": "Har bir element ↗ (davomi bor), oxirgisi ↘ (tugadi).",
+   "ex": [
+    [
+     "{RED},↗ {GREEN}↗ and {BLUE}.↘",
+     ""
+    ],
+    [
+     "Monday,↗ Tuesday↗ and Friday.↘",
+     ""
+    ]
+   ]
+  },
+  {
+   "h": "Tanlov savollari",
+   "curve": "risefall",
+   "text": "<i>or</i> bilan: variantlar aniq bo‘lsa, birinchisi ↗, oxirgisi ↘.",
+   "ex": [
+    [
+     "Tea↗ or {COF}fee?↘",
+     ""
+    ],
+    [
+     "Is it {BIG}↗ or {SMALL}?↘",
+     ""
+    ]
+   ]
+  },
+  {
+   "h": "Tag savol ↘: tasdiqlash",
+   "curve": "fall",
+   "text": "Javobni bilasiz va rozilik kutasiz — ↘.",
+   "ex": [
+    [
+     "It’s a nice day, {IS}n’t it?↘",
+     ""
+    ],
+    [
+     "You’re tired, {AREN’T} you?↘",
+     ""
+    ]
+   ]
+  },
+  {
+   "h": "Tag savol ↗: haqiqiy savol",
+   "curve": "rise",
+   "text": "Javobni aniq bilmaysiz va tekshiryapsiz — ↗.",
+   "ex": [
+    [
+     "You’re from Kokand, {AREN’T} you?↗",
+     ""
+    ],
+    [
+     "The shop’s open, {IS}n’t it?↗",
+     ""
+    ]
+   ]
+  },
+  {
+   "h": "Ha/yo‘q savoli va tanlov savoli",
+   "wide": true,
+   "text": "Bir xil so‘zlar, ikki xil ma’no! <i>or</i> li savol ↗ bilan tugasa — ha/yo‘q savoli (boshqa variantlar ham bo‘lishi mumkin):",
+   "ex": [
+    [
+     "Tea↗ or coffee?↘",
+     "faqat ikkita variant"
+    ],
+    [
+     "Tea or coffee?↗",
+     "ichimlik xohlaysizmi?"
+    ],
+    [
+     "Juice,↗ milk↗ or water?↘",
+     "uchta variant"
+    ]
+   ]
+  }
+ ],
+ "warn": "O‘zbek tilida “-ku”, “-a?” bilan so‘raganda ohang ko‘pincha bir xil bo‘ladi. Inglizchada tag savolning ohangi **ma’noni o‘zgartiradi**: <i>You’re coming, aren’t you?↘</i> — “kelasan, to‘g‘rimi?” (ishonch bilan); <i>aren’t you?↗</i> — “kelasanmi o‘zi?” (ishonchsiz).",
+ "say": [
+  "I need eggs,↗ milk↗ and bread.↘",
+  "Would you like tea↗ or coffee?↘",
+  "It’s hot today, isn’t it?↘",
+  "You’re a teacher, aren’t you?↗"
+ ],
+ "twister": "Red lorry,↗ yellow lorry,↗ red lorry,↗ yellow lorry.↘",
+ "ex": [
+  {
+   "type": "arrow",
+   "t": "Tag savolni tinglang: tasdiqlash (↘) yoki haqiqiy savol (↗)?",
+   "audio": true,
+   "items": [
+    [
+     "It’s cold today, isn’t it?",
+     "↘"
+    ],
+    [
+     "You’ve got my keys, haven’t you?",
+     "↗"
+    ],
+    [
+     "That film was great, wasn’t it?",
+     "↘"
+    ],
+    [
+     "The bus leaves at six, doesn’t it?",
+     "↗"
+    ],
+    [
+     "She’s lovely, isn’t she?",
+     "↘"
+    ],
+    [
+     "You can swim, can’t you?",
+     "↗"
+    ]
+   ]
+  },
+  {
+   "type": "link",
+   "t": "Ro‘yxatlarga strelka qo‘ying (↗ ↗ ↘) va o‘qing.",
+   "items": [
+    "I speak Uzbek,↗ Russian↗ and English.↘",
+    "We need apples,↗ bananas,↗ grapes↗ and melons.↘",
+    "On Saturday I clean,↗ cook↗ and relax.↘",
+    "The flag is blue,↗ white↗ and green.↘"
+   ]
+  },
+  {
+   "type": "gap",
+   "t": "Tag savolni yozing.",
+   "items": [
+    [
+     "You’re hungry, ___?",
+     "aren’t you"
+    ],
+    [
+     "It isn’t far, ___?",
+     "is it"
+    ],
+    [
+     "She can cook, ___?",
+     "can’t she"
+    ],
+    [
+     "They live here, ___?",
+     "don’t they"
+    ],
+    [
+     "He was late, ___?",
+     "wasn’t he"
+    ],
+    [
+     "We haven’t met, ___?",
+     "have we"
+    ]
+   ]
+  },
+  {
+   "type": "read",
+   "genre": "dialogue",
+   "t": "Dialogni o‘qing. Ro‘yxat, tanlov va tag savollarga e’tibor bering.",
+   "audio": true,
+   "title": "At the café",
+   "text": [
+    "Waiter: Good afternoon!↗ Tea↗ or coffee?↘",
+    "Malika: Tea, please.↘ Green↗ or black?↗",
+    "Waiter: We have green,↗ black↗ and mint.↘",
+    "Malika: Mint, please.↘ It’s a lovely day, isn’t it?↘",
+    "Waiter: It is!↘ You’re not from here, are you?↗",
+    "Malika: No,↘ I’m from Fergana.↘"
+   ]
+  }
+ ]
+}

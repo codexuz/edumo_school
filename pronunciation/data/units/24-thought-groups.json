@@ -1,0 +1,174 @@
+{
+ "n": 24,
+ "part": "C",
+ "title": "Thought groups and feelings",
+ "uz": "Fikr guruhlari, pauza va his-tuyg‘u",
+ "intro": "Uzun gaplarni bir nafasda aytmaymiz: ular **fikr guruhlari**ga bo‘linadi. Har bir guruhda bitta asosiy urg‘u va o‘z ohangi bor, guruhlar orasida qisqa **pauza** (/) qilinadi. Ohang his-tuyg‘uni ham bildiradi: **baland va keng** — qiziqish, **past va tor** — zerikish.",
+ "rules": [
+  {
+   "h": "Fikr guruhlari va pauza",
+   "sym": "/",
+   "text": "Gap mantiqiy qismlarga bo‘linadi: vergul, bog‘lovchi, uzun ega oldidan.",
+   "ex": [
+    [
+     "When I was young / I lived in Namangan.",
+     ""
+    ],
+    [
+     "My best friend’s sister / is a dentist.",
+     ""
+    ]
+   ]
+  },
+  {
+   "h": "Pauza ma’noni o‘zgartiradi",
+   "sym": "/ ≠ /",
+   "text": "Pauza joyi o‘zgarsa, ma’no ham o‘zgaradi.",
+   "ex": [
+    [
+     "“Aziz,” said the teacher, “is late.”",
+     "Aziz kechikdi"
+    ],
+    [
+     "Aziz said, / “The teacher is late.”",
+     "o‘qituvchi kechikdi"
+    ]
+   ]
+  },
+  {
+   "h": "Qiziqish va quvonch",
+   "curve": "risefall",
+   "text": "Keng diapazon: ovoz balanddan boshlanib, keskin tushadi.",
+   "ex": [
+    [
+     "That’s a{MAZ}ing!↘",
+     ""
+    ],
+    [
+     "Oh, {WON}derful!↘",
+     ""
+    ]
+   ]
+  },
+  {
+   "h": "Zerikish va befarqlik",
+   "curve": "level",
+   "text": "Tor diapazon: ovoz deyarli bir tekis va past.",
+   "ex": [
+    [
+     "Oh. That’s nice.→",
+     ""
+    ],
+    [
+     "Whatever.→",
+     ""
+    ]
+   ]
+  },
+  {
+   "h": "O‘qib berish: bosqichlar",
+   "wide": true,
+   "text": "Matnni ovoz chiqarib o‘qishdan oldin uni tayyorlang: 1) fikr guruhlarini / bilan belgilang; 2) har bir guruhda yadroni (asosiy urg‘u) toping; 3) ohangni ↗ yoki ↘ bilan belgilang; 4) sekin, keyin tabiiy tezlikda o‘qing.",
+   "ex": [
+    [
+     "Last summer / we went to the {MOUN}tains.↘",
+     "1 guruh = 1 yadro"
+    ]
+   ]
+  }
+ ],
+ "warn": "O‘zbeklar inglizcha matnni o‘qiganda ko‘pincha har bir so‘zdan keyin to‘xtaydi yoki umuman pauza qilmaydi, ohang esa bir tekis qoladi. Bu “zerikkan” va tushunarsiz eshitiladi. Fikr guruhlari bilan o‘qing va diapazonni kengaytiring: qiziqarli joylarda ovozni balandroq boshlang!",
+ "say": [
+  "When I get home / I’ll call you.↘",
+  "My teacher from Bukhara / speaks four languages.↘",
+  "You won a prize? / That’s amazing!↘",
+  "Oh. / That’s nice. (zerikib)→"
+ ],
+ "twister": "If you understand, / say “understand”. / If you don’t understand, / say “don’t understand”.",
+ "ex": [
+  {
+   "type": "link",
+   "t": "Gaplarni fikr guruhlariga bo‘ling: / belgisini qo‘ying.",
+   "items": [
+    "When the rain stopped / we went for a walk.",
+    "The girl in the red coat / is my cousin.",
+    "If you need help / just call me.",
+    "After breakfast / I usually read the news."
+   ]
+  },
+  {
+   "type": "match",
+   "t": "Pauzaga qarab ma’noni toping.",
+   "items": [
+    [
+     "“Mum,” said Sara, “is tired.”",
+     "Onam charchagan."
+    ],
+    [
+     "Mum said, “Sara is tired.”",
+     "Sara charchagan."
+    ],
+    [
+     "Let’s eat, Grandma!",
+     "Buvini ovqatga chaqiryapmiz."
+    ],
+    [
+     "Let’s eat Grandma!",
+     "Dahshat! Buvini yeymizmi?"
+    ]
+   ]
+  },
+  {
+   "type": "tick",
+   "t": "Tinglang: gapiruvchi qiziqyaptimi yoki zerikyaptimi? Belgilang.",
+   "items": [
+    [
+     "qiziqyapti",
+     "zerikyapti",
+     0
+    ],
+    [
+     "qiziqyapti",
+     "zerikyapti",
+     1
+    ],
+    [
+     "qiziqyapti",
+     "zerikyapti",
+     1
+    ],
+    [
+     "qiziqyapti",
+     "zerikyapti",
+     0
+    ],
+    [
+     "qiziqyapti",
+     "zerikyapti",
+     0
+    ],
+    [
+     "qiziqyapti",
+     "zerikyapti",
+     1
+    ]
+   ],
+   "texts": [
+    "Really? Tell me more!",
+    "Oh. That’s nice.",
+    "Great. Another meeting.",
+    "Wow, you’re so lucky!",
+    "What a fantastic idea!",
+    "Fine. Whatever you want."
+   ]
+  },
+  {
+   "type": "read",
+   "genre": "speech",
+   "t": "Nutqni tayyorlang: pauza (/) va strelkalarga qarab o‘qing. So‘ng o‘zingizni yozib oling.",
+   "audio": true,
+   "title": "My favourite place",
+   "text": "My favourite place / is my grandmother’s garden / in Margilan.↘ In spring / it’s full of flowers,↗ birds↗ and butterflies.↘ Every summer / we sit under the old apricot tree / and drink green tea.↘ My grandmother tells stories / about her childhood.↘ Is there anything better?↗ I don’t think so!↘"
+  }
+ ]
+}

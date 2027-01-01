@@ -1,0 +1,361 @@
+{
+ "n": 8,
+ "part": "A",
+ "title": "Consonant pairs",
+ "uz": "Undosh birikmalari: th, sh, ch, ph, wh, ng, ck",
+ "intro": "Ba’zan **ikki undosh harf birga bitta tovush** beradi. Bunday birikmalarni alohida o‘qimaslik kerak: <i>sh</i> — bu “s + h” emas, bitta /ʃ/ tovushi. Eng muhimi — **th**: o‘zbek tilida bunday tovush umuman yo‘q.",
+ "rules": [
+  {
+   "h": "th = /θ/ (jarangsiz)",
+   "sym": "/θ/",
+   "text": "Til uchi tishlar orasida, faqat havo chiqadi. Asosan otlar, sonlar va sifatlarda.",
+   "mouth": "Til uchini yuqori va pastki tishlar orasiga qo‘ying va puflang.",
+   "ex": [
+    [
+     "[th]ink",
+     "/θɪŋk/"
+    ],
+    [
+     "[th]ree",
+     "/θriː/"
+    ],
+    [
+     "ba[th]",
+     "/bɑːθ/"
+    ],
+    [
+     "mon[th]",
+     "/mʌnθ/"
+    ]
+   ]
+  },
+  {
+   "h": "th = /ð/ (jarangli)",
+   "sym": "/ð/",
+   "text": "Til o‘sha joyda, lekin ovoz bilan (tomoq titraydi). Kichik so‘zlarda: the, this, that, they, mother.",
+   "mouth": "Tomog‘ingizga barmoq qo‘ying: titrash sezilishi kerak.",
+   "ex": [
+    [
+     "[th]is",
+     "/ðɪs/"
+    ],
+    [
+     "[th]ey",
+     "/ðeɪ/"
+    ],
+    [
+     "mo[th]er",
+     "/ˈmʌðə/"
+    ],
+    [
+     "wi[th]",
+     "/wɪð/"
+    ]
+   ]
+  },
+  {
+   "h": "sh = /ʃ/, ch / tch = /tʃ/",
+   "sym": "/ʃ/ /tʃ/",
+   "text": "<i>ch</i> ba’zan /k/ (yunoncha so‘zlar) yoki /ʃ/ (fransuzcha so‘zlar) bo‘ladi.",
+   "ex": [
+    [
+     "[sh]op",
+     "/ʃɒp/"
+    ],
+    [
+     "fi[sh]",
+     "/fɪʃ/"
+    ],
+    [
+     "[ch]air",
+     "/tʃeə/"
+    ],
+    [
+     "wa[tch]",
+     "/wɒtʃ/"
+    ],
+    [
+     "s[ch]ool",
+     "/skuːl/",
+     "/k/"
+    ],
+    [
+     "[ch]ef",
+     "/ʃef/",
+     "/ʃ/"
+    ]
+   ]
+  },
+  {
+   "h": "ph = /f/, wh = /w/",
+   "sym": "/f/ /w/",
+   "text": "<i>wh</i> odatda /w/, lekin <i>who, whose, whole</i> da /h/.",
+   "ex": [
+    [
+     "[ph]one",
+     "/fəʊn/"
+    ],
+    [
+     "[ph]oto",
+     "/ˈfəʊtəʊ/"
+    ],
+    [
+     "[wh]at",
+     "/wɒt/"
+    ],
+    [
+     "[wh]ite",
+     "/waɪt/"
+    ],
+    [
+     "[wh]o",
+     "/huː/",
+     "/h/"
+    ]
+   ]
+  },
+  {
+   "h": "ng = /ŋ/, nk = /ŋk/",
+   "sym": "/ŋ/",
+   "text": "O‘zbekcha <i>tong</i>dagi “ng”. So‘z oxirida **g eshitilmaydi**: <i>sing</i> /sɪŋ/ (“sing-g” emas).",
+   "ex": [
+    [
+     "si[ng]",
+     "/sɪŋ/"
+    ],
+    [
+     "lo[ng]",
+     "/lɒŋ/"
+    ],
+    [
+     "thi[nk]",
+     "/θɪŋk/"
+    ],
+    [
+     "ba[nk]",
+     "/bæŋk/"
+    ]
+   ]
+  },
+  {
+   "h": "ck = /k/, qu = /kw/",
+   "sym": "/k/ /kw/",
+   "text": "<i>ck</i> qisqa unlidan keyin keladi. <i>qu</i> doim “kv” emas, /kw/: lablar yumaloq.",
+   "ex": [
+    [
+     "ba[ck]",
+     "/bæk/"
+    ],
+    [
+     "clo[ck]",
+     "/klɒk/"
+    ],
+    [
+     "[qu]een",
+     "/kwiːn/"
+    ],
+    [
+     "[qu]ick",
+     "/kwɪk/"
+    ]
+   ]
+  }
+ ],
+ "warn": "<i>th</i> ni /s/, /z/, /t/ yoki /d/ bilan almashtirmang: <i>think</i> “sink” ❌ (cho‘kmoq), <i>three</i> “tree” ❌ (daraxt), <i>they</i> “dey” ❌. Til uchini tishlar orasiga qo‘yishdan uyalmang — inglizlar shunday qiladi! <i>qu</i> ni “kv” deb aytmang: <i>queen</i> /kwiːn/, “kvin” emas.",
+ "say": [
+  "I think this is the third month.",
+  "My mother and father are both here.",
+  "She sells fish in the shop.",
+  "Watch the chef in the kitchen.",
+  "Who took this photo of the white whale?",
+  "The quick king sings a long song."
+ ],
+ "twister": "Three thin thinkers thinking thick thoughts.",
+ "ex": [
+  {
+   "type": "sort",
+   "t": "th qanday o‘qiladi? Saralang.",
+   "cols": [
+    "/θ/ [th]ink",
+    "/ð/ [th]is"
+   ],
+   "words": [
+    "thank",
+    "that",
+    "tooth",
+    "they",
+    "birthday",
+    "weather",
+    "thumb",
+    "brother",
+    "math",
+    "those"
+   ],
+   "ans": [
+    [
+     "thank",
+     "tooth",
+     "birthday",
+     "thumb",
+     "math"
+    ],
+    [
+     "that",
+     "they",
+     "weather",
+     "brother",
+     "those"
+    ]
+   ]
+  },
+  {
+   "type": "tick",
+   "t": "Tinglang va eshitgan so‘zingizni belgilang.",
+   "items": [
+    [
+     "think",
+     "sink",
+     0
+    ],
+    [
+     "three",
+     "tree",
+     1
+    ],
+    [
+     "thin",
+     "fin",
+     0
+    ],
+    [
+     "they",
+     "day",
+     0
+    ],
+    [
+     "sheep",
+     "cheap",
+     1
+    ],
+    [
+     "ship",
+     "chip",
+     0
+    ],
+    [
+     "watch",
+     "wash",
+     1
+    ],
+    [
+     "sing",
+     "sink",
+     0
+    ],
+    [
+     "mouth",
+     "mouse",
+     0
+    ]
+   ]
+  },
+  {
+   "type": "choose",
+   "t": "ch qanday o‘qiladi?",
+   "items": [
+    [
+     "chicken",
+     [
+      "/tʃ/",
+      "/k/",
+      "/ʃ/"
+     ],
+     0
+    ],
+    [
+     "Christmas",
+     [
+      "/tʃ/",
+      "/k/",
+      "/ʃ/"
+     ],
+     1
+    ],
+    [
+     "machine",
+     [
+      "/tʃ/",
+      "/k/",
+      "/ʃ/"
+     ],
+     2
+    ],
+    [
+     "stomach",
+     [
+      "/tʃ/",
+      "/k/",
+      "/ʃ/"
+     ],
+     1
+    ],
+    [
+     "cheese",
+     [
+      "/tʃ/",
+      "/k/",
+      "/ʃ/"
+     ],
+     0
+    ],
+    [
+     "chemistry",
+     [
+      "/tʃ/",
+      "/k/",
+      "/ʃ/"
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "type": "gap",
+   "t": "Harf birikmasini yozing: th, sh, ch, ph, wh, ng, ck.",
+   "items": [
+    [
+     "___ere (qayerda) /weə/",
+     "wh"
+    ],
+    [
+     "___ree (uch) /θriː/",
+     "th"
+    ],
+    [
+     "___oto (surat) /ˈfəʊtəʊ/",
+     "ph"
+    ],
+    [
+     "clo___ (soat) /klɒk/",
+     "ck"
+    ],
+    [
+     "ki___ (qirol) /kɪŋ/",
+     "ng"
+    ],
+    [
+     "___icken (tovuq) /ˈtʃɪkɪn/",
+     "ch"
+    ]
+   ]
+  },
+  {
+   "type": "read",
+   "genre": "diary",
+   "t": "Kundalikni o‘qing. th ga alohida e’tibor bering.",
+   "audio": true,
+   "title": "Thursday, the 13th",
+   "text": "**This** **morning** I **brushed** my **teeth** and **thought** about my **birthday**. **Three** **friends** came to **our** **house**. My **mother** made **fish** and **chips**, and my **brother** took **photos** with his **phone**. **Then** we **watched** a **long** film. I **think** it was **the** best **Thursday** of **the** **month**!"
+  }
+ ]
+}

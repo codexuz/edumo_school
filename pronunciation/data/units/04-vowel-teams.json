@@ -1,0 +1,365 @@
+{
+ "n": 4,
+ "part": "A",
+ "title": "Vowel teams",
+ "uz": "Unli birikmalari: ee, ea, ai, oa, oo …",
+ "intro": "Ikki unli harf yonma-yon kelsa, ular ko‘pincha **bitta tovush** beradi. Inglizlarda shunday gap bor: “When two vowels go walking, the first one does the talking” — “Ikki unli yurganda, birinchisi gapiradi”: <i>rain</i>da **a** eshitiladi. Bu qoida ko‘p hollarda ishlaydi, lekin hammasida emas.",
+ "rules": [
+  {
+   "h": "ee, ea = /iː/",
+   "sym": "/iː/",
+   "text": "Uzun “i:”. <i>ea</i> ba’zan /e/ bo‘ladi: <i>bread, head</i>.",
+   "ex": [
+    [
+     "s[ee]",
+     "/siː/"
+    ],
+    [
+     "tr[ee]",
+     "/triː/"
+    ],
+    [
+     "t[ea]",
+     "/tiː/"
+    ],
+    [
+     "r[ea]d",
+     "/riːd/"
+    ],
+    [
+     "br[ea]d",
+     "/bred/",
+     "istisno"
+    ]
+   ]
+  },
+  {
+   "h": "ai, ay = /eɪ/",
+   "sym": "/eɪ/",
+   "text": "<i>ai</i> so‘z o‘rtasida, <i>ay</i> so‘z oxirida.",
+   "ex": [
+    [
+     "r[ai]n",
+     "/reɪn/"
+    ],
+    [
+     "tr[ai]n",
+     "/treɪn/"
+    ],
+    [
+     "d[ay]",
+     "/deɪ/"
+    ],
+    [
+     "pl[ay]",
+     "/pleɪ/"
+    ]
+   ]
+  },
+  {
+   "h": "oa, ow = /əʊ/",
+   "sym": "/əʊ/",
+   "text": "<i>oa</i> so‘z o‘rtasida, <i>ow</i> ko‘pincha oxirida.",
+   "ex": [
+    [
+     "b[oa]t",
+     "/bəʊt/"
+    ],
+    [
+     "r[oa]d",
+     "/rəʊd/"
+    ],
+    [
+     "sn[ow]",
+     "/snəʊ/"
+    ],
+    [
+     "yell[ow]",
+     "/ˈjeləʊ/"
+    ]
+   ]
+  },
+  {
+   "h": "oo = /uː/ yoki /ʊ/",
+   "sym": "/uː/",
+   "text": "Uzun /uː/: <i>moon</i>. Qisqa /ʊ/: <i>book</i> (ko‘pincha k, d dan oldin).",
+   "ex": [
+    [
+     "m[oo]n",
+     "/muːn/"
+    ],
+    [
+     "f[oo]d",
+     "/fuːd/"
+    ],
+    [
+     "sch[oo]l",
+     "/skuːl/"
+    ],
+    [
+     "b[oo]k",
+     "/bʊk/"
+    ],
+    [
+     "l[oo]k",
+     "/lʊk/"
+    ]
+   ]
+  },
+  {
+   "h": "igh, ie, y = /aɪ/",
+   "sym": "/aɪ/",
+   "text": "<i>igh</i>da gh o‘qilmaydi.",
+   "ex": [
+    [
+     "n[igh]t",
+     "/naɪt/"
+    ],
+    [
+     "l[igh]t",
+     "/laɪt/"
+    ],
+    [
+     "p[ie]",
+     "/paɪ/"
+    ],
+    [
+     "fl[y]",
+     "/flaɪ/"
+    ]
+   ]
+  },
+  {
+   "h": "ew, ue = /juː/ yoki /uː/",
+   "sym": "/juː/",
+   "text": "Oxirida keladi: <i>new, blue</i>.",
+   "ex": [
+    [
+     "n[ew]",
+     "/njuː/"
+    ],
+    [
+     "f[ew]",
+     "/fjuː/"
+    ],
+    [
+     "bl[ue]",
+     "/bluː/"
+    ],
+    [
+     "gl[ue]",
+     "/ɡluː/"
+    ]
+   ]
+  }
+ ],
+ "warn": "Ikki unlini alohida o‘qimang: <i>tea</i> “tea” ❌ → /tiː/ ✅; <i>boat</i> “boat” ❌ → /bəʊt/ ✅; <i>rain</i> “rain” ❌ → /reɪn/ ✅. Yana bir qiyinchilik: o‘zbek tilida unlining **uzun-qisqaligi** ma’noni o‘zgartirmaydi, ingliz tilida esa o‘zgartiradi: <i>ship</i> /ʃɪp/ (kema) — <i>sheep</i> /ʃiːp/ (qo‘y), <i>full</i> — <i>fool</i>.",
+ "say": [
+  "I see three green trees.",
+  "The train is late today.",
+  "Let’s go by boat on the road.",
+  "Look at the moon! It’s a good night.",
+  "A new blue kite flies high.",
+  "Please read this book with me."
+ ],
+ "twister": "She sees cheese. She sees three cheeses.",
+ "ex": [
+  {
+   "type": "tick",
+   "t": "Tinglang: qisqa /ɪ/ yoki uzun /iː/? Belgilang.",
+   "items": [
+    [
+     "ship",
+     "sheep",
+     1
+    ],
+    [
+     "sit",
+     "seat",
+     0
+    ],
+    [
+     "live",
+     "leave",
+     1
+    ],
+    [
+     "fill",
+     "feel",
+     0
+    ],
+    [
+     "hit",
+     "heat",
+     1
+    ],
+    [
+     "chip",
+     "cheap",
+     0
+    ],
+    [
+     "full",
+     "fool",
+     1
+    ],
+    [
+     "pull",
+     "pool",
+     0
+    ],
+    [
+     "still",
+     "steal",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "sort",
+   "t": "Harf birikmasi qanday o‘qiladi? Saralang.",
+   "cols": [
+    "/iː/",
+    "/eɪ/",
+    "/əʊ/",
+    "/aɪ/"
+   ],
+   "words": [
+    "meet",
+    "wait",
+    "coat",
+    "high",
+    "beach",
+    "stay",
+    "slow",
+    "tie",
+    "clean",
+    "paint"
+   ],
+   "ans": [
+    [
+     "meet",
+     "beach",
+     "clean"
+    ],
+    [
+     "wait",
+     "stay",
+     "paint"
+    ],
+    [
+     "coat",
+     "slow"
+    ],
+    [
+     "high",
+     "tie"
+    ]
+   ]
+  },
+  {
+   "type": "choose",
+   "t": "<i>oo</i> qanday o‘qiladi?",
+   "items": [
+    [
+     "food",
+     [
+      "/uː/",
+      "/ʊ/"
+     ],
+     0
+    ],
+    [
+     "good",
+     [
+      "/uː/",
+      "/ʊ/"
+     ],
+     1
+    ],
+    [
+     "room",
+     [
+      "/uː/",
+      "/ʊ/"
+     ],
+     0
+    ],
+    [
+     "foot",
+     [
+      "/uː/",
+      "/ʊ/"
+     ],
+     1
+    ],
+    [
+     "cook",
+     [
+      "/uː/",
+      "/ʊ/"
+     ],
+     1
+    ],
+    [
+     "zoo",
+     [
+      "/uː/",
+      "/ʊ/"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "type": "odd",
+   "t": "Tovushi boshqacha bo‘lgan so‘zni aylantiring.",
+   "items": [
+    [
+     [
+      "tea",
+      "sea",
+      "head",
+      "meat"
+     ],
+     2
+    ],
+    [
+     [
+      "day",
+      "say",
+      "rain",
+      "said"
+     ],
+     3
+    ],
+    [
+     [
+      "boat",
+      "low",
+      "now",
+      "road"
+     ],
+     2
+    ],
+    [
+     [
+      "light",
+      "night",
+      "eight",
+      "high"
+     ],
+     2
+    ]
+   ]
+  },
+  {
+   "type": "read",
+   "genre": "recipe",
+   "t": "Retseptni ovoz chiqarib o‘qing. Qalin so‘zlarda unli birikmasi bor.",
+   "audio": true,
+   "title": "Green Tea Toast",
+   "text": "You **need**: **bread**, **cheese**, **green** **beans** and a cup of **tea**.\n**Heat** the **bread** and **spread** the **cheese**. **Boil** the **beans** for **three** minutes. **Wait** a moment, then **eat** your **toast** with **tea**. **Sweet** **dreams**!"
+  }
+ ]
+}

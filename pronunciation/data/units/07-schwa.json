@@ -1,0 +1,272 @@
+{
+ "n": 7,
+ "part": "A",
+ "title": "The schwa /ə/",
+ "uz": "Shva: ingliz tilidagi eng ko‘p tovush",
+ "intro": "**Shva** /ə/ — juda qisqa, kuchsiz, “dangasa” unli. U ingliz tilidagi eng ko‘p uchraydigan tovush: deyarli har bir uzun so‘zda bor. Shva **faqat urg‘usiz bo‘g‘inda** keladi va istalgan unli harf bilan yozilishi mumkin: a, e, i, o, u.",
+ "rules": [
+  {
+   "h": "Shva qanday aytiladi?",
+   "sym": "/ə/",
+   "text": "Og‘izni deyarli ochmasdan, qisqa va bo‘sh “ə” deyiladi. U o‘zbekcha “a” ham, “e” ham emas, oraliq va juda qisqa tovush.",
+   "mouth": "Lablar, jag‘ va til to‘liq bo‘shashgan. Kuch sarflamang!"
+  },
+  {
+   "h": "Har qanday unli shva bo‘ladi",
+   "sym": "a e o u",
+   "text": "Urg‘usiz bo‘g‘indagi unli o‘z tovushini yo‘qotadi:",
+   "ex": [
+    [
+     "[a]bout",
+     "/əˈbaʊt/"
+    ],
+    [
+     "tak[e]n",
+     "/ˈteɪkən/"
+    ],
+    [
+     "penc[i]l",
+     "/ˈpensəl/"
+    ],
+    [
+     "lem[o]n",
+     "/ˈlemən/"
+    ],
+    [
+     "s[u]pport",
+     "/səˈpɔːt/"
+    ]
+   ]
+  },
+  {
+   "h": "So‘z oxirida: -er, -or, -ar, -a",
+   "sym": "-ə",
+   "text": "Britaniya talaffuzida so‘z oxiridagi urg‘usiz -er, -or, -ar va -a — shva.",
+   "ex": [
+    [
+     "teach[er]",
+     "/ˈtiːtʃə/"
+    ],
+    [
+     "doct[or]",
+     "/ˈdɒktə/"
+    ],
+    [
+     "sug[ar]",
+     "/ˈʃʊɡə/"
+    ],
+    [
+     "pizz[a]",
+     "/ˈpiːtsə/"
+    ],
+    [
+     "sof[a]",
+     "/ˈsəʊfə/"
+    ]
+   ]
+  },
+  {
+   "h": "Qo‘shimchalarda: -ous, -tion, -ment",
+   "sym": "-əs",
+   "text": "Keng tarqalgan qo‘shimchalarda unli deyarli doim shva.",
+   "ex": [
+    [
+     "fam[ou]s",
+     "/ˈfeɪməs/"
+    ],
+    [
+     "stat[io]n",
+     "/ˈsteɪʃən/"
+    ],
+    [
+     "mom[e]nt",
+     "/ˈməʊmənt/"
+    ],
+    [
+     "Lond[o]n",
+     "/ˈlʌndən/"
+    ]
+   ]
+  },
+  {
+   "h": "Bir so‘zda bir necha shva",
+   "wide": true,
+   "text": "Urg‘uli bo‘g‘in kuchli va aniq, qolganlari shva bo‘lishi mumkin. Urg‘uli bo‘g‘inni katta harflar bilan ko‘rsatdik:",
+   "ex": [
+    [
+     "ba·{NA}·na",
+     "/bəˈnɑːnə/"
+    ],
+    [
+     "{CA}·me·ra",
+     "/ˈkæmərə/"
+    ],
+    [
+     "to·{MOR}·row",
+     "/təˈmɒrəʊ/"
+    ],
+    [
+     "po·{LICE}",
+     "/pəˈliːs/"
+    ],
+    [
+     "{SA}·tur·day",
+     "/ˈsætədeɪ/"
+    ]
+   ]
+  }
+ ],
+ "warn": "O‘zbek tilida barcha unlilar aniq va to‘liq aytiladi, shuning uchun biz <i>banana</i>ni “ba-na-na”, <i>doctor</i>ni “dok-tor” deymiz. Ingliz quloqqa bu juda “qattiq” va notabiiy eshitiladi. Urg‘usiz unlini kuchsizlantiring: /bəˈnɑːnə/, /ˈdɒktə/. Shva — ravon, tabiiy nutqning siri!",
+ "say": [
+  "A banana and a lemon, please.",
+  "The doctor is at the station.",
+  "I’ll see you tomorrow at seven.",
+  "My sister is a famous teacher.",
+  "Take a photo of the camera.",
+  "Support your local police."
+ ],
+ "twister": "A proper cup of coffee from a proper copper coffee pot.",
+ "ex": [
+  {
+   "type": "gap",
+   "t": "Transkripsiyani o‘qing va so‘zni yozing.",
+   "en": "Read the IPA and write the word.",
+   "items": [
+    [
+     "/ˈdɒktə/ → ___",
+     "doctor"
+    ],
+    [
+     "/əˈɡen/ → ___",
+     "again"
+    ],
+    [
+     "/ˈsəʊfə/ → ___",
+     "sofa"
+    ],
+    [
+     "/ˈfeɪməs/ → ___",
+     "famous"
+    ],
+    [
+     "/təˈdeɪ/ → ___",
+     "today"
+    ],
+    [
+     "/ˈlemən/ → ___",
+     "lemon"
+    ]
+   ]
+  },
+  {
+   "type": "choose",
+   "t": "So‘zda nechta shva /ə/ bor?",
+   "items": [
+    [
+     "banana",
+     [
+      "1",
+      "2",
+      "3"
+     ],
+     1
+    ],
+    [
+     "teacher",
+     [
+      "1",
+      "2",
+      "3"
+     ],
+     0
+    ],
+    [
+     "camera",
+     [
+      "1",
+      "2",
+      "3"
+     ],
+     0
+    ],
+    [
+     "America",
+     [
+      "1",
+      "2",
+      "3"
+     ],
+     1
+    ],
+    [
+     "elephant",
+     [
+      "1",
+      "2",
+      "3"
+     ],
+     1
+    ],
+    [
+     "computer",
+     [
+      "1",
+      "2",
+      "3"
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "type": "sort",
+   "t": "Shva so‘zning boshidami yoki oxirida?",
+   "cols": [
+    "/ə/ boshida: [a]bout",
+    "/ə/ oxirida: sof[a]"
+   ],
+   "words": [
+    "again",
+    "pizza",
+    "today",
+    "sugar",
+    "away",
+    "mother",
+    "police",
+    "summer"
+   ],
+   "ans": [
+    [
+     "again",
+     "today",
+     "away",
+     "police"
+    ],
+    [
+     "pizza",
+     "sugar",
+     "mother",
+     "summer"
+    ]
+   ]
+  },
+  {
+   "type": "mark",
+   "t": "Gaplarni o‘qing. Shva bilan aytiladigan kichik so‘zlarning tagiga chizing.",
+   "items": [
+    "I’d like {a} cup {of} tea.",
+    "She went {to} {the} shop.",
+    "It’s {a} photo {of} {the} sea.",
+    "He’s {at} home {for} lunch."
+   ]
+  },
+  {
+   "type": "read",
+   "genre": "story",
+   "t": "Hikoyani o‘qing. Qalin so‘zlardagi urg‘usiz unlilarni shva bilan ayting.",
+   "audio": true,
+   "title": "Saturday in London",
+   "text": "On **Saturday**, **Amanda** and her **sister** went to **London**. They took a **photo** of a **famous** **station** and **bought** a **banana** **pizza** — **terrible**! In the **afternoon**, a **policeman** **helped** them find the **theatre**. “We’ll come **again** **tomorrow**,” said **Amanda**."
+  }
+ ]
+}

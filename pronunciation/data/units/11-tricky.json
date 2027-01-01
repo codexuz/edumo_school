@@ -1,0 +1,355 @@
+{
+ "n": 11,
+ "part": "A",
+ "title": "Tricky sounds for Uzbek speakers",
+ "uz": "O‘zbeklar uchun qiyin tovushlar: /w/, /v/, /h/, /r/, /l/, /ŋ/",
+ "intro": "Bu unitda o‘zbek tilida **yo‘q** yoki **boshqacha** aytiladigan tovushlarni bir joyga to‘pladik. Ularni bilish va mashq qilish talaffuzingizni eng tez yaxshilaydi.",
+ "rules": [
+  {
+   "h": "/w/ va /v/ — ikki xil tovush!",
+   "sym": "/w/",
+   "text": "/w/: lablar yumaloq, xuddi “u” deyotgandek, tishlar lablarga **tegmaydi**. /v/: pastki lab yuqori tishlarga tegadi.",
+   "mouth": "/w/ uchun lablarni o‘pich uchun cho‘zgandek qiling, keyin ochib yuboring.",
+   "ex": [
+    [
+     "[w]est",
+     "/west/"
+    ],
+    [
+     "[v]est",
+     "/vest/"
+    ],
+    [
+     "[w]ine",
+     "/waɪn/"
+    ],
+    [
+     "[v]ine",
+     "/vaɪn/"
+    ],
+    [
+     "[w]et",
+     "/wet/"
+    ],
+    [
+     "[v]et",
+     "/vet/"
+    ]
+   ]
+  },
+  {
+   "h": "/h/ — yengil, faqat havo",
+   "sym": "/h/",
+   "text": "Inglizcha /h/ juda yengil: sovuqda qo‘lingizni isitayotgandek “hhh”. Bo‘g‘iq, tomoqdan chiqadigan o‘zbekcha “x” emas.",
+   "ex": [
+    [
+     "[h]at",
+     "/hæt/"
+    ],
+    [
+     "[h]ouse",
+     "/haʊs/"
+    ],
+    [
+     "[h]appy",
+     "/ˈhæpi/"
+    ],
+    [
+     "be[h]ind",
+     "/bɪˈhaɪnd/"
+    ]
+   ]
+  },
+  {
+   "h": "/r/ — titratilmaydi",
+   "sym": "/r/",
+   "text": "Til uchi biroz orqaga buriladi va tanglayga **tegmaydi**. Britaniya talaffuzida r faqat unli oldida aytiladi.",
+   "mouth": "Lablar biroz yumaloq, til tanglayga tegmaydi, “rrr” deb titratmang.",
+   "ex": [
+    [
+     "[r]ed",
+     "/red/"
+    ],
+    [
+     "[r]ain",
+     "/reɪn/"
+    ],
+    [
+     "ve[r]y",
+     "/ˈveri/"
+    ],
+    [
+     "ca[r]",
+     "/kɑː/",
+     "r yo‘q"
+    ]
+   ]
+  },
+  {
+   "h": "Ingichka va qalin /l/",
+   "sym": "/l/",
+   "text": "Unli oldida l ingichka va aniq: <i>light</i>. So‘z oxirida va undosh oldida “qalin” l: til orqasi ko‘tariladi, “u”ga o‘xshab qoladi: <i>ball, milk</i>.",
+   "ex": [
+    [
+     "[l]ight",
+     "/laɪt/"
+    ],
+    [
+     "[l]ove",
+     "/lʌv/"
+    ],
+    [
+     "ba[ll]",
+     "/bɔːl/"
+    ],
+    [
+     "mi[l]k",
+     "/mɪlk/"
+    ],
+    [
+     "peop[le]",
+     "/ˈpiːpl/"
+    ]
+   ]
+  },
+  {
+   "h": "/ŋ/ va /ŋɡ/",
+   "sym": "/ŋ/",
+   "text": "<i>singer</i> /ˈsɪŋə/ da g yo‘q, <i>finger</i> /ˈfɪŋɡə/ da g bor. Fe’l + -er va -ing da g aytilmaydi.",
+   "ex": [
+    [
+     "si[ng]er",
+     "/ˈsɪŋə/"
+    ],
+    [
+     "ri[ng]ing",
+     "/ˈrɪŋɪŋ/"
+    ],
+    [
+     "fi[ng]er",
+     "/ˈfɪŋɡə/"
+    ],
+    [
+     "E[ng]lish",
+     "/ˈɪŋɡlɪʃ/"
+    ]
+   ]
+  },
+  {
+   "h": "Aspiratsiya: /p/, /t/, /k/",
+   "sym": "pʰ",
+   "text": "Urg‘uli bo‘g‘in boshida p, t, k **havo puflab** aytiladi. Og‘zingiz oldida qog‘oz ushlang: u qimirlashi kerak!",
+   "ex": [
+    [
+     "[p]en",
+     "/pʰen/"
+    ],
+    [
+     "[t]ime",
+     "/tʰaɪm/"
+    ],
+    [
+     "[k]ey",
+     "/kʰiː/"
+    ],
+    [
+     "s[p]ort",
+     "/spɔːt/",
+     "havo kam"
+    ]
+   ]
+  }
+ ],
+ "warn": "Eng katta xato — /w/ o‘rniga /v/ aytish: <i>we</i> “vi” ❌, <i>window</i> “vindou” ❌, <i>one</i> “van” ❌ (van — furgon!). Ikkinchisi — /h/ o‘rniga qattiq “x”: <i>house</i> “xaus” ❌. Uchinchisi — titroq r: <i>very</i>da til faqat bir marta yengil tegmasdan o‘tadi.",
+ "say": [
+  "We went west in the wet weather.",
+  "Very well! We have seven vans.",
+  "Hello, how are you? I’m happy.",
+  "The red rose is really pretty.",
+  "I feel well, but I lost my bell.",
+  "The singer sang an English song."
+ ],
+ "twister": "Which witch wished which wicked wish?",
+ "ex": [
+  {
+   "type": "tick",
+   "t": "Tinglang: /w/ yoki /v/? Eshitgan so‘zingizni belgilang.",
+   "items": [
+    [
+     "west",
+     "vest",
+     0
+    ],
+    [
+     "wine",
+     "vine",
+     1
+    ],
+    [
+     "wet",
+     "vet",
+     0
+    ],
+    [
+     "worse",
+     "verse",
+     1
+    ],
+    [
+     "while",
+     "vile",
+     0
+    ],
+    [
+     "wheel",
+     "veal",
+     1
+    ],
+    [
+     "wary",
+     "very",
+     1
+    ],
+    [
+     "wiper",
+     "viper",
+     0
+    ],
+    [
+     "woe",
+     "voe",
+     0
+    ]
+   ]
+  },
+  {
+   "type": "maze",
+   "t": "Labirint: faqat /w/ tovushi BOR so‘zlar bo‘ylab yuring. Diqqat: ba’zi so‘zlarda w o‘qilmaydi!",
+   "grid": [
+    [
+     "van",
+     "very",
+     "write",
+     "five",
+     "vest"
+    ],
+    [
+     "wet",
+     "window",
+     "love",
+     "wrong",
+     "seven"
+    ],
+    [
+     "answer",
+     "queen",
+     "one",
+     "what",
+     "sweet"
+    ],
+    [
+     "vote",
+     "visit",
+     "glove",
+     "oven",
+     "never"
+    ]
+   ],
+   "path": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ]
+   ]
+  },
+  {
+   "type": "choose",
+   "t": "<i>ng</i> dan keyin /ɡ/ aytiladimi?",
+   "items": [
+    [
+     "singer",
+     [
+      "/ŋ/",
+      "/ŋɡ/"
+     ],
+     0
+    ],
+    [
+     "finger",
+     [
+      "/ŋ/",
+      "/ŋɡ/"
+     ],
+     1
+    ],
+    [
+     "hungry",
+     [
+      "/ŋ/",
+      "/ŋɡ/"
+     ],
+     1
+    ],
+    [
+     "ringing",
+     [
+      "/ŋ/",
+      "/ŋɡ/"
+     ],
+     0
+    ],
+    [
+     "longer",
+     [
+      "/ŋ/",
+      "/ŋɡ/"
+     ],
+     1
+    ],
+    [
+     "songs",
+     [
+      "/ŋ/",
+      "/ŋɡ/"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "type": "read",
+   "genre": "dialogue",
+   "t": "Dialogni juftlikda o‘qing. /w/, /v/, /h/ va /r/ ga e’tibor bering.",
+   "audio": true,
+   "title": "At the vet",
+   "text": [
+    "Vet: **Hello**! **What**’s **wrong** with your **hamster**?",
+    "Will: **Well**, he **won’t** eat. He’s **very** **weak**.",
+    "Vet: **How** **old** is he? **Where** does he **live**?",
+    "Will: He’s **one**. He **lives** in a **warm** **room** **with** a **window**.",
+    "Vet: **We** can **help**. **Give** him **water** and **vegetables** **every** **hour**.",
+    "Will: **Wonderful**! **Thank** you **very** much!"
+   ]
+  }
+ ]
+}

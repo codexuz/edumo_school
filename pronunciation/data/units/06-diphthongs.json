@@ -1,0 +1,344 @@
+{
+ "n": 6,
+ "part": "A",
+ "title": "Diphthongs",
+ "uz": "Diftonglar: ou, ow, oi, oy, au, aw",
+ "intro": "**Diftong** — bitta bo‘g‘in ichida bir unlidan ikkinchisiga “sirpanib” o‘tish. O‘zbek tilidagi <i>choy, say</i> so‘zlaridagi “oy”, “ay” kabi. Ingliz tilida 8 ta diftong bor. Ba’zilarini oldingi unitlarda ko‘rdik (/eɪ/, /aɪ/, /əʊ/). Bu unitda /aʊ/, /ɔɪ/ va /ɔː/ ni beradigan birikmalar bor.",
+ "rules": [
+  {
+   "h": "ou, ow = /aʊ/",
+   "sym": "/aʊ/",
+   "text": "“au”: /a/ dan boshlab /ʊ/ ga o‘tish.",
+   "mouth": "Og‘iz keng ochiladi, keyin lablar yumaloqlanadi.",
+   "ex": [
+    [
+     "h[ou]se",
+     "/haʊs/"
+    ],
+    [
+     "m[ou]th",
+     "/maʊθ/"
+    ],
+    [
+     "n[ow]",
+     "/naʊ/"
+    ],
+    [
+     "t[ow]n",
+     "/taʊn/"
+    ],
+    [
+     "br[ow]n",
+     "/braʊn/"
+    ]
+   ]
+  },
+  {
+   "h": "ow = /əʊ/ ham!",
+   "sym": "/əʊ/",
+   "text": "<i>ow</i> ikki xil o‘qiladi. Ba’zi so‘zlarda ma’no ham o‘zgaradi: <i>bow</i> /baʊ/ (ta’zim) — /bəʊ/ (kamon).",
+   "ex": [
+    [
+     "sn[ow]",
+     "/snəʊ/"
+    ],
+    [
+     "sl[ow]",
+     "/sləʊ/"
+    ],
+    [
+     "kn[ow]",
+     "/nəʊ/"
+    ],
+    [
+     "sh[ow]",
+     "/ʃəʊ/"
+    ]
+   ]
+  },
+  {
+   "h": "oi, oy = /ɔɪ/",
+   "sym": "/ɔɪ/",
+   "text": "“oy”: <i>oi</i> so‘z o‘rtasida, <i>oy</i> oxirida.",
+   "ex": [
+    [
+     "c[oi]n",
+     "/kɔɪn/"
+    ],
+    [
+     "v[oi]ce",
+     "/vɔɪs/"
+    ],
+    [
+     "b[oy]",
+     "/bɔɪ/"
+    ],
+    [
+     "t[oy]",
+     "/tɔɪ/"
+    ],
+    [
+     "enj[oy]",
+     "/ɪnˈdʒɔɪ/"
+    ]
+   ]
+  },
+  {
+   "h": "au, aw, al = /ɔː/",
+   "sym": "/ɔː/",
+   "text": "Uzun “o”. <i>al</i> faqat <i>-all, -alk</i> da: <i>ball, talk</i> (k oldidan l o‘qilmaydi).",
+   "ex": [
+    [
+     "[Au]gust",
+     "/ˈɔːɡəst/"
+    ],
+    [
+     "s[aw]",
+     "/sɔː/"
+    ],
+    [
+     "dr[aw]",
+     "/drɔː/"
+    ],
+    [
+     "b[al]l",
+     "/bɔːl/"
+    ],
+    [
+     "t[al]k",
+     "/tɔːk/"
+    ]
+   ]
+  },
+  {
+   "h": "ou — boshqa tovushlar",
+   "wide": true,
+   "text": "<i>ou</i> juda “ayyor” birikma. /aʊ/ dan tashqari yana bir necha xil o‘qiladi, bu so‘zlarni yodlang:",
+   "ex": [
+    [
+     "y[ou]",
+     "/juː/"
+    ],
+    [
+     "s[ou]p",
+     "/suːp/"
+    ],
+    [
+     "c[ou]ntry",
+     "/ˈkʌntri/"
+    ],
+    [
+     "y[ou]ng",
+     "/jʌŋ/"
+    ],
+    [
+     "c[ou]ld",
+     "/kʊd/"
+    ],
+    [
+     "f[ou]r",
+     "/fɔː/"
+    ],
+    [
+     "th[ou]ght",
+     "/θɔːt/"
+    ]
+   ]
+  }
+ ],
+ "warn": "O‘zbeklar <i>house</i>ni “xous”, <i>now</i>ni “nov”, <i>boy</i>ni “boy” (to‘g‘ri!) deb aytadi. /aʊ/ ni “ov” deb aytmang: <i>town</i> “tovn” ❌ → /taʊn/ ✅. Yana: <i>talk, walk</i>dagi l o‘qilmaydi va bu so‘zlarda /ɔː/ bor, /ɒ/ emas.",
+ "say": [
+  "There’s a brown mouse in our house.",
+  "How now, brown cow?",
+  "The boy enjoys his new toy.",
+  "I saw you draw in August.",
+  "Let’s talk about the ball game.",
+  "I know it’s slow, but it’s snow!"
+ ],
+ "twister": "Roy the boy enjoys noisy toys.",
+ "ex": [
+  {
+   "type": "sort",
+   "t": "Saralang: /aʊ/, /əʊ/ yoki /ɔɪ/?",
+   "cols": [
+    "/aʊ/",
+    "/əʊ/",
+    "/ɔɪ/"
+   ],
+   "words": [
+    "cloud",
+    "grow",
+    "point",
+    "down",
+    "throw",
+    "noise",
+    "sound",
+    "window",
+    "boil"
+   ],
+   "ans": [
+    [
+     "cloud",
+     "down",
+     "sound"
+    ],
+    [
+     "grow",
+     "throw",
+     "window"
+    ],
+    [
+     "point",
+     "noise",
+     "boil"
+    ]
+   ]
+  },
+  {
+   "type": "choose",
+   "t": "<i>ou</i> qanday o‘qiladi?",
+   "items": [
+    [
+     "loud",
+     [
+      "/aʊ/",
+      "/ʌ/",
+      "/uː/"
+     ],
+     0
+    ],
+    [
+     "young",
+     [
+      "/aʊ/",
+      "/ʌ/",
+      "/uː/"
+     ],
+     1
+    ],
+    [
+     "group",
+     [
+      "/aʊ/",
+      "/ʌ/",
+      "/uː/"
+     ],
+     2
+    ],
+    [
+     "round",
+     [
+      "/aʊ/",
+      "/ʌ/",
+      "/uː/"
+     ],
+     0
+    ],
+    [
+     "touch",
+     [
+      "/aʊ/",
+      "/ʌ/",
+      "/uː/"
+     ],
+     1
+    ],
+    [
+     "soup",
+     [
+      "/aʊ/",
+      "/ʌ/",
+      "/uː/"
+     ],
+     2
+    ]
+   ]
+  },
+  {
+   "type": "odd",
+   "t": "Tovushi boshqacha bo‘lgan so‘zni aylantiring.",
+   "items": [
+    [
+     [
+      "cow",
+      "how",
+      "now",
+      "low"
+     ],
+     3
+    ],
+    [
+     [
+      "saw",
+      "law",
+      "paw",
+      "cow"
+     ],
+     3
+    ],
+    [
+     [
+      "coin",
+      "join",
+      "boy",
+      "bone"
+     ],
+     3
+    ],
+    [
+     [
+      "ball",
+      "tall",
+      "small",
+      "shall"
+     ],
+     3
+    ]
+   ]
+  },
+  {
+   "type": "tick",
+   "t": "Tinglang va eshitgan so‘zingizni belgilang.",
+   "items": [
+    [
+     "town",
+     "tone",
+     0
+    ],
+    [
+     "now",
+     "know",
+     1
+    ],
+    [
+     "boy",
+     "buy",
+     0
+    ],
+    [
+     "law",
+     "low",
+     0
+    ],
+    [
+     "found",
+     "phoned",
+     1
+    ],
+    [
+     "all",
+     "owl",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "read",
+   "genre": "story",
+   "t": "Hikoyani ovoz chiqarib o‘qing. Qalin so‘zlarda diftonglar bor.",
+   "audio": true,
+   "title": "The Loud Cow",
+   "text": "In a **small** **town**, there was a **brown** **cow** with a very **loud** **voice**. Every morning at **four** o’clock, she shouted “Moo!” and the **boys** jumped out of bed. **Now** the **town** has a new **law**: **no** **noise** before **dawn**. The **cow** is **annoyed**, but the **boys** **enjoy** their sleep."
+  }
+ ]
+}

@@ -1,0 +1,310 @@
+{
+ "n": 15,
+ "part": "B",
+ "title": "Nouns and verbs: REcord or reCORD?",
+ "uz": "Ot va fe’l: urg‘u ma’noni o‘zgartiradi",
+ "intro": "Ba’zi ikki bo‘g‘inli so‘zlar **bir xil yoziladi**, lekin ot va fe’l sifatida urg‘usi boshqacha: <i>a REcord</i> (yozuv) — <i>to reCORD</i> (yozib olmoq). Qoida oddiy: **ot — oldinga, fe’l — orqaga**.",
+ "rules": [
+  {
+   "h": "Ot va sifat: birinchi bo‘g‘in",
+   "sym": "●○",
+   "text": "Ot yoki sifat bo‘lsa, urg‘u birinchi bo‘g‘inda.",
+   "ex": [
+    [
+     "a {RE}·cord",
+     "/ˈrekɔːd/"
+    ],
+    [
+     "a {PRE}·sent",
+     "/ˈpreznt/"
+    ],
+    [
+     "an {OB}·ject",
+     "/ˈɒbdʒɪkt/"
+    ],
+    [
+     "a {DE}·sert",
+     "/ˈdezət/"
+    ]
+   ]
+  },
+  {
+   "h": "Fe’l: ikkinchi bo‘g‘in",
+   "sym": "○●",
+   "text": "Fe’l bo‘lsa, urg‘u ikkinchi bo‘g‘inda. Birinchi unli ko‘pincha shva /ə/ yoki /ɪ/ ga aylanadi.",
+   "ex": [
+    [
+     "to re·{CORD}",
+     "/rɪˈkɔːd/"
+    ],
+    [
+     "to pre·{SENT}",
+     "/prɪˈzent/"
+    ],
+    [
+     "to ob·{JECT}",
+     "/əbˈdʒekt/"
+    ],
+    [
+     "to de·{SERT}",
+     "/dɪˈzɜːt/"
+    ]
+   ]
+  },
+  {
+   "h": "Juft so‘zlar ro‘yxati",
+   "wide": true,
+   "text": "Bu so‘zlar ikki xil aytiladi. Ot — ●○, fe’l — ○●:",
+   "ex": [
+    [
+     "{IM}·port / im·{PORT}",
+     "●○ / ○●"
+    ],
+    [
+     "{EX}·port / ex·{PORT}",
+     "●○ / ○●"
+    ],
+    [
+     "{PRO}·gress / pro·{GRESS}",
+     "●○ / ○●"
+    ],
+    [
+     "{PER}·mit / per·{MIT}",
+     "●○ / ○●"
+    ],
+    [
+     "{CON}·flict / con·{FLICT}",
+     "●○ / ○●"
+    ],
+    [
+     "{IN}·crease / in·{CREASE}",
+     "●○ / ○●"
+    ]
+   ]
+  },
+  {
+   "h": "Istisnolar",
+   "sym": "!",
+   "text": "Bu so‘zlar ot va fe’lda bir xil urg‘uli: <i>a re·{PLY} / to re·{PLY}</i>.",
+   "ex": [
+    [
+     "re·{PLY}",
+     "/rɪˈplaɪ/"
+    ],
+    [
+     "con·{TROL}",
+     "/kənˈtrəʊl/"
+    ],
+    [
+     "{PRO}·mise",
+     "/ˈprɒmɪs/"
+    ],
+    [
+     "{VI}·sit",
+     "/ˈvɪzɪt/"
+    ]
+   ],
+   "wide": true
+  }
+ ],
+ "warn": "O‘zbek tilida ot va fe’lni urg‘u bilan farqlamaymiz, shuning uchun <i>present</i>ni har doim bir xil aytish odati bor. Diqqat: <i>I want to preSENT my PREsent</i> — “sovg‘amni taqdim qilmoqchiman”. <i>desert</i> (cho‘l) /ˈdezət/ va <i>dessert</i> (shirinlik) /dɪˈzɜːt/ — bu ham urg‘u farqi!",
+ "say": [
+  "Let’s re{cord} a {re}cord.",
+  "I want to pre{sent} my {pre}sent.",
+  "We im{port} tea. Tea is an {im}port.",
+  "Don’t de{sert} me in the {de}sert!",
+  "Prices in{crease}. There’s an {in}crease.",
+  "They pro{gress} well. Good {pro}gress!"
+ ],
+ "twister": "I object to that object, said the subject.",
+ "ex": [
+  {
+   "type": "choose",
+   "t": "Gapni o‘qing: so‘z ot (●○) yoki fe’l (○●)?",
+   "items": [
+    [
+     "I got a nice <i>present</i>.",
+     [
+      "●○",
+      "○●"
+     ],
+     0
+    ],
+    [
+     "Please <i>record</i> the lesson.",
+     [
+      "●○",
+      "○●"
+     ],
+     1
+    ],
+    [
+     "We <i>export</i> cotton.",
+     [
+      "●○",
+      "○●"
+     ],
+     1
+    ],
+    [
+     "This is a new <i>record</i>.",
+     [
+      "●○",
+      "○●"
+     ],
+     0
+    ],
+    [
+     "Did you <i>permit</i> it?",
+     [
+      "●○",
+      "○●"
+     ],
+     1
+    ],
+    [
+     "There’s a <i>conflict</i>.",
+     [
+      "●○",
+      "○●"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "type": "tick",
+   "t": "Tinglang: ot (●○) yoki fe’l (○●)? Belgilang.",
+   "items": [
+    [
+     "REcord",
+     "reCORD",
+     0
+    ],
+    [
+     "PREsent",
+     "preSENT",
+     1
+    ],
+    [
+     "OBject",
+     "obJECT",
+     1
+    ],
+    [
+     "IMport",
+     "imPORT",
+     0
+    ],
+    [
+     "PROgress",
+     "proGRESS",
+     0
+    ],
+    [
+     "INcrease",
+     "inCREASE",
+     1
+    ],
+    [
+     "DEsert",
+     "deSERT",
+     0
+    ],
+    [
+     "PERmit",
+     "perMIT",
+     1
+    ],
+    [
+     "CONflict",
+     "conFLICT",
+     0
+    ]
+   ]
+  },
+  {
+   "type": "stress",
+   "t": "Fe’llarda urg‘uli bo‘g‘in ustidagi doirani bo‘yang.",
+   "items": [
+    [
+     "de·cide",
+     1
+    ],
+    [
+     "vi·sit",
+     0
+    ],
+    [
+     "for·get",
+     1
+    ],
+    [
+     "pro·mise",
+     0
+    ],
+    [
+     "in·vite",
+     1
+    ],
+    [
+     "re·peat",
+     1
+    ],
+    [
+     "o·pen",
+     0
+    ],
+    [
+     "ar·rive",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "gap",
+   "t": "Ot yoki fe’l? Urg‘uni katta harf bilan yozing.",
+   "items": [
+    [
+     "Can I ___ my friend? (invite)",
+     "inVITE"
+    ],
+    [
+     "He broke the world ___. (record)",
+     "REcord"
+    ],
+    [
+     "We ___ fruit to Russia. (export)",
+     "exPORT"
+    ],
+    [
+     "What a lovely ___! (present)",
+     "PREsent"
+    ],
+    [
+     "Sales ___ every year. (increase)",
+     "inCREASE"
+    ],
+    [
+     "You need a ___ to park here. (permit)",
+     "PERmit"
+    ]
+   ]
+  },
+  {
+   "type": "read",
+   "genre": "dialogue",
+   "t": "Dialogni juftlikda o‘qing. Ot va fe’llarning urg‘usiga e’tibor bering.",
+   "audio": true,
+   "title": "The birthday present",
+   "text": [
+    "Aziz: I want to pre{sent} Laylo with a {pre}sent.",
+    "Nodir: Good i{dea}! What is it?",
+    "Aziz: An old {re}cord. It’s an {im}port from London.",
+    "Nodir: Great! Let’s re{cord} a video message too.",
+    "Aziz: I {pro}mise I won’t for{get}!",
+    "Nodir: I don’t ob{ject}. Let’s de{cide} tonight."
+   ]
+  }
+ ]
+}

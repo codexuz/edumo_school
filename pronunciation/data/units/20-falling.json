@@ -1,0 +1,202 @@
+{
+ "n": 20,
+ "part": "C",
+ "title": "Falling intonation ↘",
+ "uz": "Tushuvchi ohang: tugallangan fikr",
+ "intro": "Intonatsiya — bu **ovozning ko‘tarilishi va tushishi**, nutqning “musiqasi”. Eng ko‘p uchraydigan ohang — **tushuvchi ↘**. U fikr **tugaganini**, gapiruvchi **ishonch bilan** gapirayotganini bildiradi. Ohang gapdagi **oxirgi urg‘uli so‘zda** o‘zgaradi.",
+ "rules": [
+  {
+   "h": "Darak gaplar",
+   "curve": "fall",
+   "text": "Oddiy ma’lumot beruvchi gaplar ↘ bilan tugaydi.",
+   "ex": [
+    [
+     "I live in {TASH}kent.↘",
+     ""
+    ],
+    [
+     "It’s {COLD} today.↘",
+     ""
+    ],
+    [
+     "She’s a {DOC}tor.↘",
+     ""
+    ]
+   ]
+  },
+  {
+   "h": "Wh- savollar",
+   "curve": "fall",
+   "text": "<i>What, where, when, who, why, how</i> bilan boshlangan savollar odatda ↘.",
+   "ex": [
+    [
+     "{WHERE} do you {LIVE}?↘",
+     ""
+    ],
+    [
+     "What’s your {NAME}?↘",
+     ""
+    ],
+    [
+     "How {OLD} are you?↘",
+     ""
+    ]
+   ]
+  },
+  {
+   "h": "Buyruqlar va iltimoslar",
+   "curve": "fall",
+   "text": "Buyruq va ko‘rsatmalar ↘. Juda qattiq eshitilmasligi uchun <i>please</i> qo‘shing.",
+   "ex": [
+    [
+     "Sit {DOWN}, please.↘",
+     ""
+    ],
+    [
+     "Close the {DOOR}.↘",
+     ""
+    ],
+    [
+     "{TURN} left.↘",
+     ""
+    ]
+   ]
+  },
+  {
+   "h": "Undov gaplar",
+   "curve": "fall",
+   "text": "His-tuyg‘u ifodalovchi gaplar keng va baland boshlanib ↘ tushadi.",
+   "ex": [
+    [
+     "How {LOVE}ly!↘",
+     ""
+    ],
+    [
+     "What a great i{DEA}!↘",
+     ""
+    ],
+    [
+     "{THANK} you!↘",
+     ""
+    ]
+   ]
+  },
+  {
+   "h": "Ohang qayerda o‘zgaradi?",
+   "wide": true,
+   "text": "Ohang gapdagi **eng muhim, oxirgi urg‘uli so‘zda** (yadro) o‘zgaradi. Undan keyingi so‘zlar past ohangda qoladi:",
+   "ex": [
+    [
+     "I’m going {HOME}.↘",
+     "yadro: HOME"
+    ],
+    [
+     "I’m going home {NOW}.↘",
+     "yadro: NOW"
+    ],
+    [
+     "I {LIKE} it.↘",
+     "yadro: LIKE"
+    ],
+    [
+     "Let’s have {LUNCH} together.↘",
+     "yadro: LUNCH"
+    ]
+   ]
+  }
+ ],
+ "warn": "O‘zbek tilida so‘roq gaplarning ko‘pchiligi “-mi” yuklamasi va ko‘tariluvchi ohang bilan aytiladi. Shu odat bilan inglizcha <i>Where do you live?↗</i> ni ko‘tarib aytamiz — bu qayta so‘rash yoki hayratdek eshitiladi. Wh- savollarda ovozni **tushiring**: <i>Where do you live?↘</i>",
+ "say": [
+  "My name is Dilnoza.↘",
+  "Where are you from?↘",
+  "Open your books, please.↘",
+  "What a beautiful day!↘"
+ ],
+ "twister": "Where were you when we were waiting?",
+ "ex": [
+  {
+   "type": "arrow",
+   "t": "Gap turini aniqlang va ohangni belgilang: ↗ yoki ↘.",
+   "items": [
+    [
+     "What time is it?",
+     "↘"
+    ],
+    [
+     "I’m from Samarkand.",
+     "↘"
+    ],
+    [
+     "Close the window, please.",
+     "↘"
+    ],
+    [
+     "How wonderful!",
+     "↘"
+    ],
+    [
+     "Are you hungry?",
+     "↗"
+    ],
+    [
+     "Why are you late?",
+     "↘"
+    ]
+   ]
+  },
+  {
+   "type": "mark",
+   "t": "Ohang o‘zgaradigan so‘zni (yadroni) toping va tagiga chizing.",
+   "audio": true,
+   "items": [
+    "I’m going to the {market}.",
+    "What’s your {favourite} colour?",
+    "Please {sit} down.",
+    "We had a wonderful {holiday}.",
+    "When does the {film} start?"
+   ]
+  },
+  {
+   "type": "match",
+   "t": "Savolni javob bilan bog‘lang. Ikkalasini ham ↘ bilan o‘qing.",
+   "items": [
+    [
+     "Where do you work?",
+     "At a bank in the city.↘"
+    ],
+    [
+     "What’s your job?",
+     "I’m a nurse.↘"
+    ],
+    [
+     "How do you get there?",
+     "By metro.↘"
+    ],
+    [
+     "When do you start?",
+     "At eight o’clock.↘"
+    ],
+    [
+     "Why do you like it?",
+     "The people are friendly.↘"
+    ]
+   ]
+  },
+  {
+   "type": "read",
+   "genre": "interview",
+   "t": "Intervyuni juftlikda o‘qing. Har bir gapni ↘ bilan tugating.",
+   "audio": true,
+   "title": "A day in the life of a chef",
+   "text": [
+    "Q: What’s your name?↘",
+    "A: My name’s Rustam. I’m a chef.↘",
+    "Q: Where do you work?↘",
+    "A: At a small restaurant in Bukhara.↘",
+    "Q: What do you cook?↘",
+    "A: Plov, of course! And fresh bread every morning.↘",
+    "Q: How wonderful!↘ Thank you, Rustam.↘"
+   ]
+  }
+ ]
+}

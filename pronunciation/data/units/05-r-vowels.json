@@ -1,0 +1,331 @@
+{
+ "n": 5,
+ "part": "A",
+ "title": "Vowels with R",
+ "uz": "R bilan unlilar: ar, or, er, ir, ur, air, ear",
+ "intro": "Unlidan keyin **r** kelsa, unli o‘zgaradi va yangi tovush paydo bo‘ladi. Britaniya talaffuzida bunday **r o‘qilmaydi** (faqat keyin unli kelsa o‘qiladi): <i>car</i> /kɑː/, lekin <i>car is</i> /kɑːr ɪz/. Amerika talaffuzida r doim eshitiladi. Bu kitobda Britaniya talaffuzi berilgan.",
+ "rules": [
+  {
+   "h": "ar = /ɑː/",
+   "sym": "/ɑː/",
+   "text": "Uzun, chuqur “a”. R o‘qilmaydi.",
+   "mouth": "Og‘iz keng ochiq, til pastda va orqada.",
+   "ex": [
+    [
+     "c[ar]",
+     "/kɑː/"
+    ],
+    [
+     "st[ar]",
+     "/stɑː/"
+    ],
+    [
+     "p[ar]k",
+     "/pɑːk/"
+    ],
+    [
+     "f[ar]m",
+     "/fɑːm/"
+    ]
+   ]
+  },
+  {
+   "h": "or, ore, oor = /ɔː/",
+   "sym": "/ɔː/",
+   "text": "Uzun “o”, lablar yumaloq.",
+   "mouth": "Lablar yumaloq va biroz oldinga.",
+   "ex": [
+    [
+     "f[or]k",
+     "/fɔːk/"
+    ],
+    [
+     "h[or]se",
+     "/hɔːs/"
+    ],
+    [
+     "m[ore]",
+     "/mɔː/"
+    ],
+    [
+     "d[oor]",
+     "/dɔː/"
+    ]
+   ]
+  },
+  {
+   "h": "er, ir, ur = /ɜː/",
+   "sym": "/ɜː/",
+   "text": "Uchala yozilish bir xil o‘qiladi! O‘zbek tilida bunday tovush yo‘q.",
+   "mouth": "Lablar bo‘sh (yumaloq emas), til o‘rtada. “E” va “o‘” oralig‘i.",
+   "ex": [
+    [
+     "h[er]",
+     "/hɜː/"
+    ],
+    [
+     "b[ir]d",
+     "/bɜːd/"
+    ],
+    [
+     "g[ir]l",
+     "/ɡɜːl/"
+    ],
+    [
+     "t[ur]n",
+     "/tɜːn/"
+    ],
+    [
+     "n[ur]se",
+     "/nɜːs/"
+    ]
+   ]
+  },
+  {
+   "h": "air, are = /eə/",
+   "sym": "/eə/",
+   "text": "Diftong “eə”.",
+   "ex": [
+    [
+     "h[air]",
+     "/heə/"
+    ],
+    [
+     "ch[air]",
+     "/tʃeə/"
+    ],
+    [
+     "c[are]",
+     "/keə/"
+    ],
+    [
+     "sq[uare]",
+     "/skweə/"
+    ]
+   ]
+  },
+  {
+   "h": "ear, eer = /ɪə/",
+   "sym": "/ɪə/",
+   "text": "Diftong “iə”. Lekin <i>bear, wear, pear</i> → /eə/.",
+   "ex": [
+    [
+     "h[ear]",
+     "/hɪə/"
+    ],
+    [
+     "n[ear]",
+     "/nɪə/"
+    ],
+    [
+     "d[eer]",
+     "/dɪə/"
+    ],
+    [
+     "b[ear]",
+     "/beə/",
+     "istisno"
+    ]
+   ]
+  },
+  {
+   "h": "Urg‘usiz er, or = /ə/",
+   "sym": "/ə/",
+   "text": "So‘z oxirida urg‘usiz <i>-er, -or</i> qisqa shva /ə/ bo‘ladi.",
+   "ex": [
+    [
+     "teach[er]",
+     "/ˈtiːtʃə/"
+    ],
+    [
+     "doct[or]",
+     "/ˈdɒktə/"
+    ],
+    [
+     "wat[er]",
+     "/ˈwɔːtə/"
+    ],
+    [
+     "sist[er]",
+     "/ˈsɪstə/"
+    ]
+   ]
+  }
+ ],
+ "warn": "O‘zbek tilidagi **r** titroq (til titraydi). Ingliz tilidagi /r/ titramaydi: til uchi orqaga biroz buriladi va hech narsaga tegmaydi. Britaniya talaffuzida esa unlidan keyingi r umuman aytilmaydi: <i>car</i> “kar” ❌ → /kɑː/ ✅, <i>teacher</i> “ticher” ❌ → /ˈtiːtʃə/ ✅. <i>girl, bird, work</i>dagi /ɜː/ tovushini “yo‘” yoki “e” bilan almashtirmang.",
+ "say": [
+  "The car is in the park.",
+  "The girl saw a bird in the tree.",
+  "Her first word was “nurse”.",
+  "Sit on the chair near the door.",
+  "My sister is a doctor.",
+  "There are four horses on the farm."
+ ],
+ "twister": "The early bird gets the worm, but the third bird gets the first worm.",
+ "ex": [
+  {
+   "type": "sort",
+   "t": "So‘zlarni tovushiga qarab saralang.",
+   "cols": [
+    "/ɑː/",
+    "/ɔː/",
+    "/ɜː/",
+    "/eə/"
+   ],
+   "words": [
+    "star",
+    "short",
+    "shirt",
+    "hair",
+    "hard",
+    "more",
+    "word",
+    "pair",
+    "arm",
+    "learn"
+   ],
+   "ans": [
+    [
+     "star",
+     "hard",
+     "arm"
+    ],
+    [
+     "short",
+     "more"
+    ],
+    [
+     "shirt",
+     "word",
+     "learn"
+    ],
+    [
+     "hair",
+     "pair"
+    ]
+   ]
+  },
+  {
+   "type": "odd",
+   "t": "Tovushi boshqacha bo‘lgan so‘zni aylantiring.",
+   "items": [
+    [
+     [
+      "her",
+      "bird",
+      "turn",
+      "hair"
+     ],
+     3
+    ],
+    [
+     [
+      "car",
+      "park",
+      "war",
+      "farm"
+     ],
+     2
+    ],
+    [
+     [
+      "near",
+      "hear",
+      "bear",
+      "dear"
+     ],
+     2
+    ],
+    [
+     [
+      "fork",
+      "word",
+      "horse",
+      "sport"
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "type": "tick",
+   "t": "Tinglang va eshitgan so‘zingizni belgilang.",
+   "items": [
+    [
+     "bird",
+     "bored",
+     0
+    ],
+    [
+     "heart",
+     "hurt",
+     1
+    ],
+    [
+     "walk",
+     "work",
+     1
+    ],
+    [
+     "far",
+     "four",
+     0
+    ],
+    [
+     "shirt",
+     "short",
+     0
+    ],
+    [
+     "fur",
+     "far",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "gap",
+   "t": "Harflarni yozing: ar, or, er, ir, ur, air.",
+   "items": [
+    [
+     "b___d (qush) /bɜːd/",
+     "ir"
+    ],
+    [
+     "ch___ (stul) /tʃeə/",
+     "air"
+    ],
+    [
+     "f___k (sanchqi) /fɔːk/",
+     "or"
+    ],
+    [
+     "st___ (yulduz) /stɑː/",
+     "ar"
+    ],
+    [
+     "n___se (hamshira) /nɜːs/",
+     "ur"
+    ],
+    [
+     "h___ (uning, qiz) /hɜː/",
+     "er"
+    ]
+   ]
+  },
+  {
+   "type": "read",
+   "genre": "limerick",
+   "t": "Limerik she’rni ovoz chiqarib o‘qing. R ni titratmang!",
+   "audio": true,
+   "title": "A Nurse from Perth",
+   "text": [
+    "A **nurse** who was **born** in **Perth**",
+    "Said, “**Birds** are the best on the **earth**.”",
+    "She **worked** in a **park**",
+    "From **early** till **dark**,",
+    "And **learned** every **bird**-song’s **worth**."
+   ]
+  }
+ ]
+}

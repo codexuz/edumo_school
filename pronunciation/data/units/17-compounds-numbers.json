@@ -1,0 +1,298 @@
+{
+ "n": 17,
+ "part": "B",
+ "title": "Compounds, numbers and phrasal verbs",
+ "uz": "Qo‘shma so‘zlar, sonlar va frazali fe’llar",
+ "intro": "Ikki so‘z birga kelganda urg‘u qayerda? **Qo‘shma otlarda** — birinchi so‘zda: <i>BUS stop</i>. **Frazali fe’llarda** — ikkinchi qismda: <i>get UP</i>. Sonlarda esa urg‘u <i>-teen</i> va <i>-ty</i> ni farqlaydi: <i>thirTEEN</i> — <i>THIRty</i>.",
+ "rules": [
+  {
+   "h": "Qo‘shma otlar: birinchi so‘z",
+   "sym": "●○",
+   "text": "Ikki so‘zdan iborat ot — urg‘u birinchi so‘zda.",
+   "ex": [
+    [
+     "{BUS} stop",
+     "●○"
+    ],
+    [
+     "{BED}room",
+     "●○"
+    ],
+    [
+     "{TOOTH}brush",
+     "●○"
+    ],
+    [
+     "{FOOT}ball",
+     "●○"
+    ],
+    [
+     "{POST} office",
+     "●○○"
+    ]
+   ]
+  },
+  {
+   "h": "Sifat + ot: ikkinchi so‘z",
+   "sym": "○●",
+   "text": "Oddiy sifat + ot birikmasida urg‘u otda. Farqni eshiting:",
+   "ex": [
+    [
+     "a {GREEN}house",
+     "issiqxona"
+    ],
+    [
+     "a green {HOUSE}",
+     "yashil uy"
+    ],
+    [
+     "a {BLACK}board",
+     "doska"
+    ],
+    [
+     "a black {BOARD}",
+     "qora taxta"
+    ]
+   ]
+  },
+  {
+   "h": "-teen va -ty",
+   "sym": "13/30",
+   "text": "<i>-teen</i> da urg‘u oxirida va uzun /iː/; <i>-ty</i> da boshida va qisqa /ti/ (ko‘pincha /di/ ga o‘xshaydi).",
+   "ex": [
+    [
+     "thir·{TEEN}",
+     "/θɜːˈtiːn/"
+    ],
+    [
+     "{THIR}·ty",
+     "/ˈθɜːti/"
+    ],
+    [
+     "fif·{TEEN}",
+     "/fɪfˈtiːn/"
+    ],
+    [
+     "{FIF}·ty",
+     "/ˈfɪfti/"
+    ]
+   ]
+  },
+  {
+   "h": "Frazali fe’llar: ikkinchi qism",
+   "sym": "○●",
+   "text": "Fe’l + yuklama: urg‘u yuklamada. Agar frazali fe’ldan ot yasalsa — urg‘u birinchi qismga o‘tadi.",
+   "ex": [
+    [
+     "get {UP}",
+     "○●"
+    ],
+    [
+     "turn {ON}",
+     "○●"
+    ],
+    [
+     "log {IN}",
+     "○●"
+    ],
+    [
+     "a {TAKE}away",
+     "●○○"
+    ],
+    [
+     "a {WORK}out",
+     "●○"
+    ]
+   ]
+  },
+  {
+   "h": "Qisqartmalar: oxirgi harf",
+   "sym": "○○●",
+   "text": "Harflab aytiladigan qisqartmalarda urg‘u oxirgi harfda.",
+   "ex": [
+    [
+     "B B {C}",
+     "/ˌbiː biː ˈsiː/"
+    ],
+    [
+     "U {K}",
+     "/ˌjuː ˈkeɪ/"
+    ],
+    [
+     "D V {D}",
+     "/ˌdiː viː ˈdiː/"
+    ],
+    [
+     "U S {A}",
+     "/ˌjuː es ˈeɪ/"
+    ]
+   ],
+   "wide": true
+  }
+ ],
+ "warn": "Narxlar va vaqtda <i>13</i> bilan <i>30</i>, <i>15</i> bilan <i>50</i> ni adashtirish juda xavfli! <i>It costs fifTEEN pounds</i> — 15 funt, <i>FIFty</i> — 50 funt. Aniqlik uchun sonni qaytarib so‘rang: <i>Sorry, one-five or five-oh?</i>",
+ "say": [
+  "Meet me at the {bus} stop at {thir}ty past {four}teen.",
+  "Turn {off} the TV and get {up}!",
+  "My {bed}room has a green {door}.",
+  "The {post} office is on Oxford {Road}.",
+  "I watch the BB{C} every day.",
+  "She’s six{teen}, not {six}ty!"
+ ],
+ "twister": "Fifty-five firemen fixed fifteen fire alarms.",
+ "ex": [
+  {
+   "type": "tick",
+   "t": "Tinglang va eshitgan soningizni belgilang.",
+   "items": [
+    [
+     "13",
+     "30",
+     1
+    ],
+    [
+     "14",
+     "40",
+     0
+    ],
+    [
+     "15",
+     "50",
+     0
+    ],
+    [
+     "16",
+     "60",
+     1
+    ],
+    [
+     "17",
+     "70",
+     0
+    ],
+    [
+     "18",
+     "80",
+     1
+    ],
+    [
+     "19",
+     "90",
+     0
+    ],
+    [
+     "£13",
+     "£30",
+     0
+    ],
+    [
+     "15 years",
+     "50 years",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "choose",
+   "t": "Urg‘u qayerda? ●○ yoki ○●?",
+   "items": [
+    [
+     "bookshop",
+     [
+      "●○",
+      "○●"
+     ],
+     0
+    ],
+    [
+     "sit down",
+     [
+      "●○",
+      "○●"
+     ],
+     1
+    ],
+    [
+     "a hot dog (ovqat)",
+     [
+      "●○",
+      "○●"
+     ],
+     0
+    ],
+    [
+     "a hot day",
+     [
+      "●○",
+      "○●"
+     ],
+     1
+    ],
+    [
+     "a breakdown (ot)",
+     [
+      "●○",
+      "○●"
+     ],
+     0
+    ],
+    [
+     "break down (fe’l)",
+     [
+      "●○",
+      "○●"
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "type": "mark",
+   "t": "Urg‘uli so‘zning tagiga chizing.",
+   "items": [
+    "I need a new {tooth}brush.",
+    "Please turn {off} the light.",
+    "Let’s meet at Hyde {Park}.",
+    "I live on Baker {Street}? — No! {Ba}ker Street."
+   ]
+  },
+  {
+   "type": "match",
+   "t": "Urg‘uga qarab ma’noni toping.",
+   "items": [
+    [
+     "a BLACKbird",
+     "qoraqush (qush turi)"
+    ],
+    [
+     "a black BIRD",
+     "qora rangli qush"
+    ],
+    [
+     "a GREENhouse",
+     "issiqxona"
+    ],
+    [
+     "a green HOUSE",
+     "yashil rangli uy"
+    ],
+    [
+     "a DARKroom",
+     "foto laboratoriya"
+    ],
+    [
+     "a dark ROOM",
+     "qorong‘i xona"
+    ]
+   ]
+  },
+  {
+   "type": "read",
+   "genre": "message",
+   "t": "Xabarni o‘qing. Qo‘shma so‘zlar, sonlar va frazali fe’llarga e’tibor bering.",
+   "audio": true,
+   "title": "Message from Dad",
+   "text": "Hi! I’m at the {su}permarket. The {tooth}paste is fif{teen} pence and the {ice} cream is {fif}ty pence. I’ll pick you {up} at the {bus} stop at {four}-thir{teen}. Don’t forget to turn {off} the TV and take {out} the rubbish. See you {soon}!"
+  }
+ ]
+}

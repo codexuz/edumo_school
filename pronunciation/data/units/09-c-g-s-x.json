@@ -1,0 +1,312 @@
+{
+ "n": 9,
+ "part": "A",
+ "title": "C, G, S and X",
+ "uz": "Qattiq va yumshoq C, G; S va X ning o‘qilishi",
+ "intro": "Ba’zi harflar o‘zidan **keyin keladigan unliga qarab** o‘qiladi. C va G harflari **e, i, y** oldida odatda “yumshoq”, boshqa harflar oldida “qattiq” bo‘ladi. S harfi ko‘pincha /z/ deb o‘qiladi, X esa ikki tovush beradi.",
+ "rules": [
+  {
+   "h": "Qattiq C = /k/",
+   "sym": "/k/",
+   "text": "a, o, u va undoshlar oldida.",
+   "ex": [
+    [
+     "[c]at",
+     "/kæt/"
+    ],
+    [
+     "[c]ome",
+     "/kʌm/"
+    ],
+    [
+     "[c]up",
+     "/kʌp/"
+    ],
+    [
+     "[c]lass",
+     "/klɑːs/"
+    ]
+   ]
+  },
+  {
+   "h": "Yumshoq C = /s/",
+   "sym": "/s/",
+   "text": "e, i, y oldida.",
+   "ex": [
+    [
+     "[c]ity",
+     "/ˈsɪti/"
+    ],
+    [
+     "[c]entre",
+     "/ˈsentə/"
+    ],
+    [
+     "ni[c]e",
+     "/naɪs/"
+    ],
+    [
+     "bi[c]ycle",
+     "/ˈbaɪsɪkl/"
+    ]
+   ]
+  },
+  {
+   "h": "Qattiq G = /ɡ/",
+   "sym": "/ɡ/",
+   "text": "a, o, u va undoshlar oldida. Ba’zi keng tarqalgan so‘zlarda e, i oldida ham qattiq qoladi!",
+   "ex": [
+    [
+     "[g]ame",
+     "/ɡeɪm/"
+    ],
+    [
+     "[g]o",
+     "/ɡəʊ/"
+    ],
+    [
+     "[g]reen",
+     "/ɡriːn/"
+    ],
+    [
+     "[g]et",
+     "/ɡet/",
+     "istisno"
+    ],
+    [
+     "[g]ive",
+     "/ɡɪv/",
+     "istisno"
+    ],
+    [
+     "[g]irl",
+     "/ɡɜːl/",
+     "istisno"
+    ]
+   ]
+  },
+  {
+   "h": "Yumshoq G = /dʒ/",
+   "sym": "/dʒ/",
+   "text": "e, i, y oldida ko‘pincha /dʒ/. <i>-dge</i> va <i>-ge</i> oxirida ham /dʒ/.",
+   "ex": [
+    [
+     "[g]iant",
+     "/ˈdʒaɪənt/"
+    ],
+    [
+     "ener[g]y",
+     "/ˈenədʒi/"
+    ],
+    [
+     "pa[g]e",
+     "/peɪdʒ/"
+    ],
+    [
+     "bri[dge]",
+     "/brɪdʒ/"
+    ]
+   ]
+  },
+  {
+   "h": "S = /s/, /z/ yoki /ʒ/",
+   "sym": "/z/",
+   "text": "Ikki unli orasida va ko‘plik oxirida S ko‘pincha **/z/**. <i>-sure, -sion</i> da /ʒ/ bo‘lishi mumkin.",
+   "ex": [
+    [
+     "[s]un",
+     "/sʌn/"
+    ],
+    [
+     "ro[s]e",
+     "/rəʊz/"
+    ],
+    [
+     "mu[s]ic",
+     "/ˈmjuːzɪk/"
+    ],
+    [
+     "i[s]",
+     "/ɪz/"
+    ],
+    [
+     "plea[s]ure",
+     "/ˈpleʒə/"
+    ]
+   ]
+  },
+  {
+   "h": "X = /ks/ yoki /ɡz/",
+   "sym": "/ks/",
+   "text": "Ko‘pincha /ks/. Urg‘uli unli oldidan <i>ex-</i> da /ɡz/.",
+   "ex": [
+    [
+     "bo[x]",
+     "/bɒks/"
+    ],
+    [
+     "si[x]",
+     "/sɪks/"
+    ],
+    [
+     "ta[x]i",
+     "/ˈtæksi/"
+    ],
+    [
+     "e[x]am",
+     "/ɪɡˈzæm/"
+    ],
+    [
+     "e[x]ample",
+     "/ɪɡˈzɑːmpl/"
+    ]
+   ]
+  }
+ ],
+ "warn": "O‘zbekcha “s” ni ko‘p so‘zlarda ishlatib yuboramiz, lekin inglizcha S ko‘pincha **/z/**: <i>is, was, has, music, easy, busy, rose</i>. <i>music</i> “myusik” ❌ → /ˈmjuːzɪk/ ✅. Yana: <i>city</i> “kiti” ❌ → /ˈsɪti/ ✅; <i>giraffe</i> “girafe” ❌ → /dʒəˈrɑːf/ ✅.",
+ "say": [
+  "The nice city has a big centre.",
+  "Get the giant orange box.",
+  "The girl is in the garden.",
+  "Music is easy and fun.",
+  "Take a taxi to the exam.",
+  "Cats can cycle in the circus!"
+ ],
+ "twister": "A cute cat in a city cycle circus.",
+ "ex": [
+  {
+   "type": "sort",
+   "t": "C qanday o‘qiladi? Saralang.",
+   "cols": [
+    "/k/ [c]at",
+    "/s/ [c]ity"
+   ],
+   "words": [
+    "cake",
+    "ice",
+    "coffee",
+    "circle",
+    "cold",
+    "face",
+    "clock",
+    "cinema",
+    "price",
+    "cousin"
+   ],
+   "ans": [
+    [
+     "cake",
+     "coffee",
+     "cold",
+     "clock",
+     "cousin"
+    ],
+    [
+     "ice",
+     "circle",
+     "face",
+     "cinema",
+     "price"
+    ]
+   ]
+  },
+  {
+   "type": "sort",
+   "t": "G qanday o‘qiladi? Saralang.",
+   "cols": [
+    "/ɡ/ [g]o",
+    "/dʒ/ [g]iant"
+   ],
+   "words": [
+    "gold",
+    "age",
+    "garden",
+    "orange",
+    "glass",
+    "huge",
+    "begin",
+    "gym",
+    "dog",
+    "village"
+   ],
+   "ans": [
+    [
+     "gold",
+     "garden",
+     "glass",
+     "begin",
+     "dog"
+    ],
+    [
+     "age",
+     "orange",
+     "huge",
+     "gym",
+     "village"
+    ]
+   ]
+  },
+  {
+   "type": "choose",
+   "t": "S qanday o‘qiladi?",
+   "items": [
+    [
+     "rose",
+     [
+      "/s/",
+      "/z/"
+     ],
+     1
+    ],
+    [
+     "bus",
+     [
+      "/s/",
+      "/z/"
+     ],
+     0
+    ],
+    [
+     "easy",
+     [
+      "/s/",
+      "/z/"
+     ],
+     1
+    ],
+    [
+     "house",
+     [
+      "/s/",
+      "/z/"
+     ],
+     0
+    ],
+    [
+     "was",
+     [
+      "/s/",
+      "/z/"
+     ],
+     1
+    ],
+    [
+     "busy",
+     [
+      "/s/",
+      "/z/"
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "type": "read",
+   "genre": "ad",
+   "t": "E’lonni o‘qing. Qalin so‘zlardagi C, G, S va X ga e’tibor bering.",
+   "audio": true,
+   "title": "City Circus — This Saturday!",
+   "text": "See **giant** **cats**, **dancing** **dogs** and **crazy** **cyclists** in the **centre** of the **city**!\n**Magic**, **music** and **exciting** **games** for **ages** six to **sixty**.\n**Tickets**: **six** **pounds**. Get a **taxi** or take the **bus** to **Circus** **Square**."
+  }
+ ]
+}

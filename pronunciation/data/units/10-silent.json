@@ -1,0 +1,347 @@
+{
+ "n": 10,
+ "part": "A",
+ "title": "Silent letters",
+ "uz": "O‘qilmaydigan harflar",
+ "intro": "Ingliz tilida ko‘p so‘zlarda **yoziladi, lekin o‘qilmaydigan** harflar bor. Ular yuzlab yil oldin aytilgan, keyin talaffuz o‘zgargan, lekin yozuv o‘zgarmay qolgan. Eng ko‘p uchraydigan o‘qilmaydigan harflarning qoidalarini bilsangiz, ko‘p xatodan qutulasiz.",
+ "rules": [
+  {
+   "h": "kn-, wr- : k va w",
+   "sym": "k w",
+   "text": "So‘z boshida <i>kn</i> → /n/, <i>wr</i> → /r/.",
+   "ex": [
+    [
+     "[k]now",
+     "/nəʊ/"
+    ],
+    [
+     "[k]nife",
+     "/naɪf/"
+    ],
+    [
+     "[k]nee",
+     "/niː/"
+    ],
+    [
+     "[w]rite",
+     "/raɪt/"
+    ],
+    [
+     "[w]rong",
+     "/rɒŋ/"
+    ]
+   ]
+  },
+  {
+   "h": "-mb, -bt : b",
+   "sym": "b",
+   "text": "<i>m</i> dan keyin so‘z oxirida va <i>t</i> oldida b o‘qilmaydi.",
+   "ex": [
+    [
+     "cli[m]b",
+     "/klaɪm/"
+    ],
+    [
+     "com[b]",
+     "/kəʊm/"
+    ],
+    [
+     "thum[b]",
+     "/θʌm/"
+    ],
+    [
+     "de[b]t",
+     "/det/"
+    ],
+    [
+     "dou[b]t",
+     "/daʊt/"
+    ]
+   ]
+  },
+  {
+   "h": "gh : o‘qilmaydi yoki /f/",
+   "sym": "gh",
+   "text": "<i>-igh, -ought, -aught</i> da o‘qilmaydi. Ba’zi so‘zlarda /f/: <i>laugh, enough</i>.",
+   "ex": [
+    [
+     "ni[gh]t",
+     "/naɪt/"
+    ],
+    [
+     "dau[gh]ter",
+     "/ˈdɔːtə/"
+    ],
+    [
+     "thou[gh]t",
+     "/θɔːt/"
+    ],
+    [
+     "lau[gh]",
+     "/lɑːf/",
+     "/f/"
+    ]
+   ]
+  },
+  {
+   "h": "l : -alk, -alf, -ould",
+   "sym": "l",
+   "text": "Bu birikmalarda l o‘qilmaydi.",
+   "ex": [
+    [
+     "wa[l]k",
+     "/wɔːk/"
+    ],
+    [
+     "ta[l]k",
+     "/tɔːk/"
+    ],
+    [
+     "ha[l]f",
+     "/hɑːf/"
+    ],
+    [
+     "cou[l]d",
+     "/kʊd/"
+    ],
+    [
+     "shou[l]d",
+     "/ʃʊd/"
+    ]
+   ]
+  },
+  {
+   "h": "t : -sten, -stle, often",
+   "sym": "t",
+   "text": "s dan keyin (-sten, -stle) t o‘qilmaydi.",
+   "ex": [
+    [
+     "lis[t]en",
+     "/ˈlɪsn/"
+    ],
+    [
+     "cas[t]le",
+     "/ˈkɑːsl/"
+    ],
+    [
+     "Chris[t]mas",
+     "/ˈkrɪsməs/"
+    ],
+    [
+     "of[t]en",
+     "/ˈɒfn/"
+    ]
+   ]
+  },
+  {
+   "h": "h va boshqalar",
+   "sym": "h p",
+   "text": "Ba’zi so‘zlar boshida h o‘qilmaydi (shuning uchun <i>an hour</i>). p: <i>ps-</i>, <i>-pt</i>.",
+   "ex": [
+    [
+     "[h]our",
+     "/ˈaʊə/"
+    ],
+    [
+     "[h]onest",
+     "/ˈɒnɪst/"
+    ],
+    [
+     "w[h]at",
+     "/wɒt/"
+    ],
+    [
+     "[p]sychology",
+     "/saɪˈkɒlədʒi/"
+    ],
+    [
+     "recei[p]t",
+     "/rɪˈsiːt/"
+    ]
+   ]
+  }
+ ],
+ "warn": "O‘zbek tilida har bir harf o‘qiladi, shuning uchun <i>knife</i>ni “knayf”, <i>walk</i>ni “volk”, <i>listen</i>ni “listen” deyish xavfi bor. To‘g‘risi: /naɪf/, /wɔːk/, /ˈlɪsn/. <i>hour</i> va <i>honest</i> undosh tovush bilan boshlanmaydi, shuning uchun <i>an hour</i>, <i>an honest man</i> deyiladi.",
+ "say": [
+  "I know you’re wrong.",
+  "Listen to the castle bell.",
+  "Walk and talk for half an hour.",
+  "Could you climb that tree?",
+  "My daughter laughed all night.",
+  "Write your answer with a knife? No!"
+ ],
+ "twister": "The knight knew the knot on the knapsack was wrong.",
+ "ex": [
+  {
+   "type": "gap",
+   "t": "O‘qilmaydigan harfni yozing.",
+   "en": "Write the silent letter.",
+   "items": [
+    [
+     "knock → ___",
+     "k"
+    ],
+    [
+     "lamb → ___",
+     "b"
+    ],
+    [
+     "island → ___",
+     "s"
+    ],
+    [
+     "answer → ___",
+     "w"
+    ],
+    [
+     "Wednesday → ___",
+     "d"
+    ],
+    [
+     "calm → ___",
+     "l"
+    ]
+   ]
+  },
+  {
+   "type": "odd",
+   "t": "O‘qilmaydigan harfi YO‘Q so‘zni aylantiring.",
+   "items": [
+    [
+     [
+      "know",
+      "knife",
+      "kind",
+      "knee"
+     ],
+     2
+    ],
+    [
+     [
+      "write",
+      "wrong",
+      "window",
+      "wrist"
+     ],
+     2
+    ],
+    [
+     [
+      "climb",
+      "comb",
+      "bomb",
+      "number"
+     ],
+     3
+    ],
+    [
+     [
+      "walk",
+      "half",
+      "milk",
+      "talk"
+     ],
+     2
+    ]
+   ]
+  },
+  {
+   "type": "gap",
+   "t": "Transkripsiyani o‘qing va so‘zni yozing.",
+   "items": [
+    [
+     "/naɪt/ → ___",
+     "night / knight"
+    ],
+    [
+     "/raɪt/ → ___",
+     "write / right"
+    ],
+    [
+     "/ˈaʊə/ → ___",
+     "hour / our"
+    ],
+    [
+     "/nəʊ/ → ___",
+     "know / no"
+    ],
+    [
+     "/ˈlɪsn/ → ___",
+     "listen"
+    ],
+    [
+     "/ˈɒnɪst/ → ___",
+     "honest"
+    ]
+   ]
+  },
+  {
+   "type": "maze",
+   "t": "Labirint: faqat o‘qilmaydigan harfi BOR so‘zlar bo‘ylab START dan FINISH gacha yuring.",
+   "grid": [
+    [
+     "jump",
+     "sign",
+     "bank",
+     "milk",
+     "hand"
+    ],
+    [
+     "knee",
+     "ghost",
+     "hat",
+     "flag",
+     "salt"
+    ],
+    [
+     "desk",
+     "write",
+     "lamb",
+     "calm",
+     "island"
+    ],
+    [
+     "cat",
+     "plant",
+     "gift",
+     "mint",
+     "film"
+    ]
+   ],
+   "path": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ]
+   ]
+  },
+  {
+   "type": "read",
+   "genre": "guide",
+   "t": "Yo‘riqnomani o‘qing. Qalin so‘zlardagi o‘qilmaydigan harflarni aytmang.",
+   "audio": true,
+   "title": "Castle Walk: Visitor Guide",
+   "text": "**Walk** to the **castle** in **half** an **hour**. **Listen** to the guide and **write** down your **answers**. You **should** **climb** the tower — the **knight’s** room is at the top. **Honestly**, the view at **night** is **wrong** to miss! **Could** you **whistle**? The **castle** ghost **knows** the tune."
+  }
+ ]
+}

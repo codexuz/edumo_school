@@ -1,0 +1,303 @@
+{
+ "n": 13,
+ "part": "A",
+ "title": "Suffixes and consonant clusters",
+ "uz": "Qo‘shimchalar va undosh to‘dalari",
+ "intro": "Uzun so‘zlarning oxiridagi qo‘shimchalar ko‘pincha **yozilishidan boshqacha** o‘qiladi: <i>-tion</i> “tion” emas, /ʃn/. Ingliz tilida bir necha undosh yonma-yon ham keladi (<i>street, months</i>). O‘zbekchada bunday to‘dalar kam, shuning uchun biz ular orasiga unli qo‘shib yuboramiz.",
+ "rules": [
+  {
+   "h": "-tion, -sion = /ʃn/ yoki /ʒn/",
+   "sym": "/ʃn/",
+   "text": "-tion doim /ʃn/. -sion l, n, s dan keyin /ʃn/, unlidan keyin /ʒn/.",
+   "ex": [
+    [
+     "sta[tion]",
+     "/ˈsteɪʃn/"
+    ],
+    [
+     "informa[tion]",
+     "/ˌɪnfəˈmeɪʃn/"
+    ],
+    [
+     "discus[sion]",
+     "/dɪˈskʌʃn/"
+    ],
+    [
+     "televi[sion]",
+     "/ˈtelɪvɪʒn/"
+    ]
+   ]
+  },
+  {
+   "h": "-ture = /tʃə/, -sure = /ʒə/",
+   "sym": "/tʃə/",
+   "text": "<i>-ture</i> “tur” emas: /tʃə/.",
+   "ex": [
+    [
+     "pic[ture]",
+     "/ˈpɪktʃə/"
+    ],
+    [
+     "na[ture]",
+     "/ˈneɪtʃə/"
+    ],
+    [
+     "fu[ture]",
+     "/ˈfjuːtʃə/"
+    ],
+    [
+     "trea[sure]",
+     "/ˈtreʒə/"
+    ]
+   ]
+  },
+  {
+   "h": "-ous = /əs/, -age = /ɪdʒ/",
+   "sym": "/əs/",
+   "text": "<i>-ous</i> “-ous” emas, qisqa /əs/. <i>-age</i> oxirida odatda /ɪdʒ/.",
+   "ex": [
+    [
+     "fam[ous]",
+     "/ˈfeɪməs/"
+    ],
+    [
+     "danger[ous]",
+     "/ˈdeɪndʒərəs/"
+    ],
+    [
+     "vill[age]",
+     "/ˈvɪlɪdʒ/"
+    ],
+    [
+     "mess[age]",
+     "/ˈmesɪdʒ/"
+    ]
+   ]
+  },
+  {
+   "h": "-ate: fe’l /eɪt/, sifat /ət/",
+   "sym": "-ate",
+   "text": "Bir xil yozilgan so‘z ikki xil o‘qilishi mumkin.",
+   "ex": [
+    [
+     "separ[ate] (v)",
+     "/ˈsepəreɪt/"
+    ],
+    [
+     "separ[ate] (adj)",
+     "/ˈseprət/"
+    ],
+    [
+     "priv[ate]",
+     "/ˈpraɪvət/"
+    ],
+    [
+     "choco[late]",
+     "/ˈtʃɒklət/"
+    ]
+   ]
+  },
+  {
+   "h": "So‘z boshidagi to‘dalar: st-, sp-, str-",
+   "wide": false,
+   "text": "So‘z boshiga “i” qo‘shmang: s dan to‘g‘ri keyingi undoshga o‘ting.",
+   "ex": [
+    [
+     "[st]op",
+     "/stɒp/"
+    ],
+    [
+     "[sch]ool",
+     "/skuːl/"
+    ],
+    [
+     "[str]eet",
+     "/striːt/"
+    ],
+    [
+     "[spr]ing",
+     "/sprɪŋ/"
+    ]
+   ]
+  },
+  {
+   "h": "So‘z oxiridagi to‘dalar",
+   "wide": false,
+   "text": "Har bir undoshni ayting, orasiga unli qo‘shmang.",
+   "ex": [
+    [
+     "te[xt]",
+     "/tekst/"
+    ],
+    [
+     "a[sked]",
+     "/ɑːskt/"
+    ],
+    [
+     "mon[ths]",
+     "/mʌnθs/"
+    ],
+    [
+     "ju[mped]",
+     "/dʒʌmpt/"
+    ]
+   ]
+  }
+ ],
+ "warn": "<i>school</i> “iskul” ❌, <i>sport</i> “isport” ❌, <i>street</i> “istrit” ❌ — so‘z boshiga “i” qo‘shmang. Yana: <i>station</i> “stansiya” ❌, <i>picture</i> “piktur” ❌, <i>famous</i> “famous” ❌. To‘g‘risi: /ˈsteɪʃn/, /ˈpɪktʃə/, /ˈfeɪməs/.",
+ "say": [
+  "The station is on the next street.",
+  "Take a picture of nature.",
+  "The famous village is dangerous.",
+  "I asked for information.",
+  "Spring sports start at school.",
+  "Send a text message next month."
+ ],
+ "twister": "Six sticky skeletons stood on the street.",
+ "ex": [
+  {
+   "type": "gap",
+   "t": "Qo‘shimcha qanday o‘qiladi? IPA’da yozing: /ʃn/, /ʒn/, /tʃə/, /əs/, /ɪdʒ/.",
+   "items": [
+    [
+     "nation → -___",
+     "/ʃn/"
+    ],
+    [
+     "adventure → -___",
+     "/tʃə/"
+    ],
+    [
+     "nervous → -___",
+     "/əs/"
+    ],
+    [
+     "cabbage → -___",
+     "/ɪdʒ/"
+    ],
+    [
+     "decision → -___",
+     "/ʒn/"
+    ],
+    [
+     "question → -___",
+     "/tʃən/"
+    ]
+   ]
+  },
+  {
+   "type": "choose",
+   "t": "Qaysi talaffuz to‘g‘ri?",
+   "items": [
+    [
+     "school",
+     [
+      "/skuːl/",
+      "/ɪskuːl/"
+     ],
+     0
+    ],
+    [
+     "street",
+     [
+      "/ɪstriːt/",
+      "/striːt/"
+     ],
+     1
+    ],
+    [
+     "famous",
+     [
+      "/ˈfeɪmaʊs/",
+      "/ˈfeɪməs/"
+     ],
+     1
+    ],
+    [
+     "picture",
+     [
+      "/ˈpɪktʃə/",
+      "/ˈpɪktʊə/"
+     ],
+     0
+    ],
+    [
+     "station",
+     [
+      "/ˈsteɪʃn/",
+      "/ˈstæntsɪə/"
+     ],
+     0
+    ],
+    [
+     "village",
+     [
+      "/ˈvɪlɪdʒ/",
+      "/ˈvɪleɪdʒ/"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "type": "odd",
+   "t": "Qo‘shimchasi boshqacha o‘qiladigan so‘zni aylantiring.",
+   "items": [
+    [
+     [
+      "station",
+      "nation",
+      "question",
+      "lotion"
+     ],
+     2
+    ],
+    [
+     [
+      "vision",
+      "decision",
+      "television",
+      "mission"
+     ],
+     3
+    ],
+    [
+     [
+      "picture",
+      "nature",
+      "future",
+      "pure"
+     ],
+     3
+    ],
+    [
+     [
+      "message",
+      "village",
+      "page",
+      "cabbage"
+     ],
+     2
+    ]
+   ]
+  },
+  {
+   "type": "link",
+   "t": "Gaplarni o‘qing. Undosh to‘dalari orasiga unli qo‘shmang.",
+   "items": [
+    "Stop at the next street‿stall.",
+    "She asked‿for six‿texts.",
+    "The first‿spring‿sports‿start today.",
+    "He jumped‿and splashed in the lake."
+   ]
+  },
+  {
+   "type": "read",
+   "genre": "news",
+   "t": "Yangilikni o‘qing. Qalin so‘zlardagi qo‘shimcha va to‘dalarga e’tibor bering.",
+   "audio": true,
+   "title": "Famous Picture Found in Village School",
+   "text": "A **famous** **picture** was found in a **small** **village** **school** last **month**. The **station** **manager**, Mr **Strong**, **asked** for more **information**. “It’s a **treasure** of **nature** and **adventure**,” he said. The **picture** will go to a **national** **museum** **next** **spring**."
+  }
+ ]
+}

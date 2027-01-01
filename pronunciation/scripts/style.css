@@ -1,0 +1,289 @@
+/* ===== Say It Right! — A4 pronunciation book =====
+   Read-mode print design: flat ink + three part colours, no gradients, no side bars, no eyebrow labels. */
+@page{size:210mm 297mm;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#15203B;--ink2:#3C4763;--mute:#535D78;--line:#D5DAE5;--paper:#FFFFFF;--mustard:#F2B705;--ok:#137A3E;--bad:#C81E3A}
+body{font-family:"Nunito Sans",sans-serif;color:var(--ink);font-size:9.6pt;line-height:1.45;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+h1,h2,h3{font-family:"Bricolage Grotesque",sans-serif;letter-spacing:-.01em}
+.ipa{font-family:"Noto Sans",sans-serif;font-style:normal;font-weight:400}
+b{font-weight:800}
+/* part colours: --pc main, --pt tint, --pd dark (text on tint) */
+.p-a{--pc:#0E7C66;--pt:#E5F3EE;--pd:#075040}
+.p-b{--pc:#C8470F;--pt:#FCEDE4;--pd:#8A2E06}
+.p-c{--pc:#2B59C3;--pt:#E8EEFA;--pd:#1B3C8A}
+.p-x{--pc:#15203B;--pt:#EEF0F5;--pd:#15203B}
+
+.page{width:210mm;height:297mm;position:relative;overflow:hidden;page-break-after:always;background:var(--paper)}
+.content{position:absolute;left:14mm;right:14mm;top:13mm;bottom:16mm;overflow:hidden}
+footer{position:absolute;left:14mm;right:14mm;bottom:7mm;display:flex;justify-content:space-between;align-items:center;font-size:8pt;color:var(--mute);font-weight:700;border-top:1px solid var(--line);padding-top:2mm}
+.pno{color:var(--pc,var(--ink));font:700 10pt "Bricolage Grotesque"}
+.thumb{position:absolute;right:0;top:44mm;width:7.5mm;height:24mm;background:var(--pc);color:#fff;font:800 12pt "Bricolage Grotesque";display:flex;align-items:center;justify-content:center;border-radius:2mm 0 0 2mm}
+.exer .thumb{top:70mm}
+
+/* inline markup */
+.hl{font-style:normal;color:var(--pd);background:var(--pt);border-radius:.8mm;padding:0 .3mm;font-weight:900}
+.st{color:var(--pd);font-weight:900;text-transform:uppercase;text-decoration:underline;text-decoration-color:var(--mustard);text-decoration-thickness:.7mm;text-underline-offset:.6mm}
+.ar{font-style:normal;font-weight:700;font-family:"Noto Sans",sans-serif;padding:0 .3mm}
+.ar.up{color:var(--ok)}.ar.dn{color:var(--bad)}
+.ico{width:1.1em;height:1.1em;vertical-align:-.18em;flex:none}
+.ico.no{color:var(--bad)}.ico.yes{color:var(--ok)}
+.pat{font-size:7.6pt;letter-spacing:.5mm;color:var(--pc);line-height:1}
+
+/* ---------- cover ---------- */
+.cover{background:#1F4BD8;color:#fff}
+.cbg{position:absolute;inset:0;width:100%;height:100%}
+.cbubble{position:absolute;left:16mm;top:22mm;background:#fff;border-radius:7mm;padding:6mm 10mm 7mm 9mm}
+.cbubble::after{content:"";position:absolute;left:14mm;bottom:-8mm;border-left:9mm solid #fff;border-bottom:9mm solid transparent}
+.cover h1{font:800 64pt/.9 "Bricolage Grotesque";letter-spacing:-.035em;color:var(--ink)}
+.cover h1 span{color:#E4461C}
+.cbadge{position:absolute;right:18mm;top:14mm;width:32mm;height:32mm;border-radius:50%;background:#15203B;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;font:700 9pt "Nunito Sans"}
+.cbadge b{font:800 17pt/1 "Bricolage Grotesque";color:#FFC21A;margin-bottom:.8mm}
+.csub{position:absolute;left:18mm;top:90mm;font:800 20pt "Bricolage Grotesque";color:#fff;letter-spacing:-.01em}
+.clevel{position:absolute;left:18mm;top:101mm;font:700 11pt/1.45 "Nunito Sans";color:#fff}
+.cill{position:absolute;left:44mm;right:22mm;top:118mm}
+.illu{width:100%;height:auto;display:block}
+.cstrip{position:absolute;left:14mm;right:14mm;bottom:25mm;background:#fff;border-radius:5mm;display:grid;grid-template-columns:repeat(3,1fr);padding:4mm 4mm}
+.cstrip>div{display:flex;align-items:center;gap:3mm;padding:0 2mm}
+.cstrip>div+div{border-left:1.5px solid var(--line)}
+.cstrip span{flex:none;width:13mm;height:13mm;border-radius:50%;background:var(--pc);display:flex;align-items:center;justify-content:center}
+.cstrip span .ico{width:7.5mm;height:7.5mm;color:#fff}
+.cstrip p{font:700 9.6pt/1.3 "Nunito Sans";color:var(--ink)}
+.cstrip b{display:block;font:800 13pt/1 "Bricolage Grotesque";color:var(--pc);margin-bottom:.6mm}
+.cfoot{position:absolute;left:18mm;right:18mm;bottom:13mm;font:700 9.6pt "Nunito Sans";color:#fff;text-align:center}
+
+/* corner decorations on inner pages */
+.page:not(.cover)::before{content:"";position:absolute;right:-17mm;top:-17mm;width:34mm;height:34mm;border-radius:50%;border:4.2mm solid var(--pc);opacity:.9}
+.page:not(.cover)::after{content:"";position:absolute;left:-11mm;bottom:-11mm;width:22mm;height:22mm;border-radius:50%;background:#FFC21A}
+.p-x{--pc:#1F4BD8;--pt:#E9EEFC;--pd:#15359C}
+.rule,.warn,.say{border-radius:3.6mm}
+.exn,.ex .n{border-radius:50%}
+
+/* ---------- front matter ---------- */
+.ptitle{font:800 22pt/1.1 "Bricolage Grotesque";color:var(--ink);margin-bottom:5mm;letter-spacing:-.02em}
+.ptitle small{display:block;font:600 10.5pt "Nunito Sans";color:var(--mute);margin-top:1.2mm;letter-spacing:0}
+.lead{font-size:10.6pt;margin-bottom:5mm;max-width:165mm}
+.sub{font:700 13pt "Bricolage Grotesque";color:var(--ink);margin:7mm 0 3mm}
+.how{list-style:none;border-top:1.5px solid var(--ink)}
+.how li{display:grid;grid-template-columns:12mm 50mm 1fr;gap:3mm;padding:3mm 0;border-bottom:1px solid var(--line);align-items:baseline}
+.how li>b{font:800 20pt/1 "Bricolage Grotesque";color:var(--pc)}
+.how h2{font:700 11pt/1.25 "Bricolage Grotesque";color:var(--pd)}
+.how p{font-size:9.6pt}
+.steps{display:grid;grid-template-columns:1fr 1fr;gap:6mm}
+.steps b{font:700 10.5pt "Bricolage Grotesque";color:var(--ink)}
+.steps p{font-size:9.6pt;margin-top:1mm}
+.legend{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:2.4mm 6mm}
+.legend li{display:flex;align-items:center;gap:3mm;font-size:9.4pt}
+.lsym{flex:none;width:22mm;text-align:center;background:#F1F3F8;border-radius:1.6mm;padding:1.2mm 1mm;font:600 11pt "Noto Sans";--pc:#0E7C66;--pt:#E5F3EE;--pd:#075040}
+.lsym .ico{width:5mm;height:5mm;color:var(--ink);vertical-align:middle}
+.tip{margin-top:7mm;display:flex;gap:3.5mm;align-items:flex-start;border:1.5px solid var(--mustard);border-radius:2.5mm;padding:4mm 5mm;font-size:10pt}
+.tip>.ico{width:8mm;height:8mm;color:#B58700}
+
+.toc{list-style:none;columns:2;column-gap:9mm}
+.toc li{display:flex;align-items:baseline;gap:2.4mm;break-inside:avoid;padding:1.15mm 0}
+.toc li.ph{display:block;font:700 10.5pt "Bricolage Grotesque";color:var(--pc);border-bottom:1.5px solid var(--pc);padding:0 0 1mm;margin:3.5mm 0 1.6mm}
+.toc li.ph small{font:700 8.6pt "Nunito Sans";color:var(--mute);margin-left:1.5mm}
+.cn{flex:none;width:6mm;font:700 10pt "Bricolage Grotesque";color:var(--pc)}
+.cn .ico{width:3.8mm;height:3.8mm}
+.ct{font-weight:800;font-size:9.6pt;line-height:1.2}
+.ct small{display:block;font-weight:600;font-size:8.4pt;color:var(--mute)}
+.toc .dots{flex:1;border-bottom:1.2px dotted #B8C0D3;margin:0 1mm}
+.cp{font:700 9.6pt "Bricolage Grotesque";color:var(--ink)}
+
+/* part openers */
+.popen{display:flex;flex-direction:column;align-items:flex-start;padding-top:2mm}
+.pill{width:124mm;align-self:center}
+.pbig{font:800 46pt/1 "Bricolage Grotesque";color:var(--pc);margin-top:3mm}
+.popen h1{font:800 28pt/1.08 "Bricolage Grotesque";color:var(--ink);letter-spacing:-.025em;margin-top:1mm}
+.pen{font:700 12pt "Nunito Sans";color:var(--pd);margin-top:1mm}
+.pdesc{max-width:160mm;font-size:10.8pt;margin-top:4mm}
+.goals{list-style:none;margin-top:4mm;display:grid;gap:1.4mm}
+.goals li{font-weight:800;font-size:10pt;display:flex;gap:2mm;align-items:center}
+.goals .ico{color:var(--pc);width:4.6mm;height:4.6mm}
+.punits{list-style:none;margin-top:6mm;display:grid;grid-template-columns:1fr 1fr;column-gap:8mm;width:100%;border-top:1.5px solid var(--ink)}
+.punits li{display:grid;grid-template-columns:9mm 1fr;padding:1.5mm 0;border-bottom:1px solid var(--line);font-weight:800;font-size:10pt;line-height:1.25}
+.punits li span{grid-row:span 2;font:800 13pt/1.1 "Bricolage Grotesque";color:var(--pc)}
+.punits li small{font-weight:600;color:var(--mute);font-size:8.6pt}
+
+/* ---------- unit header ---------- */
+.uhead{display:flex;align-items:center;gap:5mm;padding-bottom:3mm;margin-bottom:4mm}
+.ubadge{flex:none;width:17mm;height:17mm;border-radius:2.5mm;background:var(--pc);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;font:800 22pt/1 "Bricolage Grotesque"}
+.ubadge small{font:800 7.6pt "Nunito Sans";letter-spacing:.12em;margin-bottom:.8mm}
+.ut{flex:1;min-width:0}
+.ut h1{font:800 20pt/1.08 "Bricolage Grotesque";color:var(--ink);letter-spacing:-.02em}
+.ut p{font-weight:700;font-size:10.6pt;color:var(--pd);margin-top:1mm}
+.track{flex:none;display:flex;align-items:center;gap:1.6mm;font:700 9pt "Nunito Sans";color:var(--pd);background:var(--pt);border-radius:99px;padding:1.6mm 3.4mm}
+.track .ico{width:4.6mm;height:4.6mm}
+.hwm{display:none}
+.uhead.mini{padding-bottom:2.4mm;margin-bottom:4mm}
+.uhead.mini .ubadge{width:11mm;height:11mm;font-size:15pt}
+.uhead.mini h2{font:800 15pt/1.15 "Bricolage Grotesque";color:var(--ink)}
+.uhead.mini h2 span{font:700 11pt "Nunito Sans";color:var(--pd)}
+.intro{font-size:10pt;line-height:1.5;margin-bottom:4mm;max-width:178mm}
+
+/* rule cards: flat tint, no side bar */
+.rules{display:grid;grid-template-columns:1fr 1fr;gap:3mm}
+.rule{background:var(--pt);border-radius:2.5mm;padding:3mm 3.4mm}
+.rule.wide{grid-column:1/-1}
+.rh{display:flex;align-items:center;gap:2.4mm;margin-bottom:1.2mm}
+.sym{flex:none;background:#fff;color:var(--pd);border:1.5px solid var(--pc);border-radius:1.6mm;padding:.2mm 2mm;font-size:12pt;font-weight:600;min-width:12mm;text-align:center}
+.rule h2{font:700 10.4pt/1.25 "Bricolage Grotesque";color:var(--pd)}
+.rule p{font-size:9.2pt;line-height:1.42}
+.chips{display:flex;flex-wrap:wrap;gap:1.4mm;margin-top:2mm}
+.chip{background:#fff;border:1px solid rgba(21,32,59,.1);border-radius:1.6mm;padding:.9mm 2.2mm;display:inline-flex;flex-direction:column;align-items:center;line-height:1.18}
+.chip b{font-size:10pt;font-weight:800}
+.chip em{font-size:8.8pt;color:var(--ink2)}
+.chip small{font-size:7.6pt;color:var(--mute);font-weight:700}
+.mouth{display:flex;gap:1.6mm;align-items:flex-start;margin-top:1.4mm;font-size:8.8pt!important;color:var(--ink2)}
+.mouth .ico{color:var(--pc);width:4.4mm;height:4.4mm;margin-top:.1mm}
+.curve{flex:none;width:15mm;height:6mm;color:var(--pc)}
+.warn{margin-top:3.4mm;border:1.5px solid var(--mustard);background:#FFF9E6;border-radius:2.5mm;padding:2.8mm 3.6mm}
+.warn h2{font:700 10.4pt "Bricolage Grotesque";color:#6B4A00;margin-bottom:1mm;display:flex;gap:1.6mm;align-items:center}
+.warn h2 .ico{color:#B58700}
+.warn p{font-size:9.2pt}
+.bottom{margin-top:3.4mm;display:flex;flex-direction:column;gap:3mm}
+.say{border:1.5px solid var(--line);border-radius:2.5mm;padding:2.6mm 3.6mm}
+.say h2{font:700 10.4pt "Bricolage Grotesque";color:var(--pd);margin-bottom:1.2mm;display:flex;gap:1.6mm;align-items:center}
+.say h2 .ico{color:var(--pc)}
+.say ol{padding-left:5mm;columns:2;column-gap:7mm;font-size:9.6pt}
+.say li{break-inside:avoid;margin:.6mm 0}
+.twister{font-size:9.8pt;display:flex;gap:2mm;align-items:baseline}
+.twister b{flex:none;color:var(--pd);display:flex;gap:1.4mm;align-items:center;font-family:"Bricolage Grotesque"}
+.twister b .ico{color:var(--pc)}
+.twister span{font-style:italic}
+
+/* ---------- exercises ---------- */
+.exs{display:flex;flex-direction:column;gap:4mm}
+.ex{break-inside:avoid;border-top:1px solid var(--line);padding-top:3mm}
+.ex:first-child{border-top:0;padding-top:0}
+.exh{display:flex;align-items:flex-start;gap:2.6mm;margin-bottom:2.2mm}
+.exn{flex:none;width:6.6mm;height:6.6mm;border-radius:50%;background:var(--pc);color:#fff;font:700 9.6pt "Bricolage Grotesque";display:flex;align-items:center;justify-content:center}
+.exh div{flex:1}
+.exh b{font-size:10pt;color:var(--ink)}
+.exh small{display:block;font-size:8.4pt;color:var(--mute);font-weight:700}
+.aud{flex:none;display:flex;align-items:center;gap:1mm;font:700 8.4pt "Nunito Sans";color:var(--pd)}
+.aud .ico{width:4.6mm;height:4.6mm}
+.exs ol{padding-left:0;list-style:none;counter-reset:q}
+.exs ol>li{counter-increment:q;position:relative;padding-left:6.4mm;font-size:9.6pt}
+.exs ol>li::before{content:counter(q);position:absolute;left:0;top:0;font:700 9.6pt "Bricolage Grotesque";color:var(--pc)}
+.bank{display:flex;flex-wrap:wrap;gap:1.6mm 4mm;border:1.5px dashed var(--pc);border-radius:2mm;padding:2mm 3mm;margin-bottom:2.4mm}
+.bank span{font-weight:800;font-size:9.8pt}
+.sort{display:grid;gap:3mm}
+.sort.c2{grid-template-columns:1fr 1fr}.sort.c3{grid-template-columns:repeat(3,1fr)}.sort.c4{grid-template-columns:repeat(4,1fr)}.sort.c5{grid-template-columns:repeat(5,1fr);gap:2.4mm}
+.scol h3{font-size:9.6pt;text-align:center;background:var(--pt);color:var(--pd);border-radius:1.4mm;padding:.6mm 1mm;margin-bottom:.4mm}
+.scol h3 .hl{background:#fff}
+.ln{display:block;height:6.4mm;border-bottom:1px solid #B8C0D3}
+.odd{display:grid;grid-template-columns:1fr 1fr;gap:1.8mm 6mm}
+.odd li span{display:inline-block;margin-right:4mm;font-weight:700}
+.ch{display:grid;gap:1.6mm}
+.ch li{display:flex;gap:3mm;flex-wrap:wrap;align-items:baseline}
+.ch .q{font-weight:800;min-width:14mm}
+.opts{display:flex;gap:5mm;flex-wrap:wrap}
+.opts span b{display:inline-block;width:4.6mm;height:4.6mm;border:1.2px solid var(--pc);border-radius:50%;color:var(--pd);font:700 7.6pt/4.2mm "Nunito Sans";text-align:center;margin-right:.8mm}
+.stress{display:grid;grid-template-columns:repeat(3,1fr);gap:2.6mm 5mm}
+.stress li{display:flex;gap:1.2mm;align-items:flex-end}
+.syl{display:inline-flex;flex-direction:column;align-items:center;font-weight:800;font-size:10pt}
+.syl .dot{width:3.8mm;height:3.8mm;border:1.4px solid var(--pc);border-radius:50%;margin-bottom:.7mm}
+.gap{display:grid;grid-template-columns:1fr 1fr;gap:2mm 6mm}
+.gl{display:inline-block;width:17mm;border-bottom:1px solid #8D97B5;height:1em;vertical-align:-.15em;margin:0 .6mm}
+.arrow{display:grid;gap:1.6mm}
+.arrow li{display:flex;justify-content:space-between;align-items:center;gap:3mm;border-bottom:1px dotted var(--line);padding-bottom:.8mm}
+.aopts{display:flex;gap:2mm;flex:none}
+.aopts span{width:9mm;height:6mm;border:1.2px solid #B8C0D3;border-radius:1.2mm;display:flex;align-items:center;justify-content:center;font:700 10pt "Noto Sans";color:var(--ink2)}
+.tick{display:grid;grid-template-columns:repeat(3,1fr);gap:2mm 5mm}
+.exs ol.tick>li{display:flex;gap:4mm;align-items:center}
+.exs ol.tick>li>span{display:inline-flex;align-items:center;gap:1.4mm;font-weight:800}
+.bx{display:inline-block;width:4mm;height:4mm;border:1.3px solid var(--pc);border-radius:.8mm}
+.mark{display:grid;gap:2mm}
+.mark li{font-size:10.2pt;line-height:1.7}
+.match{display:grid;grid-template-columns:1fr 1.3fr;gap:6mm}
+.match ul{list-style:none;display:grid;gap:1.2mm}
+.match li{font-size:9.6pt;border-bottom:1px solid var(--line);padding:.6mm 0}
+.match li b{color:var(--pc);margin-right:2mm}
+.readbox{background:var(--pt);border-radius:2mm;padding:3mm 3.6mm;font-size:10.2pt;line-height:1.62}
+
+/* ---------- appendices ---------- */
+.ipablk{margin-bottom:5mm}
+.ipablk h2{font:700 12.5pt "Bricolage Grotesque";color:var(--pc);border-bottom:1.5px solid var(--pc);padding-bottom:1mm;margin-bottom:2.6mm}
+.igrid{display:grid;grid-template-columns:repeat(4,1fr);gap:2.2mm}
+.ic{background:var(--pt);border-radius:2mm;padding:2mm 2.4mm;display:flex;flex-direction:column;line-height:1.22}
+.ic>.ipa{font-size:15pt;font-weight:600;color:var(--pd)}
+.ic b{font-size:10pt}
+.ic em{font-size:8.8pt;color:var(--ink2)}
+.ic small{font-size:8pt;color:var(--ink2);margin-top:.8mm}
+.wl{list-style:none;columns:3;column-gap:6mm}
+.wl li{break-inside:avoid;border-bottom:1px solid var(--line);padding:.7mm 0;display:flex;flex-direction:column;line-height:1.22}
+.wl b{font-size:9.6pt}
+.wl em{font-size:8.8pt;color:#075040}
+.wl small{font-size:8pt;color:var(--mute)}
+.keys{columns:2;column-gap:7mm}
+.kunit{break-inside:avoid;margin-bottom:3mm;border-top:1.5px solid var(--pc);padding-top:1.4mm}
+.kunit h2{font:700 9.8pt "Bricolage Grotesque";color:var(--pd);display:flex;gap:2mm;align-items:baseline;margin-bottom:.8mm}
+.kunit h2 span{color:var(--pc);font-size:11pt}
+.kunit p{font-size:8.4pt;line-height:1.4;margin:.4mm 0}
+/* read-aloud passages: small real-world documents */
+.passage{position:relative;border:1.5px solid var(--line);border-radius:2mm;padding:3.2mm 4mm 3mm;background:#fff}
+.gtag{position:absolute;top:-2.6mm;left:3.5mm;background:#fff;padding:0 1.6mm;font:700 8pt "Nunito Sans";color:var(--pd);letter-spacing:.02em}
+.passage h3{font:700 11pt "Bricolage Grotesque";color:var(--ink);margin-bottom:1.2mm}
+.ptext p{font-size:10.2pt;line-height:1.6;margin-bottom:1mm}
+.ptext b{color:var(--pd)}
+.g-recipe{background:#FFFCF3}
+.g-postcard{background:#F7FAFF;border-style:dashed}
+.g-limerick .ptext,.g-poem .ptext{padding-left:2mm}
+.g-limerick .vl:nth-child(3),.g-limerick .vl:nth-child(4){padding-left:6mm}
+.vl{margin-bottom:.2mm!important}
+.dl{display:grid;grid-template-columns:16mm 1fr;gap:2mm}
+.dl b{color:var(--pc)!important}
+.g-ad{border-color:var(--pc);border-width:2px}
+.g-ad h3{font-size:14pt;color:var(--pd)}
+/* maze */
+.maze{display:flex;align-items:center;gap:3mm}
+.maze table{border-collapse:separate;border-spacing:1.2mm;flex:1}
+.maze td{border:1.2px solid var(--line);border-radius:1.4mm;text-align:center;font-weight:800;font-size:9.8pt;padding:1.4mm 1mm}
+.mz{flex:none;font:800 8.4pt "Bricolage Grotesque";color:#fff;background:var(--pc);border-radius:1.4mm;padding:1.4mm 2mm;writing-mode:vertical-rl;transform:rotate(180deg)}
+.mz.f{transform:none}
+.ic>em.ipa{font-size:9pt;font-weight:400;color:var(--ink2)}
+.ic>span.ipa{font-size:15pt}
+
+/* ===== reference-style inner pages: colour bands, rounded tinted cards ===== */
+.uhead{position:relative;overflow:hidden;background:var(--pc);border:0;border-radius:4mm;padding:3.4mm 5mm;margin-bottom:4mm}
+.uhead::after{content:"";position:absolute;right:-9mm;bottom:-14mm;width:30mm;height:30mm;border-radius:50%;background:#fff;opacity:.13}
+.uhead .ubadge{background:#fff;color:var(--pc)}
+.uhead .ut h1,.uhead .ut p,.uhead.mini h2,.uhead.mini h2 span{color:#fff}
+.uhead .track{background:#fff;color:var(--pd);position:relative;z-index:1}
+.uhead.mini{padding:2.4mm 4mm;margin-bottom:4mm}
+.rule{padding:0 0 2.8mm;overflow:hidden;border-radius:3.6mm}
+.rule .rh{background:var(--pc);padding:1.8mm 3.2mm;margin-bottom:1.8mm}
+.rule .rh h2{color:#fff}
+.rule .rh .sym{border:0;background:#fff;color:var(--pd)}
+.rule .rh .curve{color:#fff}
+.rule>*:not(.rh){margin-left:3.2mm;margin-right:3.2mm}
+.say{background:var(--pt);border:0}
+.exs{gap:3mm}
+.ex{border:0;padding:2.8mm 3.4mm 3mm;border-radius:3.6mm;background:color-mix(in srgb,var(--pt) 55%,#fff)}
+.ex:first-child{padding-top:2.8mm}
+.exh b{font:700 10.2pt/1.3 "Bricolage Grotesque"}
+.bank{background:#fff}
+.scol h3{background:var(--pc);color:#fff}
+.scol h3 .hl{background:transparent;color:#fff;text-decoration:underline;text-underline-offset:.6mm}
+.ptitle{position:relative;padding-left:5mm}
+.ptitle::before{content:"";position:absolute;left:0;top:1.2mm;width:2.6mm;height:2.6mm;border-radius:50%;background:#FFC21A;box-shadow:0 4.4mm 0 #1F4BD8}
+.rules{gap:2.6mm}
+.rule .rh{padding:1.5mm 3mm;margin-bottom:1.4mm}
+.rule p{font-size:9pt;line-height:1.38}
+.chips{margin-top:1.6mm}
+.intro{margin-bottom:3.4mm}
+.warn{margin-top:3mm;padding:2.4mm 3.4mm}
+.bottom{margin-top:3mm;gap:2.4mm}
+.say{padding:2.2mm 3.4mm}
+.exs{gap:2.6mm}
+.ex{padding:2.4mm 3.2mm 2.6mm}
+.ex:first-child{padding-top:2.4mm}
+.exh{margin-bottom:1.8mm}
+.toc li.ph.p-b{break-before:column}
+.toc li.ph{background:var(--pc);color:#fff;border:0;border-radius:2.4mm;padding:1.6mm 3mm;margin:0 0 1.6mm}
+.toc li.ph small{color:#fff}
+.toc li.ph:not(:first-child){margin-top:4mm}
+.toc li.ph.p-b{margin-top:0}
+ul.how{display:grid;gap:2.4mm;border:0}
+ul.how>li{background:var(--pt);border:0!important;border-radius:3.6mm;padding:3mm 4mm;align-items:center}
+ul.how>li>b{width:10mm;height:10mm;border-radius:50%;background:var(--pc);color:#fff!important;display:flex;align-items:center;justify-content:center;font-size:15pt!important}

@@ -1,0 +1,227 @@
+{
+ "n": 21,
+ "part": "C",
+ "title": "Rising intonation ↗",
+ "uz": "Ko‘tariluvchi ohang: savol, hayrat, xushmuomalalik",
+ "intro": "**Ko‘tariluvchi ohang ↗** fikr **tugamaganini** yoki gapiruvchi **javob kutayotganini** bildiradi. U ha/yo‘q savollarda, qayta so‘rashda, hayratda va xushmuomala so‘zlarda ishlatiladi.",
+ "rules": [
+  {
+   "h": "Ha/yo‘q savollar",
+   "curve": "rise",
+   "text": "<i>Are, is, do, can, have…</i> bilan boshlangan savollar odatda ↗.",
+   "ex": [
+    [
+     "Are you {READ}y?↗",
+     ""
+    ],
+    [
+     "Do you like {TEA}?↗",
+     ""
+    ],
+    [
+     "Can you {SWIM}?↗",
+     ""
+    ]
+   ]
+  },
+  {
+   "h": "Qayta so‘rash va hayrat",
+   "curve": "rise",
+   "text": "Eshitganingizga ishonmasangiz yoki qayta so‘rasangiz — keskin ↗.",
+   "ex": [
+    [
+     "{REAL}ly?↗",
+     ""
+    ],
+    [
+     "Sorry?↗",
+     ""
+    ],
+    [
+     "You’re getting {MAR}ried?↗",
+     ""
+    ]
+   ]
+  },
+  {
+   "h": "Darak gap — savol sifatida",
+   "curve": "rise",
+   "text": "So‘roq shaklida bo‘lmagan gap ham ↗ bilan savolga aylanadi.",
+   "ex": [
+    [
+     "You’re {NEW} here?↗",
+     ""
+    ],
+    [
+     "She’s {ON}ly ten?↗",
+     ""
+    ]
+   ]
+  },
+  {
+   "h": "Tugallanmagan fikr",
+   "curve": "rise",
+   "text": "Gapning birinchi qismi ↗, oxirgi qismi ↘.",
+   "ex": [
+    [
+     "If it {RAINS},↗ we’ll stay {HOME}.↘",
+     ""
+    ],
+    [
+     "When I got {HOME},↗ I {SLEPT}.↘",
+     ""
+    ]
+   ]
+  },
+  {
+   "h": "Xushmuomala so‘zlar va salomlashish",
+   "curve": "rise",
+   "wide": true,
+   "text": "Salom, xayrlashish va iltimoslarda yengil ↗ do‘stona, iliq eshitiladi. ↘ bilan aytilsa — qat’iy yoki sovuq bo‘lib chiqishi mumkin.",
+   "ex": [
+    [
+     "Good {MORN}ing!↗",
+     "iliq"
+    ],
+    [
+     "See you {LAT}er!↗",
+     "do‘stona"
+    ],
+    [
+     "{THANK} you!↗",
+     "yengil"
+    ],
+    [
+     "Excuse me?↗",
+     "murojaat"
+    ]
+   ]
+  }
+ ],
+ "warn": "Ba’zan o‘zbeklar inglizcha ha/yo‘q savollarni ↘ bilan aytadi: <i>Do you want tea?↘</i> — bu talab yoki majburlashdek eshitiladi. Aksincha, javob kutayotganda ovozni **ko‘taring**: <i>Do you want tea?↗</i> Salomlashishda ham ↗ iliqlik beradi.",
+ "say": [
+  "Is this your bag?↗",
+  "Really?↗ That’s amazing!↘",
+  "Can I help you?↗",
+  "If you’re tired,↗ go to bed.↘"
+ ],
+ "twister": "Would you like a wooden or a woollen wagon?",
+ "ex": [
+  {
+   "type": "arrow",
+   "t": "Ohangni belgilang: ↗ yoki ↘.",
+   "audio": true,
+   "items": [
+    [
+     "Is it far?",
+     "↗"
+    ],
+    [
+     "Where is it?",
+     "↘"
+    ],
+    [
+     "Have you got a pen?",
+     "↗"
+    ],
+    [
+     "Really?",
+     "↗"
+    ],
+    [
+     "What do you want?",
+     "↘"
+    ],
+    [
+     "Can I sit here?",
+     "↗"
+    ]
+   ]
+  },
+  {
+   "type": "tick",
+   "t": "Tinglang: savolmi (↗) yoki darak gapmi (↘)? Belgilang.",
+   "items": [
+    [
+     "↗ savol",
+     "↘ darak",
+     0
+    ],
+    [
+     "↗ savol",
+     "↘ darak",
+     1
+    ],
+    [
+     "↗ savol",
+     "↘ darak",
+     0
+    ],
+    [
+     "↗ savol",
+     "↘ darak",
+     1
+    ],
+    [
+     "↗ savol",
+     "↘ darak",
+     0
+    ],
+    [
+     "↗ savol",
+     "↘ darak",
+     1
+    ]
+   ],
+   "texts": [
+    "You’re a student?",
+    "You’re a student.",
+    "It’s raining?",
+    "It’s raining.",
+    "He’s your brother?",
+    "He’s your brother."
+   ]
+  },
+  {
+   "type": "gap",
+   "t": "Gapni ha/yo‘q savolga aylantiring va ↗ bilan o‘qing.",
+   "items": [
+    [
+     "She likes music. → ___ she like music?↗",
+     "Does"
+    ],
+    [
+     "They are at home. → ___ they at home?↗",
+     "Are"
+    ],
+    [
+     "You can drive. → ___ you drive?↗",
+     "Can"
+    ],
+    [
+     "He has a car. → ___ he have a car?↗",
+     "Does"
+    ],
+    [
+     "It was cold. → ___ it cold?↗",
+     "Was"
+    ]
+   ]
+  },
+  {
+   "type": "read",
+   "genre": "dialogue",
+   "t": "Dialogni o‘qing. Strelkalarga qarab ovozni ko‘taring yoki tushiring.",
+   "audio": true,
+   "title": "Good news",
+   "text": [
+    "Lola: Hi, Sam!↗ Have you got a minute?↗",
+    "Sam: Sure.↘ What’s up?↘",
+    "Lola: I passed my driving test!↘",
+    "Sam: Really?↗ That’s fantastic!↘",
+    "Lola: Do you want a lift home?↗",
+    "Sam: Are you sure?↗ OK, thanks!↗"
+   ]
+  }
+ ]
+}
